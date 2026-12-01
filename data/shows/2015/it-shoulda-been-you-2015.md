@@ -594,7 +594,7 @@ synopsis:
   url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
 awards:
   - id: "playbill-330197-2015-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -609,7 +609,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
   - id: "playbill-330197-2015-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -624,7 +624,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
   - id: "playbill-330197-2015-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -639,7 +639,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
   - id: "playbill-330197-2015-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -654,7 +654,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
   - id: "playbill-330197-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -669,7 +669,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
   - id: "playbill-330197-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -684,7 +684,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
   - id: "playbill-330197-2015-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -699,7 +699,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
   - id: "playbill-330197-2015-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding New Score"
     result: "nominated"
@@ -714,7 +714,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
   - id: "playbill-330197-2015-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -729,7 +729,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
   - id: "playbill-330197-2015-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -744,7 +744,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
   - id: "playbill-330197-2015-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -759,7 +759,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
   - id: "playbill-330197-2015-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1010,18 +1010,18 @@ Awards: 0 wins, 12 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2015 | Outstanding Actress in a Musical | Lisa Howard | nominated |
-| 2015 | Outstanding Featured Actress in a Musical | Tyne Daly | nominated |
-| 2015 | Outstanding Featured Actor in a Musical | Josh Grisetti | nominated |
-| 2015 | Distinguished Production of a Musical | It Shoulda Been You | nominated |
-| 2015 | Distinguished Performance | Lisa Howard | nominated |
-| 2015 | Distinguished Performance | Tyne Daly | nominated |
-| 2015 | Outstanding Director of a Musical | David Hyde Pierce | nominated |
-| 2015 | Outstanding New Score | It Shoulda Been You | nominated |
-| 2015 | Outstanding Featured Actor in a Musical | Josh Grisetti | nominated |
-| 2015 | Outstanding Actress in a Musical | Tyne Daly | nominated |
-| 2015 | Outstanding Book of a Musical | It Shoulda Been You | nominated |
-| 2015 | Outstanding New Broadway Musical | It Shoulda Been You | nominated |
+| 2015 | Drama Desk Award | Lisa Howard | nominated |
+| 2015 | Drama Desk Award | Tyne Daly | nominated |
+| 2015 | Drama Desk Award | Josh Grisetti | nominated |
+| 2015 | Drama League | It Shoulda Been You | nominated |
+| 2015 | Drama League | Lisa Howard | nominated |
+| 2015 | Drama League | Tyne Daly | nominated |
+| 2015 | Outer Critics Circle | David Hyde Pierce | nominated |
+| 2015 | Outer Critics Circle | It Shoulda Been You | nominated |
+| 2015 | Outer Critics Circle | Josh Grisetti | nominated |
+| 2015 | Outer Critics Circle | Tyne Daly | nominated |
+| 2015 | Outer Critics Circle | It Shoulda Been You | nominated |
+| 2015 | Outer Critics Circle | It Shoulda Been You | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -540,7 +540,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
   - id: "playbill-324046-1995-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Play"
     result: "won"
@@ -555,7 +555,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
   - id: "playbill-324046-1995-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -570,7 +570,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
   - id: "playbill-324046-1995-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -585,7 +585,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
   - id: "playbill-324046-1995-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -600,7 +600,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
   - id: "playbill-324046-1995-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -615,7 +615,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
   - id: "playbill-324046-1995-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -630,7 +630,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
   - id: "playbill-324046-1995-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1995
     category: "Best American Play"
     result: "won"
@@ -645,7 +645,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
   - id: "playbill-324046-1995-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Director of a Play"
     result: "won"
@@ -660,7 +660,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
   - id: "playbill-324046-1995-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -882,15 +882,15 @@ Awards: 7 wins, 7 nominations.
 | 1995 | Actor (Featured Role – Play) | Anthony Heald | nominated |
 | 1995 | Director (Play) | Joe Mantello | nominated |
 | 1995 | Play | Love! Valour! Compassion! | won |
-| 1995 | Outstanding Play | Terrence McNally | won |
-| 1995 | Outstanding Featured Actor in a Play | Nathan Lane | won |
-| 1995 | Outstanding Lighting Design | Brian MacDevitt | nominated |
-| 1995 | Outstanding Costume Design | Jess Goldstein | nominated |
-| 1995 | Outstanding Featured Actor in a Play | John Glover | nominated |
-| 1995 | Outstanding Director of a Play | Joe Mantello | nominated |
-| 1995 | Best American Play | Terrence McNally | won |
-| 1995 | Outstanding Director of a Play | Joe Mantello | won |
-| 1995 | Outstanding New Broadway Play | Love! Valour! Compassion! | won |
+| 1995 | Drama Desk Award | Terrence McNally | won |
+| 1995 | Drama Desk Award | Nathan Lane | won |
+| 1995 | Drama Desk Award | Brian MacDevitt | nominated |
+| 1995 | Drama Desk Award | Jess Goldstein | nominated |
+| 1995 | Drama Desk Award | John Glover | nominated |
+| 1995 | Drama Desk Award | Joe Mantello | nominated |
+| 1995 | New York Drama Critics' Circle | Terrence McNally | won |
+| 1995 | Outer Critics Circle | Joe Mantello | won |
+| 1995 | Outer Critics Circle | Love! Valour! Compassion! | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

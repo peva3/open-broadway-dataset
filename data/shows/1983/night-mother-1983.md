@@ -245,7 +245,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-323821-1983-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1983
     category: "Best Play"
     result: "nominated"
@@ -260,7 +260,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/night-mother-john-golden-theatre-vault-0000008400"
   - id: "playbill-323821-1983-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1983
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -275,7 +275,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/night-mother-john-golden-theatre-vault-0000008400"
   - id: "playbill-323821-1983-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1983
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -290,7 +290,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/night-mother-john-golden-theatre-vault-0000008400"
   - id: "playbill-323821-1983-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1983
     category: "Theatre World Award"
     result: "won"
@@ -472,10 +472,10 @@ Awards: 3 wins, 5 nominations.
 | 1983 | Actress (Play) | Anne Pitoniak | nominated |
 | 1983 | Director (Play) | Tom Moore | nominated |
 | 1983 | Play | Night, Mother | nominated |
-| 1983 | Best Play | Marsha Norman | nominated |
-| 1983 | Outstanding Actress in a Play | Anne Pitoniak | won |
-| 1983 | Pulitzer Prize for Drama | Marsha Norman | won |
-| 1983 | Theatre World Award | Anne Pitoniak | won |
+| 1983 | New York Drama Critics' Circle | Marsha Norman | nominated |
+| 1983 | Outer Critics Circle | Anne Pitoniak | won |
+| 1983 | Pulitzer Prize | Marsha Norman | won |
+| 1983 | Theatre World Awards | Anne Pitoniak | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

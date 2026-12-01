@@ -464,7 +464,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-323848-1984-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding New Play"
     result: "won"
@@ -479,7 +479,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-plymouth-theatre-vault-0000009566"
   - id: "playbill-323848-1984-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -494,7 +494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-plymouth-theatre-vault-0000009566"
   - id: "playbill-323848-1984-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -509,7 +509,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-plymouth-theatre-vault-0000009566"
   - id: "playbill-323848-1984-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -524,7 +524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-plymouth-theatre-vault-0000009566"
   - id: "playbill-323848-1984-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Set Design"
     result: "nominated"
@@ -539,7 +539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-plymouth-theatre-vault-0000009566"
   - id: "playbill-323848-1984-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -554,7 +554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-plymouth-theatre-vault-0000009566"
   - id: "playbill-323848-1984-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1984
     category: "Best Play"
     result: "won"
@@ -569,7 +569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-plymouth-theatre-vault-0000009566"
   - id: "playbill-323848-1984-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1984
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -788,14 +788,14 @@ Awards: 9 wins, 6 nominations.
 | 1984 | Director (Play) | Mike Nichols | won |
 | 1984 | Play | The Real Thing | won |
 | 1984 | Scenic Designer | Tony Walton | nominated |
-| 1984 | Outstanding New Play | The Real Thing | won |
-| 1984 | Outstanding Director of a Play | Mike Nichols | nominated |
-| 1984 | Outstanding Featured Actress in a Play | Christine Baranski | won |
-| 1984 | Outstanding Actor in a Play | Jeremy Irons | nominated |
-| 1984 | Outstanding Set Design | Tony Walton | nominated |
-| 1984 | Outstanding Lighting Design | Tharon Musser | nominated |
-| 1984 | Best Play | Tom Stoppard | won |
-| 1984 | Outstanding New Broadway Play | The Real Thing | won |
+| 1984 | Drama Desk Award | The Real Thing | won |
+| 1984 | Drama Desk Award | Mike Nichols | nominated |
+| 1984 | Drama Desk Award | Christine Baranski | won |
+| 1984 | Drama Desk Award | Jeremy Irons | nominated |
+| 1984 | Drama Desk Award | Tony Walton | nominated |
+| 1984 | Drama Desk Award | Tharon Musser | nominated |
+| 1984 | New York Drama Critics' Circle | Tom Stoppard | won |
+| 1984 | Outer Critics Circle | The Real Thing | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

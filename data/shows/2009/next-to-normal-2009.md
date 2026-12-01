@@ -1161,7 +1161,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-324615-2010-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2010
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1176,7 +1176,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/next-to-normal-booth-theatre-vault-0000001652"
   - id: "playbill-324615-2010-pulitzer-prize-for-drama-01"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2010
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1464,8 +1464,8 @@ Awards: 5 wins, 8 nominations.
 | 2009 | Original Musical Score | Next to Normal | won |
 | 2009 | Scenic Design (Musical) | Mark Wendland | nominated |
 | 2009 | Sound Design (Musical) | Brian Ronan | nominated |
-| 2010 | Pulitzer Prize for Drama | Tom Kitt | won |
-| 2010 | Pulitzer Prize for Drama | Brian Yorkey | won |
+| 2010 | Pulitzer Prize | Tom Kitt | won |
+| 2010 | Pulitzer Prize | Brian Yorkey | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

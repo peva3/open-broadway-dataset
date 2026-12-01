@@ -669,7 +669,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-5976-1983-outstanding-special-effects-00"
-    award: "Outstanding Special Effects"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Special Effects"
     result: "nominated"
@@ -684,7 +684,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
   - id: "playbill-5976-1983-outstanding-special-effects-01"
-    award: "Outstanding Special Effects"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Special Effects"
     result: "nominated"
@@ -699,7 +699,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
   - id: "playbill-5976-1983-outstanding-special-effects-02"
-    award: "Outstanding Special Effects"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Special Effects"
     result: "nominated"
@@ -714,7 +714,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
   - id: "playbill-5976-1983-outstanding-special-effects-03"
-    award: "Outstanding Special Effects"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Special Effects"
     result: "nominated"
@@ -729,7 +729,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
   - id: "playbill-5976-1983-outstanding-special-effects-04"
-    award: "Outstanding Special Effects"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Special Effects"
     result: "nominated"
@@ -744,7 +744,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
   - id: "playbill-5976-1983-outstanding-special-effects-05"
-    award: "Outstanding Special Effects"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Special Effects"
     result: "nominated"
@@ -759,7 +759,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
   - id: "playbill-5976-1983-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1023,13 +1023,13 @@ Awards: 0 wins, 12 nominations.
 | 1983 | Director (Musical) | Ivan Reitman | nominated |
 | 1983 | Musical | Merlin | nominated |
 | 1983 | Original Musical Score | Merlin | nominated |
-| 1983 | Outstanding Special Effects | Jim Steinmeyer | nominated |
-| 1983 | Outstanding Special Effects | John Gaughan | nominated |
-| 1983 | Outstanding Special Effects | Charles Reynolds | nominated |
-| 1983 | Outstanding Special Effects | Robin Wagner | nominated |
-| 1983 | Outstanding Special Effects | Doug Henning | nominated |
-| 1983 | Outstanding Special Effects | Glen Priest | nominated |
-| 1983 | Outstanding Featured Actress in a Musical | Rebecca Wright | nominated |
+| 1983 | Drama Desk Award | Jim Steinmeyer | nominated |
+| 1983 | Drama Desk Award | John Gaughan | nominated |
+| 1983 | Drama Desk Award | Charles Reynolds | nominated |
+| 1983 | Drama Desk Award | Robin Wagner | nominated |
+| 1983 | Drama Desk Award | Doug Henning | nominated |
+| 1983 | Drama Desk Award | Glen Priest | nominated |
+| 1983 | Drama Desk Award | Rebecca Wright | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

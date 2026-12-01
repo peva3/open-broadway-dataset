@@ -1139,7 +1139,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324664-2010-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2010
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1154,7 +1154,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
   - id: "playbill-324664-2010-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2010
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1169,7 +1169,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
   - id: "playbill-324664-2010-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1184,7 +1184,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
   - id: "playbill-324664-2010-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1199,7 +1199,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
   - id: "playbill-324664-2010-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -1214,7 +1214,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
   - id: "playbill-324664-2010-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1229,7 +1229,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
   - id: "playbill-324664-2010-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1244,7 +1244,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
   - id: "playbill-324664-2010-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1259,7 +1259,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
   - id: "playbill-324664-2010-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1274,7 +1274,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
   - id: "playbill-324664-2010-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1289,7 +1289,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
   - id: "playbill-324664-2010-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1304,7 +1304,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
   - id: "playbill-324664-2010-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2010
     category: "Theatre World Award"
     result: "won"
@@ -1633,18 +1633,18 @@ Awards: 2 wins, 16 nominations.
 | 2010 | Lighting Design (Musical) | Donald Holder | nominated |
 | 2010 | Revival (Musical) | Ragtime | nominated |
 | 2010 | Scenic Design (Musical) | Derek McLane | nominated |
-| 2010 | Outstanding Choreographer in a Broadway Show | Marcia Milgrom Dodge | nominated |
-| 2010 | Outstanding Female Dancer in a Broadway Show | Savannah Wise | nominated |
-| 2010 | Outstanding Revival of a Musical | Ragtime | nominated |
-| 2010 | Outstanding Featured Actor in a Musical | Bobby Steggert | nominated |
-| 2010 | Outstanding Sound Design of a Musical | Acme Sound Partners | won |
-| 2010 | Outstanding Actress in a Musical | Christiane Noll | nominated |
-| 2010 | Outstanding Set Design | Derek McLane | nominated |
-| 2010 | Outstanding Choreography | Marcia Milgrom Dodge | nominated |
-| 2010 | Outstanding Director of a Musical | Marcia Milgrom Dodge | nominated |
-| 2010 | Distinguished Revival of a Musical | Ragtime | nominated |
-| 2010 | Outstanding Featured Actor in a Musical | Bobby Steggert | nominated |
-| 2010 | Theatre World Award | Stephanie Umoh | won |
+| 2010 | Astaire Awards | Marcia Milgrom Dodge | nominated |
+| 2010 | Astaire Awards | Savannah Wise | nominated |
+| 2010 | Drama Desk Award | Ragtime | nominated |
+| 2010 | Drama Desk Award | Bobby Steggert | nominated |
+| 2010 | Drama Desk Award | Acme Sound Partners | won |
+| 2010 | Drama Desk Award | Christiane Noll | nominated |
+| 2010 | Drama Desk Award | Derek McLane | nominated |
+| 2010 | Drama Desk Award | Marcia Milgrom Dodge | nominated |
+| 2010 | Drama Desk Award | Marcia Milgrom Dodge | nominated |
+| 2010 | Drama League | Ragtime | nominated |
+| 2010 | Outer Critics Circle | Bobby Steggert | nominated |
+| 2010 | Theatre World Awards | Stephanie Umoh | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

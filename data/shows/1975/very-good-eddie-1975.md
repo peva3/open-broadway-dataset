@@ -433,7 +433,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-7716-1976-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -448,7 +448,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/very-good-eddie-booth-theatre-vault-0000001697"
   - id: "playbill-7716-1976-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Revival"
     result: "nominated"
@@ -463,7 +463,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/very-good-eddie-booth-theatre-vault-0000001697"
   - id: "playbill-7716-1976-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -478,7 +478,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/very-good-eddie-booth-theatre-vault-0000001697"
   - id: "playbill-7716-1976-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -493,7 +493,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/very-good-eddie-booth-theatre-vault-0000001697"
   - id: "playbill-7716-1976-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1976
     category: "Theatre World Award"
     result: "won"
@@ -508,7 +508,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/very-good-eddie-booth-theatre-vault-0000001697"
   - id: "playbill-7716-1976-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1976
     category: "Theatre World Award"
     result: "won"
@@ -740,12 +740,12 @@ Awards: 2 wins, 7 nominations.
 | 1976 | Actor (Featured Role – Musical) | Charles Repole | nominated |
 | 1976 | Actress (Featured Role – Musical) | Virginia Seidel | nominated |
 | 1976 | Director (Musical) | Bill Gile | nominated |
-| 1976 | Outstanding Actress in a Musical | Virginia Seidel | nominated |
-| 1976 | Outstanding Revival | Very Good Eddie | nominated |
-| 1976 | Outstanding Featured Actress in a Musical | Travis Hudson | nominated |
-| 1976 | Outstanding Featured Actor in a Musical | James Harder | nominated |
-| 1976 | Theatre World Award | Virginia Seidel | won |
-| 1976 | Theatre World Award | Charles Repole | won |
+| 1976 | Drama Desk Award | Virginia Seidel | nominated |
+| 1976 | Drama Desk Award | Very Good Eddie | nominated |
+| 1976 | Drama Desk Award | Travis Hudson | nominated |
+| 1976 | Drama Desk Award | James Harder | nominated |
+| 1976 | Theatre World Awards | Virginia Seidel | won |
+| 1976 | Theatre World Awards | Charles Repole | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1535,7 +1535,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-6131-2000-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1550,7 +1550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1565,7 +1565,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1580,7 +1580,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1595,7 +1595,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1610,7 +1610,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1625,7 +1625,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1640,7 +1640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1655,7 +1655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1670,7 +1670,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1685,7 +1685,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1700,7 +1700,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1715,7 +1715,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Choreography"
     result: "won"
@@ -1730,7 +1730,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1745,7 +1745,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1760,7 +1760,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1775,7 +1775,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
   - id: "playbill-6131-2000-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2000
     category: "Theatre World Award"
     result: "won"
@@ -2156,23 +2156,23 @@ Awards: 3 wins, 22 nominations.
 | 2000 | Orchestrations | Doug Besterman | nominated |
 | 2000 | Revival (Musical) | The Music Man | nominated |
 | 2000 | Scenic Designer | Thomas Lynch | nominated |
-| 2000 | Outstanding Revival of a Musical | The Music Man | nominated |
-| 2000 | Outstanding Actress in a Musical | Rebecca Luker | nominated |
-| 2000 | Outstanding Actor in a Musical | Craig Bierko | nominated |
-| 2000 | Outstanding Choreography | Susan Stroman | nominated |
-| 2000 | Outstanding Director of a Musical | Susan Stroman | nominated |
-| 2000 | Outstanding Orchestrations | Doug Besterman | nominated |
-| 2000 | Outstanding Costume Design | William Ivey Long | nominated |
-| 2000 | Outstanding Set Design for a Musical | Thomas Lynch | nominated |
-| 2000 | Outstanding Featured Actress in a Musical | Ruth Williamson | nominated |
-| 2000 | Outstanding Revival of a Musical | The Music Man | nominated |
-| 2000 | Outstanding Actor in a Musical | Craig Bierko | nominated |
-| 2000 | Outstanding Actress in a Musical | Rebecca Luker | nominated |
-| 2000 | Outstanding Choreography | Susan Stroman | won |
-| 2000 | Outstanding Costume Design | William Ivey Long | nominated |
-| 2000 | Outstanding Director of a Musical | Susan Stroman | won |
-| 2000 | Outstanding Set Design | Thomas Lynch | nominated |
-| 2000 | Theatre World Award | Craig Bierko | won |
+| 2000 | Drama Desk Award | The Music Man | nominated |
+| 2000 | Drama Desk Award | Rebecca Luker | nominated |
+| 2000 | Drama Desk Award | Craig Bierko | nominated |
+| 2000 | Drama Desk Award | Susan Stroman | nominated |
+| 2000 | Drama Desk Award | Susan Stroman | nominated |
+| 2000 | Drama Desk Award | Doug Besterman | nominated |
+| 2000 | Drama Desk Award | William Ivey Long | nominated |
+| 2000 | Drama Desk Award | Thomas Lynch | nominated |
+| 2000 | Outer Critics Circle | Ruth Williamson | nominated |
+| 2000 | Outer Critics Circle | The Music Man | nominated |
+| 2000 | Outer Critics Circle | Craig Bierko | nominated |
+| 2000 | Outer Critics Circle | Rebecca Luker | nominated |
+| 2000 | Outer Critics Circle | Susan Stroman | won |
+| 2000 | Outer Critics Circle | William Ivey Long | nominated |
+| 2000 | Outer Critics Circle | Susan Stroman | won |
+| 2000 | Outer Critics Circle | Thomas Lynch | nominated |
+| 2000 | Theatre World Awards | Craig Bierko | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

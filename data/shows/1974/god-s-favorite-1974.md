@@ -302,7 +302,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-323285-1975-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Set Design"
     result: "nominated"
@@ -504,7 +504,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Scenic Designer | William Ritman | nominated |
-| 1975 | Outstanding Set Design | William Ritman | nominated |
+| 1975 | Drama Desk Award | William Ritman | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

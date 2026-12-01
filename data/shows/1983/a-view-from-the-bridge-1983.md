@@ -339,7 +339,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-311809-1983-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -354,7 +354,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-ambassador-theatre-vault-0000000986"
   - id: "playbill-311809-1983-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1983
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -562,8 +562,8 @@ Awards: 2 wins, 2 nominations.
 | --- | --- | --- | --- |
 | 1983 | Actor (Play) | Tony Lo Bianco | nominated |
 | 1983 | Revival | A View From the Bridge | nominated |
-| 1983 | Outstanding Featured Actor in a Play | Alan Feinstein | won |
-| 1983 | Outstanding Actor in a Play | Tony Lo Bianco | won |
+| 1983 | Drama Desk Award | Alan Feinstein | won |
+| 1983 | Outer Critics Circle | Tony Lo Bianco | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

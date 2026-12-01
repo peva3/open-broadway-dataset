@@ -423,7 +423,7 @@ synopsis:
   url: "https://playbill.com/production/the-weir-walter-kerr-theatre-vault-0000010044"
 awards:
   - id: "playbill-311873-1999-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -438,7 +438,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-weir-walter-kerr-theatre-vault-0000010044"
   - id: "playbill-311873-1999-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1999
     category: "Theatre World Award"
     result: "won"
@@ -641,8 +641,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1999 | Outstanding New Broadway Play | The Weir | nominated |
-| 1999 | Theatre World Award | Brendan Coyle | won |
+| 1999 | Outer Critics Circle | The Weir | nominated |
+| 1999 | Theatre World Awards | Brendan Coyle | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

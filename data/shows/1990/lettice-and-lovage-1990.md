@@ -547,7 +547,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-323960-1990-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -562,7 +562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lettice-and-lovage-ethel-barrymore-theatre-vault-0000004308"
   - id: "playbill-323960-1990-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Director"
     result: "won"
@@ -577,7 +577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lettice-and-lovage-ethel-barrymore-theatre-vault-0000004308"
   - id: "playbill-323960-1990-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -592,7 +592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lettice-and-lovage-ethel-barrymore-theatre-vault-0000004308"
   - id: "playbill-323960-1990-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -809,10 +809,10 @@ Awards: 4 wins, 4 nominations.
 | 1990 | Actress (Featured Role – Play) | Margaret Tyzack | won |
 | 1990 | Director (Play) | Michael Blakemore | nominated |
 | 1990 | Play | Lettice and Lovage | nominated |
-| 1990 | Outstanding New Broadway Play | Lettice and Lovage | nominated |
-| 1990 | Outstanding Director | Michael Blakemore | won |
-| 1990 | Outstanding Actress in a Play | Margaret Tyzack | nominated |
-| 1990 | Outstanding Actress in a Play | Maggie Smith | won |
+| 1990 | Outer Critics Circle | Lettice and Lovage | nominated |
+| 1990 | Outer Critics Circle | Michael Blakemore | won |
+| 1990 | Outer Critics Circle | Margaret Tyzack | nominated |
+| 1990 | Outer Critics Circle | Maggie Smith | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

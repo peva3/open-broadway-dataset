@@ -380,7 +380,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-311828-1980-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Director of a Play"
     result: "won"
@@ -395,7 +395,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
   - id: "playbill-311828-1980-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -410,7 +410,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
   - id: "playbill-311828-1980-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -425,7 +425,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
   - id: "playbill-311828-1980-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Set Design"
     result: "nominated"
@@ -440,7 +440,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
   - id: "playbill-311828-1980-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -455,7 +455,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
   - id: "playbill-311828-1980-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -470,7 +470,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
   - id: "playbill-311828-1980-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -485,7 +485,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
   - id: "playbill-311828-1980-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding Performance"
     result: "won"
@@ -500,7 +500,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
   - id: "playbill-311828-1980-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding Performance"
     result: "won"
@@ -515,7 +515,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
   - id: "playbill-311828-1980-outstanding-performance-02"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding Performance"
     result: "won"
@@ -530,7 +530,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
   - id: "playbill-311828-1980-outstanding-performance-03"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding Performance"
     result: "won"
@@ -545,7 +545,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
   - id: "playbill-311828-1980-outstanding-performance-04"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding Performance"
     result: "won"
@@ -747,18 +747,18 @@ Awards: 12 wins, 4 nominations.
 | 1980 | Actress (Featured Role – Play) | Lois de Banzie | nominated |
 | 1980 | Director (Play) | Vivian Matalon | won |
 | 1980 | Revival | Morning's at Seven | won |
-| 1980 | Outstanding Director of a Play | Vivian Matalon | won |
-| 1980 | Outstanding Featured Actress in a Play | Lois De Banzie | won |
-| 1980 | Outstanding Featured Actor in a Play | David Rounds | won |
-| 1980 | Outstanding Set Design | William Ritman | nominated |
-| 1980 | Outstanding Lighting Design | Richard Nelson | nominated |
-| 1980 | Outstanding Costume Design | Linda Fisher | nominated |
-| 1980 | Outstanding Ensemble Performance | Nancy Marchand | won |
-| 1980 | Outstanding Performance | Maureen O'Sullivan | won |
-| 1980 | Outstanding Performance | Nancy Marchand | won |
-| 1980 | Outstanding Performance | Teresa Wright | won |
-| 1980 | Outstanding Performance | Elizabeth Wilson | won |
-| 1980 | Outstanding Performance | Lois De Banzie | won |
+| 1980 | Drama Desk Award | Vivian Matalon | won |
+| 1980 | Drama Desk Award | Lois De Banzie | won |
+| 1980 | Drama Desk Award | David Rounds | won |
+| 1980 | Drama Desk Award | William Ritman | nominated |
+| 1980 | Drama Desk Award | Richard Nelson | nominated |
+| 1980 | Drama Desk Award | Linda Fisher | nominated |
+| 1980 | Drama Desk Award | Nancy Marchand | won |
+| 1980 | Outer Critics Circle | Maureen O'Sullivan | won |
+| 1980 | Outer Critics Circle | Nancy Marchand | won |
+| 1980 | Outer Critics Circle | Teresa Wright | won |
+| 1980 | Outer Critics Circle | Elizabeth Wilson | won |
+| 1980 | Outer Critics Circle | Lois De Banzie | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -536,7 +536,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323887-1986-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -551,7 +551,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/social-security-ethel-barrymore-theatre-vault-0000004313"
   - id: "playbill-323887-1986-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Set Design"
     result: "won"
@@ -762,8 +762,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1986 | Outstanding Featured Actress in a Play | Joanna Gleason | won |
-| 1986 | Outstanding Set Design | Tony Walton | won |
+| 1986 | Drama Desk Award | Joanna Gleason | won |
+| 1986 | Drama Desk Award | Tony Walton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -481,7 +481,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331143-2015-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -496,7 +496,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/airline-highway-samuel-j-friedman-theatre-vault-0000014081"
   - id: "playbill-331143-2015-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Play"
     result: "nominated"
@@ -511,7 +511,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/airline-highway-samuel-j-friedman-theatre-vault-0000014081"
   - id: "playbill-331143-2015-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -526,7 +526,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/airline-highway-samuel-j-friedman-theatre-vault-0000014081"
   - id: "playbill-331143-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -759,10 +759,10 @@ Awards: 1 win, 7 nominations.
 | 2015 | Actress (Featured Role – Play) | Julie White | nominated |
 | 2015 | Costume Design (Play) | David Zinn | nominated |
 | 2015 | Lighting Design (Play) | Japhy Weideman | nominated |
-| 2015 | Outstanding Featured Actor in a Play | K. Todd Freeman | won |
-| 2015 | Outstanding Play | Lisa D'Amour | nominated |
-| 2015 | Outstanding Featured Actress in a Play | Julie White | nominated |
-| 2015 | Distinguished Performance | Julie White | nominated |
+| 2015 | Drama Desk Award | K. Todd Freeman | won |
+| 2015 | Drama Desk Award | Lisa D'Amour | nominated |
+| 2015 | Drama Desk Award | Julie White | nominated |
+| 2015 | Drama League | Julie White | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

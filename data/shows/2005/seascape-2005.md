@@ -349,7 +349,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11438-2006-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -364,7 +364,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seascape-booth-theatre-vault-0000001660"
   - id: "playbill-11438-1975-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -584,8 +584,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2006 | Outstanding Set Design for a Play | Seascape | nominated |
-| 1975 | Outstanding Featured Actor in a Play | Frank Langella | won |
+| 2006 | Drama Desk Award | Seascape | nominated |
+| 1975 | Drama Desk Award | Frank Langella | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -276,7 +276,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-323312-1976-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Set Design"
     result: "nominated"
@@ -291,7 +291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/knock-knock-biltmore-theatre-vault-0000001547"
   - id: "playbill-323312-1976-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -306,7 +306,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/knock-knock-biltmore-theatre-vault-0000001547"
   - id: "playbill-323312-1976-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1976
     category: "Theatre World Award"
     result: "won"
@@ -498,9 +498,9 @@ Awards: 2 wins, 4 nominations.
 | 1976 | Actor (Featured Role – Play) | Daniel Seltzer | nominated |
 | 1976 | Director (Play) | Marshall W. Mason | nominated |
 | 1976 | Play | Knock Knock | nominated |
-| 1976 | Outstanding Set Design | John Lee Beatty | nominated |
-| 1976 | Outstanding Featured Actor in a Play | Judd Hirsch | won |
-| 1976 | Theatre World Award | Daniel Seltzer | won |
+| 1976 | Drama Desk Award | John Lee Beatty | nominated |
+| 1976 | Drama Desk Award | Judd Hirsch | won |
+| 1976 | Theatre World Awards | Daniel Seltzer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

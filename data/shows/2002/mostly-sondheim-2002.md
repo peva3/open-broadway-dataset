@@ -233,7 +233,7 @@ synopsis:
   url: "https://playbill.com/production/mostly-sondheim-vivian-beaumont-theatre-vault-0000011226"
 awards:
   - id: "playbill-10062-2003-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -409,7 +409,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2003 | Outstanding Solo Performance | Barbara Cook | nominated |
+| 2003 | Drama Desk Award | Barbara Cook | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

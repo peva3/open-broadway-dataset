@@ -1116,7 +1116,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-329799-2012-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1131,7 +1131,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1146,7 +1146,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-female-dancer-in-a-broadway-show-01"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1161,7 +1161,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-female-dancer-in-a-broadway-show-02"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1176,7 +1176,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1191,7 +1191,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1206,7 +1206,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1221,7 +1221,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1236,7 +1236,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1251,7 +1251,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1266,7 +1266,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1281,7 +1281,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1296,7 +1296,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1311,7 +1311,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1326,7 +1326,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1341,7 +1341,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
   - id: "playbill-329799-2012-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1650,22 +1650,22 @@ Awards: 0 wins, 19 nominations.
 | 2012 | Actor (Featured Role – Musical) | Michael Cerveris | nominated |
 | 2012 | Choreographer | Rob Ashford | nominated |
 | 2012 | Revival (Musical) | Evita | nominated |
-| 2012 | Outstanding Choreographer in a Broadway Show | Rob Ashford | nominated |
-| 2012 | Outstanding Female Dancer in a Broadway Show | Elena Roger | nominated |
-| 2012 | Outstanding Female Dancer in a Broadway Show | Ashley Amber | nominated |
-| 2012 | Outstanding Female Dancer in a Broadway Show | Bahiyah Hibah | nominated |
-| 2012 | Outstanding Male Dancer in a Broadway Show | Ricky Martin | nominated |
-| 2012 | Outstanding Lighting Design | Neil Austin | nominated |
-| 2012 | Outstanding Featured Actor in a Musical | Michael Cerveris | nominated |
-| 2012 | Outstanding Revival of a Musical | Evita | nominated |
-| 2012 | Outstanding Actor in a Musical | Ricky Martin | nominated |
-| 2012 | Outstanding Choreography | Rob Ashford | nominated |
-| 2012 | Distinguished Revival of a Musical | Evita | nominated |
-| 2012 | Outstanding Revival of a Musical | Evita | nominated |
-| 2012 | Outstanding Director of a Musical | Michael Grandage | nominated |
-| 2012 | Outstanding Choreographer | Rob Ashford | nominated |
-| 2012 | Outstanding Lighting Design | Neil Austin | nominated |
-| 2012 | Outstanding Set Design | Christopher Oram | nominated |
+| 2012 | Astaire Awards | Rob Ashford | nominated |
+| 2012 | Astaire Awards | Elena Roger | nominated |
+| 2012 | Astaire Awards | Ashley Amber | nominated |
+| 2012 | Astaire Awards | Bahiyah Hibah | nominated |
+| 2012 | Astaire Awards | Ricky Martin | nominated |
+| 2012 | Drama Desk Award | Neil Austin | nominated |
+| 2012 | Drama Desk Award | Michael Cerveris | nominated |
+| 2012 | Drama Desk Award | Evita | nominated |
+| 2012 | Drama Desk Award | Ricky Martin | nominated |
+| 2012 | Drama Desk Award | Rob Ashford | nominated |
+| 2012 | Drama League | Evita | nominated |
+| 2012 | Outer Critics Circle | Evita | nominated |
+| 2012 | Outer Critics Circle | Michael Grandage | nominated |
+| 2012 | Outer Critics Circle | Rob Ashford | nominated |
+| 2012 | Outer Critics Circle | Neil Austin | nominated |
+| 2012 | Outer Critics Circle | Christopher Oram | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

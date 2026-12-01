@@ -1356,7 +1356,7 @@ synopsis:
   url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
 awards:
   - id: "playbill-331116-2015-best-choreographer-00"
-    award: "Best Choreographer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Choreographer"
     result: "nominated"
@@ -1371,7 +1371,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
   - id: "playbill-331116-2015-best-female-dancer-00"
-    award: "Best Female Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Female Dancer"
     result: "nominated"
@@ -1386,7 +1386,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
   - id: "playbill-331116-2015-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1401,7 +1401,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
   - id: "playbill-331116-2015-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1416,7 +1416,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
   - id: "playbill-331116-2015-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1431,7 +1431,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
   - id: "playbill-331116-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1446,7 +1446,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
   - id: "playbill-331116-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1789,13 +1789,13 @@ Awards: 0 wins, 7 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2015 | Best Choreographer | Mia Michaels | nominated |
-| 2015 | Best Female Dancer | Melanie Moore | nominated |
-| 2015 | Outstanding Actor in a Musical | Matthew Morrison | nominated |
-| 2015 | Outstanding Featured Actress in a Musical | Carolee Carmello | nominated |
-| 2015 | Distinguished Production of a Musical | Finding Neverland | nominated |
-| 2015 | Distinguished Performance | Matthew Morrison | nominated |
-| 2015 | Distinguished Performance | Kelsey Grammer | nominated |
+| 2015 | Astaire Awards | Mia Michaels | nominated |
+| 2015 | Astaire Awards | Melanie Moore | nominated |
+| 2015 | Drama Desk Award | Matthew Morrison | nominated |
+| 2015 | Drama Desk Award | Carolee Carmello | nominated |
+| 2015 | Drama League | Finding Neverland | nominated |
+| 2015 | Drama League | Matthew Morrison | nominated |
+| 2015 | Drama League | Kelsey Grammer | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

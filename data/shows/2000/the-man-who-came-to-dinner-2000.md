@@ -619,7 +619,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-311860-2001-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -634,7 +634,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-man-who-came-to-dinner-american-airlines-theatre-vault-0000010396"
   - id: "playbill-311860-2001-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -880,8 +880,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actress (Play) | Jean Smart | nominated |
-| 2001 | Outstanding Featured Actor in a Play | Lewis J. Stadlen | nominated |
-| 2001 | Outstanding Revival of a Play | The Man Who Came to Dinner | nominated |
+| 2001 | Drama Desk Award | Lewis J. Stadlen | nominated |
+| 2001 | Outer Critics Circle | The Man Who Came to Dinner | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

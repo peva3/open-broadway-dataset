@@ -434,7 +434,7 @@ synopsis:
   url: "https://playbill.com/production/the-man-who-came-to-dinner-circle-in-the-square-theatre-vault-0000003277"
 awards:
   - id: "playbill-324297-1981-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -449,7 +449,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-man-who-came-to-dinner-circle-in-the-square-theatre-vault-0000003277"
   - id: "playbill-324297-1981-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -657,8 +657,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1981 | Outstanding Featured Actor in a Play | Roderick Cook | nominated |
-| 1981 | Outstanding Featured Actress in a Play | Carrie Nye | nominated |
+| 1981 | Drama Desk Award | Roderick Cook | nominated |
+| 1981 | Drama Desk Award | Carrie Nye | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

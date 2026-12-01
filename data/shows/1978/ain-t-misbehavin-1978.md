@@ -432,7 +432,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
   - id: "playbill-3084-1978-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Musical"
     result: "won"
@@ -447,7 +447,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
   - id: "playbill-3084-1978-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Choreography"
     result: "nominated"
@@ -462,7 +462,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
   - id: "playbill-3084-1978-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -477,7 +477,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
   - id: "playbill-3084-1978-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -492,7 +492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
   - id: "playbill-3084-1978-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -507,7 +507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
   - id: "playbill-3084-1978-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
   - id: "playbill-3084-1978-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1978
     category: "Best Musical"
     result: "won"
@@ -537,7 +537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
   - id: "playbill-3084-1978-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1978
     category: "Best Musical"
     result: "won"
@@ -552,7 +552,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
   - id: "playbill-3084-1978-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1978
     category: "Theatre World Award"
     result: "won"
@@ -567,7 +567,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
   - id: "playbill-3084-1978-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1978
     category: "Theatre World Award"
     result: "won"
@@ -808,16 +808,16 @@ Awards: 10 wins, 5 nominations.
 | 1978 | Choreographer | Arthur Faria | nominated |
 | 1978 | Director (Musical) | Richard Maltby, Jr. | won |
 | 1978 | Musical | Ain't Misbehavin' | won |
-| 1978 | Outstanding Musical | Ain't Misbehavin' | won |
-| 1978 | Outstanding Choreography | Arthur Faria | nominated |
-| 1978 | Outstanding Actress in a Musical | Charlaine Woodard | nominated |
-| 1978 | Outstanding Actress in a Musical | Nell Carter | won |
-| 1978 | Outstanding Actor in a Musical | André De Shields | nominated |
-| 1978 | Outstanding Actor in a Musical | Ken Page | won |
-| 1978 | Best Musical | Richard Maltby, Jr. | won |
-| 1978 | Best Musical | Thomas "Fats" Waller | won |
-| 1978 | Theatre World Award | Armelia McQueen | won |
-| 1978 | Theatre World Award | Nell Carter | won |
+| 1978 | Drama Desk Award | Ain't Misbehavin' | won |
+| 1978 | Drama Desk Award | Arthur Faria | nominated |
+| 1978 | Drama Desk Award | Charlaine Woodard | nominated |
+| 1978 | Drama Desk Award | Nell Carter | won |
+| 1978 | Drama Desk Award | André De Shields | nominated |
+| 1978 | Drama Desk Award | Ken Page | won |
+| 1978 | New York Drama Critics' Circle | Richard Maltby, Jr. | won |
+| 1978 | New York Drama Critics' Circle | Thomas "Fats" Waller | won |
+| 1978 | Theatre World Awards | Armelia McQueen | won |
+| 1978 | Theatre World Awards | Nell Carter | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

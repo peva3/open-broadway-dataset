@@ -479,7 +479,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-11443-2005-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -494,7 +494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-outstanding-ensemble-performance-01"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -509,7 +509,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-outstanding-ensemble-performance-02"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -524,7 +524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-outstanding-ensemble-performance-03"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -539,7 +539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-outstanding-ensemble-performance-04"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -554,7 +554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-outstanding-ensemble-performance-05"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -569,7 +569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-outstanding-ensemble-performance-06"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -584,7 +584,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -599,7 +599,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -614,7 +614,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -629,7 +629,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2005
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -644,7 +644,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -659,7 +659,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -674,7 +674,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -689,7 +689,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
   - id: "playbill-11443-2005-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2005
     category: "Theatre World Award"
     result: "won"
@@ -909,21 +909,21 @@ Awards: 11 wins, 10 nominations.
 | 2005 | Director (Play) | Joe Mantello | nominated |
 | 2005 | Revival (Play) | Glengarry Glen Ross | won |
 | 2005 | Scenic Design (Play) | Santo Loquasto | nominated |
-| 2005 | Outstanding Ensemble Performance | Alan Alda | won |
-| 2005 | Outstanding Ensemble Performance | Jeffrey Tambor | won |
-| 2005 | Outstanding Ensemble Performance | Tom Wopat | won |
-| 2005 | Outstanding Ensemble Performance | Frederick Weller | won |
-| 2005 | Outstanding Ensemble Performance | Gordon Clapp | won |
-| 2005 | Outstanding Ensemble Performance | Liev Schreiber | won |
-| 2005 | Outstanding Ensemble Performance | Jordan Lage | won |
-| 2005 | Outstanding Set Design for a Play | Santo Loquasto | won |
-| 2005 | Outstanding Revival of a Play | Glengarry Glen Ross | nominated |
-| 2005 | Outstanding Director of a Play | Joe Mantello | nominated |
-| 2005 | Distinguished Revival of a Play | Glengarry Glen Ross | nominated |
-| 2005 | Outstanding Director of a Play | Joe Mantello | nominated |
-| 2005 | Outstanding Actor in a Play | Alan Alda | nominated |
-| 2005 | Outstanding Revival of a Play | Glengarry Glen Ross | nominated |
-| 2005 | Theatre World Award | Gordon Clapp | won |
+| 2005 | Drama Desk Award | Alan Alda | won |
+| 2005 | Drama Desk Award | Jeffrey Tambor | won |
+| 2005 | Drama Desk Award | Tom Wopat | won |
+| 2005 | Drama Desk Award | Frederick Weller | won |
+| 2005 | Drama Desk Award | Gordon Clapp | won |
+| 2005 | Drama Desk Award | Liev Schreiber | won |
+| 2005 | Drama Desk Award | Jordan Lage | won |
+| 2005 | Drama Desk Award | Santo Loquasto | won |
+| 2005 | Drama Desk Award | Glengarry Glen Ross | nominated |
+| 2005 | Drama Desk Award | Joe Mantello | nominated |
+| 2005 | Drama League | Glengarry Glen Ross | nominated |
+| 2005 | Outer Critics Circle | Joe Mantello | nominated |
+| 2005 | Outer Critics Circle | Alan Alda | nominated |
+| 2005 | Outer Critics Circle | Glengarry Glen Ross | nominated |
+| 2005 | Theatre World Awards | Gordon Clapp | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

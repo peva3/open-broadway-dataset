@@ -122,7 +122,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322823-1952-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1952
     category: "Special Citation"
     result: "won"
@@ -273,7 +273,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1952 | Special Citation | George Bernard Shaw | won |
+| 1952 | New York Drama Critics' Circle | George Bernard Shaw | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -632,7 +632,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-311573-2004-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -896,7 +896,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2004 | Actor (Play) | Christopher Plummer | nominated |
 | 2004 | Revival (Play) | King Lear | nominated |
-| 2004 | Outstanding Actor in a Play | Christopher Plummer | nominated |
+| 2004 | Drama Desk Award | Christopher Plummer | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

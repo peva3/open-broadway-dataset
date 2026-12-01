@@ -477,7 +477,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-329994-2012-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -492,7 +492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chinglish-longacre-theatre-vault-0000013752"
   - id: "playbill-329994-2012-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Play"
     result: "nominated"
@@ -507,7 +507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chinglish-longacre-theatre-vault-0000013752"
   - id: "playbill-329994-2012-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Set Design"
     result: "nominated"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chinglish-longacre-theatre-vault-0000013752"
   - id: "playbill-329994-2012-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2012
     category: "Theatre World Award"
     result: "won"
@@ -757,10 +757,10 @@ Awards: 1 win, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2012 | Outstanding Actress in a Play | Jennifer Lim | nominated |
-| 2012 | Outstanding Play | David Henry Hwang | nominated |
-| 2012 | Outstanding Set Design | David Korins | nominated |
-| 2012 | Theatre World Award | Jennifer Lim | won |
+| 2012 | Drama Desk Award | Jennifer Lim | nominated |
+| 2012 | Drama Desk Award | David Henry Hwang | nominated |
+| 2012 | Drama Desk Award | David Korins | nominated |
+| 2012 | Theatre World Awards | Jennifer Lim | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

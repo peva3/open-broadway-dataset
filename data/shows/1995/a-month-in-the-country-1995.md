@@ -462,7 +462,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
   - id: "playbill-311791-1995-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Set Design"
     result: "nominated"
@@ -477,7 +477,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-month-in-the-country-criterion-center-stage-right-vault-0000003816"
   - id: "playbill-311791-1995-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -492,7 +492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-month-in-the-country-criterion-center-stage-right-vault-0000003816"
   - id: "playbill-311791-1995-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -507,7 +507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-month-in-the-country-criterion-center-stage-right-vault-0000003816"
   - id: "playbill-311791-1995-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Debut Performance"
     result: "won"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-month-in-the-country-criterion-center-stage-right-vault-0000003816"
   - id: "playbill-311791-1995-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1995
     category: "Theatre World Award"
     result: "won"
@@ -749,11 +749,11 @@ Awards: 2 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1995 | Actress (Play) | Helen Mirren | nominated |
-| 1995 | Outstanding Set Design | Santo Loquasto | nominated |
-| 1995 | Outstanding Featured Actor in a Play | Alessandro Nivola | nominated |
-| 1995 | Outstanding Actress in a Play | Helen Mirren | nominated |
-| 1995 | Outstanding Debut Performance | Helen Mirren | won |
-| 1995 | Theatre World Award | Helen Mirren | won |
+| 1995 | Drama Desk Award | Santo Loquasto | nominated |
+| 1995 | Drama Desk Award | Alessandro Nivola | nominated |
+| 1995 | Drama Desk Award | Helen Mirren | nominated |
+| 1995 | Outer Critics Circle | Helen Mirren | won |
+| 1995 | Theatre World Awards | Helen Mirren | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

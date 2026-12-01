@@ -459,7 +459,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332550-2019-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Choreography"
     result: "nominated"
@@ -474,7 +474,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/choir-boysamuel-j-friedman-theatre-2018-2019"
   - id: "playbill-332550-2019-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Music in a Play"
     result: "won"
@@ -489,7 +489,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/choir-boysamuel-j-friedman-theatre-2018-2019"
   - id: "playbill-332550-2019-outstanding-music-in-a-play-01"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Music in a Play"
     result: "won"
@@ -504,7 +504,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/choir-boysamuel-j-friedman-theatre-2018-2019"
   - id: "playbill-332550-2019-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -519,7 +519,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/choir-boysamuel-j-friedman-theatre-2018-2019"
   - id: "playbill-332550-2019-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -534,7 +534,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/choir-boysamuel-j-friedman-theatre-2018-2019"
   - id: "playbill-332550-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -549,7 +549,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/choir-boysamuel-j-friedman-theatre-2018-2019"
   - id: "playbill-332550-2019-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -564,7 +564,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/choir-boysamuel-j-friedman-theatre-2018-2019"
   - id: "playbill-332550-2019-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -579,7 +579,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/choir-boysamuel-j-friedman-theatre-2018-2019"
   - id: "playbill-332550-2019-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2019
     category: "Outstanding Debut Performance"
     result: "won"
@@ -807,15 +807,15 @@ Awards: 4 wins, 9 nominations.
 | 2019 | Best Performance by an Actor in a Leading Role in a Play | Jeremy Pope | nominated |
 | 2019 | Best Sound Design of a Play | Fitz Patton | won |
 | 2019 | Best Choreography | Camille A. Brown | nominated |
-| 2019 | Outstanding Choreography | Camille A. Brown | nominated |
-| 2019 | Outstanding Music in a Play | Fitz Patton | won |
-| 2019 | Outstanding Music in a Play | Jason Michael Webb | won |
-| 2019 | Outstanding Sound Design of a Play | Fitz Patton | nominated |
-| 2019 | Outstanding Revival of a Broadway or Off-Broadway Play | Manhattan Theatre Club | nominated |
-| 2019 | Distinguished Performance | Jeremy Pope | nominated |
-| 2019 | Outstanding Actor in a Play | Jeremy Pope | nominated |
-| 2019 | Outstanding Featured Actor in a Play | John Clay III | nominated |
-| 2019 | Outstanding Debut Performance | Jeremy Pope | won |
+| 2019 | Drama Desk Award | Camille A. Brown | nominated |
+| 2019 | Drama Desk Award | Fitz Patton | won |
+| 2019 | Drama Desk Award | Jason Michael Webb | won |
+| 2019 | Drama Desk Award | Fitz Patton | nominated |
+| 2019 | Drama League | Manhattan Theatre Club | nominated |
+| 2019 | Drama League | Jeremy Pope | nominated |
+| 2019 | Outer Critics Circle | Jeremy Pope | nominated |
+| 2019 | Outer Critics Circle | John Clay III | nominated |
+| 2019 | Theatre World Awards | Jeremy Pope | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

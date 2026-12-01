@@ -650,7 +650,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-4873-1975-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Musical"
     result: "nominated"
@@ -665,7 +665,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
   - id: "playbill-4873-1975-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -680,7 +680,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
   - id: "playbill-4873-1975-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -695,7 +695,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
   - id: "playbill-4873-1975-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -710,7 +710,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
   - id: "playbill-4873-1975-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -725,7 +725,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
   - id: "playbill-4873-1975-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -740,7 +740,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
   - id: "playbill-4873-1975-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -990,13 +990,13 @@ Awards: 0 wins, 14 nominations.
 | 1975 | Costume Designer | Willa Kim | nominated |
 | 1975 | Lighting Designer | Abe Feder | nominated |
 | 1975 | Scenic Designer | Rouben Ter-Arutunian | nominated |
-| 1975 | Outstanding Musical | Goodtime Charley | nominated |
-| 1975 | Outstanding Featured Actor in a Musical | Richard B. Shull | nominated |
-| 1975 | Outstanding Actress in a Musical | Ann Reinking | nominated |
-| 1975 | Outstanding Actor in a Musical | Joel Grey | nominated |
-| 1975 | Outstanding Director of a Musical | Peter Hunt | nominated |
-| 1975 | Outstanding Lighting Design | Feder | nominated |
-| 1975 | Outstanding Costume Design | Willa Kim | nominated |
+| 1975 | Drama Desk Award | Goodtime Charley | nominated |
+| 1975 | Drama Desk Award | Richard B. Shull | nominated |
+| 1975 | Drama Desk Award | Ann Reinking | nominated |
+| 1975 | Drama Desk Award | Joel Grey | nominated |
+| 1975 | Drama Desk Award | Peter Hunt | nominated |
+| 1975 | Drama Desk Award | Feder | nominated |
+| 1975 | Drama Desk Award | Willa Kim | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

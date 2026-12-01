@@ -184,7 +184,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-315504-1938-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1938
     category: "Best Foreign Play"
     result: "won"
@@ -348,7 +348,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1938 | Best Foreign Play | Paul Vincent Carroll | won |
+| 1938 | New York Drama Critics' Circle | Paul Vincent Carroll | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

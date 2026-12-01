@@ -992,7 +992,7 @@ synopsis:
   url: "https://playbill.com/production/spamalot-broadway-st-james-theatre-2023"
 awards:
   - id: "playbill-pb-spamalot-2023-11-05-2024-outstanding-featured-performer-in-a-musical-00"
-    award: "Outstanding Featured Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Featured Performer in a Musical"
     result: "nominated"
@@ -1007,7 +1007,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-broadway-st-james-theatre-2023"
   - id: "playbill-pb-spamalot-2023-11-05-2024-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1022,7 +1022,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-broadway-st-james-theatre-2023"
   - id: "playbill-pb-spamalot-2023-11-05-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1037,7 +1037,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-broadway-st-james-theatre-2023"
   - id: "playbill-pb-spamalot-2023-11-05-2024-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1052,7 +1052,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-broadway-st-james-theatre-2023"
   - id: "playbill-pb-spamalot-2023-11-05-2024-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -1359,11 +1359,11 @@ Awards: 0 wins, 5 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2024 | Outstanding Featured Performer in a Musical | Leslie Rodriguez Kritzer | nominated |
-| 2024 | Outstanding Revival of a Musical | Spamalot | nominated |
-| 2024 | Distinguished Performance | Leslie Rodriguez Kritzer | nominated |
-| 2024 | Outstanding Revival of a Musical | Spamalot | nominated |
-| 2024 | Outstanding Featured Performer in a Broadway Musical | Leslie Rodriguez Kritzer | nominated |
+| 2024 | Drama Desk Award | Leslie Rodriguez Kritzer | nominated |
+| 2024 | Drama League | Spamalot | nominated |
+| 2024 | Drama League | Leslie Rodriguez Kritzer | nominated |
+| 2024 | Outer Critics Circle | Spamalot | nominated |
+| 2024 | Outer Critics Circle | Leslie Rodriguez Kritzer | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

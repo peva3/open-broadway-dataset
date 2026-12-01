@@ -1155,7 +1155,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
   - id: "playbill-7785-1958-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1958
     category: "Theatre World Award"
     result: "won"
@@ -1504,7 +1504,7 @@ Awards: 3 wins, 5 nominations.
 | 1958 | Musical | West Side Story | nominated |
 | 1958 | Scenic Designer | Oliver Smith | won |
 | 1958 | Scenic Designer | Oliver Smith | nominated |
-| 1958 | Theatre World Award | Carol Lawrence | won |
+| 1958 | Theatre World Awards | Carol Lawrence | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

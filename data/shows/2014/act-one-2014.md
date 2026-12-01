@@ -642,7 +642,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330795-2014-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -657,7 +657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/act-one-vivian-beaumont-theater-vault-0000014027"
   - id: "playbill-330795-2014-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Set Design"
     result: "nominated"
@@ -672,7 +672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/act-one-vivian-beaumont-theater-vault-0000014027"
   - id: "playbill-330795-2014-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -687,7 +687,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/act-one-vivian-beaumont-theater-vault-0000014027"
   - id: "playbill-330795-2014-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -702,7 +702,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/act-one-vivian-beaumont-theater-vault-0000014027"
   - id: "playbill-330795-2014-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -954,11 +954,11 @@ Awards: 2 wins, 8 nominations.
 | 2014 | Play | Act One | nominated |
 | 2014 | Scenic Design (Play) | Beowulf Boritt | won |
 | 2014 | Sound Design (Play) | Dan Moses Schreier | nominated |
-| 2014 | Outstanding Sound Design of a Play | Dan Moses Schreier | nominated |
-| 2014 | Outstanding Set Design | Beowulf Boritt | nominated |
-| 2014 | Outstanding Actor in a Play | Tony Shalhoub | nominated |
-| 2014 | Outstanding New Broadway Play | Act One | nominated |
-| 2014 | Outstanding Featured Actress in a Play | Andrea Martin | won |
+| 2014 | Drama Desk Award | Dan Moses Schreier | nominated |
+| 2014 | Outer Critics Circle | Beowulf Boritt | nominated |
+| 2014 | Outer Critics Circle | Tony Shalhoub | nominated |
+| 2014 | Outer Critics Circle | Act One | nominated |
+| 2014 | Outer Critics Circle | Andrea Martin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

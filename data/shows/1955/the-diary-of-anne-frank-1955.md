@@ -355,7 +355,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
   - id: "playbill-11345-1956-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1956
     category: "Best American Play"
     result: "won"
@@ -370,7 +370,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548"
   - id: "playbill-11345-1956-best-american-play-01"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1956
     category: "Best American Play"
     result: "won"
@@ -385,7 +385,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548"
   - id: "playbill-11345-1956-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1956
     category: "Outstanding Play"
     result: "won"
@@ -400,7 +400,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548"
   - id: "playbill-11345-1956-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1956
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -415,7 +415,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548"
   - id: "playbill-11345-1956-pulitzer-prize-for-drama-01"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1956
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -430,7 +430,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548"
   - id: "playbill-11345-1956-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1956
     category: "Theatre World Award"
     result: "won"
@@ -628,12 +628,12 @@ Awards: 8 wins, 4 nominations.
 | 1956 | Play | The Diary of Anne Frank | won |
 | 1956 | Producer (Play) | Kermit Bloomgarden | won |
 | 1956 | Scenic Designer | Boris Aronson | nominated |
-| 1956 | Best American Play | Albert Hackett | won |
-| 1956 | Best American Play | Frances Goodrich | won |
-| 1956 | Outstanding Play | The Diary of Anne Frank | won |
-| 1956 | Pulitzer Prize for Drama | Albert Hackett | won |
-| 1956 | Pulitzer Prize for Drama | Frances Goodrich | won |
-| 1956 | Theatre World Award | Susan Strasberg | won |
+| 1956 | New York Drama Critics' Circle | Albert Hackett | won |
+| 1956 | New York Drama Critics' Circle | Frances Goodrich | won |
+| 1956 | Outer Critics Circle | The Diary of Anne Frank | won |
+| 1956 | Pulitzer Prize | Albert Hackett | won |
+| 1956 | Pulitzer Prize | Frances Goodrich | won |
+| 1956 | Theatre World Awards | Susan Strasberg | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

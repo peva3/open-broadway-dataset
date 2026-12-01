@@ -466,7 +466,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-11506-2003-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -481,7 +481,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
   - id: "playbill-11506-2003-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -496,7 +496,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
   - id: "playbill-11506-2003-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Revival"
     result: "won"
@@ -511,7 +511,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
   - id: "playbill-11506-2003-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -526,7 +526,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
   - id: "playbill-11506-2003-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -541,7 +541,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
   - id: "playbill-11506-2003-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -556,7 +556,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
   - id: "playbill-11506-2003-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2003
     category: "Theatre World Award"
     result: "won"
@@ -791,13 +791,13 @@ Awards: 5 wins, 6 nominations.
 | 2003 | Actress (Play) | Victoria Hamilton | nominated |
 | 2003 | Director (Play) | Laurence Boswell | nominated |
 | 2003 | Revival (Play) | A Day in the Death of Joe Egg | nominated |
-| 2003 | Outstanding Revival of a Play | A Day in the Death of Joe Egg | nominated |
-| 2003 | Outstanding Actor in a Play | Eddie Izzard | won |
-| 2003 | Distinguished Production of a Revival | A Day in the Death of Joe Egg | won |
-| 2003 | Outstanding Revival of a Play | A Day in the Death of Joe Egg | won |
-| 2003 | Outstanding Actress in a Play | Victoria Hamilton | nominated |
-| 2003 | Outstanding Actor in a Play | Eddie Izzard | won |
-| 2003 | Theatre World Award | Victoria Hamilton | won |
+| 2003 | Drama Desk Award | A Day in the Death of Joe Egg | nominated |
+| 2003 | Drama Desk Award | Eddie Izzard | won |
+| 2003 | Drama League | A Day in the Death of Joe Egg | won |
+| 2003 | Outer Critics Circle | A Day in the Death of Joe Egg | won |
+| 2003 | Outer Critics Circle | Victoria Hamilton | nominated |
+| 2003 | Outer Critics Circle | Eddie Izzard | won |
+| 2003 | Theatre World Awards | Victoria Hamilton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

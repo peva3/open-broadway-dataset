@@ -493,7 +493,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2968-1992-outstanding-comedy-00"
-    award: "Outstanding Comedy"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Comedy"
     result: "won"
@@ -684,7 +684,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1992 | Outstanding Comedy | Catskills on Broadway | won |
+| 1992 | Outer Critics Circle | Catskills on Broadway | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

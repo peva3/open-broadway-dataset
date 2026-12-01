@@ -574,7 +574,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-323918-1988-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -589,7 +589,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/burn-this-plymouth-theatre-vault-0000009562"
   - id: "playbill-323918-1988-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -604,7 +604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/burn-this-plymouth-theatre-vault-0000009562"
   - id: "playbill-323918-1988-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1988
     category: "Theatre World Award"
     result: "won"
@@ -807,9 +807,9 @@ Awards: 2 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1988 | Actress (Play) | Joan Allen | won |
 | 1988 | Actor (Featured Role – Play) | Lou Liberatore | nominated |
-| 1988 | Outstanding Featured Actor in a Play | Lou Liberatore | nominated |
-| 1988 | Outstanding Actor in a Play | John Malkovich | nominated |
-| 1988 | Theatre World Award | Eric Roberts | won |
+| 1988 | Drama Desk Award | Lou Liberatore | nominated |
+| 1988 | Drama Desk Award | John Malkovich | nominated |
+| 1988 | Theatre World Awards | Eric Roberts | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

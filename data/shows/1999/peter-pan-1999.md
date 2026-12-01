@@ -640,7 +640,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-311732-1999-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -902,7 +902,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Revival (Musical) | Peter Pan | nominated |
-| 1999 | Outstanding Actress in a Musical | Cathy Rigby | won |
+| 1999 | Outer Critics Circle | Cathy Rigby | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

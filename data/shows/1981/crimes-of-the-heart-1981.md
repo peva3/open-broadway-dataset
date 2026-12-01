@@ -345,7 +345,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-311582-1981-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding New Play"
     result: "nominated"
@@ -360,7 +360,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
   - id: "playbill-311582-1981-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -375,7 +375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
   - id: "playbill-311582-1981-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -390,7 +390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
   - id: "playbill-311582-1981-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1981
     category: "Best American Play"
     result: "won"
@@ -405,7 +405,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
   - id: "playbill-311582-1982-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1982
     category: "Outstanding Debut Performance"
     result: "won"
@@ -420,7 +420,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
   - id: "playbill-311582-1981-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1981
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -435,7 +435,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
   - id: "playbill-311582-1982-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1982
     category: "Theatre World Award"
     result: "won"
@@ -450,7 +450,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
   - id: "playbill-311582-1982-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1982
     category: "Theatre World Award"
     result: "won"
@@ -655,14 +655,14 @@ Awards: 5 wins, 7 nominations.
 | 1982 | Actress (Featured Role – Play) | Mary Beth Hurt | nominated |
 | 1982 | Director (Play) | Melvin Bernhardt | nominated |
 | 1982 | Play | Crimes of the Heart | nominated |
-| 1981 | Outstanding New Play | Crimes of the Heart | nominated |
-| 1981 | Outstanding Director of a Play | Melvin Bernhardt | nominated |
-| 1981 | Outstanding Actress in a Play | Mary Beth Hurt | nominated |
-| 1981 | Best American Play | Beth Henley | won |
-| 1982 | Outstanding Debut Performance | Lizbeth MacKay | won |
-| 1981 | Pulitzer Prize for Drama | Beth Henley | won |
-| 1982 | Theatre World Award | Lizbeth MacKay | won |
-| 1982 | Theatre World Award | Peter MacNicol | won |
+| 1981 | Drama Desk Award | Crimes of the Heart | nominated |
+| 1981 | Drama Desk Award | Melvin Bernhardt | nominated |
+| 1981 | Drama Desk Award | Mary Beth Hurt | nominated |
+| 1981 | New York Drama Critics' Circle | Beth Henley | won |
+| 1982 | Outer Critics Circle | Lizbeth MacKay | won |
+| 1981 | Pulitzer Prize | Beth Henley | won |
+| 1982 | Theatre World Awards | Lizbeth MacKay | won |
+| 1982 | Theatre World Awards | Peter MacNicol | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

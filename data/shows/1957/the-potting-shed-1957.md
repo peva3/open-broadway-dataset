@@ -252,7 +252,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
   - id: "playbill-321282-1957-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1957
     category: "Theatre World Award"
     result: "won"
@@ -424,7 +424,7 @@ Awards: 2 wins, 2 nominations.
 | 1957 | Actress (Play) | Sybil Thorndike | nominated |
 | 1957 | Actor (Featured Role – Play) | Frank Conroy | won |
 | 1957 | Play | The Potting Shed | nominated |
-| 1957 | Theatre World Award | Carol Lynley | won |
+| 1957 | Theatre World Awards | Carol Lynley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

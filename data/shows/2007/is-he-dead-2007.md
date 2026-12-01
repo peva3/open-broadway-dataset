@@ -501,7 +501,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11351-2008-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -740,7 +740,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actor (Featured Role – Play) | David Pittu | nominated |
-| 2008 | Outstanding Featured Actor in a Play | David Pittu | nominated |
+| 2008 | Outer Critics Circle | David Pittu | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

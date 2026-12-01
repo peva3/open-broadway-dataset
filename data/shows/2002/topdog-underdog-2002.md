@@ -372,7 +372,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-311838-2002-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -387,7 +387,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-ambassador-theatre-vault-0000000971"
   - id: "playbill-311838-2002-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Play"
     result: "nominated"
@@ -402,7 +402,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-ambassador-theatre-vault-0000000971"
   - id: "playbill-311838-2002-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -417,7 +417,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-ambassador-theatre-vault-0000000971"
   - id: "playbill-311838-2002-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 2002
     category: "John Gassner Award"
     result: "won"
@@ -432,7 +432,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-ambassador-theatre-vault-0000000971"
   - id: "playbill-311838-2002-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -447,7 +447,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-ambassador-theatre-vault-0000000971"
   - id: "playbill-311838-2002-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Special Award"
     result: "won"
@@ -462,7 +462,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-ambassador-theatre-vault-0000000971"
   - id: "playbill-311838-2002-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -477,7 +477,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-ambassador-theatre-vault-0000000971"
   - id: "playbill-311838-2002-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2002
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -492,7 +492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-ambassador-theatre-vault-0000000971"
   - id: "playbill-311838-2002-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2002
     category: "Theatre World Award"
     result: "won"
@@ -701,15 +701,15 @@ Awards: 4 wins, 7 nominations.
 | --- | --- | --- | --- |
 | 2002 | Actor (Play) | Jeffrey Wright | nominated |
 | 2002 | Play | Topdog/Underdog | nominated |
-| 2002 | Outstanding Actor in a Play | Jeffrey Wright | nominated |
-| 2002 | Outstanding Play | Suzan-Lori Parks | nominated |
-| 2002 | Distinguished Production of a Play | Topdog / Underdog | nominated |
-| 2002 | John Gassner Award | Suzan-Lori Parks | won |
-| 2002 | Outstanding New Broadway Play | Topdog / Underdog | nominated |
-| 2002 | Special Award | Topdog / Underdog | won |
-| 2002 | Outstanding Director of a Play | George C. Wolfe | nominated |
-| 2002 | Pulitzer Prize for Drama | Suzan-Lori Parks | won |
-| 2002 | Theatre World Award | Topdog / Underdog | won |
+| 2002 | Drama Desk Award | Jeffrey Wright | nominated |
+| 2002 | Drama Desk Award | Suzan-Lori Parks | nominated |
+| 2002 | Drama League | Topdog / Underdog | nominated |
+| 2002 | Outer Critics Circle | Suzan-Lori Parks | won |
+| 2002 | Outer Critics Circle | Topdog / Underdog | nominated |
+| 2002 | Outer Critics Circle | Topdog / Underdog | won |
+| 2002 | Outer Critics Circle | George C. Wolfe | nominated |
+| 2002 | Pulitzer Prize | Suzan-Lori Parks | won |
+| 2002 | Theatre World Awards | Topdog / Underdog | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

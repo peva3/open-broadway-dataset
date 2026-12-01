@@ -300,7 +300,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
   - id: "playbill-323014-1960-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1960
     category: "Theatre World Award"
     result: "won"
@@ -486,7 +486,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1960 | Actress (Featured Role – Play) | Jane Fonda | nominated |
-| 1960 | Theatre World Award | Jane Fonda | won |
+| 1960 | Theatre World Awards | Jane Fonda | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -868,7 +868,7 @@ synopsis:
   url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
 awards:
   - id: "playbill-pb-thewiz-2024-03-31-2024-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -883,7 +883,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
   - id: "playbill-pb-thewiz-2024-03-31-2024-outstanding-dancer-in-a-broadway-show-01"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -898,7 +898,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
   - id: "playbill-pb-thewiz-2024-03-31-2024-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -913,7 +913,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
   - id: "playbill-pb-thewiz-2024-03-31-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -928,7 +928,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
   - id: "playbill-pb-thewiz-2024-03-31-2024-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2024
     category: "Theatre World Award"
     result: "won"
@@ -943,7 +943,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
   - id: "playbill-pb-thewiz-2024-03-31-2024-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2024
     category: "Theatre World Award"
     result: "won"
@@ -1215,12 +1215,12 @@ Awards: 2 wins, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2024 | Outstanding Dancer in a Broadway Show | Phillip Johnson Richardson | nominated |
-| 2024 | Outstanding Dancer in a Broadway Show | Avery Wilson | nominated |
-| 2024 | Outstanding Revival of a Musical | The Wiz | nominated |
-| 2024 | Distinguished Performance | Nichelle Lewis | nominated |
-| 2024 | Theatre World Award | Phillip Johnson Richardson | won |
-| 2024 | Theatre World Award | Nichelle Lewis | won |
+| 2024 | Chita Rivera Awards | Phillip Johnson Richardson | nominated |
+| 2024 | Chita Rivera Awards | Avery Wilson | nominated |
+| 2024 | Drama League | The Wiz | nominated |
+| 2024 | Drama League | Nichelle Lewis | nominated |
+| 2024 | Theatre World Awards | Phillip Johnson Richardson | won |
+| 2024 | Theatre World Awards | Nichelle Lewis | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

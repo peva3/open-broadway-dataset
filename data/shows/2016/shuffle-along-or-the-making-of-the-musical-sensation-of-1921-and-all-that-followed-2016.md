@@ -957,7 +957,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331367-2016-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -972,7 +972,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -987,7 +987,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-01"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1002,7 +1002,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-02"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1017,7 +1017,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-03"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1032,7 +1032,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-04"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1047,7 +1047,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-05"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1062,7 +1062,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-06"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1077,7 +1077,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-07"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1092,7 +1092,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-08"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1107,7 +1107,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-09"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1122,7 +1122,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-10"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1137,7 +1137,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-11"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1152,7 +1152,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-12"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1167,7 +1167,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-13"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1182,7 +1182,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-14"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1197,7 +1197,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-15"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1212,7 +1212,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-16"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1227,7 +1227,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Choreographer in a Broadway Show"
     result: "won"
@@ -1242,7 +1242,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1257,7 +1257,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-male-dancer-in-a-broadway-show-02"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "won"
@@ -1272,7 +1272,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1287,7 +1287,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Wig and Hair Design"
     result: "won"
@@ -1302,7 +1302,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1317,7 +1317,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -1332,7 +1332,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-lighting-design-for-a-musical-01"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -1347,7 +1347,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Costume Design of a Musical"
     result: "won"
@@ -1362,7 +1362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Choreography"
     result: "won"
@@ -1377,7 +1377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Musical"
     result: "won"
@@ -1392,7 +1392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2016
     category: "Best Musical"
     result: "won"
@@ -1407,7 +1407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2016
     category: "Best Musical"
     result: "won"
@@ -1422,7 +1422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2016-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2016
     category: "Best Musical"
     result: "won"
@@ -1437,7 +1437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2017-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1452,7 +1452,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
   - id: "playbill-331367-2017-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1761,40 +1761,40 @@ Awards: 26 wins, 18 nominations.
 | 2016 | Musical | Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed | nominated |
 | 2016 | Orchestrations | Daryl Waters | nominated |
 | 2016 | Scenic Design (Musical) | Santo Loquasto | nominated |
-| 2016 | Outstanding Male Dancer in a Broadway Show | Curtis Holland | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Afra Hines | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Richard Riaz Yoder | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Darius de Haas | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | JC Montgomery | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Phillip Attmore | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Arbender J. Robinson | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Christian Dante White | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Kendrick Jones | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Erin N. Moore | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Karissa Royster | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Brittany Parks | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Janelle Neal | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Lisa La Touche | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Adrienne Howard | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Curtis Holland | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Pamela Yasutake | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Joseph Wiggan | won |
-| 2016 | Outstanding Choreographer in a Broadway Show | Savion Glover | won |
-| 2016 | Outstanding Male Dancer in a Broadway Show | Kendrick Jones | nominated |
-| 2016 | Outstanding Male Dancer in a Broadway Show | Phillip Attmore | won |
-| 2016 | Outstanding Female Dancer in a Broadway Show | Adrienne Warren | nominated |
-| 2016 | Outstanding Wig and Hair Design | Mia Neal | won |
-| 2016 | Outstanding Sound Design of a Musical | Scott Lehrer | nominated |
-| 2016 | Outstanding Lighting Design for a Musical | Jules Fisher | nominated |
-| 2016 | Outstanding Lighting Design for a Musical | Peggy Eisenhauer | nominated |
-| 2016 | Outstanding Costume Design of a Musical | Ann Roth | won |
-| 2016 | Outstanding Choreography | Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed | won |
-| 2016 | Outstanding Musical | Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed | won |
-| 2016 | Best Musical | George C. Wolfe | won |
-| 2016 | Best Musical | Eubie Blake | won |
-| 2016 | Best Musical | Noble Sissle | won |
-| 2017 | Outstanding Costume Design | Ann Roth | nominated |
-| 2017 | Outstanding Choreographer | Savion Glover | nominated |
+| 2016 | Astaire Awards | Curtis Holland | nominated |
+| 2016 | Astaire Awards | Afra Hines | won |
+| 2016 | Astaire Awards | Richard Riaz Yoder | won |
+| 2016 | Astaire Awards | Darius de Haas | won |
+| 2016 | Astaire Awards | JC Montgomery | won |
+| 2016 | Astaire Awards | Phillip Attmore | won |
+| 2016 | Astaire Awards | Arbender J. Robinson | won |
+| 2016 | Astaire Awards | Christian Dante White | won |
+| 2016 | Astaire Awards | Kendrick Jones | won |
+| 2016 | Astaire Awards | Erin N. Moore | won |
+| 2016 | Astaire Awards | Karissa Royster | won |
+| 2016 | Astaire Awards | Brittany Parks | won |
+| 2016 | Astaire Awards | Janelle Neal | won |
+| 2016 | Astaire Awards | Lisa La Touche | won |
+| 2016 | Astaire Awards | Adrienne Howard | won |
+| 2016 | Astaire Awards | Curtis Holland | won |
+| 2016 | Astaire Awards | Pamela Yasutake | won |
+| 2016 | Astaire Awards | Joseph Wiggan | won |
+| 2016 | Astaire Awards | Savion Glover | won |
+| 2016 | Astaire Awards | Kendrick Jones | nominated |
+| 2016 | Astaire Awards | Phillip Attmore | won |
+| 2016 | Astaire Awards | Adrienne Warren | nominated |
+| 2016 | Drama Desk Award | Mia Neal | won |
+| 2016 | Drama Desk Award | Scott Lehrer | nominated |
+| 2016 | Drama Desk Award | Jules Fisher | nominated |
+| 2016 | Drama Desk Award | Peggy Eisenhauer | nominated |
+| 2016 | Drama Desk Award | Ann Roth | won |
+| 2016 | Drama Desk Award | Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed | won |
+| 2016 | Drama Desk Award | Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed | won |
+| 2016 | New York Drama Critics' Circle | George C. Wolfe | won |
+| 2016 | New York Drama Critics' Circle | Eubie Blake | won |
+| 2016 | New York Drama Critics' Circle | Noble Sissle | won |
+| 2017 | Outer Critics Circle | Ann Roth | nominated |
+| 2017 | Outer Critics Circle | Savion Glover | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -973,7 +973,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-4872-1993-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Music"
     result: "nominated"
@@ -988,7 +988,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
   - id: "playbill-4872-1993-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1003,7 +1003,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
   - id: "playbill-4872-1993-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1018,7 +1018,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
   - id: "playbill-4872-1993-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1033,7 +1033,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
   - id: "playbill-4872-1993-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1048,7 +1048,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
   - id: "playbill-4872-1993-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1063,7 +1063,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
   - id: "playbill-4872-1993-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1993
     category: "Theatre World Award"
     result: "won"
@@ -1369,13 +1369,13 @@ Awards: 2 wins, 10 nominations.
 | 1993 | Choreographer | Graciela Daniele | nominated |
 | 1993 | Director (Musical) | Michael Kidd | nominated |
 | 1993 | Musical | The Goodbye Girl | nominated |
-| 1993 | Outstanding Music | Marvin Hamlisch | nominated |
-| 1993 | Outstanding Lyrics | David Zippel | nominated |
-| 1993 | Outstanding Actor in a Musical | Martin Short | nominated |
-| 1993 | Outstanding New Broadway Musical | The Goodbye Girl | nominated |
-| 1993 | Outstanding Actress in a Musical | Bernadette Peters | nominated |
-| 1993 | Outstanding Actor in a Musical | Martin Short | won |
-| 1993 | Theatre World Award | Martin Short | won |
+| 1993 | Drama Desk Award | Marvin Hamlisch | nominated |
+| 1993 | Drama Desk Award | David Zippel | nominated |
+| 1993 | Drama Desk Award | Martin Short | nominated |
+| 1993 | Outer Critics Circle | The Goodbye Girl | nominated |
+| 1993 | Outer Critics Circle | Bernadette Peters | nominated |
+| 1993 | Outer Critics Circle | Martin Short | won |
+| 1993 | Theatre World Awards | Martin Short | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

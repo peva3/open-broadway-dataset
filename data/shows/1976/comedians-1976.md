@@ -309,7 +309,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-323334-1977-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Director of a Play"
     result: "won"
@@ -324,7 +324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
   - id: "playbill-323334-1977-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -339,7 +339,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
   - id: "playbill-323334-1977-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -354,7 +354,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
   - id: "playbill-323334-1977-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -369,7 +369,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
   - id: "playbill-323334-1977-outstanding-new-play-foreign-00"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -384,7 +384,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
   - id: "playbill-323334-1977-outstanding-new-play-foreign-01"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -399,7 +399,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
   - id: "playbill-323334-1977-outstanding-new-play-foreign-02"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -414,7 +414,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
   - id: "playbill-323334-1977-outstanding-new-play-foreign-03"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -429,7 +429,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
   - id: "playbill-323334-1977-outstanding-new-play-foreign-04"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -444,7 +444,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
   - id: "playbill-323334-1977-outstanding-new-play-foreign-05"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -459,7 +459,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
   - id: "playbill-323334-1977-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1977
     category: "Theatre World Award"
     result: "won"
@@ -655,17 +655,17 @@ Awards: 3 wins, 10 nominations.
 | --- | --- | --- | --- |
 | 1977 | Actor (Featured Role – Play) | Jonathan Pryce | won |
 | 1977 | Director (Play) | Mike Nichols | nominated |
-| 1977 | Outstanding Director of a Play | Mike Nichols | won |
-| 1977 | Outstanding Lighting Design | Ron Wallace | nominated |
-| 1977 | Outstanding Costume Design | John Gunter | nominated |
-| 1977 | Outstanding Actor in a Play | Jonathan Pryce | nominated |
-| 1977 | Outstanding New Play (Foreign) | Alexander H. Cohen | nominated |
-| 1977 | Outstanding New Play (Foreign) | Roy A. Somlyo | nominated |
-| 1977 | Outstanding New Play (Foreign) | Hildy Parks | nominated |
-| 1977 | Outstanding New Play (Foreign) | Gabriel Katzka | nominated |
-| 1977 | Outstanding New Play (Foreign) | Edward L. Schuman | nominated |
-| 1977 | Outstanding New Play (Foreign) | Trevor Griffiths | nominated |
-| 1977 | Theatre World Award | Jonathan Pryce | won |
+| 1977 | Drama Desk Award | Mike Nichols | won |
+| 1977 | Drama Desk Award | Ron Wallace | nominated |
+| 1977 | Drama Desk Award | John Gunter | nominated |
+| 1977 | Drama Desk Award | Jonathan Pryce | nominated |
+| 1977 | Drama Desk Award | Alexander H. Cohen | nominated |
+| 1977 | Drama Desk Award | Roy A. Somlyo | nominated |
+| 1977 | Drama Desk Award | Hildy Parks | nominated |
+| 1977 | Drama Desk Award | Gabriel Katzka | nominated |
+| 1977 | Drama Desk Award | Edward L. Schuman | nominated |
+| 1977 | Drama Desk Award | Trevor Griffiths | nominated |
+| 1977 | Theatre World Awards | Jonathan Pryce | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -367,7 +367,7 @@ synopsis:
   url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
 awards:
   - id: "playbill-4379-2002-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -382,7 +382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
   - id: "playbill-4379-2002-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -397,7 +397,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
   - id: "playbill-4379-2002-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -412,7 +412,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
   - id: "playbill-4379-2002-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -427,7 +427,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
   - id: "playbill-4379-2002-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Solo Performance"
     result: "won"
@@ -442,7 +442,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
   - id: "playbill-4379-2002-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2002
     category: "Special Citation"
     result: "won"
@@ -457,7 +457,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
   - id: "playbill-4379-2002-special-citation-01"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2002
     category: "Special Citation"
     result: "won"
@@ -472,7 +472,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
   - id: "playbill-4379-2002-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Solo Performance"
     result: "won"
@@ -698,14 +698,14 @@ Awards: 6 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2002 | Outstanding Orchestrations | Jonathan Tunick | nominated |
-| 2002 | Outstanding Director of a Musical | George C. Wolfe | nominated |
-| 2002 | Outstanding Book of a Musical | John Lahr | won |
-| 2002 | Outstanding Book of a Musical | Elaine Stritch | won |
-| 2002 | Outstanding Solo Performance | Elaine Stritch | won |
-| 2002 | Special Citation | John Lahr | won |
-| 2002 | Special Citation | Elaine Stritch | won |
-| 2002 | Outstanding Solo Performance | Elaine Stritch | won |
+| 2002 | Drama Desk Award | Jonathan Tunick | nominated |
+| 2002 | Drama Desk Award | George C. Wolfe | nominated |
+| 2002 | Drama Desk Award | John Lahr | won |
+| 2002 | Drama Desk Award | Elaine Stritch | won |
+| 2002 | Drama Desk Award | Elaine Stritch | won |
+| 2002 | New York Drama Critics' Circle | John Lahr | won |
+| 2002 | New York Drama Critics' Circle | Elaine Stritch | won |
+| 2002 | Outer Critics Circle | Elaine Stritch | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

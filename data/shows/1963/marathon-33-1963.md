@@ -499,7 +499,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
   - id: "playbill-321473-1964-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1964
     category: "Outstanding Performance"
     result: "won"
@@ -713,7 +713,7 @@ Awards: 1 win, 3 nominations.
 | 1964 | Actress (Play) | Julie Harris | nominated |
 | 1964 | Actor (Featured Role – Play) | Lee Allen | nominated |
 | 1964 | Director (Play) | June Havoc | nominated |
-| 1964 | Outstanding Performance | Lee Allen | won |
+| 1964 | Outer Critics Circle | Lee Allen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -499,7 +499,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-311792-1996-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -514,7 +514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-midsummer-nights-dream-lunt-fontanne-theatre-vault-0000005016"
   - id: "playbill-311792-1996-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-midsummer-nights-dream-lunt-fontanne-theatre-vault-0000005016"
   - id: "playbill-311792-1996-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-midsummer-nights-dream-lunt-fontanne-theatre-vault-0000005016"
   - id: "playbill-311792-1996-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1996
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -783,10 +783,10 @@ Awards: 0 wins, 6 nominations.
 | --- | --- | --- | --- |
 | 1996 | Revival (Play) | A Midsummer Night's Dream | nominated |
 | 1996 | Scenic Designer | Anthony Ward | nominated |
-| 1996 | Outstanding Revival of a Play | A Midsummer Night's Dream | nominated |
-| 1996 | Outstanding Director of a Play | Adrian Noble | nominated |
-| 1996 | Outstanding Lighting Design | Chris Parry | nominated |
-| 1996 | Distinguished Production of a Revival | A Midsummer Night's Dream | nominated |
+| 1996 | Drama Desk Award | A Midsummer Night's Dream | nominated |
+| 1996 | Drama Desk Award | Adrian Noble | nominated |
+| 1996 | Drama Desk Award | Chris Parry | nominated |
+| 1996 | Drama League | A Midsummer Night's Dream | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -300,7 +300,7 @@ synopsis:
   url: "https://playbill.com/production/private-lives-music-box-theatre-vault-0000013744"
 awards:
   - id: "playbill-329991-2012-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -494,7 +494,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2012 | Outstanding Revival of a Play | Private Lives | nominated |
+| 2012 | Outer Critics Circle | Private Lives | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

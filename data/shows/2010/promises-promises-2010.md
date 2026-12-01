@@ -1109,7 +1109,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324718-2010-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1124,7 +1124,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
   - id: "playbill-324718-2010-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1139,7 +1139,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
   - id: "playbill-324718-2010-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1154,7 +1154,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
   - id: "playbill-324718-2010-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1169,7 +1169,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
   - id: "playbill-324718-2010-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1184,7 +1184,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
   - id: "playbill-324718-2010-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1199,7 +1199,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
   - id: "playbill-324718-2010-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1214,7 +1214,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
   - id: "playbill-324718-2010-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1229,7 +1229,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
   - id: "playbill-324718-2010-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1569,15 +1569,15 @@ Awards: 3 wins, 10 nominations.
 | 2010 | Actress (Featured Role – Musical) | Katie Finneran | won |
 | 2010 | Choreographer | Rob Ashford | nominated |
 | 2010 | Orchestrations | Jonathan Tunick | nominated |
-| 2010 | Outstanding Sound Design of a Musical | Brian Ronan | nominated |
-| 2010 | Outstanding Revival of a Musical | Promises, Promises | nominated |
-| 2010 | Outstanding Featured Actress in a Musical | Katie Finneran | won |
-| 2010 | Distinguished Revival of a Musical | Promises, Promises | nominated |
-| 2010 | Outstanding Revival of a Musical | Promises, Promises | nominated |
-| 2010 | Outstanding Choreographer | Rob Ashford | nominated |
-| 2010 | Outstanding Featured Actress in a Musical | Katie Finneran | won |
-| 2010 | Outstanding Featured Actor in a Musical | Dick Latessa | nominated |
-| 2010 | Outstanding Actor in a Musical | Sean Hayes | nominated |
+| 2010 | Drama Desk Award | Brian Ronan | nominated |
+| 2010 | Drama Desk Award | Promises, Promises | nominated |
+| 2010 | Drama Desk Award | Katie Finneran | won |
+| 2010 | Drama League | Promises, Promises | nominated |
+| 2010 | Outer Critics Circle | Promises, Promises | nominated |
+| 2010 | Outer Critics Circle | Rob Ashford | nominated |
+| 2010 | Outer Critics Circle | Katie Finneran | won |
+| 2010 | Outer Critics Circle | Dick Latessa | nominated |
+| 2010 | Outer Critics Circle | Sean Hayes | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -615,7 +615,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-theskinofourteeth-2022-04-03-2022-outstanding-puppet-design-00"
-    award: "Outstanding Puppet Design"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Puppet Design"
     result: "won"
@@ -630,7 +630,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-skin-of-our-teethvivian-beaumont-theater-2021-2022"
   - id: "playbill-pb-theskinofourteeth-2022-04-03-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -645,7 +645,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-skin-of-our-teethvivian-beaumont-theater-2021-2022"
   - id: "playbill-pb-theskinofourteeth-2022-04-03-2022-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -660,7 +660,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-skin-of-our-teethvivian-beaumont-theater-2021-2022"
   - id: "playbill-pb-theskinofourteeth-2022-04-03-2022-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Scenic Design"
     result: "won"
@@ -906,10 +906,10 @@ Awards: 3 wins, 7 nominations.
 | 2022 | Best Lighting Design of a Play | Yi Zhao | nominated |
 | 2022 | Best Sound Design of a Play | Palmer Hefferan | nominated |
 | 2022 | Best Direction of a Play | Lileana Blain-Cruz | nominated |
-| 2022 | Outstanding Puppet Design | James Ortiz | won |
-| 2022 | Distinguished Performance | Gabby Beans | nominated |
-| 2022 | Outstanding Revival of a Play | The Skin of Our Teeth | nominated |
-| 2022 | Outstanding Scenic Design | Adam Rigg | won |
+| 2022 | Drama Desk Award | James Ortiz | won |
+| 2022 | Drama League | Gabby Beans | nominated |
+| 2022 | Drama League | The Skin of Our Teeth | nominated |
+| 2022 | Outer Critics Circle | Adam Rigg | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

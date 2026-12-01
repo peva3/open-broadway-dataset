@@ -929,7 +929,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-10733-2007-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2007
     category: "Theatre World Award"
     result: "won"
@@ -1221,7 +1221,7 @@ Awards: 4 wins, 7 nominations.
 | 2007 | Orchestrations | Bruce Coughlin | nominated |
 | 2007 | Original Musical Score | Grey Gardens | nominated |
 | 2007 | Scenic Design (Musical) | Allen Moyer | nominated |
-| 2007 | Theatre World Award | Erin Davie | won |
+| 2007 | Theatre World Awards | Erin Davie | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

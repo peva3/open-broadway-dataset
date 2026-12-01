@@ -1100,7 +1100,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1115,7 +1115,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1130,7 +1130,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-02"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "won"
@@ -1145,7 +1145,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-03"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1160,7 +1160,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "won"
@@ -1175,7 +1175,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-female-dancer-in-a-broadway-show-01"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "won"
@@ -1190,7 +1190,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-female-dancer-in-a-broadway-show-02"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1205,7 +1205,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Choreographer in a Broadway Show"
     result: "won"
@@ -1220,7 +1220,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1235,7 +1235,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Choreography"
     result: "won"
@@ -1250,7 +1250,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-musical-revue-00"
-    award: "Outstanding Musical Revue"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Musical Revue"
     result: "won"
@@ -1265,7 +1265,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1280,7 +1280,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1295,7 +1295,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Choreographer"
     result: "won"
@@ -1310,7 +1310,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1325,7 +1325,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1340,7 +1340,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
   - id: "playbill-330751-2014-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1667,23 +1667,23 @@ Awards: 8 wins, 16 nominations.
 | 2014 | Lighting Design (Musical) | Howell Binkley | nominated |
 | 2014 | Musical | After Midnight | nominated |
 | 2014 | Sound Design (Musical) | Peter Hylenski | nominated |
-| 2014 | Outstanding Male Dancer in a Broadway Show | Julius "iGlide" Chisolm | nominated |
-| 2014 | Outstanding Male Dancer in a Broadway Show | Virgil Gadson | nominated |
-| 2014 | Outstanding Male Dancer in a Broadway Show | Jared Grimes | won |
-| 2014 | Outstanding Male Dancer in a Broadway Show | Desmond Richardson | nominated |
-| 2014 | Outstanding Female Dancer in a Broadway Show | Dormeshia Sumbry-Edwards | won |
-| 2014 | Outstanding Female Dancer in a Broadway Show | Karine Plantadit | won |
-| 2014 | Outstanding Female Dancer in a Broadway Show | Monique Smith | nominated |
-| 2014 | Outstanding Choreographer in a Broadway Show | Warren Carlyle | won |
-| 2014 | Outstanding Featured Actress in a Musical | Adriane Lenox | nominated |
-| 2014 | Outstanding Choreography | Warren Carlyle | won |
-| 2014 | Outstanding Musical Revue | After Midnight | won |
-| 2014 | Distinguished Production of a Musical | After Midnight | nominated |
-| 2014 | Outstanding New Broadway Musical | After Midnight | nominated |
-| 2014 | Outstanding Choreographer | Warren Carlyle | won |
-| 2014 | Outstanding Lighting Design | Howell Binkley | nominated |
-| 2014 | Outstanding Costume Design | Isabel Toledo | nominated |
-| 2014 | Outstanding Director of a Musical | Warren Carlyle | nominated |
+| 2014 | Astaire Awards | Julius "iGlide" Chisolm | nominated |
+| 2014 | Astaire Awards | Virgil Gadson | nominated |
+| 2014 | Astaire Awards | Jared Grimes | won |
+| 2014 | Astaire Awards | Desmond Richardson | nominated |
+| 2014 | Astaire Awards | Dormeshia Sumbry-Edwards | won |
+| 2014 | Astaire Awards | Karine Plantadit | won |
+| 2014 | Astaire Awards | Monique Smith | nominated |
+| 2014 | Astaire Awards | Warren Carlyle | won |
+| 2014 | Drama Desk Award | Adriane Lenox | nominated |
+| 2014 | Drama Desk Award | Warren Carlyle | won |
+| 2014 | Drama Desk Award | After Midnight | won |
+| 2014 | Drama League | After Midnight | nominated |
+| 2014 | Outer Critics Circle | After Midnight | nominated |
+| 2014 | Outer Critics Circle | Warren Carlyle | won |
+| 2014 | Outer Critics Circle | Howell Binkley | nominated |
+| 2014 | Outer Critics Circle | Isabel Toledo | nominated |
+| 2014 | Outer Critics Circle | Warren Carlyle | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

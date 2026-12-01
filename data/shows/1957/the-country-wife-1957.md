@@ -280,7 +280,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
   - id: "playbill-323499-1958-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1958
     category: "Theatre World Award"
     result: "won"
@@ -478,7 +478,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1958 | Costume Designer | Motley | nominated |
-| 1958 | Theatre World Award | Richard Easton | won |
+| 1958 | Theatre World Awards | Richard Easton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

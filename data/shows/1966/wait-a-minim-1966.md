@@ -212,7 +212,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2703-1966-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1966
     category: "Outstanding Musical"
     result: "won"
@@ -390,7 +390,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1966 | Outstanding Musical | Wait a Minim! | won |
+| 1966 | Outer Critics Circle | Wait a Minim! | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

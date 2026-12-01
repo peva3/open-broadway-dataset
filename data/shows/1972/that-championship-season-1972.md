@@ -323,7 +323,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-323254-1972-most-promising-playwright-00"
-    award: "Most Promising Playwright"
+    award: "Drama Desk Award"
     year: 1972
     category: "Most Promising Playwright"
     result: "won"
@@ -338,7 +338,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
   - id: "playbill-323254-1972-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -353,7 +353,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
   - id: "playbill-323254-1972-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -368,7 +368,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
   - id: "playbill-323254-1972-outstanding-performance-02"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -383,7 +383,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
   - id: "playbill-323254-1972-outstanding-performance-03"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -398,7 +398,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
   - id: "playbill-323254-1972-outstanding-performance-04"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -413,7 +413,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
   - id: "playbill-323254-1972-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Director"
     result: "won"
@@ -428,7 +428,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
   - id: "playbill-323254-1972-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Set Design"
     result: "won"
@@ -443,7 +443,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
   - id: "playbill-323254-1972-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1972
     category: "Best Play"
     result: "won"
@@ -458,7 +458,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
   - id: "playbill-323254-1972-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1972
     category: "Outstanding Play"
     result: "won"
@@ -473,7 +473,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
   - id: "playbill-323254-1972-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 1972
     category: "John Gassner Award"
     result: "won"
@@ -488,7 +488,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
   - id: "playbill-323254-1973-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1973
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -694,18 +694,18 @@ Awards: 14 wins, 3 nominations.
 | 1973 | Lighting Designer | Ian Calderon | nominated |
 | 1973 | Play | That Championship Season | won |
 | 1973 | Scenic Designer | Santo Loquasto | nominated |
-| 1972 | Most Promising Playwright | Jason Miller | won |
-| 1972 | Outstanding Performance | Charles Durning | won |
-| 1972 | Outstanding Performance | Richard A. Dysart | won |
-| 1972 | Outstanding Performance | Walter McGinn | won |
-| 1972 | Outstanding Performance | Michael McGuire | won |
-| 1972 | Outstanding Performance | Paul Sorvino | won |
-| 1972 | Outstanding Director | A. J. Antoon | won |
-| 1972 | Outstanding Set Design | Santo Loquasto | won |
-| 1972 | Best Play | Jason Miller | won |
-| 1972 | Outstanding Play | That Championship Season | won |
-| 1972 | John Gassner Award | Jason Miller | won |
-| 1973 | Pulitzer Prize for Drama | Jason Miller | won |
+| 1972 | Drama Desk Award | Jason Miller | won |
+| 1972 | Drama Desk Award | Charles Durning | won |
+| 1972 | Drama Desk Award | Richard A. Dysart | won |
+| 1972 | Drama Desk Award | Walter McGinn | won |
+| 1972 | Drama Desk Award | Michael McGuire | won |
+| 1972 | Drama Desk Award | Paul Sorvino | won |
+| 1972 | Drama Desk Award | A. J. Antoon | won |
+| 1972 | Drama Desk Award | Santo Loquasto | won |
+| 1972 | New York Drama Critics' Circle | Jason Miller | won |
+| 1972 | Outer Critics Circle | That Championship Season | won |
+| 1972 | Outer Critics Circle | Jason Miller | won |
+| 1973 | Pulitzer Prize | Jason Miller | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

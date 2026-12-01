@@ -1115,7 +1115,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-4322-1982-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1130,7 +1130,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
   - id: "playbill-4322-1982-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1145,7 +1145,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
   - id: "playbill-4322-1982-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Set Design"
     result: "won"
@@ -1160,7 +1160,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
   - id: "playbill-4322-1982-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1175,7 +1175,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
   - id: "playbill-4322-1982-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1190,7 +1190,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
   - id: "playbill-4322-1982-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1205,7 +1205,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
   - id: "playbill-4322-1982-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Musical"
     result: "nominated"
@@ -1220,7 +1220,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
   - id: "playbill-4322-1982-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1235,7 +1235,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
   - id: "playbill-4322-1982-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1250,7 +1250,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
   - id: "playbill-4322-1982-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1265,7 +1265,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
   - id: "playbill-4322-1982-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1982
     category: "Theatre World Award"
     result: "won"
@@ -1600,17 +1600,17 @@ Awards: 11 wins, 13 nominations.
 | 1982 | Musical | Dreamgirls | nominated |
 | 1982 | Original Musical Score | Dreamgirls | nominated |
 | 1982 | Scenic Designer | Robin Wagner | nominated |
-| 1982 | Outstanding Costume Design | Theoni V. Aldredge | nominated |
-| 1982 | Outstanding Lighting Design | Tharon Musser | won |
-| 1982 | Outstanding Set Design | Robin Wagner | won |
-| 1982 | Outstanding Featured Actor in a Musical | Ben Harney | nominated |
-| 1982 | Outstanding Lyrics | Tom Eyen | nominated |
-| 1982 | Outstanding Director of a Musical | Michael Bennett | nominated |
-| 1982 | Outstanding Musical | Dreamgirls | nominated |
-| 1982 | Outstanding Actress in a Musical | Jennifer Holliday | won |
-| 1982 | Outstanding Actress in a Musical | Sheryl Lee Ralph | nominated |
-| 1982 | Outstanding Featured Actor in a Musical | Cleavant Derricks | won |
-| 1982 | Theatre World Award | Jennifer Holliday | won |
+| 1982 | Drama Desk Award | Theoni V. Aldredge | nominated |
+| 1982 | Drama Desk Award | Tharon Musser | won |
+| 1982 | Drama Desk Award | Robin Wagner | won |
+| 1982 | Drama Desk Award | Ben Harney | nominated |
+| 1982 | Drama Desk Award | Tom Eyen | nominated |
+| 1982 | Drama Desk Award | Michael Bennett | nominated |
+| 1982 | Drama Desk Award | Dreamgirls | nominated |
+| 1982 | Drama Desk Award | Jennifer Holliday | won |
+| 1982 | Drama Desk Award | Sheryl Lee Ralph | nominated |
+| 1982 | Drama Desk Award | Cleavant Derricks | won |
+| 1982 | Theatre World Awards | Jennifer Holliday | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

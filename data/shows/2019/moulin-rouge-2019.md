@@ -1326,7 +1326,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
   - id: "playbill-332133-2022-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1341,7 +1341,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
   - id: "playbill-332133-2022-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1356,7 +1356,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
   - id: "playbill-332133-2022-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1371,7 +1371,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
   - id: "playbill-332133-2020-outstanding-sound-design-for-a-musical-00"
-    award: "Outstanding Sound Design for a Musical"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Sound Design for a Musical"
     result: "won"
@@ -1386,7 +1386,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
   - id: "playbill-332133-2020-outstanding-costume-design-for-a-musical-00"
-    award: "Outstanding Costume Design for a Musical"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Costume Design for a Musical"
     result: "won"
@@ -1401,7 +1401,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
   - id: "playbill-332133-2020-outstanding-scenic-design-for-a-musical-00"
-    award: "Outstanding Scenic Design for a Musical"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Scenic Design for a Musical"
     result: "won"
@@ -1416,7 +1416,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
   - id: "playbill-332133-2020-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Choreography"
     result: "won"
@@ -1431,7 +1431,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
   - id: "playbill-332133-2020-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Production of a Musical"
     result: "won"
@@ -1446,7 +1446,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
   - id: "playbill-332133-2020-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -1461,7 +1461,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
   - id: "playbill-332133-2020-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "won"
@@ -1851,16 +1851,16 @@ Awards: 16 wins, 8 nominations.
 | 2020 | Best Direction of a Musical | Alex Timbers | won |
 | 2020 | Best Choreography | Sonya Tayeh | won |
 | 2020 | Best Orchestrations | Justin Levine, with Katie Kresek, Charlie Rosen and Matt Stine | won |
-| 2022 | Outstanding Ensemble in a Broadway Show | Moulin Rouge! The Musical | nominated |
-| 2022 | Outstanding Female Dancer in a Broadway Show | Robyn Hurder | nominated |
-| 2022 | Outstanding Choreography in a Broadway Show | Sonya Tayeh | nominated |
-| 2020 | Outstanding Sound Design for a Musical | Peter Hylenski | won |
-| 2020 | Outstanding Costume Design for a Musical | Catherine Zuber | won |
-| 2020 | Outstanding Scenic Design for a Musical | Derek McLane | won |
-| 2020 | Outstanding Choreography | Sonya Tayeh | won |
-| 2020 | Outstanding Production of a Musical | John Logan | won |
-| 2020 | Distinguished Performance | KO | nominated |
-| 2020 | Distinguished Performance | Danny Burstein | won |
+| 2022 | Chita Rivera Awards | Moulin Rouge! The Musical | nominated |
+| 2022 | Chita Rivera Awards | Robyn Hurder | nominated |
+| 2022 | Chita Rivera Awards | Sonya Tayeh | nominated |
+| 2020 | Drama Desk Award | Peter Hylenski | won |
+| 2020 | Drama Desk Award | Catherine Zuber | won |
+| 2020 | Drama Desk Award | Derek McLane | won |
+| 2020 | Drama Desk Award | Sonya Tayeh | won |
+| 2020 | Drama League | John Logan | won |
+| 2020 | Drama League | KO | nominated |
+| 2020 | Drama League | Danny Burstein | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

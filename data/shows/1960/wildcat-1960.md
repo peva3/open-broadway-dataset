@@ -471,7 +471,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-7866-1961-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1961
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -689,7 +689,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1961 | Outstanding Actor in a Musical | Don Tomkins | won |
+| 1961 | Outer Critics Circle | Don Tomkins | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -470,7 +470,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-11399-2006-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -485,7 +485,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-constant-wife-american-airlines-theatre-vault-0000010379"
   - id: "playbill-11399-2006-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -500,7 +500,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-constant-wife-american-airlines-theatre-vault-0000010379"
   - id: "playbill-11399-2006-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -739,9 +739,9 @@ Awards: 0 wins, 7 nominations.
 | 2006 | Actress (Play) | Lynn Redgrave | nominated |
 | 2006 | Costume Design (Play) | Michael Krass | nominated |
 | 2006 | Revival (Play) | The Constant Wife | nominated |
-| 2006 | Outstanding Featured Actress in a Play | Lynn Redgrave | nominated |
-| 2006 | Outstanding Revival of a Play | The Constant Wife | nominated |
-| 2006 | Outstanding Featured Actress in a Play | Lynn Redgrave | nominated |
+| 2006 | Drama Desk Award | Lynn Redgrave | nominated |
+| 2006 | Outer Critics Circle | The Constant Wife | nominated |
+| 2006 | Outer Critics Circle | Lynn Redgrave | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

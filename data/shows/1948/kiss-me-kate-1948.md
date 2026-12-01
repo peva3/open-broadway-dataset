@@ -783,7 +783,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
   - id: "playbill-5465-1949-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1949
     category: "Best Musical"
     result: "nominated"
@@ -798,7 +798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-new-century-theatre-vault-0000006183"
   - id: "playbill-5465-1949-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1949
     category: "Best Musical"
     result: "nominated"
@@ -813,7 +813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-new-century-theatre-vault-0000006183"
   - id: "playbill-5465-1949-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1949
     category: "Best Musical"
     result: "nominated"
@@ -1091,9 +1091,9 @@ Awards: 5 wins, 3 nominations.
 | 1949 | Musical | Kiss Me Kate | won |
 | 1949 | Original Musical Score | Cole Porter | won |
 | 1949 | Producer (Musical) | Saint-Subber and Lemuel Ayers | won |
-| 1949 | Best Musical | Cole Porter | nominated |
-| 1949 | Best Musical | Bella Spewack | nominated |
-| 1949 | Best Musical | Sam Spewack | nominated |
+| 1949 | New York Drama Critics' Circle | Cole Porter | nominated |
+| 1949 | New York Drama Critics' Circle | Bella Spewack | nominated |
+| 1949 | New York Drama Critics' Circle | Sam Spewack | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

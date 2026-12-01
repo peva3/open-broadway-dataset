@@ -70,6 +70,10 @@ def parse_awards(page: str, show_id: str, show_title: str) -> list[dict]:
                 _text(name or label)
                 for label, name in _ANCHOR.findall(cells.get("person", ""))
             ]
+            # `award` is the awarding body (the table heading); the row's own
+            # label is the category.  Tony tables are dropped so the official
+            # Tony pages stay the single authority.
+            body_label = body_name or "Playbill"
             base = f"playbill-{show_id}-{year}-{_slug(award_name)}"
             # The same award appears once per recipient, so the counter runs
             # across rows as well as across the people listed in one row.
@@ -80,14 +84,14 @@ def parse_awards(page: str, show_id: str, show_title: str) -> list[dict]:
                 if person:
                     rows.append({
                         "id": f"{base}-{index:02d}",
-                        "year": int(year), "award": award_name,
+                        "year": int(year), "award": body_label,
                         "category": award_name, "result": status,
                         "recipient": person, "recipient_type": "person",
                         "productions": (show_title,),
                     })
                 else:
                     rows.append({
-                        "id": f"{base}-{index:02d}", "year": int(year), "award": award_name,
+                        "id": f"{base}-{index:02d}", "year": int(year), "award": body_label,
                         "category": award_name, "result": status,
                         "recipient": show_title, "recipient_type": "show",
                         "productions": (show_title,),

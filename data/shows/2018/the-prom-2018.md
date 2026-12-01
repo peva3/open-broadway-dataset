@@ -1061,7 +1061,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332114-2019-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1076,7 +1076,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1091,7 +1091,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1106,7 +1106,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1121,7 +1121,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1136,7 +1136,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1151,7 +1151,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1166,7 +1166,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1181,7 +1181,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Musical"
     result: "won"
@@ -1196,7 +1196,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -1211,7 +1211,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -1226,7 +1226,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1241,7 +1241,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1256,7 +1256,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Score"
     result: "nominated"
@@ -1271,7 +1271,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Score"
     result: "nominated"
@@ -1286,7 +1286,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
   - id: "playbill-332114-2019-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1588,22 +1588,22 @@ Awards: 1 win, 22 nominations.
 | 2019 | Best Performance by an Actress in a Leading Role in a Musical | Caitlin Kinnunen | nominated |
 | 2019 | Best Performance by an Actress in a Leading Role in a Musical | Beth Leavel | nominated |
 | 2019 | Best Direction of a Musical | Casey Nicholaw | nominated |
-| 2019 | Outstanding Ensemble in a Broadway Show | Mary Antonini | nominated |
-| 2019 | Outstanding Female Dancer in a Broadway Show | Angie Schworer | nominated |
-| 2019 | Outstanding Choreography in a Broadway Show | Casey Nicholaw | nominated |
-| 2019 | Outstanding Book of a Musical | Chad Beguelin | nominated |
-| 2019 | Outstanding Book of a Musical | Bob Martin | nominated |
-| 2019 | Outstanding Lyrics | Chad Beguelin | nominated |
-| 2019 | Outstanding Actress in a Musical | Beth Leavel | nominated |
-| 2019 | Outstanding Actor in a Musical | Brooks Ashmanskas | nominated |
-| 2019 | Outstanding Musical | Bill Damaschke | won |
-| 2019 | Distinguished Performance | Beth Leavel | nominated |
-| 2019 | Distinguished Performance | Brooks Ashmanskas | nominated |
-| 2019 | Outstanding Actress in a Musical | Beth Leavel | nominated |
-| 2019 | Outstanding Actor in a Musical | Brooks Ashmanskas | nominated |
-| 2019 | Outstanding New Score | Matthew Sklar | nominated |
-| 2019 | Outstanding New Score | Chad Beguelin | nominated |
-| 2019 | Outstanding New Broadway Musical | Bill Damaschke | nominated |
+| 2019 | Chita Rivera Awards | Mary Antonini | nominated |
+| 2019 | Chita Rivera Awards | Angie Schworer | nominated |
+| 2019 | Chita Rivera Awards | Casey Nicholaw | nominated |
+| 2019 | Drama Desk Award | Chad Beguelin | nominated |
+| 2019 | Drama Desk Award | Bob Martin | nominated |
+| 2019 | Drama Desk Award | Chad Beguelin | nominated |
+| 2019 | Drama Desk Award | Beth Leavel | nominated |
+| 2019 | Drama Desk Award | Brooks Ashmanskas | nominated |
+| 2019 | Drama Desk Award | Bill Damaschke | won |
+| 2019 | Drama League | Beth Leavel | nominated |
+| 2019 | Drama League | Brooks Ashmanskas | nominated |
+| 2019 | Outer Critics Circle | Beth Leavel | nominated |
+| 2019 | Outer Critics Circle | Brooks Ashmanskas | nominated |
+| 2019 | Outer Critics Circle | Matthew Sklar | nominated |
+| 2019 | Outer Critics Circle | Chad Beguelin | nominated |
+| 2019 | Outer Critics Circle | Bill Damaschke | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

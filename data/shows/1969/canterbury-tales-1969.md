@@ -746,7 +746,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
   - id: "playbill-2729-1969-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1969
     category: "Theatre World Award"
     result: "won"
@@ -1016,7 +1016,7 @@ Awards: 2 wins, 3 nominations.
 | 1969 | Choreographer | Sammy Bayes | nominated |
 | 1969 | Costume Designer | Louden Sainthill | won |
 | 1969 | Scenic Designer | Derek Cousins | nominated |
-| 1969 | Theatre World Award | Ed Evanko | won |
+| 1969 | Theatre World Awards | Ed Evanko | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

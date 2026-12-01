@@ -995,7 +995,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-7892-1975-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Costume Design"
     result: "won"
@@ -1010,7 +1010,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
   - id: "playbill-7892-1975-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Musical"
     result: "won"
@@ -1025,7 +1025,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
   - id: "playbill-7892-1975-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1040,7 +1040,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
   - id: "playbill-7892-1975-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Choreography"
     result: "won"
@@ -1055,7 +1055,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
   - id: "playbill-7892-1975-outstanding-music-and-lyrics-00"
-    award: "Outstanding Music and Lyrics"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Music and Lyrics"
     result: "won"
@@ -1070,7 +1070,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
   - id: "playbill-7892-1975-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1085,7 +1085,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
   - id: "playbill-7892-1975-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1100,7 +1100,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
   - id: "playbill-7892-1975-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1115,7 +1115,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
   - id: "playbill-7892-1975-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1130,7 +1130,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
   - id: "playbill-7892-1975-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1459,16 +1459,16 @@ Awards: 12 wins, 6 nominations.
 | 1975 | Director (Musical) | Geoffrey Holder | won |
 | 1975 | Musical | The Wiz | won |
 | 1975 | Original Musical Score | The Wiz | won |
-| 1975 | Outstanding Costume Design | Geoffrey Holder | won |
-| 1975 | Outstanding Musical | The Wiz | won |
-| 1975 | Outstanding Director of a Musical | Geoffrey Holder | nominated |
-| 1975 | Outstanding Choreography | George Faison | won |
-| 1975 | Outstanding Music and Lyrics | Charlie Smalls | won |
-| 1975 | Outstanding Set Design | Tom H. John | nominated |
-| 1975 | Outstanding Actress in a Musical | Stephanie Mills | nominated |
-| 1975 | Outstanding Featured Actor in a Musical | Ted Ross | won |
-| 1975 | Outstanding Featured Actor in a Musical | Hinton Battle | nominated |
-| 1975 | Outstanding Featured Actress in a Musical | Mabel King | nominated |
+| 1975 | Drama Desk Award | Geoffrey Holder | won |
+| 1975 | Drama Desk Award | The Wiz | won |
+| 1975 | Drama Desk Award | Geoffrey Holder | nominated |
+| 1975 | Drama Desk Award | George Faison | won |
+| 1975 | Drama Desk Award | Charlie Smalls | won |
+| 1975 | Drama Desk Award | Tom H. John | nominated |
+| 1975 | Drama Desk Award | Stephanie Mills | nominated |
+| 1975 | Drama Desk Award | Ted Ross | won |
+| 1975 | Drama Desk Award | Hinton Battle | nominated |
+| 1975 | Drama Desk Award | Mabel King | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

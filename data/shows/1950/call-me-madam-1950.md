@@ -944,7 +944,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
   - id: "playbill-3785-1951-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1951
     category: "Theatre World Award"
     result: "won"
@@ -1244,7 +1244,7 @@ Awards: 4 wins, 0 nominations.
 | 1951 | Actress (Musical) | Ethel Merman | won |
 | 1951 | Actor (Featured Role – Musical) | Russell Nype | won |
 | 1951 | Original Musical Score | Irving Berlin | won |
-| 1951 | Theatre World Award | Russell Nype | won |
+| 1951 | Theatre World Awards | Russell Nype | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

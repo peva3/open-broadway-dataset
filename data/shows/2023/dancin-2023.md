@@ -594,7 +594,7 @@ synopsis:
   url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
 awards:
   - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -609,7 +609,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
   - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-01"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -624,7 +624,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
   - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-02"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -639,7 +639,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
   - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-03"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -654,7 +654,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
   - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-04"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
     result: "won"
@@ -669,7 +669,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
   - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-05"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -684,7 +684,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
   - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -699,7 +699,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
   - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-lighting-design-of-a-musical-00"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lighting Design of a Musical"
     result: "nominated"
@@ -714,7 +714,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
   - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -959,15 +959,15 @@ Awards: 2 wins, 7 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2023 | Outstanding Dancer in a Broadway Show | Peter Chursin | nominated |
-| 2023 | Outstanding Dancer in a Broadway Show | Dylis Croman | nominated |
-| 2023 | Outstanding Dancer in a Broadway Show | Jacob Guzman | nominated |
-| 2023 | Outstanding Dancer in a Broadway Show | Kolton Krouse | nominated |
-| 2023 | Outstanding Dancer in a Broadway Show | Mattie Love | won |
-| 2023 | Outstanding Dancer in a Broadway Show | Khori Michelle Petinaud | nominated |
-| 2023 | Outstanding Ensemble in a Broadway Show | Dancin' | won |
-| 2023 | Outstanding Lighting Design of a Musical | David Grill | nominated |
-| 2023 | Outstanding Revival of a Musical | Dancin' | nominated |
+| 2023 | Chita Rivera Awards | Peter Chursin | nominated |
+| 2023 | Chita Rivera Awards | Dylis Croman | nominated |
+| 2023 | Chita Rivera Awards | Jacob Guzman | nominated |
+| 2023 | Chita Rivera Awards | Kolton Krouse | nominated |
+| 2023 | Chita Rivera Awards | Mattie Love | won |
+| 2023 | Chita Rivera Awards | Khori Michelle Petinaud | nominated |
+| 2023 | Chita Rivera Awards | Dancin' | won |
+| 2023 | Drama Desk Award | David Grill | nominated |
+| 2023 | Drama League | Dancin' | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -420,7 +420,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
   - id: "playbill-323058-1962-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1962
     category: "Best Foreign Play"
     result: "won"
@@ -435,7 +435,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-man-for-all-seasons-anta-playhouse-vault-0000005306"
   - id: "playbill-323058-1962-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1962
     category: "Theatre World Award"
     result: "won"
@@ -647,8 +647,8 @@ Awards: 6 wins, 0 nominations.
 | 1962 | Director (Play) | Noel Willman | won |
 | 1962 | Play | A Man for All Seasons | won |
 | 1962 | Producer (Play) | Robert Whitehead and Roger L. Stevens | won |
-| 1962 | Best Foreign Play | Robert Bolt | won |
-| 1962 | Theatre World Award | Keith Baxter | won |
+| 1962 | New York Drama Critics' Circle | Robert Bolt | won |
+| 1962 | Theatre World Awards | Keith Baxter | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

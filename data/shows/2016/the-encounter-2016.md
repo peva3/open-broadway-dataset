@@ -315,7 +315,7 @@ synopsis:
   url: "https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017"
 awards:
   - id: "playbill-331549-2017-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -330,7 +330,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017"
   - id: "playbill-331549-2017-outstanding-sound-design-of-a-play-01"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -345,7 +345,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017"
   - id: "playbill-331549-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -360,7 +360,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017"
   - id: "playbill-331549-2017-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -375,7 +375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017"
   - id: "playbill-331549-2017-outstanding-sound-design-01"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -390,7 +390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017"
   - id: "playbill-331549-2017-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Solo Performance"
     result: "won"
@@ -576,12 +576,12 @@ Awards: 3 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2017 | Outstanding Sound Design of a Play | Gareth Fry | won |
-| 2017 | Outstanding Sound Design of a Play | Pete Malkin | won |
-| 2017 | Distinguished Performance | Simon McBurney | nominated |
-| 2017 | Outstanding Sound Design | Gareth Fry | nominated |
-| 2017 | Outstanding Sound Design | Pete Malkin | nominated |
-| 2017 | Outstanding Solo Performance | Simon McBurney | won |
+| 2017 | Drama Desk Award | Gareth Fry | won |
+| 2017 | Drama Desk Award | Pete Malkin | won |
+| 2017 | Drama League | Simon McBurney | nominated |
+| 2017 | Outer Critics Circle | Gareth Fry | nominated |
+| 2017 | Outer Critics Circle | Pete Malkin | nominated |
+| 2017 | Outer Critics Circle | Simon McBurney | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

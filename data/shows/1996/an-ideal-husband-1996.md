@@ -607,7 +607,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-311794-1996-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -622,7 +622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-ideal-husband-ethel-barrymore-theatre-vault-0000004303"
   - id: "playbill-311794-1996-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -637,7 +637,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-ideal-husband-ethel-barrymore-theatre-vault-0000004303"
   - id: "playbill-311794-1997-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -652,7 +652,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-ideal-husband-ethel-barrymore-theatre-vault-0000004303"
   - id: "playbill-311794-1996-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1996
     category: "Theatre World Award"
     result: "won"
@@ -877,10 +877,10 @@ Awards: 2 wins, 5 nominations.
 | 1996 | Actor (Play) | Martin Shaw | nominated |
 | 1996 | Director (Play) | Peter Hall | nominated |
 | 1996 | Revival (Play) | An Ideal Husband | nominated |
-| 1996 | Outstanding Revival of a Play | An Ideal Husband | nominated |
-| 1996 | Outstanding Featured Actor in a Play | Martin Shaw | won |
-| 1997 | Distinguished Production of a Revival | An Ideal Husband | nominated |
-| 1996 | Theatre World Award | An Ideal Husband | won |
+| 1996 | Drama Desk Award | An Ideal Husband | nominated |
+| 1996 | Drama Desk Award | Martin Shaw | won |
+| 1997 | Drama League | An Ideal Husband | nominated |
+| 1996 | Theatre World Awards | An Ideal Husband | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

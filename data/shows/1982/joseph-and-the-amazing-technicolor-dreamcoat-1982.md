@@ -730,7 +730,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-5363-1982-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -745,7 +745,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/joseph-and-the-amazing-technicolor-dreamcoat-royale-theatre-vault-0000010209"
   - id: "playbill-5363-1982-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -760,7 +760,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/joseph-and-the-amazing-technicolor-dreamcoat-royale-theatre-vault-0000010209"
   - id: "playbill-5363-1982-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Musical"
     result: "nominated"
@@ -775,7 +775,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/joseph-and-the-amazing-technicolor-dreamcoat-royale-theatre-vault-0000010209"
   - id: "playbill-5363-1982-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1982
     category: "Theatre World Award"
     result: "won"
@@ -1046,10 +1046,10 @@ Awards: 1 win, 10 nominations.
 | 1982 | Director (Musical) | Tony Tanner | nominated |
 | 1982 | Musical | Joseph and the Amazing Technicolor Dreamcoat | nominated |
 | 1982 | Original Musical Score | Joseph and the Amazing Technicolor Dreamcoat | nominated |
-| 1982 | Outstanding Director of a Musical | Tony Tanner | nominated |
-| 1982 | Outstanding Featured Actress in a Musical | Laurie Beechman | nominated |
-| 1982 | Outstanding Musical | Joseph and the Amazing Technicolor Dreamcoat | nominated |
-| 1982 | Theatre World Award | Laurie Beechman | won |
+| 1982 | Drama Desk Award | Tony Tanner | nominated |
+| 1982 | Drama Desk Award | Laurie Beechman | nominated |
+| 1982 | Drama Desk Award | Joseph and the Amazing Technicolor Dreamcoat | nominated |
+| 1982 | Theatre World Awards | Laurie Beechman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

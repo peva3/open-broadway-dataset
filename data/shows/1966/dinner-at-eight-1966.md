@@ -349,7 +349,7 @@ synopsis:
   url: "https://playbill.com/production/dinner-at-eight-alvin-theatre-vault-0000000890"
 awards:
   - id: "playbill-322078-1967-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1967
     category: "Theatre World Award"
     result: "won"
@@ -532,7 +532,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1967 | Theatre World Award | Pamela Tiffin | won |
+| 1967 | Theatre World Awards | Pamela Tiffin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

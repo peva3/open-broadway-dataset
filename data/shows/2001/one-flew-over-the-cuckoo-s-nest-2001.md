@@ -564,7 +564,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-311853-2001-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -579,7 +579,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/one-flew-over-the-cuckoos-nest-royale-theatre-vault-0000010186"
   - id: "playbill-311853-2001-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2001
     category: "Distinguished Production of a Revival"
     result: "won"
@@ -594,7 +594,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/one-flew-over-the-cuckoos-nest-royale-theatre-vault-0000010186"
   - id: "playbill-311853-2001-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -840,9 +840,9 @@ Awards: 3 wins, 2 nominations.
 | --- | --- | --- | --- |
 | 2001 | Actor (Play) | Gary Sinise | nominated |
 | 2001 | Revival (Play) | One Flew Over the Cuckoo's Nest | won |
-| 2001 | Outstanding Revival of a Play | One Flew Over the Cuckoo's Nest | nominated |
-| 2001 | Distinguished Production of a Revival | One Flew Over the Cuckoo's Nest | won |
-| 2001 | Outstanding Revival of a Play | One Flew Over the Cuckoo's Nest | won |
+| 2001 | Drama Desk Award | One Flew Over the Cuckoo's Nest | nominated |
+| 2001 | Drama League | One Flew Over the Cuckoo's Nest | won |
+| 2001 | Outer Critics Circle | One Flew Over the Cuckoo's Nest | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -264,7 +264,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323938-1990-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding New Play"
     result: "nominated"
@@ -279,7 +279,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-rapture-ethel-barrymore-theatre-vault-0000004310"
   - id: "playbill-323938-1990-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -482,8 +482,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1990 | Outstanding New Play | The Secret Rapture | nominated |
-| 1990 | Outstanding Featured Actress in a Play | Frances Conroy | won |
+| 1990 | Drama Desk Award | The Secret Rapture | nominated |
+| 1990 | Drama Desk Award | Frances Conroy | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

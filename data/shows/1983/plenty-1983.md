@@ -392,7 +392,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-323799-1983-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1983
     category: "Best Foreign Play"
     result: "won"
@@ -603,7 +603,7 @@ Awards: 1 win, 4 nominations.
 | 1983 | Actress (Play) | Kate Nelligan | nominated |
 | 1983 | Actor (Featured Role – Play) | George N. Martin | nominated |
 | 1983 | Play | Plenty | nominated |
-| 1983 | Best Foreign Play | David Hare | won |
+| 1983 | New York Drama Critics' Circle | David Hare | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

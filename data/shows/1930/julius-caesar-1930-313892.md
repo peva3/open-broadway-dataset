@@ -73,7 +73,7 @@ synopsis:
   url: "https://playbill.com/production/julius-caesar-ambassador-theatre-vault-0000001094"
 awards:
   - id: "playbill-313892-1960-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1960
     category: "Theatre World Award"
     result: "won"
@@ -212,7 +212,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1960 | Theatre World Award | Donald Madden | won |
+| 1960 | Theatre World Awards | Donald Madden | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

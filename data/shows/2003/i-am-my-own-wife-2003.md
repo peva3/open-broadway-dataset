@@ -491,7 +491,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-11480-2004-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Solo Performance"
     result: "won"
@@ -506,7 +506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
   - id: "playbill-11480-2004-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -521,7 +521,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
   - id: "playbill-11480-2004-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -536,7 +536,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
   - id: "playbill-11480-2004-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -551,7 +551,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
   - id: "playbill-11480-2004-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Play"
     result: "won"
@@ -566,7 +566,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
   - id: "playbill-11480-2004-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Production of a Play"
     result: "won"
@@ -581,7 +581,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
   - id: "playbill-11480-2004-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Drama League"
     year: 2004
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -596,7 +596,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
   - id: "playbill-11480-2004-outstanding-new-broadway-play-01"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -611,7 +611,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
   - id: "playbill-11480-2004-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Solo Performance"
     result: "won"
@@ -626,7 +626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
   - id: "playbill-11480-2004-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -641,7 +641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
   - id: "playbill-11480-2004-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -656,7 +656,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
   - id: "playbill-11480-2004-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2004
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -671,7 +671,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
   - id: "playbill-11480-2004-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2004
     category: "Theatre World Award"
     result: "won"
@@ -868,19 +868,19 @@ Awards: 10 wins, 7 nominations.
 | 2004 | Director (Play) | Moises Kaufman | nominated |
 | 2004 | Play | I Am My Own Wife | won |
 | 2004 | Play | I Am My Own Wife | nominated |
-| 2004 | Outstanding Solo Performance | Jefferson Mays | won |
-| 2004 | Outstanding Set Design for a Play | Derek McLane | nominated |
-| 2004 | Outstanding Lighting Design | David Lander | nominated |
-| 2004 | Outstanding Director of a Play | Moisés Kaufman | nominated |
-| 2004 | Outstanding Play | I Am My Own Wife | won |
-| 2004 | Distinguished Production of a Play | I Am My Own Wife | won |
-| 2004 | Outstanding New Broadway Play | I Am My Own Wife | won |
-| 2004 | Outstanding New Broadway Play | I Am My Own Wife | won |
-| 2004 | Outstanding Solo Performance | Jefferson Mays | won |
-| 2004 | Outstanding Lighting Design | I Am My Own Wife | nominated |
-| 2004 | Outstanding Director of a Play | Moisés Kaufman | nominated |
-| 2004 | Pulitzer Prize for Drama | Doug Wright | won |
-| 2004 | Theatre World Award | Jefferson Mays | won |
+| 2004 | Drama Desk Award | Jefferson Mays | won |
+| 2004 | Drama Desk Award | Derek McLane | nominated |
+| 2004 | Drama Desk Award | David Lander | nominated |
+| 2004 | Drama Desk Award | Moisés Kaufman | nominated |
+| 2004 | Drama Desk Award | I Am My Own Wife | won |
+| 2004 | Drama League | I Am My Own Wife | won |
+| 2004 | Drama League | I Am My Own Wife | won |
+| 2004 | Outer Critics Circle | I Am My Own Wife | won |
+| 2004 | Outer Critics Circle | Jefferson Mays | won |
+| 2004 | Outer Critics Circle | I Am My Own Wife | nominated |
+| 2004 | Outer Critics Circle | Moisés Kaufman | nominated |
+| 2004 | Pulitzer Prize | Doug Wright | won |
+| 2004 | Theatre World Awards | Jefferson Mays | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

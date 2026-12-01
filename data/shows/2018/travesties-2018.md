@@ -428,7 +428,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-332285-2018-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -443,7 +443,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
   - id: "playbill-332285-2018-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -458,7 +458,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
   - id: "playbill-332285-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -473,7 +473,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
   - id: "playbill-332285-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-01"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -488,7 +488,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
   - id: "playbill-332285-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -503,7 +503,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
   - id: "playbill-332285-2018-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -518,7 +518,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
   - id: "playbill-332285-2018-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -533,7 +533,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
   - id: "playbill-332285-2018-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -756,14 +756,14 @@ Awards: 0 wins, 12 nominations.
 | 2018 | Director (Play) | Patrick Marber | nominated |
 | 2018 | Revival (Play) | Travesties | nominated |
 | 2018 | Sound Design (Play) | Adam Cork | nominated |
-| 2018 | Outstanding Revival of a Play | Roundabout Theatre Company | nominated |
-| 2018 | Outstanding Actor in a Play | Tom Hollander | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Patrick Marber | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Roundabout Theatre Company | nominated |
-| 2018 | Distinguished Performance | Tom Hollander | nominated |
-| 2018 | Outstanding Revival of a Play | Roundabout Theatre Company | nominated |
-| 2018 | Outstanding Director of a Play | Patrick Marber | nominated |
-| 2018 | Outstanding Actor in a Play | Tom Hollander | nominated |
+| 2018 | Drama Desk Award | Roundabout Theatre Company | nominated |
+| 2018 | Drama Desk Award | Tom Hollander | nominated |
+| 2018 | Drama League | Patrick Marber | nominated |
+| 2018 | Drama League | Roundabout Theatre Company | nominated |
+| 2018 | Drama League | Tom Hollander | nominated |
+| 2018 | Outer Critics Circle | Roundabout Theatre Company | nominated |
+| 2018 | Outer Critics Circle | Patrick Marber | nominated |
+| 2018 | Outer Critics Circle | Tom Hollander | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

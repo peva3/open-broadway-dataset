@@ -430,7 +430,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329766-2011-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -445,7 +445,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
   - id: "playbill-329766-2011-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Play"
     result: "nominated"
@@ -460,7 +460,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
   - id: "playbill-329766-2011-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -475,7 +475,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
   - id: "playbill-329766-2011-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2011
     category: "Best Play"
     result: "won"
@@ -490,7 +490,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
   - id: "playbill-329766-2011-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -505,7 +505,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
   - id: "playbill-329766-2011-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -520,7 +520,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
   - id: "playbill-329766-2011-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -535,7 +535,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
   - id: "playbill-329766-2011-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -550,7 +550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
   - id: "playbill-329766-2011-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -775,15 +775,15 @@ Awards: 4 wins, 7 nominations.
 | --- | --- | --- | --- |
 | 2011 | Actress (Play) | Frances McDormand | won |
 | 2011 | Play | Good People | nominated |
-| 2011 | Outstanding Actress in a Play | Frances McDormand | won |
-| 2011 | Outstanding Play | David Lindsay-Abaire | nominated |
-| 2011 | Distinguished Production of a Play | Good People | nominated |
-| 2011 | Best Play | David Lindsay-Abaire | won |
-| 2011 | Outstanding Actress in a Play | Frances McDormand | won |
-| 2011 | Outstanding New Broadway Play | Good People | nominated |
-| 2011 | Outstanding Director of a Play | Daniel Sullivan | nominated |
-| 2011 | Outstanding Featured Actress in a Play | Estelle Parsons | nominated |
-| 2011 | Outstanding Featured Actress in a Play | Renée Elise Goldsberry | nominated |
+| 2011 | Drama Desk Award | Frances McDormand | won |
+| 2011 | Drama Desk Award | David Lindsay-Abaire | nominated |
+| 2011 | Drama League | Good People | nominated |
+| 2011 | New York Drama Critics' Circle | David Lindsay-Abaire | won |
+| 2011 | Outer Critics Circle | Frances McDormand | won |
+| 2011 | Outer Critics Circle | Good People | nominated |
+| 2011 | Outer Critics Circle | Daniel Sullivan | nominated |
+| 2011 | Outer Critics Circle | Estelle Parsons | nominated |
+| 2011 | Outer Critics Circle | Renée Elise Goldsberry | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

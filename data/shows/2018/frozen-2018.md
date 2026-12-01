@@ -1686,7 +1686,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-332027-2018-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1701,7 +1701,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-outstanding-puppet-design-00"
-    award: "Outstanding Puppet Design"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Puppet Design"
     result: "won"
@@ -1716,7 +1716,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1731,7 +1731,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1746,7 +1746,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1761,7 +1761,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-03"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1776,7 +1776,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-04"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1791,7 +1791,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1806,7 +1806,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1821,7 +1821,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1836,7 +1836,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "nominated"
@@ -1851,7 +1851,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "nominated"
@@ -1866,7 +1866,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1881,7 +1881,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
   - id: "playbill-332027-2018-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -2264,20 +2264,20 @@ Awards: 1 win, 16 nominations.
 | 2018 | Book (Musical) | Jennifer Lee | nominated |
 | 2018 | Musical | Frozen | nominated |
 | 2018 | Original Musical Score | Frozen | nominated |
-| 2018 | Outstanding Actor in a Musical | Jelani Alladin | nominated |
-| 2018 | Outstanding Puppet Design | Michael Curry | won |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Robert Lopez | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Disney Theatrical Productions | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Michael Grandage | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Kristen Anderson-Lopez | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Jennifer Lee | nominated |
-| 2018 | Distinguished Performance | Jelani Alladin | nominated |
-| 2018 | Distinguished Performance | Patti Murin | nominated |
-| 2018 | Outstanding New Broadway Musical | Disney Theatrical Productions | nominated |
-| 2018 | Outstanding New Score | Robert Lopez | nominated |
-| 2018 | Outstanding New Score | Kristen Anderson-Lopez | nominated |
-| 2018 | Outstanding Actress in a Musical | Patti Murin | nominated |
-| 2018 | Outstanding Projection Design | Finn Ross | nominated |
+| 2018 | Drama Desk Award | Jelani Alladin | nominated |
+| 2018 | Drama Desk Award | Michael Curry | won |
+| 2018 | Drama League | Robert Lopez | nominated |
+| 2018 | Drama League | Disney Theatrical Productions | nominated |
+| 2018 | Drama League | Michael Grandage | nominated |
+| 2018 | Drama League | Kristen Anderson-Lopez | nominated |
+| 2018 | Drama League | Jennifer Lee | nominated |
+| 2018 | Drama League | Jelani Alladin | nominated |
+| 2018 | Drama League | Patti Murin | nominated |
+| 2018 | Outer Critics Circle | Disney Theatrical Productions | nominated |
+| 2018 | Outer Critics Circle | Robert Lopez | nominated |
+| 2018 | Outer Critics Circle | Kristen Anderson-Lopez | nominated |
+| 2018 | Outer Critics Circle | Patti Murin | nominated |
+| 2018 | Outer Critics Circle | Finn Ross | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

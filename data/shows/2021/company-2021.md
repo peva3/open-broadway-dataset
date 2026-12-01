@@ -979,7 +979,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-333346-2022-outstanding-sound-design-for-a-musical-00"
-    award: "Outstanding Sound Design for a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Sound Design for a Musical"
     result: "nominated"
@@ -994,7 +994,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-sound-design-for-a-musical-01"
-    award: "Outstanding Sound Design for a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Sound Design for a Musical"
     result: "nominated"
@@ -1009,7 +1009,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-scenic-design-for-a-musical-00"
-    award: "Outstanding Scenic Design for a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Scenic Design for a Musical"
     result: "nominated"
@@ -1024,7 +1024,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1039,7 +1039,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1054,7 +1054,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1069,7 +1069,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1084,7 +1084,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1099,7 +1099,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1114,7 +1114,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1129,7 +1129,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Direction of a Musical"
     result: "won"
@@ -1144,7 +1144,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -1159,7 +1159,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-featured-actress-in-a-musical-02"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1174,7 +1174,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1189,7 +1189,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
   - id: "playbill-333346-2022-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
     result: "won"
@@ -1481,21 +1481,21 @@ Awards: 14 wins, 10 nominations.
 | 2022 | Best Sound Design of a Musical | Ian Dickinson for Autograph | nominated |
 | 2022 | Best Direction of a Musical | Marianne Elliott | won |
 | 2022 | Best Orchestrations | David Cullen | nominated |
-| 2022 | Outstanding Sound Design for a Musical | Ian Dickinson | nominated |
-| 2022 | Outstanding Sound Design for a Musical | Autograph | nominated |
-| 2022 | Outstanding Scenic Design for a Musical | Bunny Christie | nominated |
-| 2022 | Outstanding Choreography | Liam Steel | nominated |
-| 2022 | Outstanding Director of a Musical | Marianne Elliott | won |
-| 2022 | Outstanding Featured Actress in a Musical | Jennifer Simard | nominated |
-| 2022 | Outstanding Featured Actress in a Musical | Patti LuPone | won |
-| 2022 | Outstanding Featured Actor in a Musical | Matt Doyle | won |
-| 2022 | Outstanding Revival of a Musical | Company | won |
-| 2022 | Outstanding Revival of a Musical | Company | won |
-| 2022 | Outstanding Direction of a Musical | Marianne Elliott | won |
-| 2022 | Distinguished Performance | Matt Doyle | nominated |
-| 2022 | Outstanding Featured Actress in a Musical | Patti LuPone | won |
-| 2022 | Outstanding Featured Actor in a Musical | Matt Doyle | won |
-| 2022 | Outstanding Revival of a Broadway or Off-Broadway Musical | Company | won |
+| 2022 | Drama Desk Award | Ian Dickinson | nominated |
+| 2022 | Drama Desk Award | Autograph | nominated |
+| 2022 | Drama Desk Award | Bunny Christie | nominated |
+| 2022 | Drama Desk Award | Liam Steel | nominated |
+| 2022 | Drama Desk Award | Marianne Elliott | won |
+| 2022 | Drama Desk Award | Jennifer Simard | nominated |
+| 2022 | Drama Desk Award | Patti LuPone | won |
+| 2022 | Drama Desk Award | Matt Doyle | won |
+| 2022 | Drama Desk Award | Company | won |
+| 2022 | Drama League | Company | won |
+| 2022 | Drama League | Marianne Elliott | won |
+| 2022 | Drama League | Matt Doyle | nominated |
+| 2022 | Outer Critics Circle | Patti LuPone | won |
+| 2022 | Outer Critics Circle | Matt Doyle | won |
+| 2022 | Outer Critics Circle | Company | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

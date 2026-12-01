@@ -704,7 +704,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-324621-2009-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -719,7 +719,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/god-of-carnage-bernard-b-jacobs-theatre-vault-0000010169"
   - id: "playbill-324621-2009-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Production of a Play"
     result: "won"
@@ -734,7 +734,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/god-of-carnage-bernard-b-jacobs-theatre-vault-0000010169"
   - id: "playbill-324621-2009-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Drama League"
     year: 2009
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -749,7 +749,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/god-of-carnage-bernard-b-jacobs-theatre-vault-0000010169"
   - id: "playbill-324621-2009-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -764,7 +764,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/god-of-carnage-bernard-b-jacobs-theatre-vault-0000010169"
   - id: "playbill-324621-2009-outstanding-new-broadway-play-01"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -985,11 +985,11 @@ Awards: 7 wins, 4 nominations.
 | 2009 | Actress (Play) | Hope Davis | nominated |
 | 2009 | Director (Play) | Matthew Warchus | won |
 | 2009 | Play | God of Carnage | won |
-| 2009 | Outstanding Actress in a Play | Marcia Gay Harden | nominated |
-| 2009 | Distinguished Production of a Play | God of Carnage | won |
-| 2009 | Outstanding New Broadway Play | God of Carnage | won |
-| 2009 | Outstanding Actress in a Play | Marcia Gay Harden | won |
-| 2009 | Outstanding New Broadway Play | God of Carnage | won |
+| 2009 | Drama Desk Award | Marcia Gay Harden | nominated |
+| 2009 | Drama League | God of Carnage | won |
+| 2009 | Drama League | God of Carnage | won |
+| 2009 | Outer Critics Circle | Marcia Gay Harden | won |
+| 2009 | Outer Critics Circle | God of Carnage | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

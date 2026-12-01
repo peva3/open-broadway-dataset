@@ -640,7 +640,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-311583-2001-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Play"
     result: "nominated"
@@ -655,7 +655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
   - id: "playbill-311583-2001-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -670,7 +670,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
   - id: "playbill-311583-2001-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Director of a Play"
     result: "won"
@@ -685,7 +685,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
   - id: "playbill-311583-2001-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -700,7 +700,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
   - id: "playbill-311583-2001-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -715,7 +715,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
   - id: "playbill-311583-2001-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2001
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -730,7 +730,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
   - id: "playbill-311583-2001-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2001
     category: "Best Play"
     result: "won"
@@ -745,7 +745,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
   - id: "playbill-311583-2001-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -760,7 +760,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
   - id: "playbill-311583-2001-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Lighting Design"
     result: "won"
@@ -775,7 +775,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
   - id: "playbill-311583-2001-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Director of a Play"
     result: "won"
@@ -790,7 +790,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
   - id: "playbill-311583-2001-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -805,7 +805,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
   - id: "playbill-311583-2001-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -820,7 +820,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
   - id: "playbill-311583-2001-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1073,19 +1073,19 @@ Awards: 10 wins, 8 nominations.
 | 2001 | Director (Play) | Jack O'Brien | nominated |
 | 2001 | Play | The Invention of Love | nominated |
 | 2001 | Scenic Designer | Bob Crowley | nominated |
-| 2001 | Outstanding Play | Tom Stoppard | nominated |
-| 2001 | Outstanding Actor in a Play | Richard Easton | won |
-| 2001 | Outstanding Director of a Play | Jack O'Brien | won |
-| 2001 | Outstanding Lighting Design | Brian MacDevitt | nominated |
-| 2001 | Outstanding Set Design for a Play | Bob Crowley | won |
-| 2001 | Distinguished Production of a Play | The Invention of Love | nominated |
-| 2001 | Best Play | Tom Stoppard | won |
-| 2001 | Outstanding Actor in a Play | Richard Easton | won |
-| 2001 | Outstanding Lighting Design | Brian MacDevitt | won |
-| 2001 | Outstanding Director of a Play | Jack O'Brien | won |
-| 2001 | Outstanding Featured Actor in a Play | Robert Sean Leonard | won |
-| 2001 | Outstanding New Broadway Play | The Invention of Love | nominated |
-| 2001 | Outstanding Set Design | Bob Crowley | nominated |
+| 2001 | Drama Desk Award | Tom Stoppard | nominated |
+| 2001 | Drama Desk Award | Richard Easton | won |
+| 2001 | Drama Desk Award | Jack O'Brien | won |
+| 2001 | Drama Desk Award | Brian MacDevitt | nominated |
+| 2001 | Drama Desk Award | Bob Crowley | won |
+| 2001 | Drama League | The Invention of Love | nominated |
+| 2001 | New York Drama Critics' Circle | Tom Stoppard | won |
+| 2001 | Outer Critics Circle | Richard Easton | won |
+| 2001 | Outer Critics Circle | Brian MacDevitt | won |
+| 2001 | Outer Critics Circle | Jack O'Brien | won |
+| 2001 | Outer Critics Circle | Robert Sean Leonard | won |
+| 2001 | Outer Critics Circle | The Invention of Love | nominated |
+| 2001 | Outer Critics Circle | Bob Crowley | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

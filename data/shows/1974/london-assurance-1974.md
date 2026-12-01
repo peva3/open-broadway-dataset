@@ -320,7 +320,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-322151-1975-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -335,7 +335,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/london-assurance-palace-theatre-vault-0000009168"
   - id: "playbill-322151-1975-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -350,7 +350,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/london-assurance-palace-theatre-vault-0000009168"
   - id: "playbill-322151-1975-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -365,7 +365,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/london-assurance-palace-theatre-vault-0000009168"
   - id: "playbill-322151-1975-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1975
     category: "Unique Theatrical Experience"
     result: "won"
@@ -380,7 +380,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/london-assurance-palace-theatre-vault-0000009168"
   - id: "playbill-322151-1975-special-award-00"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 1975
     category: "Special Award"
     result: "won"
@@ -566,11 +566,11 @@ Awards: 2 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 1975 | Actress (Featured Role – Play) | Elizabeth Spriggs | nominated |
 | 1975 | Director (Play) | Ronald Eyre | nominated |
-| 1975 | Outstanding Actor in a Play | Donald Sinden | nominated |
-| 1975 | Outstanding Featured Actress in a Play | Elizabeth Spriggs | nominated |
-| 1975 | Outstanding Featured Actress in a Play | Polly Adams | nominated |
-| 1975 | Unique Theatrical Experience | London Assurance | won |
-| 1975 | Special Award | Donald Sinden | won |
+| 1975 | Drama Desk Award | Donald Sinden | nominated |
+| 1975 | Drama Desk Award | Elizabeth Spriggs | nominated |
+| 1975 | Drama Desk Award | Polly Adams | nominated |
+| 1975 | Drama Desk Award | London Assurance | won |
+| 1975 | Drama Desk Award | Donald Sinden | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

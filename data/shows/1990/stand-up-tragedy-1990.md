@@ -264,7 +264,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323956-1991-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -279,7 +279,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stand-up-tragedy-criterion-center-stage-right-vault-0000003841"
   - id: "playbill-323956-1991-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1991
     category: "Theatre World Award"
     result: "won"
@@ -477,8 +477,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1991 | Outstanding Featured Actor in a Play | Marcus Chong | nominated |
-| 1991 | Theatre World Award | Marcus Chong | won |
+| 1991 | Drama Desk Award | Marcus Chong | nominated |
+| 1991 | Theatre World Awards | Marcus Chong | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

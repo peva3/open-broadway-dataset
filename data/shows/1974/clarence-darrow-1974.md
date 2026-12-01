@@ -115,7 +115,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321756-1974-outstanding-new-playwright-00"
-    award: "Outstanding New Playwright"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding New Playwright"
     result: "won"
@@ -130,7 +130,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clarence-darrow-helen-hayes-theatre-vault-0000004481"
   - id: "playbill-321756-1974-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -274,8 +274,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1974 | Outstanding New Playwright | David W. Rintels | won |
-| 1974 | Outstanding Performance | Henry Fonda | won |
+| 1974 | Drama Desk Award | David W. Rintels | won |
+| 1974 | Drama Desk Award | Henry Fonda | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -694,7 +694,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-323945-1989-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Costume Design"
     result: "won"
@@ -709,7 +709,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
   - id: "playbill-323945-1989-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -724,7 +724,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
   - id: "playbill-323945-1989-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Set Design"
     result: "nominated"
@@ -739,7 +739,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
   - id: "playbill-323945-1989-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Director of a Play"
     result: "won"
@@ -754,7 +754,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
   - id: "playbill-323945-1989-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -769,7 +769,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
   - id: "playbill-323945-1989-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -784,7 +784,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
   - id: "playbill-323945-1989-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1989
     category: "Outstanding Set Design"
     result: "won"
@@ -799,7 +799,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
   - id: "playbill-323945-1989-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1989
     category: "Special Award"
     result: "won"
@@ -814,7 +814,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
   - id: "playbill-323945-1989-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1989
     category: "Outstanding Costume Design"
     result: "won"
@@ -829,7 +829,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
   - id: "playbill-323945-1989-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1989
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1046,16 +1046,16 @@ Awards: 10 wins, 7 nominations.
 | 1989 | Director (Play) | Jerry Zaks | won |
 | 1989 | Play | Lend Me a Tenor | nominated |
 | 1989 | Scenic Designer | Tony Walton | nominated |
-| 1989 | Outstanding Costume Design | William Ivey Long | won |
-| 1989 | Outstanding Lighting Design | Paul Gallo | nominated |
-| 1989 | Outstanding Set Design | Tony Walton | nominated |
-| 1989 | Outstanding Director of a Play | Jerry Zaks | won |
-| 1989 | Outstanding Actor in a Play | Philip Bosco | won |
-| 1989 | Outstanding Featured Actress in a Play | Tovah Feldshuh | won |
-| 1989 | Outstanding Set Design | Lend Me a Tenor | won |
-| 1989 | Special Award | Lend Me a Tenor | won |
-| 1989 | Outstanding Costume Design | Lend Me a Tenor | won |
-| 1989 | Outstanding Lighting Design | Lend Me a Tenor | won |
+| 1989 | Drama Desk Award | William Ivey Long | won |
+| 1989 | Drama Desk Award | Paul Gallo | nominated |
+| 1989 | Drama Desk Award | Tony Walton | nominated |
+| 1989 | Drama Desk Award | Jerry Zaks | won |
+| 1989 | Drama Desk Award | Philip Bosco | won |
+| 1989 | Drama Desk Award | Tovah Feldshuh | won |
+| 1989 | Outer Critics Circle | Lend Me a Tenor | won |
+| 1989 | Outer Critics Circle | Lend Me a Tenor | won |
+| 1989 | Outer Critics Circle | Lend Me a Tenor | won |
+| 1989 | Outer Critics Circle | Lend Me a Tenor | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

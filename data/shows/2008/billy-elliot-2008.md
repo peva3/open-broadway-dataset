@@ -1562,7 +1562,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-10474-2009-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1577,7 +1577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1592,7 +1592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Choreography"
     result: "won"
@@ -1607,7 +1607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1622,7 +1622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1637,7 +1637,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Musical"
     result: "won"
@@ -1652,7 +1652,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Sound Design"
     result: "won"
@@ -1667,7 +1667,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Music"
     result: "won"
@@ -1682,7 +1682,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Lighting Design for a Musical"
     result: "won"
@@ -1697,7 +1697,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1712,7 +1712,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -1727,7 +1727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Drama League"
     year: 2009
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1742,7 +1742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2009
     category: "Best Musical"
     result: "won"
@@ -1757,7 +1757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2009
     category: "Best Musical"
     result: "won"
@@ -1772,7 +1772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding New Score"
     result: "won"
@@ -1787,7 +1787,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Choreography"
     result: "won"
@@ -1802,7 +1802,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Special Award"
     result: "won"
@@ -1817,7 +1817,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-special-award-01"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Special Award"
     result: "won"
@@ -1832,7 +1832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-special-award-02"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Special Award"
     result: "won"
@@ -1847,7 +1847,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1862,7 +1862,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-new-broadway-musical-01"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1877,7 +1877,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1892,7 +1892,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1907,7 +1907,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-featured-actress-in-a-musical-02"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1922,7 +1922,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1937,7 +1937,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1952,7 +1952,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1967,7 +1967,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2009
     category: "Theatre World Award"
     result: "won"
@@ -1982,7 +1982,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2009
     category: "Theatre World Award"
     result: "won"
@@ -1997,7 +1997,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2009
     category: "Theatre World Award"
     result: "won"
@@ -2012,7 +2012,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
   - id: "playbill-10474-2009-theatre-world-award-03"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2009
     category: "Theatre World Award"
     result: "won"
@@ -2487,37 +2487,37 @@ Awards: 37 wins, 8 nominations.
 | 2009 | Original Musical Score | Billy Elliot, The Musical | nominated |
 | 2009 | Scenic Design (Musical) | Ian MacNeil | won |
 | 2009 | Sound Design (Musical) | Paul Arditti | won |
-| 2009 | Outstanding Orchestrations | Martin Koch | won |
-| 2009 | Outstanding Book of a Musical | Lee Hall | won |
-| 2009 | Outstanding Choreography | Peter Darling | won |
-| 2009 | Outstanding Featured Actress in a Musical | Haydn Gwynne | won |
-| 2009 | Outstanding Featured Actor in a Musical | Gregory Jbara | won |
-| 2009 | Outstanding Musical | Billy Elliot: The Musical | won |
-| 2009 | Outstanding Sound Design | Paul Arditti | won |
-| 2009 | Outstanding Music | Elton John | won |
-| 2009 | Outstanding Lighting Design for a Musical | Rick Fisher | won |
-| 2009 | Outstanding Director of a Musical | Stephen Daldry | won |
-| 2009 | Distinguished Production of a Musical | Billy Elliot: The Musical | won |
-| 2009 | Outstanding New Broadway Musical | Billy Elliot: The Musical | won |
-| 2009 | Best Musical | Elton John | won |
-| 2009 | Best Musical | Lee Hall | won |
-| 2009 | Outstanding New Score | Billy Elliot: The Musical | won |
-| 2009 | Outstanding Choreography | Peter Darling | won |
-| 2009 | Special Award | Kiril Kulish | won |
-| 2009 | Special Award | Trent Kowalik | won |
-| 2009 | Special Award | David Alvarez | won |
-| 2009 | Outstanding Set Design | Ian MacNeil | nominated |
-| 2009 | Outstanding New Broadway Musical | Billy Elliot: The Musical | won |
-| 2009 | Outstanding Lighting Design | Rick Fisher | won |
-| 2009 | Outstanding Featured Actress in a Musical | Haydn Gwynne | won |
-| 2009 | Outstanding Featured Actress in a Musical | Carole Shelley | nominated |
-| 2009 | Outstanding Featured Actor in a Musical | Gregory Jbara | won |
-| 2009 | Outstanding Director of a Musical | Stephen Daldry | won |
-| 2009 | Outstanding Costume Design | Nicky Gillibrand | nominated |
-| 2009 | Theatre World Award | Kiril Kulish | won |
-| 2009 | Theatre World Award | Trent Kowalik | won |
-| 2009 | Theatre World Award | Haydn Gwynne | won |
-| 2009 | Theatre World Award | David Alvarez | won |
+| 2009 | Drama Desk Award | Martin Koch | won |
+| 2009 | Drama Desk Award | Lee Hall | won |
+| 2009 | Drama Desk Award | Peter Darling | won |
+| 2009 | Drama Desk Award | Haydn Gwynne | won |
+| 2009 | Drama Desk Award | Gregory Jbara | won |
+| 2009 | Drama Desk Award | Billy Elliot: The Musical | won |
+| 2009 | Drama Desk Award | Paul Arditti | won |
+| 2009 | Drama Desk Award | Elton John | won |
+| 2009 | Drama Desk Award | Rick Fisher | won |
+| 2009 | Drama Desk Award | Stephen Daldry | won |
+| 2009 | Drama League | Billy Elliot: The Musical | won |
+| 2009 | Drama League | Billy Elliot: The Musical | won |
+| 2009 | New York Drama Critics' Circle | Elton John | won |
+| 2009 | New York Drama Critics' Circle | Lee Hall | won |
+| 2009 | Outer Critics Circle | Billy Elliot: The Musical | won |
+| 2009 | Outer Critics Circle | Peter Darling | won |
+| 2009 | Outer Critics Circle | Kiril Kulish | won |
+| 2009 | Outer Critics Circle | Trent Kowalik | won |
+| 2009 | Outer Critics Circle | David Alvarez | won |
+| 2009 | Outer Critics Circle | Ian MacNeil | nominated |
+| 2009 | Outer Critics Circle | Billy Elliot: The Musical | won |
+| 2009 | Outer Critics Circle | Rick Fisher | won |
+| 2009 | Outer Critics Circle | Haydn Gwynne | won |
+| 2009 | Outer Critics Circle | Carole Shelley | nominated |
+| 2009 | Outer Critics Circle | Gregory Jbara | won |
+| 2009 | Outer Critics Circle | Stephen Daldry | won |
+| 2009 | Outer Critics Circle | Nicky Gillibrand | nominated |
+| 2009 | Theatre World Awards | Kiril Kulish | won |
+| 2009 | Theatre World Awards | Trent Kowalik | won |
+| 2009 | Theatre World Awards | Haydn Gwynne | won |
+| 2009 | Theatre World Awards | David Alvarez | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

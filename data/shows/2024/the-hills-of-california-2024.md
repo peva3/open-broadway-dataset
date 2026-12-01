@@ -626,7 +626,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-lead-performance-in-a-play-00"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Play"
     result: "won"
@@ -641,7 +641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
   - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-scenic-design-of-a-play-00"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Scenic Design of a Play"
     result: "nominated"
@@ -656,7 +656,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
   - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -671,7 +671,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
   - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "won"
@@ -686,7 +686,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
   - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -701,7 +701,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
   - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -716,7 +716,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
   - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -731,7 +731,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
   - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -959,14 +959,14 @@ Awards: 2 wins, 13 nominations.
 | 2025 | Best Lighting Design of a Play | Natasha Chivers | nominated |
 | 2025 | Best Sound Design of a Play | Nick Powell | nominated |
 | 2025 | Best Direction of a Play | Sam Mendes | nominated |
-| 2025 | Outstanding Lead Performance in a Play | Laura Donnelly | won |
-| 2025 | Outstanding Scenic Design of a Play | Rob Howell | nominated |
-| 2025 | Outstanding New Broadway Play | Jez Butterworth | nominated |
-| 2025 | Outstanding Lead Performer in a Broadway Play | Laura Donnelly | won |
-| 2025 | Outstanding Direction of a Play | Sam Mendes | nominated |
-| 2025 | Outstanding Scenic Design | Rob Howell | nominated |
-| 2025 | Outstanding Costume Design | Rob Howell | nominated |
-| 2025 | Outstanding Lighting Design | Natasha Chivers | nominated |
+| 2025 | Drama Desk Award | Laura Donnelly | won |
+| 2025 | Drama Desk Award | Rob Howell | nominated |
+| 2025 | Outer Critics Circle | Jez Butterworth | nominated |
+| 2025 | Outer Critics Circle | Laura Donnelly | won |
+| 2025 | Outer Critics Circle | Sam Mendes | nominated |
+| 2025 | Outer Critics Circle | Rob Howell | nominated |
+| 2025 | Outer Critics Circle | Rob Howell | nominated |
+| 2025 | Outer Critics Circle | Natasha Chivers | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

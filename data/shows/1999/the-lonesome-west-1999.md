@@ -354,7 +354,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-311871-1999-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 1999
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -563,7 +563,7 @@ Awards: 0 wins, 5 nominations.
 | 1999 | Actress (Featured Role – Play) | Dawn Bradfield | nominated |
 | 1999 | Director (Play) | Garry Hynes | nominated |
 | 1999 | Play | The Lonesome West | nominated |
-| 1999 | Distinguished Production of a Play | The Lonesome West | nominated |
+| 1999 | Drama League | The Lonesome West | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

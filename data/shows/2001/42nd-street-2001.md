@@ -2570,7 +2570,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-4633-2001-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -2585,7 +2585,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2600,7 +2600,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2615,7 +2615,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -2630,7 +2630,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -2645,7 +2645,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2001
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -2660,7 +2660,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -2675,7 +2675,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2690,7 +2690,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2705,7 +2705,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -2720,7 +2720,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -2735,7 +2735,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2750,7 +2750,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -2765,7 +2765,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -2780,7 +2780,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2795,7 +2795,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2810,7 +2810,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
   - id: "playbill-4633-2001-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Set Design"
     result: "nominated"
@@ -3258,23 +3258,23 @@ Awards: 5 wins, 21 nominations.
 | 2001 | Lighting Designer | Paul Gallo | nominated |
 | 2001 | Revival (Musical) | 42nd Street | won |
 | 2001 | Scenic Designer | Douglas W. Schmidt | nominated |
-| 2001 | Outstanding Revival of a Musical | 42nd Street | won |
-| 2001 | Outstanding Actress in a Musical | Christine Ebersole | nominated |
-| 2001 | Outstanding Choreography | Randy Skinner | nominated |
-| 2001 | Outstanding Costume Design | Roger Kirk | nominated |
-| 2001 | Outstanding Set Design for a Musical | Douglas W. Schmidt | nominated |
-| 2001 | Distinguished Production of a Revival | 42nd Street | nominated |
-| 2001 | Outstanding Costume Design | Roger Kirk | nominated |
-| 2001 | Outstanding Lighting Design | Paul Gallo | nominated |
-| 2001 | Outstanding Featured Actor in a Musical | David Elder | nominated |
-| 2001 | Outstanding Featured Actress in a Musical | Kate Levering | nominated |
-| 2001 | Outstanding Featured Actress in a Musical | Mary Testa | nominated |
-| 2001 | Outstanding Actor in a Musical | Michael Cumpsty | nominated |
-| 2001 | Outstanding Actress in a Musical | Christine Ebersole | won |
-| 2001 | Outstanding Revival of a Musical | 42nd Street | won |
-| 2001 | Outstanding Choreography | Randy Skinner | nominated |
-| 2001 | Outstanding Director of a Musical | Mark Bramble | nominated |
-| 2001 | Outstanding Set Design | Douglas W. Schmidt | nominated |
+| 2001 | Drama Desk Award | 42nd Street | won |
+| 2001 | Drama Desk Award | Christine Ebersole | nominated |
+| 2001 | Drama Desk Award | Randy Skinner | nominated |
+| 2001 | Drama Desk Award | Roger Kirk | nominated |
+| 2001 | Drama Desk Award | Douglas W. Schmidt | nominated |
+| 2001 | Drama League | 42nd Street | nominated |
+| 2001 | Outer Critics Circle | Roger Kirk | nominated |
+| 2001 | Outer Critics Circle | Paul Gallo | nominated |
+| 2001 | Outer Critics Circle | David Elder | nominated |
+| 2001 | Outer Critics Circle | Kate Levering | nominated |
+| 2001 | Outer Critics Circle | Mary Testa | nominated |
+| 2001 | Outer Critics Circle | Michael Cumpsty | nominated |
+| 2001 | Outer Critics Circle | Christine Ebersole | won |
+| 2001 | Outer Critics Circle | 42nd Street | won |
+| 2001 | Outer Critics Circle | Randy Skinner | nominated |
+| 2001 | Outer Critics Circle | Mark Bramble | nominated |
+| 2001 | Outer Critics Circle | Douglas W. Schmidt | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

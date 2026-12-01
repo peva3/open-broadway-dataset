@@ -569,7 +569,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-3200-1993-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -818,7 +818,7 @@ Awards: 0 wins, 5 nominations.
 | 1993 | Actor (Featured Role – Musical) | Gregg Edelman | nominated |
 | 1993 | Book (Musical) | Anna Karenina | nominated |
 | 1993 | Original Musical Score | Anna Karenina | nominated |
-| 1993 | Outstanding Featured Actor in a Musical | Jerry Lanning | nominated |
+| 1993 | Drama Desk Award | Jerry Lanning | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

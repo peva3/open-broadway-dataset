@@ -461,7 +461,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-11493-2004-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -476,7 +476,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twentieth-century-american-airlines-theatre-vault-0000010382"
   - id: "playbill-11493-2004-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Set Design"
     result: "nominated"
@@ -491,7 +491,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twentieth-century-american-airlines-theatre-vault-0000010382"
   - id: "playbill-11493-2004-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -729,9 +729,9 @@ Awards: 1 win, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Featured Role – Play) | Tom Aldredge | nominated |
-| 2004 | Outstanding Set Design for a Play | John Lee Beatty | won |
-| 2004 | Outstanding Set Design | John Lee Beatty | nominated |
-| 2004 | Outstanding Featured Actress in a Play | Julie Halston | nominated |
+| 2004 | Drama Desk Award | John Lee Beatty | won |
+| 2004 | Outer Critics Circle | John Lee Beatty | nominated |
+| 2004 | Outer Critics Circle | Julie Halston | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

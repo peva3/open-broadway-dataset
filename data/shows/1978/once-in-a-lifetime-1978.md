@@ -441,7 +441,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323597-1979-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1979
     category: "Theatre World Award"
     result: "won"
@@ -650,7 +650,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1979 | Theatre World Award | Max Wright | won |
+| 1979 | Theatre World Awards | Max Wright | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

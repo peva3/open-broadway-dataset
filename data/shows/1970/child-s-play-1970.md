@@ -362,7 +362,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
   - id: "playbill-323219-1970-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/childs-play-royale-theatre-vault-0000010220"
   - id: "playbill-323219-1970-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Director"
     result: "won"
@@ -392,7 +392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/childs-play-royale-theatre-vault-0000010220"
   - id: "playbill-323219-1970-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Set Design"
     result: "won"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/childs-play-royale-theatre-vault-0000010220"
   - id: "playbill-323219-1970-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1970
     category: "Outstanding Play"
     result: "won"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/childs-play-royale-theatre-vault-0000010220"
   - id: "playbill-323219-1970-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1970
     category: "Theatre World Award"
     result: "won"
@@ -622,11 +622,11 @@ Awards: 10 wins, 1 nomination.
 | 1970 | Lighting Designer | Jo Mielziner | won |
 | 1970 | Play | Child's Play | nominated |
 | 1970 | Scenic Designer | Jo Mielziner | won |
-| 1970 | Outstanding Performance | Fritz Weaver | won |
-| 1970 | Outstanding Director | Joseph Hardy | won |
-| 1970 | Outstanding Set Design | Jo Mielziner | won |
-| 1970 | Outstanding Play | Child's Play | won |
-| 1970 | Theatre World Award | David Rounds | won |
+| 1970 | Drama Desk Award | Fritz Weaver | won |
+| 1970 | Drama Desk Award | Joseph Hardy | won |
+| 1970 | Drama Desk Award | Jo Mielziner | won |
+| 1970 | Outer Critics Circle | Child's Play | won |
+| 1970 | Theatre World Awards | David Rounds | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

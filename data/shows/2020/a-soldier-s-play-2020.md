@@ -500,7 +500,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
   - id: "playbill-333313-2020-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -515,7 +515,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
   - id: "playbill-333313-2020-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -530,7 +530,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
   - id: "playbill-333313-2020-outstanding-fight-choreography-00"
-    award: "Outstanding Fight Choreography"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Fight Choreography"
     result: "won"
@@ -545,7 +545,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
   - id: "playbill-333313-2020-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -560,7 +560,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
   - id: "playbill-333313-2020-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -575,7 +575,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
   - id: "playbill-333313-2020-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -800,12 +800,12 @@ Awards: 5 wins, 8 nominations.
 | 2020 | Best Costume Design of a Play | Dede Ayite | nominated |
 | 2020 | Best Lighting Design of a Play | Allen Lee Hughes | nominated |
 | 2020 | Best Direction of a Play | Kenny Leon | nominated |
-| 2020 | Outstanding Revival of a Play | A Soldier's Play | won |
-| 2020 | Outstanding Featured Actor in a Play | David Alan Grier | nominated |
-| 2020 | Outstanding Fight Choreography | Thomas Schall | won |
-| 2020 | Outstanding Revival of a Play | A Soldier's Play | won |
-| 2020 | Distinguished Performance | David Alan Grier | nominated |
-| 2020 | Distinguished Performance | Blair Underwood | nominated |
+| 2020 | Drama Desk Award | A Soldier's Play | won |
+| 2020 | Drama Desk Award | David Alan Grier | nominated |
+| 2020 | Drama Desk Award | Thomas Schall | won |
+| 2020 | Drama League | A Soldier's Play | won |
+| 2020 | Drama League | David Alan Grier | nominated |
+| 2020 | Drama League | Blair Underwood | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -2256,7 +2256,7 @@ synopsis:
   url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
 awards:
   - id: "playbill-333029-2022-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -2271,7 +2271,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "won"
@@ -2286,7 +2286,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -2301,7 +2301,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -2316,7 +2316,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-sound-design-for-a-musical-00"
-    award: "Outstanding Sound Design for a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Sound Design for a Musical"
     result: "won"
@@ -2331,7 +2331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Lighting Design for a Musical"
     result: "won"
@@ -2346,7 +2346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Choreography"
     result: "won"
@@ -2361,7 +2361,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Choreography"
     result: "won"
@@ -2376,7 +2376,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-choreography-02"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Choreography"
     result: "won"
@@ -2391,7 +2391,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2406,7 +2406,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2421,7 +2421,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -2436,7 +2436,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -2451,7 +2451,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -2466,7 +2466,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -2481,7 +2481,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -2496,7 +2496,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2511,7 +2511,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-choreography-03"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Choreography"
     result: "won"
@@ -2526,7 +2526,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-choreography-04"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Choreography"
     result: "won"
@@ -2541,7 +2541,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2556,7 +2556,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2571,7 +2571,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2586,7 +2586,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -2601,7 +2601,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
   - id: "playbill-333029-2022-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2022
     category: "Theatre World Award"
     result: "won"
@@ -2988,30 +2988,30 @@ Awards: 9 wins, 15 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2022 | Outstanding Ensemble in a Broadway Show | MJ The Musical | nominated |
-| 2022 | Outstanding Male Dancer in a Broadway Show | Myles Frost | won |
-| 2022 | Outstanding Choreography in a Broadway Show | Christopher Wheeldon | nominated |
-| 2022 | Outstanding Wig and Hair Design | Charles G. LaPointe | nominated |
-| 2022 | Outstanding Sound Design for a Musical | Gareth Owen | won |
-| 2022 | Outstanding Lighting Design for a Musical | Natasha Katz | won |
-| 2022 | Outstanding Choreography | Christopher Wheeldon | won |
-| 2022 | Outstanding Choreography | Michael Balderrama | won |
-| 2022 | Outstanding Choreography | Rich & Tone Talauega | won |
-| 2022 | Outstanding Featured Actor in a Musical | Tavon Olds-Sample | nominated |
-| 2022 | Outstanding Actor in a Musical | Myles Frost | nominated |
-| 2022 | Outstanding Production of a Musical | MJ The Musical | nominated |
-| 2022 | Outstanding Direction of a Musical | Christopher Wheeldon | nominated |
-| 2022 | Distinguished Performance | Myles Frost | nominated |
-| 2022 | Outstanding Orchestrations | David Holcenberg | nominated |
-| 2022 | Outstanding Orchestrations | Jason Michael Webb | nominated |
-| 2022 | Outstanding Lighting Design | Natasha Katz | nominated |
-| 2022 | Outstanding Choreography | Christopher Wheeldon | won |
-| 2022 | Outstanding Choreography | Rich & Tone Talauega | won |
-| 2022 | Outstanding Director of a Musical | Christopher Wheeldon | nominated |
-| 2022 | Outstanding Featured Actor in a Musical | Quentin Earl Darrington | nominated |
-| 2022 | Outstanding Actor in a Musical | Myles Frost | nominated |
-| 2022 | Outstanding New Broadway Musical | MJ The Musical | nominated |
-| 2022 | Theatre World Award | Myles Frost | won |
+| 2022 | Chita Rivera Awards | MJ The Musical | nominated |
+| 2022 | Chita Rivera Awards | Myles Frost | won |
+| 2022 | Chita Rivera Awards | Christopher Wheeldon | nominated |
+| 2022 | Drama Desk Award | Charles G. LaPointe | nominated |
+| 2022 | Drama Desk Award | Gareth Owen | won |
+| 2022 | Drama Desk Award | Natasha Katz | won |
+| 2022 | Drama Desk Award | Christopher Wheeldon | won |
+| 2022 | Drama Desk Award | Michael Balderrama | won |
+| 2022 | Drama Desk Award | Rich & Tone Talauega | won |
+| 2022 | Drama Desk Award | Tavon Olds-Sample | nominated |
+| 2022 | Drama Desk Award | Myles Frost | nominated |
+| 2022 | Drama League | MJ The Musical | nominated |
+| 2022 | Drama League | Christopher Wheeldon | nominated |
+| 2022 | Drama League | Myles Frost | nominated |
+| 2022 | Outer Critics Circle | David Holcenberg | nominated |
+| 2022 | Outer Critics Circle | Jason Michael Webb | nominated |
+| 2022 | Outer Critics Circle | Natasha Katz | nominated |
+| 2022 | Outer Critics Circle | Christopher Wheeldon | won |
+| 2022 | Outer Critics Circle | Rich & Tone Talauega | won |
+| 2022 | Outer Critics Circle | Christopher Wheeldon | nominated |
+| 2022 | Outer Critics Circle | Quentin Earl Darrington | nominated |
+| 2022 | Outer Critics Circle | Myles Frost | nominated |
+| 2022 | Outer Critics Circle | MJ The Musical | nominated |
+| 2022 | Theatre World Awards | Myles Frost | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

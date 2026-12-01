@@ -259,7 +259,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
   - id: "playbill-323370-1978-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -274,7 +274,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mighty-gents-ambassador-theatre-vault-0000000994"
   - id: "playbill-323370-1978-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -463,8 +463,8 @@ Awards: 1 win, 3 nominations.
 | --- | --- | --- | --- |
 | 1978 | Actor (Featured Role – Play) | Morgan Freeman | nominated |
 | 1978 | Actress (Featured Role – Play) | Starletta DuPois | nominated |
-| 1978 | Outstanding Featured Actor in a Play | Morgan Freeman | won |
-| 1978 | Outstanding Lighting Design | Gilbert V. Hemsley, Jr. | nominated |
+| 1978 | Drama Desk Award | Morgan Freeman | won |
+| 1978 | Drama Desk Award | Gilbert V. Hemsley, Jr. | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -238,7 +238,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-323287-1975-outstanding-new-play-american-00"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -253,7 +253,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seascape-shubert-theatre-vault-0000010471"
   - id: "playbill-323287-1975-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -268,7 +268,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seascape-shubert-theatre-vault-0000010471"
   - id: "playbill-323287-1975-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -283,7 +283,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seascape-shubert-theatre-vault-0000010471"
   - id: "playbill-323287-1975-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1975
     category: "Best American Play"
     result: "nominated"
@@ -298,7 +298,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seascape-shubert-theatre-vault-0000010471"
   - id: "playbill-323287-1975-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1975
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -479,11 +479,11 @@ Awards: 2 wins, 6 nominations.
 | 1975 | Actor (Featured Role – Play) | Frank Langella | won |
 | 1975 | Lighting Designer | James Tilton | nominated |
 | 1975 | Play | Seascape | nominated |
-| 1975 | Outstanding New Play (American) | Seascape | nominated |
-| 1975 | Outstanding Featured Actress in a Play | Maureen Anderman | nominated |
-| 1975 | Outstanding Costume Design | Fred Voelpel | nominated |
-| 1975 | Best American Play | Edward Albee | nominated |
-| 1975 | Pulitzer Prize for Drama | Edward Albee | won |
+| 1975 | Drama Desk Award | Seascape | nominated |
+| 1975 | Drama Desk Award | Maureen Anderman | nominated |
+| 1975 | Drama Desk Award | Fred Voelpel | nominated |
+| 1975 | New York Drama Critics' Circle | Edward Albee | nominated |
+| 1975 | Pulitzer Prize | Edward Albee | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

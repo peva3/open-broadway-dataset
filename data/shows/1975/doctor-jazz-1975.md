@@ -606,7 +606,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-4273-1975-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1975
     category: "Theatre World Award"
     result: "won"
@@ -848,7 +848,7 @@ Awards: 1 win, 3 nominations.
 | 1975 | Actress (Musical) | Lola Falana | nominated |
 | 1975 | Choreographer | Donald McKayle | nominated |
 | 1975 | Costume Designer | Raoul Pene Du Bois | nominated |
-| 1975 | Theatre World Award | Lola Falana | won |
+| 1975 | Theatre World Awards | Lola Falana | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

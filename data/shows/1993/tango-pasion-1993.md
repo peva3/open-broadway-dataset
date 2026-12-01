@@ -384,7 +384,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-7477-1993-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Choreography"
     result: "nominated"
@@ -399,7 +399,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tango-pasion-longacre-theatre-vault-0000006868"
   - id: "playbill-7477-1993-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -414,7 +414,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tango-pasion-longacre-theatre-vault-0000006868"
   - id: "playbill-7477-1993-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -629,9 +629,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1993 | Outstanding Choreography | Luis Stazo | nominated |
-| 1993 | Outstanding Orchestrations | José Libertella | nominated |
-| 1993 | Outstanding Orchestrations | Luis Stazo | nominated |
+| 1993 | Drama Desk Award | Luis Stazo | nominated |
+| 1993 | Drama Desk Award | José Libertella | nominated |
+| 1993 | Drama Desk Award | Luis Stazo | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

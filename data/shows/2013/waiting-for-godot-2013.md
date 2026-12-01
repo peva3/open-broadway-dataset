@@ -298,7 +298,7 @@ synopsis:
   url: "https://playbill.com/production/waiting-for-godot-cort-theatre-vault-0000014013"
 awards:
   - id: "playbill-330635-2014-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -505,7 +505,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2014 | Distinguished Revival of a Play | Waiting for Godot | nominated |
+| 2014 | Drama League | Waiting for Godot | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

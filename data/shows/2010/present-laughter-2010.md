@@ -447,7 +447,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324693-2010-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -687,7 +687,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Scenic Design (Play) | Alexander Dodge | nominated |
-| 2010 | Outstanding Costume Design | Jane Greenwood | nominated |
+| 2010 | Outer Critics Circle | Jane Greenwood | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

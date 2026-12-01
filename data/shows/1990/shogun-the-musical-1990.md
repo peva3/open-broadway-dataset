@@ -713,7 +713,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-7125-1991-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Costume Design"
     result: "won"
@@ -728,7 +728,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shogun-the-musical-marquis-theatre-vault-0000008197"
   - id: "playbill-7125-1991-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -743,7 +743,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shogun-the-musical-marquis-theatre-vault-0000008197"
   - id: "playbill-7125-1991-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1991
     category: "Theatre World Award"
     result: "won"
@@ -1060,9 +1060,9 @@ Awards: 2 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1991 | Actress (Musical) | June Angela | nominated |
 | 1991 | Costume Designer | Patricia Zipprodt | nominated |
-| 1991 | Outstanding Costume Design | Patricia Zipprodt | won |
-| 1991 | Outstanding Actress in a Musical | June Angela | nominated |
-| 1991 | Theatre World Award | Francis Ruivivar | won |
+| 1991 | Drama Desk Award | Patricia Zipprodt | won |
+| 1991 | Drama Desk Award | June Angela | nominated |
+| 1991 | Theatre World Awards | Francis Ruivivar | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

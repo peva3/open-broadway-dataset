@@ -839,7 +839,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -854,7 +854,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -869,7 +869,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -884,7 +884,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Scenic Design of a Musical"
     result: "nominated"
@@ -899,7 +899,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -914,7 +914,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -929,7 +929,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -944,7 +944,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Music"
     result: "won"
@@ -959,7 +959,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Music"
     result: "won"
@@ -974,7 +974,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -989,7 +989,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-featured-performance-in-a-musical-00"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Featured Performance in a Musical"
     result: "nominated"
@@ -1004,7 +1004,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-featured-performance-in-a-musical-01"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Featured Performance in a Musical"
     result: "won"
@@ -1019,7 +1019,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -1034,7 +1034,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Musical"
     result: "nominated"
@@ -1049,7 +1049,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1064,7 +1064,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1079,7 +1079,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1094,7 +1094,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -1109,7 +1109,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1124,7 +1124,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Score"
     result: "nominated"
@@ -1139,7 +1139,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Score"
     result: "nominated"
@@ -1154,7 +1154,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1169,7 +1169,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1184,7 +1184,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1199,7 +1199,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "won"
@@ -1214,7 +1214,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1229,7 +1229,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1244,7 +1244,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2023
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1259,7 +1259,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
   - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-debut-performance-01"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2023
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1506,35 +1506,35 @@ Awards: 8 wins, 30 nominations.
 | 2023 | Best Sound Design of a Musical | John Shivers | nominated |
 | 2023 | Best Direction of a Musical | Jack O'Brien | nominated |
 | 2023 | Best Orchestrations | Jason Howland | nominated |
-| 2023 | Outstanding Book of a Musical | Robert Horn | nominated |
-| 2023 | Outstanding Sound Design of a Musical | John Shivers | nominated |
-| 2023 | Outstanding Costume Design of a Musical | Tilly Grimes | nominated |
-| 2023 | Outstanding Scenic Design of a Musical | Scott Pask | nominated |
-| 2023 | Outstanding Orchestrations | Jason Howland | nominated |
-| 2023 | Outstanding Lyrics | Brandy Clark | nominated |
-| 2023 | Outstanding Lyrics | Shane McAnally | nominated |
-| 2023 | Outstanding Music | Brandy Clark | won |
-| 2023 | Outstanding Music | Shane McAnally | won |
-| 2023 | Outstanding Direction of a Musical | Jack O'Brien | nominated |
-| 2023 | Outstanding Featured Performance in a Musical | Kevin Cahoon | nominated |
-| 2023 | Outstanding Featured Performance in a Musical | Alex Newell | won |
-| 2023 | Outstanding Lead Performance in a Musical | Andrew Durand | nominated |
-| 2023 | Outstanding Musical | Shucked | nominated |
-| 2023 | Outstanding Production of a Musical | Robert Horn | nominated |
-| 2023 | Outstanding Production of a Musical | Brandy Clark | nominated |
-| 2023 | Outstanding Production of a Musical | Shane McAnally | nominated |
-| 2023 | Distinguished Performance | Alex Newell | nominated |
-| 2023 | Outstanding Direction of a Musical | Jack O'Brien | nominated |
-| 2023 | Outstanding New Score | Brandy Clark | nominated |
-| 2023 | Outstanding New Score | Shane McAnally | nominated |
-| 2023 | Outstanding Book of a Musical | Robert Horn | won |
-| 2023 | Outstanding Orchestrations | Jason Howland | nominated |
-| 2023 | Outstanding Director of a Musical | Jack O'Brien | nominated |
-| 2023 | Outstanding Featured Performer in a Broadway Musical | Alex Newell | won |
-| 2023 | Outstanding Lead Performer in a Broadway Musical | Caroline Innerbichler | nominated |
-| 2023 | Outstanding New Broadway Musical | Shucked | nominated |
-| 2023 | Outstanding Debut Performance | Ashley D. Kelley | won |
-| 2023 | Outstanding Debut Performance | Caroline Innerbichler | won |
+| 2023 | Drama Desk Award | Robert Horn | nominated |
+| 2023 | Drama Desk Award | John Shivers | nominated |
+| 2023 | Drama Desk Award | Tilly Grimes | nominated |
+| 2023 | Drama Desk Award | Scott Pask | nominated |
+| 2023 | Drama Desk Award | Jason Howland | nominated |
+| 2023 | Drama Desk Award | Brandy Clark | nominated |
+| 2023 | Drama Desk Award | Shane McAnally | nominated |
+| 2023 | Drama Desk Award | Brandy Clark | won |
+| 2023 | Drama Desk Award | Shane McAnally | won |
+| 2023 | Drama Desk Award | Jack O'Brien | nominated |
+| 2023 | Drama Desk Award | Kevin Cahoon | nominated |
+| 2023 | Drama Desk Award | Alex Newell | won |
+| 2023 | Drama Desk Award | Andrew Durand | nominated |
+| 2023 | Drama Desk Award | Shucked | nominated |
+| 2023 | Drama League | Robert Horn | nominated |
+| 2023 | Drama League | Brandy Clark | nominated |
+| 2023 | Drama League | Shane McAnally | nominated |
+| 2023 | Drama League | Alex Newell | nominated |
+| 2023 | Drama League | Jack O'Brien | nominated |
+| 2023 | Outer Critics Circle | Brandy Clark | nominated |
+| 2023 | Outer Critics Circle | Shane McAnally | nominated |
+| 2023 | Outer Critics Circle | Robert Horn | won |
+| 2023 | Outer Critics Circle | Jason Howland | nominated |
+| 2023 | Outer Critics Circle | Jack O'Brien | nominated |
+| 2023 | Outer Critics Circle | Alex Newell | won |
+| 2023 | Outer Critics Circle | Caroline Innerbichler | nominated |
+| 2023 | Outer Critics Circle | Shucked | nominated |
+| 2023 | Theatre World Awards | Ashley D. Kelley | won |
+| 2023 | Theatre World Awards | Caroline Innerbichler | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

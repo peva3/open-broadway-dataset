@@ -1280,7 +1280,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
   - id: "playbill-5154-1995-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Musical"
     result: "nominated"
@@ -1295,7 +1295,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-richard-rodgers-theatre-vault-0000003075"
   - id: "playbill-5154-1995-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1310,7 +1310,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-richard-rodgers-theatre-vault-0000003075"
   - id: "playbill-5154-1995-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1325,7 +1325,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-richard-rodgers-theatre-vault-0000003075"
   - id: "playbill-5154-1995-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1663,10 +1663,10 @@ Awards: 2 wins, 6 nominations.
 | 1995 | Choreographer | Wayne Cilento | nominated |
 | 1995 | Director (Musical) | Des McAnuff | nominated |
 | 1995 | Revival (Musical) | How to Succeed in Business Without Really Trying | nominated |
-| 1995 | Outstanding Musical | How to Succeed in Business Without Really Trying | nominated |
-| 1995 | Outstanding Actor in a Musical | Matthew Broderick | nominated |
-| 1995 | Outstanding Actor in a Musical | Matthew Broderick | won |
-| 1995 | Outstanding Revival of a Musical | How to Succeed in Business Without Really Trying | nominated |
+| 1995 | Drama Desk Award | How to Succeed in Business Without Really Trying | nominated |
+| 1995 | Drama Desk Award | Matthew Broderick | nominated |
+| 1995 | Outer Critics Circle | Matthew Broderick | won |
+| 1995 | Outer Critics Circle | How to Succeed in Business Without Really Trying | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

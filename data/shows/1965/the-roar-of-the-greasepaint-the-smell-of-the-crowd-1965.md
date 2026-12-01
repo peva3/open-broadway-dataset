@@ -476,7 +476,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
   - id: "playbill-6899-1965-composer-and-lyricist-00"
-    award: "Composer and Lyricist"
+    award: "Theatre World Awards"
     year: 1965
     category: "Composer and Lyricist"
     result: "nominated"
@@ -491,7 +491,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-roar-of-the-greasepaint-the-smell-of-the-crowd-shubert-theatre-vault-0000010485"
   - id: "playbill-6899-1965-composer-and-lyricist-01"
-    award: "Composer and Lyricist"
+    award: "Theatre World Awards"
     year: 1965
     category: "Composer and Lyricist"
     result: "nominated"
@@ -506,7 +506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-roar-of-the-greasepaint-the-smell-of-the-crowd-shubert-theatre-vault-0000010485"
   - id: "playbill-6899-1965-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1965
     category: "Theatre World Award"
     result: "won"
@@ -738,9 +738,9 @@ Awards: 1 win, 8 nominations.
 | 1965 | Original Musical Score | Leslie Bricusse and Anthony Newley | nominated |
 | 1965 | Producer (Musical) | David Merrick | nominated |
 | 1965 | Scenic Designer | Sean Kenny | nominated |
-| 1965 | Composer and Lyricist | Anthony Newley | nominated |
-| 1965 | Composer and Lyricist | Leslie Bricusse | nominated |
-| 1965 | Theatre World Award | Joyce Jillson | won |
+| 1965 | Theatre World Awards | Anthony Newley | nominated |
+| 1965 | Theatre World Awards | Leslie Bricusse | nominated |
+| 1965 | Theatre World Awards | Joyce Jillson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

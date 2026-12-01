@@ -1813,7 +1813,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
   - id: "playbill-7386-1995-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1828,7 +1828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-minskoff-theatre-vault-0000002334"
   - id: "playbill-7386-1995-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1843,7 +1843,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-minskoff-theatre-vault-0000002334"
   - id: "playbill-7386-1995-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1858,7 +1858,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-minskoff-theatre-vault-0000002334"
   - id: "playbill-7386-1995-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Musical"
     result: "nominated"
@@ -1873,7 +1873,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-minskoff-theatre-vault-0000002334"
   - id: "playbill-7386-1995-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1888,7 +1888,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-minskoff-theatre-vault-0000002334"
   - id: "playbill-7386-1995-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -2255,12 +2255,12 @@ Awards: 10 wins, 7 nominations.
 | 1995 | Musical | Sunset Boulevard | won |
 | 1995 | Original Musical Score | Sunset Boulevard | won |
 | 1995 | Scenic Designer | John Napier | won |
-| 1995 | Outstanding Actress in a Musical | Glenn Close | won |
-| 1995 | Outstanding Director of a Musical | Trevor Nunn | nominated |
-| 1995 | Outstanding Actor in a Musical | George Hearn | nominated |
-| 1995 | Outstanding Musical | Sunset Boulevard | nominated |
-| 1995 | Outstanding Actress in a Musical | Glenn Close | won |
-| 1995 | Outstanding New Broadway Musical | Sunset Boulevard | won |
+| 1995 | Drama Desk Award | Glenn Close | won |
+| 1995 | Drama Desk Award | Trevor Nunn | nominated |
+| 1995 | Drama Desk Award | George Hearn | nominated |
+| 1995 | Drama Desk Award | Sunset Boulevard | nominated |
+| 1995 | Outer Critics Circle | Glenn Close | won |
+| 1995 | Outer Critics Circle | Sunset Boulevard | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

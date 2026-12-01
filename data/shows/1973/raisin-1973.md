@@ -533,7 +533,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-6831-1974-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1974
     category: "Theatre World Award"
     result: "won"
@@ -548,7 +548,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/raisin-46th-street-theatre-vault-0000003098"
   - id: "playbill-6831-1974-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1974
     category: "Theatre World Award"
     result: "won"
@@ -563,7 +563,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/raisin-46th-street-theatre-vault-0000003098"
   - id: "playbill-6831-1974-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1974
     category: "Theatre World Award"
     result: "won"
@@ -779,9 +779,9 @@ Awards: 5 wins, 7 nominations.
 | 1974 | Director (Musical) | Donald McKayle | nominated |
 | 1974 | Musical | Raisin | won |
 | 1974 | Original Musical Score | Raisin | nominated |
-| 1974 | Theatre World Award | Ernestine Jackson | won |
-| 1974 | Theatre World Award | Ralph Carter | won |
-| 1974 | Theatre World Award | Joe Morton | won |
+| 1974 | Theatre World Awards | Ernestine Jackson | won |
+| 1974 | Theatre World Awards | Ralph Carter | won |
+| 1974 | Theatre World Awards | Joe Morton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

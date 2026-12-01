@@ -719,7 +719,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-11373-1990-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -734,7 +734,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prelude-to-a-kiss-helen-hayes-theatre-vault-0000006721"
   - id: "playbill-11373-1990-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding New Play"
     result: "nominated"
@@ -749,7 +749,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prelude-to-a-kiss-helen-hayes-theatre-vault-0000006721"
   - id: "playbill-11373-1990-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -764,7 +764,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prelude-to-a-kiss-helen-hayes-theatre-vault-0000006721"
   - id: "playbill-11373-1990-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1990
     category: "Best Play"
     result: "nominated"
@@ -779,7 +779,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prelude-to-a-kiss-helen-hayes-theatre-vault-0000006721"
   - id: "playbill-11373-1990-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1990
     category: "Theatre World Award"
     result: "won"
@@ -1015,11 +1015,11 @@ Awards: 1 win, 6 nominations.
 | --- | --- | --- | --- |
 | 1990 | Actress (Play) | Mary-Louise Parker | nominated |
 | 1990 | Play | Prelude to a Kiss | nominated |
-| 1990 | Outstanding Actress in a Play | Mary-Louise Parker | nominated |
-| 1990 | Outstanding New Play | Prelude to a Kiss | nominated |
-| 1990 | Outstanding Director of a Play | Norman René | nominated |
-| 1990 | Best Play | Craig Lucas | nominated |
-| 1990 | Theatre World Award | Mary-Louise Parker | won |
+| 1990 | Drama Desk Award | Mary-Louise Parker | nominated |
+| 1990 | Drama Desk Award | Prelude to a Kiss | nominated |
+| 1990 | Drama Desk Award | Norman René | nominated |
+| 1990 | New York Drama Critics' Circle | Craig Lucas | nominated |
+| 1990 | Theatre World Awards | Mary-Louise Parker | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

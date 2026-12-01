@@ -474,7 +474,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-thefearof13-2026-03-22-2026-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -489,7 +489,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-fear-of-13-broadway-james-earl-jones-theatre-2026"
   - id: "playbill-pb-thefearof13-2026-03-22-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
-    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    award: "Theatre World Awards"
     year: 2026
     category: "Outstanding Broadway or Off-Broadway Debut Performance"
     result: "won"
@@ -691,8 +691,8 @@ Awards: 1 win, 3 nominations.
 | --- | --- | --- | --- |
 | 2026 | Best Lighting Design of a Play | Heather Gilbert | nominated |
 | 2026 | Best Sound Design of a Play | Lee Kinney | nominated |
-| 2026 | Outstanding Orchestrations | Bryan Carter | nominated |
-| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Adrien Brody | won |
+| 2026 | Drama Desk Award | Bryan Carter | nominated |
+| 2026 | Theatre World Awards | Adrien Brody | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

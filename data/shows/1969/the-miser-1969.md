@@ -315,7 +315,7 @@ synopsis:
   url: "https://playbill.com/production/the-miser-vivian-beaumont-theatre-vault-0000011296"
 awards:
   - id: "playbill-322102-1969-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1969
     category: "Theatre World Award"
     result: "won"
@@ -498,7 +498,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1969 | Theatre World Award | Blythe Danner | won |
+| 1969 | Theatre World Awards | Blythe Danner | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

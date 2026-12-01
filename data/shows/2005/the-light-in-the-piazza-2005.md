@@ -1110,7 +1110,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-5589-2005-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Musical"
     result: "nominated"
@@ -1125,7 +1125,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1140,7 +1140,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1155,7 +1155,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -1170,7 +1170,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1185,7 +1185,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1200,7 +1200,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1215,7 +1215,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-orchestrations-02"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1230,7 +1230,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1245,7 +1245,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1260,7 +1260,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Music"
     result: "won"
@@ -1275,7 +1275,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1290,7 +1290,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1305,7 +1305,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2005
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1320,7 +1320,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1335,7 +1335,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1350,7 +1350,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1365,7 +1365,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1380,7 +1380,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-featured-actress-in-a-musical-02"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1395,7 +1395,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1410,7 +1410,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1425,7 +1425,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1440,7 +1440,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1455,7 +1455,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1470,7 +1470,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
   - id: "playbill-5589-2005-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1783,31 +1783,31 @@ Awards: 15 wins, 21 nominations.
 | 2005 | Orchestrations | Ted Sperling, Adam Guettel and Bruce Coughlin | won |
 | 2005 | Original Musical Score | The Light in the Piazza | won |
 | 2005 | Scenic Design (Musical) | Michael Yeargan | won |
-| 2005 | Outstanding Musical | The Light in the Piazza | nominated |
-| 2005 | Outstanding Actress in a Musical | Victoria Clark | won |
-| 2005 | Outstanding Director of a Musical | Bartlett Sher | nominated |
-| 2005 | Outstanding Set Design for a Musical | Michael Yeargan | won |
-| 2005 | Outstanding Sound Design | Acme Sound Partners | nominated |
-| 2005 | Outstanding Orchestrations | Adam Guettel | won |
-| 2005 | Outstanding Orchestrations | Bruce Coughlin | won |
-| 2005 | Outstanding Orchestrations | Ted Sperling | won |
-| 2005 | Outstanding Actor in a Musical | Matthew Morrison | nominated |
-| 2005 | Outstanding Costume Design | Catherine Zuber | nominated |
-| 2005 | Outstanding Music | Adam Guettel | won |
-| 2005 | Outstanding Lighting Design | Christopher Akerlind | won |
-| 2005 | Outstanding Featured Actress in a Musical | Sarah Uriarte Berry | nominated |
-| 2005 | Distinguished Production of a Musical | The Light in the Piazza | nominated |
-| 2005 | Outstanding New Broadway Musical | The Light in the Piazza | nominated |
-| 2005 | Outstanding Set Design | Michael Yeargan | nominated |
-| 2005 | Outstanding Director of a Musical | Bartlett Sher | nominated |
-| 2005 | Outstanding Featured Actress in a Musical | Kelli O'Hara | nominated |
-| 2005 | Outstanding Featured Actress in a Musical | Sarah Uriarte Berry | nominated |
-| 2005 | Outstanding Featured Actor in a Musical | Matthew Morrison | nominated |
-| 2005 | Outstanding Featured Actor in a Musical | Mark Harelik | nominated |
-| 2005 | Outstanding Featured Actor in a Musical | Michael Berresse | nominated |
-| 2005 | Outstanding Actress in a Musical | Victoria Clark | won |
-| 2005 | Outstanding Costume Design | Catherine Zuber | nominated |
-| 2005 | Outstanding Lighting Design | Christopher Akerlind | won |
+| 2005 | Drama Desk Award | The Light in the Piazza | nominated |
+| 2005 | Drama Desk Award | Victoria Clark | won |
+| 2005 | Drama Desk Award | Bartlett Sher | nominated |
+| 2005 | Drama Desk Award | Michael Yeargan | won |
+| 2005 | Drama Desk Award | Acme Sound Partners | nominated |
+| 2005 | Drama Desk Award | Adam Guettel | won |
+| 2005 | Drama Desk Award | Bruce Coughlin | won |
+| 2005 | Drama Desk Award | Ted Sperling | won |
+| 2005 | Drama Desk Award | Matthew Morrison | nominated |
+| 2005 | Drama Desk Award | Catherine Zuber | nominated |
+| 2005 | Drama Desk Award | Adam Guettel | won |
+| 2005 | Drama Desk Award | Christopher Akerlind | won |
+| 2005 | Drama Desk Award | Sarah Uriarte Berry | nominated |
+| 2005 | Drama League | The Light in the Piazza | nominated |
+| 2005 | Outer Critics Circle | The Light in the Piazza | nominated |
+| 2005 | Outer Critics Circle | Michael Yeargan | nominated |
+| 2005 | Outer Critics Circle | Bartlett Sher | nominated |
+| 2005 | Outer Critics Circle | Kelli O'Hara | nominated |
+| 2005 | Outer Critics Circle | Sarah Uriarte Berry | nominated |
+| 2005 | Outer Critics Circle | Matthew Morrison | nominated |
+| 2005 | Outer Critics Circle | Mark Harelik | nominated |
+| 2005 | Outer Critics Circle | Michael Berresse | nominated |
+| 2005 | Outer Critics Circle | Victoria Clark | won |
+| 2005 | Outer Critics Circle | Catherine Zuber | nominated |
+| 2005 | Outer Critics Circle | Christopher Akerlind | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

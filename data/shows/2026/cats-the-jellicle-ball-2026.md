@@ -1043,7 +1043,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -1058,7 +1058,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1073,7 +1073,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-01"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
     result: "won"
@@ -1088,7 +1088,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-02"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -1103,7 +1103,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-03"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -1118,7 +1118,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-04"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -1133,7 +1133,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1148,7 +1148,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-choreography-in-a-broadway-show-01"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1163,7 +1163,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Wig and Hair Design"
     result: "won"
@@ -1178,7 +1178,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Costume Design of a Musical"
     result: "won"
@@ -1193,7 +1193,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Scenic Design of a Musical"
     result: "nominated"
@@ -1208,7 +1208,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Choreography"
     result: "won"
@@ -1223,7 +1223,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Choreography"
     result: "won"
@@ -1238,7 +1238,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1253,7 +1253,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -1268,7 +1268,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1283,7 +1283,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1298,7 +1298,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1313,7 +1313,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
   - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
-    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    award: "Theatre World Awards"
     year: 2026
     category: "Outstanding Broadway or Off-Broadway Debut Performance"
     result: "won"
@@ -1607,25 +1607,25 @@ Awards: 9 wins, 19 nominations.
 | 2026 | Best Direction of a Musical | Zhailon Levingston and Bill Rauch | won |
 | 2026 | Best Choreography | Omari Wiles and Arturo Lyons | won |
 | 2026 | Best Orchestrations | Andrew Lloyd Webber, David Wilson, Trevor Holder and Doug Schadt | nominated |
-| 2026 | Outstanding Dancer in a Broadway Show | Dava Huesca | nominated |
-| 2026 | Outstanding Ensemble in a Broadway Show | Cats: The Jellicle Ball | nominated |
-| 2026 | Outstanding Dancer in a Broadway Show | Robert “Silk” Mason | won |
-| 2026 | Outstanding Dancer in a Broadway Show | Sydney James Harcourt | nominated |
-| 2026 | Outstanding Dancer in a Broadway Show | Baby Byrne | nominated |
-| 2026 | Outstanding Dancer in a Broadway Show | Jonathan Burke | nominated |
-| 2026 | Outstanding Choreography in a Broadway Show | Omari Wiles | nominated |
-| 2026 | Outstanding Choreography in a Broadway Show | Arturo Lyons | nominated |
-| 2026 | Outstanding Wig and Hair Design | Nikiya Mathis | won |
-| 2026 | Outstanding Costume Design of a Musical | Qween Jean | won |
-| 2026 | Outstanding Scenic Design of a Musical | Rachel Hauck | nominated |
-| 2026 | Outstanding Choreography | Omari Wiles | won |
-| 2026 | Outstanding Choreography | Arturo Lyons | won |
-| 2026 | Outstanding Revival of a Musical | Cats: The Jellicle Ball | nominated |
-| 2026 | Distinguished Performance | André De Shields | nominated |
-| 2026 | Outstanding Direction of a Musical | Zhailon Levingston | nominated |
-| 2026 | Outstanding Direction of a Musical | Bill Rauch | nominated |
-| 2026 | Outstanding Lighting Design | Adam Honoré | nominated |
-| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Robert “Silk” Mason | won |
+| 2026 | Chita Rivera Awards | Dava Huesca | nominated |
+| 2026 | Chita Rivera Awards | Cats: The Jellicle Ball | nominated |
+| 2026 | Chita Rivera Awards | Robert “Silk” Mason | won |
+| 2026 | Chita Rivera Awards | Sydney James Harcourt | nominated |
+| 2026 | Chita Rivera Awards | Baby Byrne | nominated |
+| 2026 | Chita Rivera Awards | Jonathan Burke | nominated |
+| 2026 | Chita Rivera Awards | Omari Wiles | nominated |
+| 2026 | Chita Rivera Awards | Arturo Lyons | nominated |
+| 2026 | Drama Desk Award | Nikiya Mathis | won |
+| 2026 | Drama Desk Award | Qween Jean | won |
+| 2026 | Drama Desk Award | Rachel Hauck | nominated |
+| 2026 | Drama Desk Award | Omari Wiles | won |
+| 2026 | Drama Desk Award | Arturo Lyons | won |
+| 2026 | Drama League | Cats: The Jellicle Ball | nominated |
+| 2026 | Drama League | André De Shields | nominated |
+| 2026 | Drama League | Zhailon Levingston | nominated |
+| 2026 | Drama League | Bill Rauch | nominated |
+| 2026 | Outer Critics Circle | Adam Honoré | nominated |
+| 2026 | Theatre World Awards | Robert “Silk” Mason | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

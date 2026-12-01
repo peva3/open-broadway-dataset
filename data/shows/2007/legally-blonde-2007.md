@@ -1582,7 +1582,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-5556-2007-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1597,7 +1597,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Musical"
     result: "nominated"
@@ -1612,7 +1612,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1627,7 +1627,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1642,7 +1642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1657,7 +1657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1672,7 +1672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1687,7 +1687,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1702,7 +1702,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1717,7 +1717,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Music"
     result: "nominated"
@@ -1732,7 +1732,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Music"
     result: "nominated"
@@ -1747,7 +1747,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1762,7 +1762,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1777,7 +1777,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
   - id: "playbill-5556-2007-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -2170,20 +2170,20 @@ Awards: 0 wins, 21 nominations.
 | 2007 | Choreographer | Jerry Mitchell | nominated |
 | 2007 | Costume Design (Musical) | Gregg Barnes | nominated |
 | 2007 | Original Musical Score | Legally Blonde The Musical | nominated |
-| 2007 | Outstanding Director of a Musical | Jerry Mitchell | nominated |
-| 2007 | Outstanding Musical | Legally Blonde | nominated |
-| 2007 | Outstanding Actress in a Musical | Laura Bell Bundy | nominated |
-| 2007 | Outstanding Featured Actor in a Musical | Christian Borle | nominated |
-| 2007 | Outstanding Featured Actress in a Musical | Orfeh | nominated |
-| 2007 | Outstanding Choreography | Jerry Mitchell | nominated |
-| 2007 | Outstanding Book of a Musical | Heather Hach | nominated |
-| 2007 | Outstanding Lyrics | Laurence O'Keefe | nominated |
-| 2007 | Outstanding Lyrics | Nell Benjamin | nominated |
-| 2007 | Outstanding Music | Laurence O'Keefe | nominated |
-| 2007 | Outstanding Music | Nell Benjamin | nominated |
-| 2007 | Outstanding Set Design for a Musical | David Rockwell | nominated |
-| 2007 | Distinguished Production of a Musical | Legally Blonde | nominated |
-| 2007 | Outstanding Featured Actress in a Musical | Orfeh | nominated |
+| 2007 | Drama Desk Award | Jerry Mitchell | nominated |
+| 2007 | Drama Desk Award | Legally Blonde | nominated |
+| 2007 | Drama Desk Award | Laura Bell Bundy | nominated |
+| 2007 | Drama Desk Award | Christian Borle | nominated |
+| 2007 | Drama Desk Award | Orfeh | nominated |
+| 2007 | Drama Desk Award | Jerry Mitchell | nominated |
+| 2007 | Drama Desk Award | Heather Hach | nominated |
+| 2007 | Drama Desk Award | Laurence O'Keefe | nominated |
+| 2007 | Drama Desk Award | Nell Benjamin | nominated |
+| 2007 | Drama Desk Award | Laurence O'Keefe | nominated |
+| 2007 | Drama Desk Award | Nell Benjamin | nominated |
+| 2007 | Drama Desk Award | David Rockwell | nominated |
+| 2007 | Drama League | Legally Blonde | nominated |
+| 2007 | Outer Critics Circle | Orfeh | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -420,7 +420,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311609-2003-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 2003
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -435,7 +435,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-play-what-i-wrote-lyceum-theatre-vault-0000007092"
   - id: "playbill-311609-2003-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -660,8 +660,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2003 | Unique Theatrical Experience | The Play What I Wrote | nominated |
-| 2003 | Outstanding New Broadway Play | The Play What I Wrote | nominated |
+| 2003 | Drama Desk Award | The Play What I Wrote | nominated |
+| 2003 | Outer Critics Circle | The Play What I Wrote | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

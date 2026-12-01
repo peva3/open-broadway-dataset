@@ -951,7 +951,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
   - id: "playbill-3763-1967-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1967
     category: "Best Musical"
     result: "won"
@@ -966,7 +966,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadhurst-theatre-vault-0000002056"
   - id: "playbill-3763-1967-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1967
     category: "Best Musical"
     result: "won"
@@ -981,7 +981,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadhurst-theatre-vault-0000002056"
   - id: "playbill-3763-1967-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1967
     category: "Best Musical"
     result: "won"
@@ -996,7 +996,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadhurst-theatre-vault-0000002056"
   - id: "playbill-3763-1967-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1967
     category: "Outstanding Musical"
     result: "won"
@@ -1291,10 +1291,10 @@ Awards: 12 wins, 3 nominations.
 | 1967 | Musical | Cabaret | won |
 | 1967 | Original Musical Score | John Kander and Fred Ebb | won |
 | 1967 | Scenic Designer | Boris Aronson | won |
-| 1967 | Best Musical | John Kander | won |
-| 1967 | Best Musical | Fred Ebb | won |
-| 1967 | Best Musical | Joe Masteroff | won |
-| 1967 | Outstanding Musical | Cabaret | won |
+| 1967 | New York Drama Critics' Circle | John Kander | won |
+| 1967 | New York Drama Critics' Circle | Fred Ebb | won |
+| 1967 | New York Drama Critics' Circle | Joe Masteroff | won |
+| 1967 | Outer Critics Circle | Cabaret | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

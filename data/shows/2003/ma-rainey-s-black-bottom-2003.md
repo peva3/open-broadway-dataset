@@ -484,7 +484,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-311685-2003-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2003
     category: "Theatre World Award"
     result: "won"
@@ -727,7 +727,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actor (Featured Role – Play) | Thomas Jefferson Byrd | nominated |
-| 2003 | Theatre World Award | Thomas Jefferson Byrd | won |
+| 2003 | Theatre World Awards | Thomas Jefferson Byrd | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

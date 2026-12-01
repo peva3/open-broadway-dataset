@@ -284,7 +284,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
   - id: "playbill-323109-1965-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1965
     category: "Best Play"
     result: "won"
@@ -299,7 +299,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-subject-was-roses-royale-theatre-vault-0000010230"
   - id: "playbill-323109-1964-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 1964
     category: "John Gassner Award"
     result: "won"
@@ -314,7 +314,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-subject-was-roses-royale-theatre-vault-0000010230"
   - id: "playbill-323109-1965-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1965
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -496,9 +496,9 @@ Awards: 5 wins, 3 nominations.
 | 1965 | Author (Play) | Frank Gilroy | nominated |
 | 1965 | Director (Play) | Ulu Grosbard | nominated |
 | 1965 | Play | The Subject Was Roses | won |
-| 1965 | Best Play | Frank D. Gilroy | won |
-| 1964 | John Gassner Award | Frank D. Gilroy | won |
-| 1965 | Pulitzer Prize for Drama | Frank D. Gilroy | won |
+| 1965 | New York Drama Critics' Circle | Frank D. Gilroy | won |
+| 1964 | Outer Critics Circle | Frank D. Gilroy | won |
+| 1965 | Pulitzer Prize | Frank D. Gilroy | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

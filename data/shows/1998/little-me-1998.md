@@ -792,7 +792,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-5644-1999-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -807,7 +807,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-me-criterion-center-stage-right-vault-0000003801"
   - id: "playbill-5644-1999-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Choreography"
     result: "nominated"
@@ -822,7 +822,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-me-criterion-center-stage-right-vault-0000003801"
   - id: "playbill-5644-1999-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Choreography"
     result: "nominated"
@@ -837,7 +837,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-me-criterion-center-stage-right-vault-0000003801"
   - id: "playbill-5644-1999-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -852,7 +852,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-me-criterion-center-stage-right-vault-0000003801"
   - id: "playbill-5644-1999-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1146,11 +1146,11 @@ Awards: 2 wins, 7 nominations.
 | 1999 | Choreographer | Rob Marshall | nominated |
 | 1999 | Orchestrations | Harold Wheeler | nominated |
 | 1999 | Revival (Musical) | Little Me | nominated |
-| 1999 | Outstanding Actor in a Musical | Martin Short | nominated |
-| 1999 | Outstanding Choreography | Rob Marshall | nominated |
-| 1999 | Outstanding Choreography | Rob Marshall | nominated |
-| 1999 | Outstanding Revival of a Musical | Little Me | nominated |
-| 1999 | Outstanding Actor in a Musical | Martin Short | won |
+| 1999 | Drama Desk Award | Martin Short | nominated |
+| 1999 | Drama Desk Award | Rob Marshall | nominated |
+| 1999 | Outer Critics Circle | Rob Marshall | nominated |
+| 1999 | Outer Critics Circle | Little Me | nominated |
+| 1999 | Outer Critics Circle | Martin Short | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -506,7 +506,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-5657-1973-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Director"
     result: "won"
@@ -521,7 +521,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
   - id: "playbill-5657-1973-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Lyrics"
     result: "won"
@@ -536,7 +536,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
   - id: "playbill-5657-1973-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Music"
     result: "won"
@@ -551,7 +551,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
   - id: "playbill-5657-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -566,7 +566,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
   - id: "playbill-5657-1973-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -581,7 +581,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
   - id: "playbill-5657-1973-most-promising-performer-00"
-    award: "Most Promising Performer"
+    award: "Drama Desk Award"
     year: 1973
     category: "Most Promising Performer"
     result: "won"
@@ -596,7 +596,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
   - id: "playbill-5657-1973-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -611,7 +611,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
   - id: "playbill-5657-1973-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1973
     category: "Best Musical"
     result: "won"
@@ -626,7 +626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
   - id: "playbill-5657-1973-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1973
     category: "Best Musical"
     result: "won"
@@ -641,7 +641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
   - id: "playbill-5657-1973-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1973
     category: "Theatre World Award"
     result: "won"
@@ -656,7 +656,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
   - id: "playbill-5657-1973-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1973
     category: "Theatre World Award"
     result: "won"
@@ -671,7 +671,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
   - id: "playbill-5657-1973-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1973
     category: "Theatre World Award"
     result: "won"
@@ -921,18 +921,18 @@ Awards: 18 wins, 6 nominations.
 | 1973 | Musical | A Little Night Music | won |
 | 1973 | Original Musical Score | A Little Night Music | won |
 | 1973 | Scenic Designer | Boris Aronson | nominated |
-| 1973 | Outstanding Director | Harold Prince | won |
-| 1973 | Outstanding Lyrics | Stephen Sondheim | won |
-| 1973 | Outstanding Music | Stephen Sondheim | won |
-| 1973 | Outstanding Performance | Patricia Elliott | won |
-| 1973 | Outstanding Performance | Glynis Johns | won |
-| 1973 | Most Promising Performer | D'Jamin Bartlett | won |
-| 1973 | Outstanding Book of a Musical | Hugh Wheeler | won |
-| 1973 | Best Musical | Stephen Sondheim | won |
-| 1973 | Best Musical | Hugh Wheeler | won |
-| 1973 | Theatre World Award | Laurence Guittard | won |
-| 1973 | Theatre World Award | D'Jamin Bartlett | won |
-| 1973 | Theatre World Award | Patricia Elliott | won |
+| 1973 | Drama Desk Award | Harold Prince | won |
+| 1973 | Drama Desk Award | Stephen Sondheim | won |
+| 1973 | Drama Desk Award | Stephen Sondheim | won |
+| 1973 | Drama Desk Award | Patricia Elliott | won |
+| 1973 | Drama Desk Award | Glynis Johns | won |
+| 1973 | Drama Desk Award | D'Jamin Bartlett | won |
+| 1973 | Drama Desk Award | Hugh Wheeler | won |
+| 1973 | New York Drama Critics' Circle | Stephen Sondheim | won |
+| 1973 | New York Drama Critics' Circle | Hugh Wheeler | won |
+| 1973 | Theatre World Awards | Laurence Guittard | won |
+| 1973 | Theatre World Awards | D'Jamin Bartlett | won |
+| 1973 | Theatre World Awards | Patricia Elliott | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

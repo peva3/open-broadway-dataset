@@ -1369,7 +1369,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-4949-2003-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1384,7 +1384,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
   - id: "playbill-4949-2003-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1399,7 +1399,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
   - id: "playbill-4949-2003-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1414,7 +1414,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
   - id: "playbill-4949-2003-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -1429,7 +1429,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
   - id: "playbill-4949-2003-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1444,7 +1444,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
   - id: "playbill-4949-2003-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1459,7 +1459,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
   - id: "playbill-4949-2003-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2003
     category: "Theatre World Award"
     result: "won"
@@ -1821,13 +1821,13 @@ Awards: 1 win, 10 nominations.
 | 2003 | Actor (Featured Role – Musical) | John Dossett | nominated |
 | 2003 | Actress (Featured Role – Musical) | Tammy Blanchard | nominated |
 | 2003 | Revival (Musical) | Gypsy | nominated |
-| 2003 | Outstanding Revival of a Musical | Gypsy | nominated |
-| 2003 | Outstanding Featured Actor in a Musical | John Dossett | nominated |
-| 2003 | Outstanding Actress in a Musical | Bernadette Peters | nominated |
-| 2003 | Distinguished Production of a Revival | Gypsy | nominated |
-| 2003 | Outstanding Director of a Musical | Sam Mendes | nominated |
-| 2003 | Outstanding Revival of a Musical | Gypsy | nominated |
-| 2003 | Theatre World Award | Tammy Blanchard | won |
+| 2003 | Drama Desk Award | Gypsy | nominated |
+| 2003 | Drama Desk Award | John Dossett | nominated |
+| 2003 | Drama Desk Award | Bernadette Peters | nominated |
+| 2003 | Drama League | Gypsy | nominated |
+| 2003 | Outer Critics Circle | Sam Mendes | nominated |
+| 2003 | Outer Critics Circle | Gypsy | nominated |
+| 2003 | Theatre World Awards | Tammy Blanchard | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

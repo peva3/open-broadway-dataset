@@ -1839,7 +1839,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-4494-2004-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1854,7 +1854,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
   - id: "playbill-4494-2004-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1869,7 +1869,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
   - id: "playbill-4494-2004-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1884,7 +1884,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
   - id: "playbill-4494-2004-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1899,7 +1899,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
   - id: "playbill-4494-2004-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1914,7 +1914,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
   - id: "playbill-4494-2004-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1929,7 +1929,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
   - id: "playbill-4494-2004-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1944,7 +1944,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
   - id: "playbill-4494-2004-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1959,7 +1959,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
   - id: "playbill-4494-2004-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1974,7 +1974,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
   - id: "playbill-4494-2004-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -2383,16 +2383,16 @@ Awards: 1 win, 15 nominations.
 | 2004 | Orchestrations | Larry Hochman | nominated |
 | 2004 | Revival (Musical) | Fiddler on the Roof | nominated |
 | 2004 | Scenic Designer | Tom Pye | nominated |
-| 2004 | Outstanding Set Design for a Musical | Tom Pye | nominated |
-| 2004 | Outstanding Actor in a Musical | Alfred Molina | nominated |
-| 2004 | Outstanding Revival of a Musical | Fiddler on the Roof | nominated |
-| 2004 | Distinguished Revival of a Musical | Fiddler on the Roof | nominated |
-| 2004 | Outstanding Director of a Musical | David Leveaux | nominated |
-| 2004 | Outstanding Actor in a Musical | Alfred Molina | nominated |
-| 2004 | Outstanding Revival of a Musical | Fiddler on the Roof | nominated |
-| 2004 | Outstanding Lighting Design | Brian MacDevitt | nominated |
-| 2004 | Outstanding Featured Actress in a Musical | Randy Graff | nominated |
-| 2004 | Outstanding Featured Actor in a Musical | John Cariani | won |
+| 2004 | Drama Desk Award | Tom Pye | nominated |
+| 2004 | Drama Desk Award | Alfred Molina | nominated |
+| 2004 | Drama Desk Award | Fiddler on the Roof | nominated |
+| 2004 | Drama League | Fiddler on the Roof | nominated |
+| 2004 | Outer Critics Circle | David Leveaux | nominated |
+| 2004 | Outer Critics Circle | Alfred Molina | nominated |
+| 2004 | Outer Critics Circle | Fiddler on the Roof | nominated |
+| 2004 | Outer Critics Circle | Brian MacDevitt | nominated |
+| 2004 | Outer Critics Circle | Randy Graff | nominated |
+| 2004 | Outer Critics Circle | John Cariani | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

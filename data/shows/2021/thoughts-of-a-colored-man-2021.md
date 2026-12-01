@@ -352,7 +352,7 @@ synopsis:
   url: "https://playbill.com/production/thoughts-of-a-colored-manjohn-golden-theatre-2020-2021"
 awards:
   - id: "playbill-pb-thoughtsofacoloredman-2021-10-03-2022-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Music in a Play"
     result: "nominated"
@@ -367,7 +367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoughts-of-a-colored-manjohn-golden-theatre-2020-2021"
   - id: "playbill-pb-thoughtsofacoloredman-2021-10-03-2022-outstanding-music-in-a-play-01"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Music in a Play"
     result: "nominated"
@@ -382,7 +382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoughts-of-a-colored-manjohn-golden-theatre-2020-2021"
   - id: "playbill-pb-thoughtsofacoloredman-2021-10-03-2022-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -397,7 +397,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoughts-of-a-colored-manjohn-golden-theatre-2020-2021"
   - id: "playbill-pb-thoughtsofacoloredman-2021-10-03-2022-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 2022
     category: "John Gassner Award"
     result: "nominated"
@@ -580,10 +580,10 @@ Awards: 0 wins, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2022 | Outstanding Music in a Play | Te’La | nominated |
-| 2022 | Outstanding Music in a Play | Kamauu | nominated |
-| 2022 | Outstanding Projection Design | Sven Ortel | nominated |
-| 2022 | John Gassner Award | Keenan Scott II | nominated |
+| 2022 | Drama Desk Award | Te’La | nominated |
+| 2022 | Drama Desk Award | Kamauu | nominated |
+| 2022 | Drama Desk Award | Sven Ortel | nominated |
+| 2022 | Outer Critics Circle | Keenan Scott II | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

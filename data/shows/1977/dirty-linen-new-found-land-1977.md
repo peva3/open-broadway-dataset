@@ -242,7 +242,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323342-1977-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -257,7 +257,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dirty-linen-new-found-land-john-golden-theatre-vault-0000008411"
   - id: "playbill-323342-1977-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1977
     category: "Theatre World Award"
     result: "won"
@@ -433,8 +433,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1977 | Outstanding Featured Actress in a Play | Cecilia Hart | nominated |
-| 1977 | Theatre World Award | Cecilia Hart | won |
+| 1977 | Drama Desk Award | Cecilia Hart | nominated |
+| 1977 | Theatre World Awards | Cecilia Hart | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

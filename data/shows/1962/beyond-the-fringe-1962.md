@@ -198,7 +198,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
   - id: "playbill-3505-1963-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1963
     category: "Special Citation"
     result: "won"
@@ -213,7 +213,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beyond-the-fringe-john-golden-theatre-vault-0000008444"
   - id: "playbill-3505-1963-special-citation-01"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1963
     category: "Special Citation"
     result: "won"
@@ -228,7 +228,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beyond-the-fringe-john-golden-theatre-vault-0000008444"
   - id: "playbill-3505-1963-special-citation-02"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1963
     category: "Special Citation"
     result: "won"
@@ -243,7 +243,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beyond-the-fringe-john-golden-theatre-vault-0000008444"
   - id: "playbill-3505-1963-special-citation-03"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1963
     category: "Special Citation"
     result: "won"
@@ -428,10 +428,10 @@ Awards: 4 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1963 | Stage Technician | Milton Smith | nominated |
-| 1963 | Special Citation | Jonathan Miller | won |
-| 1963 | Special Citation | Alan Bennett | won |
-| 1963 | Special Citation | Dudley Moore | won |
-| 1963 | Special Citation | Peter Cook | won |
+| 1963 | New York Drama Critics' Circle | Jonathan Miller | won |
+| 1963 | New York Drama Critics' Circle | Alan Bennett | won |
+| 1963 | New York Drama Critics' Circle | Dudley Moore | won |
+| 1963 | New York Drama Critics' Circle | Peter Cook | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

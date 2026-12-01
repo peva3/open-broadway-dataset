@@ -645,7 +645,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-5294-2000-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Music"
     result: "nominated"
@@ -660,7 +660,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
   - id: "playbill-5294-2000-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -675,7 +675,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
   - id: "playbill-5294-2000-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -690,7 +690,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
   - id: "playbill-5294-2000-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Musical"
     result: "nominated"
@@ -705,7 +705,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
   - id: "playbill-5294-2000-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2000
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -720,7 +720,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
   - id: "playbill-5294-2000-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2000
     category: "Best Musical"
     result: "won"
@@ -735,7 +735,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
   - id: "playbill-5294-2000-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2000
     category: "Best Musical"
     result: "won"
@@ -750,7 +750,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
   - id: "playbill-5294-2000-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -765,7 +765,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
   - id: "playbill-5294-2000-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -780,7 +780,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
   - id: "playbill-5294-2000-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -795,7 +795,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
   - id: "playbill-5294-2000-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1063,17 +1063,17 @@ Awards: 5 wins, 11 nominations.
 | 2000 | Book (Musical) | Richard Nelson | won |
 | 2000 | Musical | James Joyce's The Dead | nominated |
 | 2000 | Original Musical Score | James Joyce's The Dead | nominated |
-| 2000 | Outstanding Music | Shaun Davey | nominated |
-| 2000 | Outstanding Featured Actress in a Musical | Sally Ann Howes | nominated |
-| 2000 | Outstanding Featured Actor in a Musical | Stephen Spinella | won |
-| 2000 | Outstanding Musical | James Joyce's The Dead | nominated |
-| 2000 | Distinguished Production of a Musical | James Joyce's The Dead | nominated |
-| 2000 | Best Musical | Richard Nelson | won |
-| 2000 | Best Musical | Shaun Davey | won |
-| 2000 | Outstanding Featured Actress in a Musical | Blair Brown | nominated |
-| 2000 | Outstanding Featured Actor in a Musical | Stephen Spinella | won |
-| 2000 | Outstanding Director of a Musical | Richard Nelson | nominated |
-| 2000 | Outstanding New Broadway Musical | James Joyce's The Dead | nominated |
+| 2000 | Drama Desk Award | Shaun Davey | nominated |
+| 2000 | Drama Desk Award | Sally Ann Howes | nominated |
+| 2000 | Drama Desk Award | Stephen Spinella | won |
+| 2000 | Drama Desk Award | James Joyce's The Dead | nominated |
+| 2000 | Drama League | James Joyce's The Dead | nominated |
+| 2000 | New York Drama Critics' Circle | Richard Nelson | won |
+| 2000 | New York Drama Critics' Circle | Shaun Davey | won |
+| 2000 | Outer Critics Circle | Blair Brown | nominated |
+| 2000 | Outer Critics Circle | Stephen Spinella | won |
+| 2000 | Outer Critics Circle | Richard Nelson | nominated |
+| 2000 | Outer Critics Circle | James Joyce's The Dead | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

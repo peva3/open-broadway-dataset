@@ -213,7 +213,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1952/category/any/show/any/"
   - id: "playbill-322812-1952-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1952
     category: "Best American Play"
     result: "won"
@@ -228,7 +228,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-am-a-camera-empire-theatre-vault-0000003946"
   - id: "playbill-322812-1952-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1952
     category: "Theatre World Award"
     result: "won"
@@ -408,8 +408,8 @@ Awards: 4 wins, 0 nominations.
 | --- | --- | --- | --- |
 | 1952 | Actress (Play) | Julie Harris | won |
 | 1952 | Actress (Featured Role – Play) | Marian Winters | won |
-| 1952 | Best American Play | John Van Druten | won |
-| 1952 | Theatre World Award | Marian Winters | won |
+| 1952 | New York Drama Critics' Circle | John Van Druten | won |
+| 1952 | Theatre World Awards | Marian Winters | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

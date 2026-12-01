@@ -1196,7 +1196,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
   - id: "playbill-333033-2022-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1211,7 +1211,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020"
   - id: "playbill-333033-2020-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1226,7 +1226,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020"
   - id: "playbill-333033-2020-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1241,7 +1241,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020"
   - id: "playbill-333033-2020-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1256,7 +1256,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020"
   - id: "playbill-333033-2020-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -1271,7 +1271,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020"
   - id: "playbill-333033-2020-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1577,12 +1577,12 @@ Awards: 4 wins, 17 nominations.
 | 2020 | Best Direction of a Musical | Diane Paulus | nominated |
 | 2020 | Best Choreography | Sidi Larbi Cherkaoui | nominated |
 | 2020 | Best Orchestrations | Tom Kitt | nominated |
-| 2022 | Outstanding Female Dancer in a Broadway Show | Heather Lang | nominated |
-| 2020 | Outstanding Orchestrations | Tom Kitt | won |
-| 2020 | Outstanding Featured Actress in a Musical | Lauren Patten | won |
-| 2020 | Outstanding Actress in a Musical | Elizabeth Stanley | nominated |
-| 2020 | Distinguished Performance | Lauren Patten | nominated |
-| 2020 | Outstanding Production of a Musical | Diablo Cody | nominated |
+| 2022 | Chita Rivera Awards | Heather Lang | nominated |
+| 2020 | Drama Desk Award | Tom Kitt | won |
+| 2020 | Drama Desk Award | Lauren Patten | won |
+| 2020 | Drama Desk Award | Elizabeth Stanley | nominated |
+| 2020 | Drama League | Lauren Patten | nominated |
+| 2020 | Drama League | Diablo Cody | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

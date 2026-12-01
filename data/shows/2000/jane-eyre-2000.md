@@ -873,7 +873,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-5297-2001-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -888,7 +888,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jane-eyre-brooks-atkinson-theatre-vault-0000007994"
   - id: "playbill-5297-2001-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -903,7 +903,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jane-eyre-brooks-atkinson-theatre-vault-0000007994"
   - id: "playbill-5297-2001-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -918,7 +918,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jane-eyre-brooks-atkinson-theatre-vault-0000007994"
   - id: "playbill-5297-2001-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1213,10 +1213,10 @@ Awards: 1 win, 8 nominations.
 | 2001 | Lighting Designer | Jules Fisher and Peggy Eisenhauer | nominated |
 | 2001 | Musical | Jane Eyre | nominated |
 | 2001 | Original Musical Score | Jane Eyre | nominated |
-| 2001 | Outstanding Actress in a Musical | Marla Schaffel | won |
-| 2001 | Outstanding Costume Design | Andreane Neofitou | nominated |
-| 2001 | Outstanding New Broadway Musical | Jane Eyre | nominated |
-| 2001 | Outstanding Actress in a Musical | Marla Schaffel | nominated |
+| 2001 | Drama Desk Award | Marla Schaffel | won |
+| 2001 | Outer Critics Circle | Andreane Neofitou | nominated |
+| 2001 | Outer Critics Circle | Jane Eyre | nominated |
+| 2001 | Outer Critics Circle | Marla Schaffel | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

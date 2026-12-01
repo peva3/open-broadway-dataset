@@ -597,7 +597,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-311827-2002-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -612,7 +612,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
   - id: "playbill-311827-2002-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -627,7 +627,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
   - id: "playbill-311827-2002-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -642,7 +642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
   - id: "playbill-311827-2002-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -657,7 +657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
   - id: "playbill-311827-2002-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -672,7 +672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
   - id: "playbill-311827-2002-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -687,7 +687,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
   - id: "playbill-311827-2002-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -702,7 +702,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
   - id: "playbill-311827-2002-outstanding-featured-actress-in-a-play-02"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -717,7 +717,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
   - id: "playbill-311827-2002-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -732,7 +732,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
   - id: "playbill-311827-2002-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Set Design"
     result: "nominated"
@@ -972,16 +972,16 @@ Awards: 1 win, 18 nominations.
 | 2002 | Director (Play) | Daniel Sullivan | nominated |
 | 2002 | Revival (Play) | Morning's at Seven | nominated |
 | 2002 | Scenic Designer | John Lee Beatty | nominated |
-| 2002 | Outstanding Revival of a Play | Morning's at Seven | nominated |
-| 2002 | Outstanding Featured Actress in a Play | Elizabeth Franz | nominated |
-| 2002 | Outstanding Set Design for a Play | John Lee Beatty | nominated |
-| 2002 | Distinguished Production of a Revival | Morning's at Seven | nominated |
-| 2002 | Outstanding Director of a Play | Daniel Sullivan | nominated |
-| 2002 | Outstanding Featured Actor in a Play | Stephen Tobolowsky | nominated |
-| 2002 | Outstanding Featured Actress in a Play | Elizabeth Franz | nominated |
-| 2002 | Outstanding Featured Actress in a Play | Julie Hagerty | nominated |
-| 2002 | Outstanding Revival of a Play | Morning's at Seven | won |
-| 2002 | Outstanding Set Design | John Lee Beatty | nominated |
+| 2002 | Drama Desk Award | Morning's at Seven | nominated |
+| 2002 | Drama Desk Award | Elizabeth Franz | nominated |
+| 2002 | Drama Desk Award | John Lee Beatty | nominated |
+| 2002 | Drama League | Morning's at Seven | nominated |
+| 2002 | Outer Critics Circle | Daniel Sullivan | nominated |
+| 2002 | Outer Critics Circle | Stephen Tobolowsky | nominated |
+| 2002 | Outer Critics Circle | Elizabeth Franz | nominated |
+| 2002 | Outer Critics Circle | Julie Hagerty | nominated |
+| 2002 | Outer Critics Circle | Morning's at Seven | won |
+| 2002 | Outer Critics Circle | John Lee Beatty | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

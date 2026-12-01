@@ -298,7 +298,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-323418-1980-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding New Play"
     result: "nominated"
@@ -493,7 +493,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1980 | Actress (Play) | Maggie Smith | nominated |
 | 1980 | Actor (Featured Role – Play) | Joseph Maher | nominated |
-| 1980 | Outstanding New Play | Night and Day | nominated |
+| 1980 | Drama Desk Award | Night and Day | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -616,7 +616,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11227-2007-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -631,7 +631,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174"
   - id: "playbill-11227-2007-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -646,7 +646,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174"
   - id: "playbill-11227-2007-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -661,7 +661,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174"
   - id: "playbill-11227-2007-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -676,7 +676,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174"
   - id: "playbill-11227-2007-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -691,7 +691,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174"
   - id: "playbill-11227-2007-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2007
     category: "Theatre World Award"
     result: "won"
@@ -955,12 +955,12 @@ Awards: 1 win, 6 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actor (Featured Role – Musical) | Brooks Ashmanskas | nominated |
-| 2007 | Outstanding Lyrics | Scott Wittman | nominated |
-| 2007 | Outstanding Lyrics | Marc Shaiman | nominated |
-| 2007 | Outstanding Actor in a Musical | Martin Short | nominated |
-| 2007 | Outstanding Featured Actor in a Musical | Brooks Ashmanskas | nominated |
-| 2007 | Distinguished Production of a Musical | Martin Short: Fame Becomes Me | nominated |
-| 2007 | Theatre World Award | Mary Birdsong | won |
+| 2007 | Drama Desk Award | Scott Wittman | nominated |
+| 2007 | Drama Desk Award | Marc Shaiman | nominated |
+| 2007 | Drama Desk Award | Martin Short | nominated |
+| 2007 | Drama Desk Award | Brooks Ashmanskas | nominated |
+| 2007 | Drama League | Martin Short: Fame Becomes Me | nominated |
+| 2007 | Theatre World Awards | Mary Birdsong | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

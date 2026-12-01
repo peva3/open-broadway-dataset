@@ -708,7 +708,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-330145-2012-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -723,7 +723,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
   - id: "playbill-330145-2012-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -738,7 +738,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
   - id: "playbill-330145-2012-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Music in a Play"
     result: "won"
@@ -753,7 +753,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
   - id: "playbill-330145-2012-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -768,7 +768,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
   - id: "playbill-330145-2012-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -783,7 +783,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
   - id: "playbill-330145-2012-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -798,7 +798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
   - id: "playbill-330145-2012-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -813,7 +813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
   - id: "playbill-330145-2012-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1061,14 +1061,14 @@ Awards: 7 wins, 8 nominations.
 | 2012 | Original Musical Score | One Man, Two Guvnors | nominated |
 | 2012 | Scenic Design (Play) | Mark Thompson | nominated |
 | 2012 | Sound Design (Play) | Paul Arditti | nominated |
-| 2012 | Outstanding Featured Actor in a Play | Tom Edden | won |
-| 2012 | Outstanding Actor in a Play | James Corden | won |
-| 2012 | Outstanding Music in a Play | Grant Olding | won |
-| 2012 | Distinguished Production of a Play | One Man, Two Guvnors | nominated |
-| 2012 | Outstanding Featured Actor in a Play | Tom Edden | nominated |
-| 2012 | Outstanding New Broadway Play | One Man, Two Guvnors | won |
-| 2012 | Outstanding Actor in a Play | James Corden | won |
-| 2012 | Outstanding Director of a Play | Nicholas Hytner | won |
+| 2012 | Drama Desk Award | Tom Edden | won |
+| 2012 | Drama Desk Award | James Corden | won |
+| 2012 | Drama Desk Award | Grant Olding | won |
+| 2012 | Drama League | One Man, Two Guvnors | nominated |
+| 2012 | Outer Critics Circle | Tom Edden | nominated |
+| 2012 | Outer Critics Circle | One Man, Two Guvnors | won |
+| 2012 | Outer Critics Circle | James Corden | won |
+| 2012 | Outer Critics Circle | Nicholas Hytner | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

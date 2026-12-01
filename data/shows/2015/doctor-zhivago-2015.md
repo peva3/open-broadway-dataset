@@ -977,7 +977,7 @@ synopsis:
   url: "https://playbill.com/production/doctor-zhivago-broadway-theatre-vault-0000014085"
 awards:
   - id: "playbill-331142-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -992,7 +992,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doctor-zhivago-broadway-theatre-vault-0000014085"
   - id: "playbill-331142-2015-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1309,8 +1309,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2015 | Distinguished Performance | Tam Mutu | nominated |
-| 2015 | Outstanding Featured Actor in a Musical | Paul Alexander Nolan | nominated |
+| 2015 | Drama League | Tam Mutu | nominated |
+| 2015 | Outer Critics Circle | Paul Alexander Nolan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

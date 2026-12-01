@@ -270,7 +270,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321172-1953-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -285,7 +285,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-climate-of-eden-martin-beck-theatre-vault-0000008277"
   - id: "playbill-321172-1953-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -300,7 +300,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-climate-of-eden-martin-beck-theatre-vault-0000008277"
   - id: "playbill-321172-1953-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -466,9 +466,9 @@ Awards: 3 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1953 | Theatre World Award | Ray Stricklyn | won |
-| 1953 | Theatre World Award | Penelope Munday | won |
-| 1953 | Theatre World Award | Rosemary Harris | won |
+| 1953 | Theatre World Awards | Ray Stricklyn | won |
+| 1953 | Theatre World Awards | Penelope Munday | won |
+| 1953 | Theatre World Awards | Rosemary Harris | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

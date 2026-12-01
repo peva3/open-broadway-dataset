@@ -651,7 +651,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-311571-2000-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2000
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
   - id: "playbill-311571-2000-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Set Design"
     result: "nominated"
@@ -681,7 +681,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
   - id: "playbill-311571-2000-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -696,7 +696,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
   - id: "playbill-311571-2000-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -711,7 +711,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
   - id: "playbill-311571-2000-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -726,7 +726,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
   - id: "playbill-311571-2000-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -741,7 +741,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
   - id: "playbill-311571-2000-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -756,7 +756,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
   - id: "playbill-311571-2000-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -771,7 +771,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
   - id: "playbill-311571-2000-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -1017,15 +1017,15 @@ Awards: 0 wins, 11 nominations.
 | --- | --- | --- | --- |
 | 2000 | Actor (Play) | David Suchet | nominated |
 | 2000 | Revival (Play) | Amadeus | nominated |
-| 2000 | Distinguished Production of a Revival | Amadeus | nominated |
-| 2000 | Outstanding Set Design | William Dudley | nominated |
-| 2000 | Outstanding Lighting Design | Paule Constable | nominated |
-| 2000 | Outstanding Featured Actress in a Play | Cindy Katz | nominated |
-| 2000 | Outstanding Director of a Play | Peter Hall | nominated |
-| 2000 | Outstanding Costume Design | William Dudley | nominated |
-| 2000 | Outstanding Actor in a Play | David Suchet | nominated |
-| 2000 | Outstanding Actor in a Play | Michael Sheen | nominated |
-| 2000 | Outstanding Revival of a Play | Amadeus | nominated |
+| 2000 | Drama League | Amadeus | nominated |
+| 2000 | Outer Critics Circle | William Dudley | nominated |
+| 2000 | Outer Critics Circle | Paule Constable | nominated |
+| 2000 | Outer Critics Circle | Cindy Katz | nominated |
+| 2000 | Outer Critics Circle | Peter Hall | nominated |
+| 2000 | Outer Critics Circle | William Dudley | nominated |
+| 2000 | Outer Critics Circle | David Suchet | nominated |
+| 2000 | Outer Critics Circle | Michael Sheen | nominated |
+| 2000 | Outer Critics Circle | Amadeus | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

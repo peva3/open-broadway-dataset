@@ -421,7 +421,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-giant-2026-03-15-2026-outstanding-lead-performance-in-a-play-00"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lead Performance in a Play"
     result: "won"
@@ -436,7 +436,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/giant-broadway-music-box-theatre-2026"
   - id: "playbill-pb-giant-2026-03-15-2026-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -451,7 +451,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/giant-broadway-music-box-theatre-2026"
   - id: "playbill-pb-giant-2026-03-15-2026-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -466,7 +466,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/giant-broadway-music-box-theatre-2026"
   - id: "playbill-pb-giant-2026-03-15-2026-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -481,7 +481,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/giant-broadway-music-box-theatre-2026"
   - id: "playbill-pb-giant-2026-03-15-2026-dorothy-loudon-award-for-excellence-in-the-theater-00"
-    award: "Dorothy Loudon Award for Excellence in the Theater"
+    award: "Theatre World Awards"
     year: 2026
     category: "Dorothy Loudon Award for Excellence in the Theater"
     result: "won"
@@ -669,11 +669,11 @@ Awards: 3 wins, 6 nominations.
 | 2026 | Best Performance by an Actor in a Leading Role in a Play | John Lithgow | won |
 | 2026 | Best Performance by an Actress in a Featured Role in a Play | Aya Cash | nominated |
 | 2026 | Best Direction of a Play | Nicholas Hytner | nominated |
-| 2026 | Outstanding Lead Performance in a Play | John Lithgow | won |
-| 2026 | Outstanding Production of a Play | Mark Rosenblatt | nominated |
-| 2026 | Outstanding New Broadway Play | Mark Rosenblatt | nominated |
-| 2026 | Outstanding Lead Performer in a Broadway Play | John Lithgow | nominated |
-| 2026 | Dorothy Loudon Award for Excellence in the Theater | Rachael Stirling | won |
+| 2026 | Drama Desk Award | John Lithgow | won |
+| 2026 | Drama League | Mark Rosenblatt | nominated |
+| 2026 | Outer Critics Circle | Mark Rosenblatt | nominated |
+| 2026 | Outer Critics Circle | John Lithgow | nominated |
+| 2026 | Theatre World Awards | Rachael Stirling | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -538,7 +538,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-11482-2004-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -553,7 +553,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
   - id: "playbill-11482-2004-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -568,7 +568,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
   - id: "playbill-11482-2004-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -583,7 +583,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
   - id: "playbill-11482-2004-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -598,7 +598,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
   - id: "playbill-11482-2004-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -613,7 +613,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
   - id: "playbill-11482-2004-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -628,7 +628,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
   - id: "playbill-11482-2004-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -643,7 +643,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
   - id: "playbill-11482-2004-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -658,7 +658,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
   - id: "playbill-11482-2004-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -673,7 +673,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
   - id: "playbill-11482-2004-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2004
     category: "Theatre World Award"
     result: "won"
@@ -914,16 +914,16 @@ Awards: 6 wins, 8 nominations.
 | 2004 | Actress (Featured Role – Play) | Audra McDonald | won |
 | 2004 | Actress (Featured Role – Play) | Sanaa Lathan | nominated |
 | 2004 | Revival (Play) | A Raisin in the Sun | nominated |
-| 2004 | Outstanding Director of a Play | Kenny Leon | nominated |
-| 2004 | Outstanding Featured Actress in a Play | Audra McDonald | won |
-| 2004 | Outstanding Actress in a Play | Phylicia Rashad | won |
-| 2004 | Outstanding Revival of a Play | A Raisin in the Sun | nominated |
-| 2004 | Distinguished Revival of a Play | A Raisin in the Sun | nominated |
-| 2004 | Outstanding Actress in a Play | Phylicia Rashad | nominated |
-| 2004 | Outstanding Revival of a Play | A Raisin in the Sun | nominated |
-| 2004 | Outstanding Featured Actress in a Play | Audra McDonald | won |
-| 2004 | Outstanding Featured Actor in a Play | Teagle F. Bougere | nominated |
-| 2004 | Theatre World Award | Sanaa Lathan | won |
+| 2004 | Drama Desk Award | Kenny Leon | nominated |
+| 2004 | Drama Desk Award | Audra McDonald | won |
+| 2004 | Drama Desk Award | Phylicia Rashad | won |
+| 2004 | Drama Desk Award | A Raisin in the Sun | nominated |
+| 2004 | Drama League | A Raisin in the Sun | nominated |
+| 2004 | Outer Critics Circle | Phylicia Rashad | nominated |
+| 2004 | Outer Critics Circle | A Raisin in the Sun | nominated |
+| 2004 | Outer Critics Circle | Audra McDonald | won |
+| 2004 | Outer Critics Circle | Teagle F. Bougere | nominated |
+| 2004 | Theatre World Awards | Sanaa Lathan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

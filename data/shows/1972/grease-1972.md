@@ -864,7 +864,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-4901-1972-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Choreography"
     result: "won"
@@ -879,7 +879,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grease-eden-theatre-vault-0000002031"
   - id: "playbill-4901-1972-most-promising-costume-design-00"
-    award: "Most Promising Costume Design"
+    award: "Drama Desk Award"
     year: 1972
     category: "Most Promising Costume Design"
     result: "won"
@@ -894,7 +894,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grease-eden-theatre-vault-0000002031"
   - id: "playbill-4901-1972-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1972
     category: "Theatre World Award"
     result: "won"
@@ -1207,9 +1207,9 @@ Awards: 3 wins, 7 nominations.
 | 1972 | Choreographer | Patricia Birch | nominated |
 | 1972 | Costume Designer | Carrie F. Robbins | nominated |
 | 1972 | Musical | Grease | nominated |
-| 1972 | Outstanding Choreography | Patricia Birch | won |
-| 1972 | Most Promising Costume Design | Carrie F. Robbins | won |
-| 1972 | Theatre World Award | Adrienne Barbeau | won |
+| 1972 | Drama Desk Award | Patricia Birch | won |
+| 1972 | Drama Desk Award | Carrie F. Robbins | won |
+| 1972 | Theatre World Awards | Adrienne Barbeau | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

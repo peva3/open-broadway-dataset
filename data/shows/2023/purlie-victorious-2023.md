@@ -534,7 +534,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-featured-performer-in-a-play-00"
-    award: "Outstanding Featured Performer in a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Featured Performer in a Play"
     result: "won"
@@ -549,7 +549,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-scenic-design-of-a-play-00"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Scenic Design of a Play"
     result: "nominated"
@@ -564,7 +564,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -579,7 +579,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-lead-performer-in-a-play-00"
-    award: "Outstanding Lead Performer in a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lead Performer in a Play"
     result: "nominated"
@@ -594,7 +594,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -609,7 +609,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -624,7 +624,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -639,7 +639,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -654,7 +654,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2024
     category: "Special Citation"
     result: "won"
@@ -669,7 +669,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-direction-of-a-play-01"
-    award: "Outstanding Direction of a Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -684,7 +684,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "won"
@@ -699,7 +699,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-featured-performer-in-a-broadway-play-01"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -714,7 +714,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
   - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-revival-of-a-play-02"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -913,19 +913,19 @@ Awards: 4 wins, 15 nominations.
 | 2024 | Best Scenic Design of a Play | Derek McLane | nominated |
 | 2024 | Best Costume Design of a Play | Emilio Sosa | nominated |
 | 2024 | Best Direction of a Play | Kenny Leon | nominated |
-| 2024 | Outstanding Featured Performer in a Play | Kara Young | won |
-| 2024 | Outstanding Scenic Design of a Play | Derek McLane | nominated |
-| 2024 | Outstanding Direction of a Play | Kenny Leon | nominated |
-| 2024 | Outstanding Lead Performer in a Play | Leslie Odom, Jr. | nominated |
-| 2024 | Outstanding Revival of a Play | Purlie Victorious | nominated |
-| 2024 | Outstanding Revival of a Play | Purlie Victorious | nominated |
-| 2024 | Distinguished Performance | Kara Young | nominated |
-| 2024 | Distinguished Performance | Leslie Odom, Jr. | nominated |
-| 2024 | Special Citation | Purlie Victorious | won |
-| 2024 | Outstanding Direction of a Play | Kenny Leon | nominated |
-| 2024 | Outstanding Featured Performer in a Broadway Play | Kara Young | won |
-| 2024 | Outstanding Featured Performer in a Broadway Play | Billy Eugene Jones | nominated |
-| 2024 | Outstanding Revival of a Play | Purlie Victorious | nominated |
+| 2024 | Drama Desk Award | Kara Young | won |
+| 2024 | Drama Desk Award | Derek McLane | nominated |
+| 2024 | Drama Desk Award | Kenny Leon | nominated |
+| 2024 | Drama Desk Award | Leslie Odom, Jr. | nominated |
+| 2024 | Drama Desk Award | Purlie Victorious | nominated |
+| 2024 | Drama League | Purlie Victorious | nominated |
+| 2024 | Drama League | Kara Young | nominated |
+| 2024 | Drama League | Leslie Odom, Jr. | nominated |
+| 2024 | New York Drama Critics' Circle | Purlie Victorious | won |
+| 2024 | Outer Critics Circle | Kenny Leon | nominated |
+| 2024 | Outer Critics Circle | Kara Young | won |
+| 2024 | Outer Critics Circle | Billy Eugene Jones | nominated |
+| 2024 | Outer Critics Circle | Purlie Victorious | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

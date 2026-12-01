@@ -484,7 +484,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
   - id: "playbill-322732-1948-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1948
     category: "Theatre World Award"
     result: "won"
@@ -702,7 +702,7 @@ Awards: 6 wins, 0 nominations.
 | 1948 | Director [Play or Musical] | Joshua Logan | won |
 | 1948 | Play | Mister Roberts | won |
 | 1948 | Producer (Play) | Leland Hayward | won |
-| 1948 | Theatre World Award | Ralph Meeker | won |
+| 1948 | Theatre World Awards | Ralph Meeker | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

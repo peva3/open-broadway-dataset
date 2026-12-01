@@ -786,7 +786,7 @@ synopsis:
   url: "https://playbill.com/production/escape-to-margaritaville-marquis-theatre-2017-2018"
 awards:
   - id: "playbill-331754-2018-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1066,7 +1066,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2018 | Outstanding New Broadway Musical | Frank Marshall | nominated |
+| 2018 | Outer Critics Circle | Frank Marshall | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

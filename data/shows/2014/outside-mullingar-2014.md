@@ -337,7 +337,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330752-2014-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Play"
     result: "nominated"
@@ -352,7 +352,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/outside-mullingar-samuel-j-friedman-theatre-vault-0000014031"
   - id: "playbill-330752-2014-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -367,7 +367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/outside-mullingar-samuel-j-friedman-theatre-vault-0000014031"
   - id: "playbill-330752-2014-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -382,7 +382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/outside-mullingar-samuel-j-friedman-theatre-vault-0000014031"
   - id: "playbill-330752-2014-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -592,10 +592,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Play | Outside Mullingar | nominated |
-| 2014 | Outstanding Play | John Patrick Shanley | nominated |
-| 2014 | Outstanding Featured Actor in a Play | Peter Maloney | nominated |
-| 2014 | Outstanding Actor in a Play | Brían F. O'Byrne | nominated |
-| 2014 | Outstanding New Broadway Play | Outside Mullingar | nominated |
+| 2014 | Drama Desk Award | John Patrick Shanley | nominated |
+| 2014 | Drama Desk Award | Peter Maloney | nominated |
+| 2014 | Outer Critics Circle | Brían F. O'Byrne | nominated |
+| 2014 | Outer Critics Circle | Outside Mullingar | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

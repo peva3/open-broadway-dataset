@@ -323,7 +323,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-324087-1998-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1998
     category: "Theatre World Award"
     result: "won"
@@ -520,7 +520,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 1998 | Actress (Play) | Jane Alexander | nominated |
 | 1998 | Actress (Featured Role – Play) | Enid Graham | nominated |
-| 1998 | Theatre World Award | Enid Graham | won |
+| 1998 | Theatre World Awards | Enid Graham | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

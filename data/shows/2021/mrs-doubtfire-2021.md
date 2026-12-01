@@ -868,7 +868,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-332845-2022-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -883,7 +883,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
   - id: "playbill-332845-2022-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Wig and Hair Design"
     result: "won"
@@ -898,7 +898,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
   - id: "playbill-332845-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -913,7 +913,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
   - id: "playbill-332845-2022-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -928,7 +928,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
   - id: "playbill-332845-2022-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -943,7 +943,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
   - id: "playbill-332845-2022-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -958,7 +958,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
   - id: "playbill-332845-2022-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -973,7 +973,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
   - id: "playbill-332845-2022-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -988,7 +988,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
   - id: "playbill-332845-2022-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1003,7 +1003,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
   - id: "playbill-332845-2022-outstanding-score-00"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Score"
     result: "nominated"
@@ -1018,7 +1018,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
   - id: "playbill-332845-2022-outstanding-score-01"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Score"
     result: "nominated"
@@ -1033,7 +1033,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
   - id: "playbill-332845-2022-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1321,18 +1321,18 @@ Awards: 1 win, 12 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Performance by an Actor in a Leading Role in a Musical | Rob McClure | nominated |
-| 2022 | Outstanding Actor in a Musical | Rob McClure | nominated |
-| 2022 | Outstanding Wig and Hair Design | David Brian Brown | won |
-| 2022 | Distinguished Performance | Rob McClure | nominated |
-| 2022 | Outstanding Production of a Musical | Mrs. Doubtfire | nominated |
-| 2022 | Outstanding New Broadway Musical | Mrs. Doubtfire | nominated |
-| 2022 | Outstanding Actor in a Musical | Rob McClure | nominated |
-| 2022 | Outstanding Director of a Musical | Jerry Zaks | nominated |
-| 2022 | Outstanding Book of a Musical | Karey Kirkpatrick | nominated |
-| 2022 | Outstanding Book of a Musical | John O'Farrell | nominated |
-| 2022 | Outstanding Score | Wayne Kirkpatrick | nominated |
-| 2022 | Outstanding Score | Karey Kirkpatrick | nominated |
-| 2022 | Outstanding Costume Design | Catherine Zuber | nominated |
+| 2022 | Drama Desk Award | Rob McClure | nominated |
+| 2022 | Drama Desk Award | David Brian Brown | won |
+| 2022 | Drama League | Rob McClure | nominated |
+| 2022 | Drama League | Mrs. Doubtfire | nominated |
+| 2022 | Outer Critics Circle | Mrs. Doubtfire | nominated |
+| 2022 | Outer Critics Circle | Rob McClure | nominated |
+| 2022 | Outer Critics Circle | Jerry Zaks | nominated |
+| 2022 | Outer Critics Circle | Karey Kirkpatrick | nominated |
+| 2022 | Outer Critics Circle | John O'Farrell | nominated |
+| 2022 | Outer Critics Circle | Wayne Kirkpatrick | nominated |
+| 2022 | Outer Critics Circle | Karey Kirkpatrick | nominated |
+| 2022 | Outer Critics Circle | Catherine Zuber | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

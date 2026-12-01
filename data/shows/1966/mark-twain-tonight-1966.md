@@ -112,7 +112,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
   - id: "playbill-321552-1966-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1966
     category: "Special Citation"
     result: "won"
@@ -263,7 +263,7 @@ Awards: 2 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1966 | Actor (Play) | Hal Holbrook | won |
-| 1966 | Special Citation | Hal Holbrook | won |
+| 1966 | New York Drama Critics' Circle | Hal Holbrook | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

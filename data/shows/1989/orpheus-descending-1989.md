@@ -473,7 +473,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-324372-1990-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -707,7 +707,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Lighting Designer | Paul Pyant and Neil Peter Jampolis | nominated |
-| 1990 | Outstanding Actress in a Play | Vanessa Redgrave | nominated |
+| 1990 | Outer Critics Circle | Vanessa Redgrave | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

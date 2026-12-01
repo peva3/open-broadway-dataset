@@ -184,7 +184,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323744-1981-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -357,7 +357,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1981 | Outstanding Lighting Design | Jennifer Tipton | nominated |
+| 1981 | Drama Desk Award | Jennifer Tipton | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

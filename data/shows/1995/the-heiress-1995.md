@@ -573,7 +573,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
   - id: "playbill-324429-1995-outstanding-revival-reinterpretation-00"
-    award: "Outstanding Revival - Reinterpretation"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Revival - Reinterpretation"
     result: "won"
@@ -588,7 +588,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484"
   - id: "playbill-324429-1995-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -603,7 +603,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484"
   - id: "playbill-324429-1995-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -618,7 +618,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484"
   - id: "playbill-324429-1995-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -633,7 +633,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484"
   - id: "playbill-324429-1995-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Director of a Play"
     result: "won"
@@ -648,7 +648,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484"
   - id: "playbill-324429-1995-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -886,12 +886,12 @@ Awards: 7 wins, 6 nominations.
 | 1995 | Lighting Designer | Beverly Emmons | nominated |
 | 1995 | Revival (Play) | The Heiress | won |
 | 1995 | Scenic Designer | John Lee Beatty | nominated |
-| 1995 | Outstanding Revival - Reinterpretation | The Heiress | won |
-| 1995 | Outstanding Actor in a Play | Philip Bosco | nominated |
-| 1995 | Outstanding Lighting Design | Beverly Emmons | nominated |
-| 1995 | Outstanding Costume Design | Jane Greenwood | nominated |
-| 1995 | Outstanding Director of a Play | Gerald Gutierrez | won |
-| 1995 | Outstanding Actress in a Play | Cherry Jones | won |
+| 1995 | Drama Desk Award | The Heiress | won |
+| 1995 | Drama Desk Award | Philip Bosco | nominated |
+| 1995 | Drama Desk Award | Beverly Emmons | nominated |
+| 1995 | Drama Desk Award | Jane Greenwood | nominated |
+| 1995 | Drama Desk Award | Gerald Gutierrez | won |
+| 1995 | Drama Desk Award | Cherry Jones | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -454,7 +454,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-6220-1952-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1952
     category: "Theatre World Award"
     result: "won"
@@ -469,7 +469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/leonard-sillmans-new-faces-of-1952-royale-theatre-vault-0000010255"
   - id: "playbill-6220-1952-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1952
     category: "Theatre World Award"
     result: "won"
@@ -686,8 +686,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1952 | Theatre World Award | Ronny Graham | won |
-| 1952 | Theatre World Award | Virginia de Luce | won |
+| 1952 | Theatre World Awards | Ronny Graham | won |
+| 1952 | Theatre World Awards | Virginia de Luce | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

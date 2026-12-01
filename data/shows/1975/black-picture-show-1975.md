@@ -303,7 +303,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-2787-1975-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -318,7 +318,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/black-picture-show-vivian-beaumont-theater-vault-0000011272"
   - id: "playbill-2787-1975-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1975
     category: "Theatre World Award"
     result: "won"
@@ -503,8 +503,8 @@ Awards: 1 win, 3 nominations.
 | --- | --- | --- | --- |
 | 1975 | Actor (Featured Role – Play) | Dick Anthony Williams | nominated |
 | 1975 | Actress (Featured Role – Play) | Linda Miller | nominated |
-| 1975 | Outstanding Featured Actor in a Play | Dick Anthony Williams | nominated |
-| 1975 | Theatre World Award | Linda Mae Gleason | won |
+| 1975 | Drama Desk Award | Dick Anthony Williams | nominated |
+| 1975 | Theatre World Awards | Linda Mae Gleason | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

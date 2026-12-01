@@ -383,7 +383,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-prayerforthefrenchrepublic-2023-12-24-2024-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -398,7 +398,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prayer-for-the-french-republic-broadway-samuel-j-friedman-theatre-2024"
   - id: "playbill-pb-prayerforthefrenchrepublic-2023-12-24-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -601,8 +601,8 @@ Awards: 0 wins, 5 nominations.
 | 2024 | Best Play | Prayer for the French Republic | nominated |
 | 2024 | Best Performance by an Actress in a Leading Role in a Play | Betsy Aidem | nominated |
 | 2024 | Best Lighting Design of a Play | Amith Chandrashaker | nominated |
-| 2024 | Outstanding Production of a Play | Joshua Harmon | nominated |
-| 2024 | Distinguished Performance | Betsy Aidem | nominated |
+| 2024 | Drama League | Joshua Harmon | nominated |
+| 2024 | Drama League | Betsy Aidem | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

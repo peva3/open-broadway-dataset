@@ -188,7 +188,7 @@ synopsis:
   url: "https://playbill.com/production/of-mice-and-men-music-box-theatre-vault-0000002676"
 awards:
   - id: "playbill-316375-1938-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1938
     category: "Best American Play"
     result: "won"
@@ -353,7 +353,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1938 | Best American Play | John Steinbeck | won |
+| 1938 | New York Drama Critics' Circle | John Steinbeck | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

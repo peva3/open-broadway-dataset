@@ -1031,7 +1031,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324689-2010-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1046,7 +1046,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
   - id: "playbill-324689-2010-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1061,7 +1061,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
   - id: "playbill-324689-2010-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1076,7 +1076,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
   - id: "playbill-324689-2010-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1091,7 +1091,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
   - id: "playbill-324689-2010-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1106,7 +1106,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
   - id: "playbill-324689-2010-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1121,7 +1121,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
   - id: "playbill-324689-2010-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1136,7 +1136,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
   - id: "playbill-324689-2010-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1151,7 +1151,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
   - id: "playbill-324689-2010-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1166,7 +1166,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
   - id: "playbill-324689-2010-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1181,7 +1181,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
   - id: "playbill-324689-2010-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1196,7 +1196,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
   - id: "playbill-324689-2010-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1211,7 +1211,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
   - id: "playbill-324689-2010-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1561,19 +1561,19 @@ Awards: 1 win, 15 nominations.
 | 2010 | Actress (Musical) | Kate Baldwin | nominated |
 | 2010 | Actor (Featured Role – Musical) | Christopher Fitzgerald | nominated |
 | 2010 | Revival (Musical) | Finian's Rainbow | nominated |
-| 2010 | Outstanding Featured Actress in a Musical | Terri White | nominated |
-| 2010 | Outstanding Director of a Musical | Warren Carlyle | nominated |
-| 2010 | Outstanding Choreography | Warren Carlyle | nominated |
-| 2010 | Outstanding Actor in a Musical | Cheyenne Jackson | nominated |
-| 2010 | Outstanding Sound Design of a Musical | Scott Lehrer | nominated |
-| 2010 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | won |
-| 2010 | Outstanding Actress in a Musical | Kate Baldwin | nominated |
-| 2010 | Outstanding Revival of a Musical | Finian's Rainbow | nominated |
-| 2010 | Distinguished Revival of a Musical | Finian's Rainbow | nominated |
-| 2010 | Outstanding Revival of a Musical | Finian's Rainbow | nominated |
-| 2010 | Outstanding Featured Actress in a Musical | Terri White | nominated |
-| 2010 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | nominated |
-| 2010 | Outstanding Actress in a Musical | Kate Baldwin | nominated |
+| 2010 | Drama Desk Award | Terri White | nominated |
+| 2010 | Drama Desk Award | Warren Carlyle | nominated |
+| 2010 | Drama Desk Award | Warren Carlyle | nominated |
+| 2010 | Drama Desk Award | Cheyenne Jackson | nominated |
+| 2010 | Drama Desk Award | Scott Lehrer | nominated |
+| 2010 | Drama Desk Award | Christopher Fitzgerald | won |
+| 2010 | Drama Desk Award | Kate Baldwin | nominated |
+| 2010 | Drama Desk Award | Finian's Rainbow | nominated |
+| 2010 | Drama League | Finian's Rainbow | nominated |
+| 2010 | Outer Critics Circle | Finian's Rainbow | nominated |
+| 2010 | Outer Critics Circle | Terri White | nominated |
+| 2010 | Outer Critics Circle | Christopher Fitzgerald | nominated |
+| 2010 | Outer Critics Circle | Kate Baldwin | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

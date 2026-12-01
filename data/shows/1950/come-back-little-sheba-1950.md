@@ -265,7 +265,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
   - id: "playbill-322774-1950-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1950
     category: "Special Award"
     result: "won"
@@ -443,7 +443,7 @@ Awards: 3 wins, 0 nominations.
 | --- | --- | --- | --- |
 | 1950 | Actor (Play) | Sidney Blackmer | won |
 | 1950 | Actress (Play) | Shirley Booth | won |
-| 1950 | Special Award | Daniel Reed | won |
+| 1950 | Outer Critics Circle | Daniel Reed | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

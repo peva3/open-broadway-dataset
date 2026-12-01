@@ -631,7 +631,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
   - id: "playbill-7813-1949-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1949
     category: "Theatre World Award"
     result: "won"
@@ -646,7 +646,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wheres-charley-st-james-theatre-vault-0000004219"
   - id: "playbill-7813-1949-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1949
     category: "Theatre World Award"
     result: "won"
@@ -898,8 +898,8 @@ Awards: 3 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1949 | Actor (Musical) | Ray Bolger | won |
-| 1949 | Theatre World Award | Byron Palmer | won |
-| 1949 | Theatre World Award | Allyn Ann McLerie | won |
+| 1949 | Theatre World Awards | Byron Palmer | won |
+| 1949 | Theatre World Awards | Allyn Ann McLerie | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

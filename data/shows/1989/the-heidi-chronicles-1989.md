@@ -487,7 +487,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-323953-1989-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -502,7 +502,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
   - id: "playbill-323953-1989-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -517,7 +517,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
   - id: "playbill-323953-1989-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -532,7 +532,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
   - id: "playbill-323953-1989-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding New Play"
     result: "won"
@@ -547,7 +547,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
   - id: "playbill-323953-1989-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Set Design"
     result: "nominated"
@@ -562,7 +562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
   - id: "playbill-323953-1989-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -577,7 +577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
   - id: "playbill-323953-1989-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1989
     category: "Best Play"
     result: "won"
@@ -592,7 +592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
   - id: "playbill-323953-1989-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1989
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -607,7 +607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
   - id: "playbill-323953-1989-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1989
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -834,15 +834,15 @@ Awards: 6 wins, 9 nominations.
 | 1989 | Director (Play) | Daniel Sullivan | nominated |
 | 1989 | Play | The Heidi Chronicles | won |
 | 1989 | Scenic Designer | Thomas Lynch | nominated |
-| 1989 | Outstanding Director of a Play | Daniel Sullivan | nominated |
-| 1989 | Outstanding Featured Actress in a Play | Joanne Camp | nominated |
-| 1989 | Outstanding Actress in a Play | Joan Allen | nominated |
-| 1989 | Outstanding New Play | The Heidi Chronicles | won |
-| 1989 | Outstanding Set Design | Thomas Lynch | nominated |
-| 1989 | Outstanding Actor in a Play | Peter Friedman | nominated |
-| 1989 | Best Play | Wendy Wasserstein | won |
-| 1989 | Outstanding New Broadway Play | The Heidi Chronicles | won |
-| 1989 | Pulitzer Prize for Drama | Wendy Wasserstein | won |
+| 1989 | Drama Desk Award | Daniel Sullivan | nominated |
+| 1989 | Drama Desk Award | Joanne Camp | nominated |
+| 1989 | Drama Desk Award | Joan Allen | nominated |
+| 1989 | Drama Desk Award | The Heidi Chronicles | won |
+| 1989 | Drama Desk Award | Thomas Lynch | nominated |
+| 1989 | Drama Desk Award | Peter Friedman | nominated |
+| 1989 | New York Drama Critics' Circle | Wendy Wasserstein | won |
+| 1989 | Outer Critics Circle | The Heidi Chronicles | won |
+| 1989 | Pulitzer Prize | Wendy Wasserstein | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

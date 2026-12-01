@@ -1698,7 +1698,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329668-2011-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1713,7 +1713,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Play"
     result: "won"
@@ -1728,7 +1728,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-award-00"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2011
     category: "Special Award"
     result: "won"
@@ -1743,7 +1743,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-award-01"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2011
     category: "Special Award"
     result: "won"
@@ -1758,7 +1758,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-award-02"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2011
     category: "Special Award"
     result: "won"
@@ -1773,7 +1773,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-award-03"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2011
     category: "Special Award"
     result: "won"
@@ -1788,7 +1788,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-award-04"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2011
     category: "Special Award"
     result: "won"
@@ -1803,7 +1803,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-award-05"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2011
     category: "Special Award"
     result: "won"
@@ -1818,7 +1818,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-award-06"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2011
     category: "Special Award"
     result: "won"
@@ -1833,7 +1833,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-award-07"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2011
     category: "Special Award"
     result: "won"
@@ -1848,7 +1848,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-award-08"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2011
     category: "Special Award"
     result: "won"
@@ -1863,7 +1863,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-award-09"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2011
     category: "Special Award"
     result: "won"
@@ -1878,7 +1878,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-award-10"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2011
     category: "Special Award"
     result: "won"
@@ -1893,7 +1893,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Production of a Play"
     result: "won"
@@ -1908,7 +1908,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2011
     category: "Special Citation"
     result: "won"
@@ -1923,7 +1923,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -1938,7 +1938,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1953,7 +1953,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1968,7 +1968,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1983,7 +1983,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-special-achievement-award-00"
-    award: "Special Achievement Award"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Special Achievement Award"
     result: "won"
@@ -1998,7 +1998,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -2013,7 +2013,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
   - id: "playbill-329668-2011-dorothy-loudon-award-for-excellence-in-the-theater-00"
-    award: "Dorothy Loudon Award for Excellence in the Theater"
+    award: "Theatre World Awards"
     year: 2011
     category: "Dorothy Loudon Award for Excellence in the Theater"
     result: "won"
@@ -2396,28 +2396,28 @@ Awards: 25 wins, 2 nominations.
 | 2011 | Play | War Horse | won |
 | 2011 | Scenic Design (Play) | Rae Smith | won |
 | 2011 | Sound Design (Play) | Christopher Shutt | won |
-| 2011 | Outstanding Choreographer in a Broadway Show | Toby Sedgwick | nominated |
-| 2011 | Outstanding Play | Nick Stafford | won |
-| 2011 | Special Award | Tom Morris | won |
-| 2011 | Special Award | Toby Sedgwick | won |
-| 2011 | Special Award | Adrian Sutton | won |
-| 2011 | Special Award | Christopher Shutt | won |
-| 2011 | Special Award | Paule Constable | won |
-| 2011 | Special Award | Rae Smith | won |
-| 2011 | Special Award | John Tams | won |
-| 2011 | Special Award | 59 Studio | won |
-| 2011 | Special Award | Marianne Elliott | won |
-| 2011 | Special Award | Adrian Kohler | won |
-| 2011 | Special Award | Basil Jones | won |
-| 2011 | Distinguished Production of a Play | War Horse | won |
-| 2011 | Special Citation | War Horse | won |
-| 2011 | Outstanding New Broadway Play | War Horse | won |
-| 2011 | Outstanding Lighting Design | Paule Constable | won |
-| 2011 | Outstanding Director of a Play | Tom Morris | won |
-| 2011 | Outstanding Director of a Play | Marianne Elliott | won |
-| 2011 | Special Achievement Award | War Horse | won |
-| 2011 | Outstanding Featured Actor in a Play | Seth Numrich | nominated |
-| 2011 | Dorothy Loudon Award for Excellence in the Theater | Seth Numrich | won |
+| 2011 | Astaire Awards | Toby Sedgwick | nominated |
+| 2011 | Drama Desk Award | Nick Stafford | won |
+| 2011 | Drama Desk Award | Tom Morris | won |
+| 2011 | Drama Desk Award | Toby Sedgwick | won |
+| 2011 | Drama Desk Award | Adrian Sutton | won |
+| 2011 | Drama Desk Award | Christopher Shutt | won |
+| 2011 | Drama Desk Award | Paule Constable | won |
+| 2011 | Drama Desk Award | Rae Smith | won |
+| 2011 | Drama Desk Award | John Tams | won |
+| 2011 | Drama Desk Award | 59 Studio | won |
+| 2011 | Drama Desk Award | Marianne Elliott | won |
+| 2011 | Drama Desk Award | Adrian Kohler | won |
+| 2011 | Drama Desk Award | Basil Jones | won |
+| 2011 | Drama League | War Horse | won |
+| 2011 | New York Drama Critics' Circle | War Horse | won |
+| 2011 | Outer Critics Circle | War Horse | won |
+| 2011 | Outer Critics Circle | Paule Constable | won |
+| 2011 | Outer Critics Circle | Tom Morris | won |
+| 2011 | Outer Critics Circle | Marianne Elliott | won |
+| 2011 | Outer Critics Circle | War Horse | won |
+| 2011 | Outer Critics Circle | Seth Numrich | nominated |
+| 2011 | Theatre World Awards | Seth Numrich | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -799,7 +799,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -814,7 +814,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-01"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -829,7 +829,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-02"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -844,7 +844,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-03"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -859,7 +859,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-04"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -874,7 +874,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-05"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -889,7 +889,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-06"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -904,13 +904,13 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-07"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
     recipient: "Patrick Cummings"
     recipient_type: "person"
-    person_id: "87164"
+    person_id: "87165"
     productions:
       - "Bright Star"
     production_ids:
@@ -919,7 +919,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -934,7 +934,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Music"
     result: "won"
@@ -949,7 +949,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Music"
     result: "won"
@@ -964,7 +964,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -979,7 +979,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -994,7 +994,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1009,7 +1009,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1024,7 +1024,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1039,7 +1039,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1054,7 +1054,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1069,7 +1069,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1084,7 +1084,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1099,7 +1099,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1114,7 +1114,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1129,7 +1129,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding New Score"
     result: "won"
@@ -1144,7 +1144,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1159,7 +1159,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1174,7 +1174,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
   - id: "playbill-331411-2016-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2016
     category: "Theatre World Award"
     result: "won"
@@ -1461,32 +1461,32 @@ Awards: 5 wins, 26 nominations.
 | 2016 | Musical | Bright Star | nominated |
 | 2016 | Orchestrations | August Eriksmoen | nominated |
 | 2016 | Original Musical Score | Bright Star | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Allison Briner-Dardenne | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | William Youmans | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Michael X. Martin | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Sandra DeNise | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Sarah Jane Shanks | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Tony Roach | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Max Chernin | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Patrick Cummings | nominated |
-| 2016 | Outstanding Choreographer in a Broadway Show | Josh Rhodes | nominated |
-| 2016 | Outstanding Music | Steve Martin | won |
-| 2016 | Outstanding Music | Edie Brickell | won |
-| 2016 | Outstanding Sound Design of a Musical | Nevin Steinberg | nominated |
-| 2016 | Outstanding Costume Design of a Musical | Jane Greenwood | nominated |
-| 2016 | Outstanding Orchestrations | August Eriksmoen | nominated |
-| 2016 | Outstanding Featured Actor in a Musical | A.J. Shively | nominated |
-| 2016 | Outstanding Featured Actor in a Musical | Paul Alexander Nolan | nominated |
-| 2016 | Outstanding Actress in a Musical | Carmen Cusack | nominated |
-| 2016 | Distinguished Production of a Musical | Bright Star | nominated |
-| 2016 | Outstanding New Broadway Musical | Bright Star | won |
-| 2016 | Outstanding Director of a Musical | Walter Bobbie | nominated |
-| 2016 | Outstanding Costume Design | Jane Greenwood | nominated |
-| 2016 | Outstanding Choreographer | Josh Rhodes | nominated |
-| 2016 | Outstanding New Score | Bright Star | won |
-| 2016 | Outstanding Book of a Musical | Bright Star | nominated |
-| 2016 | Outstanding Actress in a Musical | Carmen Cusack | nominated |
-| 2016 | Theatre World Award | Carmen Cusack | won |
+| 2016 | Astaire Awards | Allison Briner-Dardenne | nominated |
+| 2016 | Astaire Awards | William Youmans | nominated |
+| 2016 | Astaire Awards | Michael X. Martin | nominated |
+| 2016 | Astaire Awards | Sandra DeNise | nominated |
+| 2016 | Astaire Awards | Sarah Jane Shanks | nominated |
+| 2016 | Astaire Awards | Tony Roach | nominated |
+| 2016 | Astaire Awards | Max Chernin | nominated |
+| 2016 | Astaire Awards | Patrick Cummings | nominated |
+| 2016 | Astaire Awards | Josh Rhodes | nominated |
+| 2016 | Drama Desk Award | Steve Martin | won |
+| 2016 | Drama Desk Award | Edie Brickell | won |
+| 2016 | Drama Desk Award | Nevin Steinberg | nominated |
+| 2016 | Drama Desk Award | Jane Greenwood | nominated |
+| 2016 | Drama Desk Award | August Eriksmoen | nominated |
+| 2016 | Drama Desk Award | A.J. Shively | nominated |
+| 2016 | Drama Desk Award | Paul Alexander Nolan | nominated |
+| 2016 | Drama Desk Award | Carmen Cusack | nominated |
+| 2016 | Drama League | Bright Star | nominated |
+| 2016 | Outer Critics Circle | Bright Star | won |
+| 2016 | Outer Critics Circle | Walter Bobbie | nominated |
+| 2016 | Outer Critics Circle | Jane Greenwood | nominated |
+| 2016 | Outer Critics Circle | Josh Rhodes | nominated |
+| 2016 | Outer Critics Circle | Bright Star | won |
+| 2016 | Outer Critics Circle | Bright Star | nominated |
+| 2016 | Outer Critics Circle | Carmen Cusack | nominated |
+| 2016 | Theatre World Awards | Carmen Cusack | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

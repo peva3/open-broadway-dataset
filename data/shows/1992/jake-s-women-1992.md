@@ -465,7 +465,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-323996-1992-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -480,7 +480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jakes-women-neil-simon-theatre-vault-0000000858"
   - id: "playbill-323996-1992-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1992
     category: "Theatre World Award"
     result: "won"
@@ -495,7 +495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jakes-women-neil-simon-theatre-vault-0000000858"
   - id: "playbill-323996-1992-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1992
     category: "Theatre World Award"
     result: "won"
@@ -703,9 +703,9 @@ Awards: 2 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actor (Play) | Alan Alda | nominated |
-| 1992 | Outstanding Actor in a Play | Alan Alda | nominated |
-| 1992 | Theatre World Award | Helen Shaver | won |
-| 1992 | Theatre World Award | Talia Balsam | won |
+| 1992 | Outer Critics Circle | Alan Alda | nominated |
+| 1992 | Theatre World Awards | Helen Shaver | won |
+| 1992 | Theatre World Awards | Talia Balsam | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

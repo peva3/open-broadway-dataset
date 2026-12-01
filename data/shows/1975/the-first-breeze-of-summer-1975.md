@@ -320,7 +320,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-323294-1975-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 1975
     category: "John Gassner Award"
     result: "won"
@@ -507,7 +507,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Play | The First Breeze of Summer | nominated |
-| 1975 | John Gassner Award | Leslie Lee | won |
+| 1975 | Outer Critics Circle | Leslie Lee | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

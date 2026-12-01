@@ -305,7 +305,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-322132-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -320,7 +320,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-god-brown-lyceum-theatre-vault-0000007133"
   - id: "playbill-322132-1973-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -335,7 +335,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-god-brown-lyceum-theatre-vault-0000007133"
   - id: "playbill-322132-1973-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Director"
     result: "won"
@@ -516,9 +516,9 @@ Awards: 3 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actress (Featured Role – Play) | Katherine Helmond | nominated |
-| 1973 | Outstanding Performance | John McMartin | won |
-| 1973 | Outstanding Performance | John Glover | won |
-| 1973 | Outstanding Director | Harold Prince | won |
+| 1973 | Drama Desk Award | John McMartin | won |
+| 1973 | Drama Desk Award | John Glover | won |
+| 1973 | Drama Desk Award | Harold Prince | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

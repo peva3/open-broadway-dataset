@@ -623,7 +623,7 @@ synopsis:
   url: "https://playbill.com/production/once-upon-a-mattress-broadway-hudson-theatre-2024"
 awards:
   - id: "playbill-pb-onceuponamattress-2024-08-04-2025-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -638,7 +638,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-upon-a-mattress-broadway-hudson-theatre-2024"
   - id: "playbill-pb-onceuponamattress-2024-08-04-2025-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -653,7 +653,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-upon-a-mattress-broadway-hudson-theatre-2024"
   - id: "playbill-pb-onceuponamattress-2024-08-04-2025-outstanding-featured-performance-in-a-musical-00"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Featured Performance in a Musical"
     result: "won"
@@ -668,7 +668,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-upon-a-mattress-broadway-hudson-theatre-2024"
   - id: "playbill-pb-onceuponamattress-2024-08-04-2025-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -683,7 +683,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-upon-a-mattress-broadway-hudson-theatre-2024"
   - id: "playbill-pb-onceuponamattress-2024-08-04-2025-outstanding-revival-of-a-musical-02"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -698,7 +698,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-upon-a-mattress-broadway-hudson-theatre-2024"
   - id: "playbill-pb-onceuponamattress-2024-08-04-2025-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -950,12 +950,12 @@ Awards: 1 win, 5 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2025 | Outstanding Revival of a Musical | Once Upon a Mattress | nominated |
-| 2025 | Outstanding Lead Performance in a Musical | Sutton Foster | nominated |
-| 2025 | Outstanding Featured Performance in a Musical | Michael Urie | won |
-| 2025 | Outstanding Revival of a Musical | Once Upon a Mattress | nominated |
-| 2025 | Outstanding Revival of a Musical | Once Upon a Mattress | nominated |
-| 2025 | Outstanding Featured Performer in a Broadway Musical | Michael Urie | nominated |
+| 2025 | Drama Desk Award | Once Upon a Mattress | nominated |
+| 2025 | Drama Desk Award | Sutton Foster | nominated |
+| 2025 | Drama Desk Award | Michael Urie | won |
+| 2025 | Drama League | Once Upon a Mattress | nominated |
+| 2025 | Outer Critics Circle | Once Upon a Mattress | nominated |
+| 2025 | Outer Critics Circle | Michael Urie | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -695,7 +695,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-324690-2009-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -710,7 +710,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176"
   - id: "playbill-324690-2009-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -725,7 +725,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176"
   - id: "playbill-324690-2009-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -740,7 +740,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176"
   - id: "playbill-324690-2009-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -755,7 +755,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176"
   - id: "playbill-324690-2009-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -770,7 +770,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176"
   - id: "playbill-324690-2009-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1043,12 +1043,12 @@ Awards: 0 wins, 8 nominations.
 | --- | --- | --- | --- |
 | 2009 | Choreographer | Randy Skinner | nominated |
 | 2009 | Orchestrations | Larry Blank | nominated |
-| 2009 | Outstanding Director of a Musical | Walter Bobbie | nominated |
-| 2009 | Outstanding Set Design for a Musical | Anna Louizos | nominated |
-| 2009 | Outstanding Sound Design | Acme Sound Partners | nominated |
-| 2009 | Outstanding Costume Design | Carrie F. Robbins | nominated |
-| 2009 | Outstanding Orchestrations | Larry Blank | nominated |
-| 2009 | Outstanding Choreography | Randy Skinner | nominated |
+| 2009 | Drama Desk Award | Walter Bobbie | nominated |
+| 2009 | Drama Desk Award | Anna Louizos | nominated |
+| 2009 | Drama Desk Award | Acme Sound Partners | nominated |
+| 2009 | Drama Desk Award | Carrie F. Robbins | nominated |
+| 2009 | Drama Desk Award | Larry Blank | nominated |
+| 2009 | Drama Desk Award | Randy Skinner | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

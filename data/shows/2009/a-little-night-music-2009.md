@@ -993,7 +993,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324694-2010-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1008,7 +1008,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
   - id: "playbill-324694-2010-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1023,7 +1023,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
   - id: "playbill-324694-2010-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1038,7 +1038,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
   - id: "playbill-324694-2010-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1053,7 +1053,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
   - id: "playbill-324694-2010-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1068,7 +1068,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
   - id: "playbill-324694-2010-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1083,7 +1083,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
   - id: "playbill-324694-2010-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1407,13 +1407,13 @@ Awards: 3 wins, 8 nominations.
 | 2010 | Actress (Featured Role – Musical) | Angela Lansbury | nominated |
 | 2010 | Revival (Musical) | A Little Night Music | nominated |
 | 2010 | Sound Design (Musical) | Dan Moses Schreier and Gareth Owen | nominated |
-| 2010 | Outstanding Featured Actress in a Musical | Angela Lansbury | nominated |
-| 2010 | Outstanding Revival of a Musical | A Little Night Music | nominated |
-| 2010 | Outstanding Actress in a Musical | Catherine Zeta-Jones | won |
-| 2010 | Distinguished Revival of a Musical | A Little Night Music | nominated |
-| 2010 | Outstanding Featured Actress in a Musical | Angela Lansbury | nominated |
-| 2010 | Outstanding Actress in a Musical | Catherine Zeta-Jones | won |
-| 2010 | Outstanding Revival of a Musical | A Little Night Music | nominated |
+| 2010 | Drama Desk Award | Angela Lansbury | nominated |
+| 2010 | Drama Desk Award | A Little Night Music | nominated |
+| 2010 | Drama Desk Award | Catherine Zeta-Jones | won |
+| 2010 | Drama League | A Little Night Music | nominated |
+| 2010 | Outer Critics Circle | Angela Lansbury | nominated |
+| 2010 | Outer Critics Circle | Catherine Zeta-Jones | won |
+| 2010 | Outer Critics Circle | A Little Night Music | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

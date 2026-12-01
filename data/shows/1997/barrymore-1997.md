@@ -371,7 +371,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-324078-1997-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -386,7 +386,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/barrymore-music-box-theatre-vault-0000002578"
   - id: "playbill-324078-1997-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -577,8 +577,8 @@ Awards: 3 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actor (Play) | Christopher Plummer | won |
-| 1997 | Outstanding Actor in a Play | Christopher Plummer | won |
-| 1997 | Outstanding Actor in a Play | Christopher Plummer | won |
+| 1997 | Drama Desk Award | Christopher Plummer | won |
+| 1997 | Outer Critics Circle | Christopher Plummer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

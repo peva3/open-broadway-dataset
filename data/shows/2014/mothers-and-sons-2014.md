@@ -392,7 +392,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330823-2014-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mothers-and-sons-john-golden-theatre-vault-0000014048"
   - id: "playbill-330823-2014-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mothers-and-sons-john-golden-theatre-vault-0000014048"
   - id: "playbill-330823-2014-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -622,9 +622,9 @@ Awards: 0 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 2014 | Actress (Play) | Tyne Daly | nominated |
 | 2014 | Play | Mothers and Sons | nominated |
-| 2014 | Outstanding Actress in a Play | Tyne Daly | nominated |
-| 2014 | Distinguished Production of a Play | Mothers and Sons | nominated |
-| 2014 | Outstanding Actress in a Play | Tyne Daly | nominated |
+| 2014 | Drama Desk Award | Tyne Daly | nominated |
+| 2014 | Drama League | Mothers and Sons | nominated |
+| 2014 | Outer Critics Circle | Tyne Daly | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

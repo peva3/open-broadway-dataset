@@ -678,7 +678,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-10719-2007-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -693,7 +693,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Orchestrations"
     result: "won"
@@ -708,7 +708,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Musical"
     result: "nominated"
@@ -723,7 +723,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -738,7 +738,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -753,7 +753,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -768,7 +768,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Choreography"
     result: "nominated"
@@ -783,7 +783,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -798,7 +798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -813,7 +813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -828,7 +828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -843,7 +843,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -858,7 +858,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -873,7 +873,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -888,7 +888,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -903,7 +903,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -918,7 +918,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
   - id: "playbill-10719-2007-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1204,23 +1204,23 @@ Awards: 4 wins, 17 nominations.
 | 2007 | Actress (Musical) | Donna Murphy | nominated |
 | 2007 | Actor (Featured Role – Musical) | David Pittu | nominated |
 | 2007 | Orchestrations | Jonathan Tunick | nominated |
-| 2007 | Outstanding Book of a Musical | Alfred Uhry | nominated |
-| 2007 | Outstanding Orchestrations | Jonathan Tunick | won |
-| 2007 | Outstanding Musical | Lovemusik | nominated |
-| 2007 | Outstanding Actor in a Musical | Michael Cerveris | nominated |
-| 2007 | Outstanding Actress in a Musical | Donna Murphy | won |
-| 2007 | Outstanding Featured Actor in a Musical | David Pittu | nominated |
-| 2007 | Outstanding Choreography | Patricia Birch | nominated |
-| 2007 | Outstanding Costume Design | Judith Dolan | nominated |
-| 2007 | Outstanding Director of a Musical | Harold Prince | nominated |
-| 2007 | Outstanding Lighting Design | Howell Binkley | nominated |
-| 2007 | Outstanding Set Design for a Musical | Beowulf Boritt | nominated |
-| 2007 | Outstanding Sound Design | Duncan Edwards | nominated |
-| 2007 | Outstanding Costume Design | Judith Dolan | nominated |
-| 2007 | Outstanding Actor in a Musical | Michael Cerveris | nominated |
-| 2007 | Outstanding Actress in a Musical | Donna Murphy | won |
-| 2007 | Outstanding Featured Actor in a Musical | David Pittu | won |
-| 2007 | Outstanding New Broadway Musical | Lovemusik | nominated |
+| 2007 | Drama Desk Award | Alfred Uhry | nominated |
+| 2007 | Drama Desk Award | Jonathan Tunick | won |
+| 2007 | Drama Desk Award | Lovemusik | nominated |
+| 2007 | Drama Desk Award | Michael Cerveris | nominated |
+| 2007 | Drama Desk Award | Donna Murphy | won |
+| 2007 | Drama Desk Award | David Pittu | nominated |
+| 2007 | Drama Desk Award | Patricia Birch | nominated |
+| 2007 | Drama Desk Award | Judith Dolan | nominated |
+| 2007 | Drama Desk Award | Harold Prince | nominated |
+| 2007 | Drama Desk Award | Howell Binkley | nominated |
+| 2007 | Drama Desk Award | Beowulf Boritt | nominated |
+| 2007 | Drama Desk Award | Duncan Edwards | nominated |
+| 2007 | Outer Critics Circle | Judith Dolan | nominated |
+| 2007 | Outer Critics Circle | Michael Cerveris | nominated |
+| 2007 | Outer Critics Circle | Donna Murphy | won |
+| 2007 | Outer Critics Circle | David Pittu | won |
+| 2007 | Outer Critics Circle | Lovemusik | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

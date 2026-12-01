@@ -1539,7 +1539,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
   - id: "playbill-3516-1985-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1554,7 +1554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1569,7 +1569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1584,7 +1584,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Lyrics"
     result: "won"
@@ -1599,7 +1599,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1614,7 +1614,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Music"
     result: "won"
@@ -1629,7 +1629,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1644,7 +1644,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1659,7 +1659,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1674,7 +1674,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1689,7 +1689,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Set Design"
     result: "won"
@@ -1704,7 +1704,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-featured-actor-in-a-musical-03"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1719,7 +1719,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1734,7 +1734,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1749,7 +1749,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
   - id: "playbill-3516-1985-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1985
     category: "Theatre World Award"
     result: "won"
@@ -2079,21 +2079,21 @@ Awards: 16 wins, 9 nominations.
 | 1985 | Musical | Big River | won |
 | 1985 | Original Musical Score | Big River | won |
 | 1985 | Scenic Designer | Heidi Landesman | won |
-| 1985 | Outstanding Actor in a Musical | Daniel Jenkins | nominated |
-| 1985 | Outstanding Costume Design | Patricia McGourty | nominated |
-| 1985 | Outstanding Featured Actor in a Musical | Bob Gunton | nominated |
-| 1985 | Outstanding Lyrics | Roger Miller | won |
-| 1985 | Outstanding Lighting Design | Richard Riddell | won |
-| 1985 | Outstanding Music | Roger Miller | won |
-| 1985 | Outstanding Actor in a Musical | Ron Richardson | won |
-| 1985 | Outstanding Featured Actor in a Musical | John Goodman | nominated |
-| 1985 | Outstanding Featured Actor in a Musical | John Short | nominated |
-| 1985 | Outstanding Featured Actress in a Musical | Patti Cohenour | nominated |
-| 1985 | Outstanding Set Design | Heidi Ettinger | won |
-| 1985 | Outstanding Featured Actor in a Musical | René Auberjonois | won |
-| 1985 | Outstanding Orchestrations | Danny Troob | won |
-| 1985 | Outstanding Orchestrations | Steve Margoshes | won |
-| 1985 | Theatre World Award | Patti Cohenour | won |
+| 1985 | Drama Desk Award | Daniel Jenkins | nominated |
+| 1985 | Drama Desk Award | Patricia McGourty | nominated |
+| 1985 | Drama Desk Award | Bob Gunton | nominated |
+| 1985 | Drama Desk Award | Roger Miller | won |
+| 1985 | Drama Desk Award | Richard Riddell | won |
+| 1985 | Drama Desk Award | Roger Miller | won |
+| 1985 | Drama Desk Award | Ron Richardson | won |
+| 1985 | Drama Desk Award | John Goodman | nominated |
+| 1985 | Drama Desk Award | John Short | nominated |
+| 1985 | Drama Desk Award | Patti Cohenour | nominated |
+| 1985 | Drama Desk Award | Heidi Ettinger | won |
+| 1985 | Drama Desk Award | René Auberjonois | won |
+| 1985 | Drama Desk Award | Danny Troob | won |
+| 1985 | Drama Desk Award | Steve Margoshes | won |
+| 1985 | Theatre World Awards | Patti Cohenour | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

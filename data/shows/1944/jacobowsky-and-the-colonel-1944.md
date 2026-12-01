@@ -356,7 +356,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322663-1944-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1944
     category: "Best Foreign Play"
     result: "won"
@@ -371,7 +371,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jacobowsky-and-the-colonel-martin-beck-theatre-vault-0000008300"
   - id: "playbill-322663-1944-best-foreign-play-01"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1944
     category: "Best Foreign Play"
     result: "won"
@@ -562,8 +562,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1944 | Best Foreign Play | Franz Werfel | won |
-| 1944 | Best Foreign Play | S. N. Behrman | won |
+| 1944 | New York Drama Critics' Circle | Franz Werfel | won |
+| 1944 | New York Drama Critics' Circle | S. N. Behrman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

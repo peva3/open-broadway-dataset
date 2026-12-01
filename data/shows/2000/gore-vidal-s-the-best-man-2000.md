@@ -547,7 +547,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-311859-2001-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -562,7 +562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-man-virginia-theatre-vault-0000005233"
   - id: "playbill-311859-2001-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -577,7 +577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-man-virginia-theatre-vault-0000005233"
   - id: "playbill-311859-2001-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -592,7 +592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-man-virginia-theatre-vault-0000005233"
   - id: "playbill-311859-2001-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -607,7 +607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-man-virginia-theatre-vault-0000005233"
   - id: "playbill-311859-2001-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2001
     category: "Theatre World Award"
     result: "won"
@@ -842,11 +842,11 @@ Awards: 3 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Revival (Play) | Gore Vidal's The Best Man | nominated |
-| 2001 | Outstanding Revival of a Play | The Best Man | won |
-| 2001 | Outstanding Actress in a Play | Michael Learned | nominated |
-| 2001 | Outstanding Revival of a Play | The Best Man | won |
-| 2001 | Outstanding Featured Actor in a Play | Charles Durning | nominated |
-| 2001 | Theatre World Award | Chris Noth | won |
+| 2001 | Drama Desk Award | The Best Man | won |
+| 2001 | Outer Critics Circle | Michael Learned | nominated |
+| 2001 | Outer Critics Circle | The Best Man | won |
+| 2001 | Outer Critics Circle | Charles Durning | nominated |
+| 2001 | Theatre World Awards | Chris Noth | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

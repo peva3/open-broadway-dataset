@@ -307,7 +307,7 @@ synopsis:
   url: "https://playbill.com/production/the-gin-game-john-golden-theatre-vault-0000014119"
 awards:
   - id: "playbill-331277-2016-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -495,7 +495,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2016 | Distinguished Revival of a Play | The Gin Game | nominated |
+| 2016 | Drama League | The Gin Game | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

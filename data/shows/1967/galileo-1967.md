@@ -238,7 +238,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322085-1967-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1967
     category: "Outstanding Director of a Play"
     result: "won"
@@ -400,7 +400,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1967 | Outstanding Director of a Play | Galileo | won |
+| 1967 | Outer Critics Circle | Galileo | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

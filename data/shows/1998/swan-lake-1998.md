@@ -977,7 +977,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-7398-1999-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1999
     category: "Unique Theatrical Experience"
     result: "won"
@@ -992,7 +992,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
   - id: "playbill-7398-1999-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -1007,7 +1007,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
   - id: "playbill-7398-1999-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Costume Design"
     result: "won"
@@ -1022,7 +1022,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
   - id: "playbill-7398-1999-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Choreography"
     result: "won"
@@ -1037,7 +1037,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
   - id: "playbill-7398-1999-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1052,7 +1052,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
   - id: "playbill-7398-1999-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1999
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -1067,7 +1067,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
   - id: "playbill-7398-1999-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1082,7 +1082,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
   - id: "playbill-7398-1999-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Costume Design"
     result: "won"
@@ -1097,7 +1097,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
   - id: "playbill-7398-1999-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Choreography"
     result: "won"
@@ -1112,7 +1112,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
   - id: "playbill-7398-1999-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1412,16 +1412,16 @@ Awards: 11 wins, 4 nominations.
 | 1999 | Costume Designer | Lez Brotherston | won |
 | 1999 | Director (Musical) | Matthew Bourne | won |
 | 1999 | Orchestrations | David Cullen | nominated |
-| 1999 | Unique Theatrical Experience | Swan Lake | won |
-| 1999 | Outstanding Set Design for a Musical | Lez Brotherston | won |
-| 1999 | Outstanding Costume Design | Lez Brotherston | won |
-| 1999 | Outstanding Choreography | Matthew Bourne | won |
-| 1999 | Outstanding Director of a Musical | Matthew Bourne | won |
-| 1999 | Distinguished Production of a Revival | Swan Lake | nominated |
-| 1999 | Outstanding Director of a Musical | Matthew Bourne | won |
-| 1999 | Outstanding Costume Design | Lez Brotherston | won |
-| 1999 | Outstanding Choreography | Matthew Bourne | won |
-| 1999 | Outstanding New Broadway Musical | Swan Lake | nominated |
+| 1999 | Drama Desk Award | Swan Lake | won |
+| 1999 | Drama Desk Award | Lez Brotherston | won |
+| 1999 | Drama Desk Award | Lez Brotherston | won |
+| 1999 | Drama Desk Award | Matthew Bourne | won |
+| 1999 | Drama Desk Award | Matthew Bourne | won |
+| 1999 | Drama League | Swan Lake | nominated |
+| 1999 | Outer Critics Circle | Matthew Bourne | won |
+| 1999 | Outer Critics Circle | Lez Brotherston | won |
+| 1999 | Outer Critics Circle | Matthew Bourne | won |
+| 1999 | Outer Critics Circle | Swan Lake | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

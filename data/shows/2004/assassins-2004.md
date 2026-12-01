@@ -805,7 +805,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-3310-2004-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -820,7 +820,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Orchestrations"
     result: "won"
@@ -835,7 +835,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -850,7 +850,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Sound Design"
     result: "won"
@@ -865,7 +865,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -880,7 +880,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Lighting Design"
     result: "won"
@@ -895,7 +895,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Lighting Design"
     result: "won"
@@ -910,7 +910,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -925,7 +925,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Revival of a Musical"
     result: "won"
@@ -940,7 +940,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -955,7 +955,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-outstanding-lighting-design-02"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Lighting Design"
     result: "won"
@@ -970,7 +970,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-outstanding-lighting-design-03"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Lighting Design"
     result: "won"
@@ -985,7 +985,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1000,7 +1000,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
   - id: "playbill-3310-2004-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2004
     category: "Theatre World Award"
     result: "won"
@@ -1302,20 +1302,20 @@ Awards: 15 wins, 6 nominations.
 | 2004 | Orchestrations | Michael Starobin | won |
 | 2004 | Revival (Musical) | Assassins | won |
 | 2004 | Scenic Designer | Robert Brill | nominated |
-| 2004 | Outstanding Featured Actor in a Musical | Marc Kudisch | nominated |
-| 2004 | Outstanding Orchestrations | Michael Starobin | won |
-| 2004 | Outstanding Revival of a Musical | Assassins | won |
-| 2004 | Outstanding Sound Design | Dan Moses Schreier | won |
-| 2004 | Outstanding Director of a Musical | Joe Mantello | nominated |
-| 2004 | Outstanding Lighting Design | Jules Fisher | won |
-| 2004 | Outstanding Lighting Design | Peggy Eisenhauer | won |
-| 2004 | Outstanding Set Design for a Musical | Robert Brill | nominated |
-| 2004 | Distinguished Revival of a Musical | Assassins | won |
-| 2004 | Outstanding Featured Actor in a Musical | Michael Cerveris | won |
-| 2004 | Outstanding Lighting Design | Jules Fisher | won |
-| 2004 | Outstanding Lighting Design | Peggy Eisenhauer | won |
-| 2004 | Outstanding Revival of a Musical | Assassins | nominated |
-| 2004 | Theatre World Award | Alexander Gemignani | won |
+| 2004 | Drama Desk Award | Marc Kudisch | nominated |
+| 2004 | Drama Desk Award | Michael Starobin | won |
+| 2004 | Drama Desk Award | Assassins | won |
+| 2004 | Drama Desk Award | Dan Moses Schreier | won |
+| 2004 | Drama Desk Award | Joe Mantello | nominated |
+| 2004 | Drama Desk Award | Jules Fisher | won |
+| 2004 | Drama Desk Award | Peggy Eisenhauer | won |
+| 2004 | Drama Desk Award | Robert Brill | nominated |
+| 2004 | Drama League | Assassins | won |
+| 2004 | Outer Critics Circle | Michael Cerveris | won |
+| 2004 | Outer Critics Circle | Jules Fisher | won |
+| 2004 | Outer Critics Circle | Peggy Eisenhauer | won |
+| 2004 | Outer Critics Circle | Assassins | nominated |
+| 2004 | Theatre World Awards | Alexander Gemignani | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

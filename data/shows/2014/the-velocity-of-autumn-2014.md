@@ -288,7 +288,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330572-2014-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -476,7 +476,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actress (Play) | Estelle Parsons | nominated |
-| 2014 | Outstanding Actress in a Play | Estelle Parsons | nominated |
+| 2014 | Outer Critics Circle | Estelle Parsons | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

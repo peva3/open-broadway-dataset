@@ -117,7 +117,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-324026-1994-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -267,7 +267,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1994 | Outstanding Solo Performance | Spalding Gray | nominated |
+| 1994 | Drama Desk Award | Spalding Gray | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

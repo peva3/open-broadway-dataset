@@ -503,7 +503,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-6268-1980-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Musical"
     result: "nominated"
@@ -518,7 +518,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
   - id: "playbill-6268-1980-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -533,7 +533,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
   - id: "playbill-6268-1980-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -548,7 +548,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
   - id: "playbill-6268-1980-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -563,7 +563,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
   - id: "playbill-6268-1980-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -578,7 +578,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
   - id: "playbill-6268-1980-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -593,7 +593,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
   - id: "playbill-6268-1980-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1980
     category: "Theatre World Award"
     result: "won"
@@ -823,13 +823,13 @@ Awards: 1 win, 6 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1980 | Outstanding Musical | The 1940's Radio Hour | nominated |
-| 1980 | Outstanding Featured Actress in a Musical | Crissy Wilzak | nominated |
-| 1980 | Outstanding Costume Design | William Ivey Long | nominated |
-| 1980 | Outstanding Featured Actor in a Musical | Joe Grifasi | nominated |
-| 1980 | Outstanding Director of a Musical | Walton Jones | nominated |
-| 1980 | Outstanding Featured Actor in a Musical | Jeff Keller | nominated |
-| 1980 | Theatre World Award | Stephen James | won |
+| 1980 | Drama Desk Award | The 1940's Radio Hour | nominated |
+| 1980 | Drama Desk Award | Crissy Wilzak | nominated |
+| 1980 | Drama Desk Award | William Ivey Long | nominated |
+| 1980 | Drama Desk Award | Joe Grifasi | nominated |
+| 1980 | Drama Desk Award | Walton Jones | nominated |
+| 1980 | Drama Desk Award | Jeff Keller | nominated |
+| 1980 | Theatre World Awards | Stephen James | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

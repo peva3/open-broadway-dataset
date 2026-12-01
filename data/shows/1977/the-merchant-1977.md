@@ -375,7 +375,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323361-1978-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding New Play"
     result: "nominated"
@@ -585,7 +585,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1978 | Outstanding New Play | The Merchant | nominated |
+| 1978 | Drama Desk Award | The Merchant | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

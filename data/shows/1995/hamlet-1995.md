@@ -565,7 +565,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
   - id: "playbill-324425-1995-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -580,7 +580,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamlet-belasco-theatre-vault-0000010769"
   - id: "playbill-324425-1995-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -595,7 +595,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamlet-belasco-theatre-vault-0000010769"
   - id: "playbill-324425-1995-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -610,7 +610,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamlet-belasco-theatre-vault-0000010769"
   - id: "playbill-324425-1995-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1995
     category: "Theatre World Award"
     result: "won"
@@ -849,10 +849,10 @@ Awards: 4 wins, 2 nominations.
 | --- | --- | --- | --- |
 | 1995 | Actor (Play) | Ralph Fiennes | won |
 | 1995 | Revival (Play) | Hamlet | nominated |
-| 1995 | Outstanding Featured Actress in a Play | Tara FitzGerald | won |
-| 1995 | Outstanding Actor in a Play | Ralph Fiennes | won |
-| 1995 | Outstanding Revival of a Play | Hamlet | nominated |
-| 1995 | Theatre World Award | Ralph Fiennes | won |
+| 1995 | Drama Desk Award | Tara FitzGerald | won |
+| 1995 | Drama Desk Award | Ralph Fiennes | won |
+| 1995 | Outer Critics Circle | Hamlet | nominated |
+| 1995 | Theatre World Awards | Ralph Fiennes | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

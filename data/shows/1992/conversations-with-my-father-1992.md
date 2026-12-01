@@ -713,7 +713,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-324003-1992-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -728,7 +728,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/conversations-with-my-father-royale-theatre-vault-0000010196"
   - id: "playbill-324003-1992-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Director"
     result: "nominated"
@@ -743,7 +743,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/conversations-with-my-father-royale-theatre-vault-0000010196"
   - id: "playbill-324003-1992-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -974,9 +974,9 @@ Awards: 2 wins, 4 nominations.
 | 1992 | Actor (Play) | Judd Hirsch | won |
 | 1992 | Actor (Featured Role – Play) | Tony Shalhoub | nominated |
 | 1992 | Director (Play) | Daniel Sullivan | nominated |
-| 1992 | Outstanding Actor in a Play | Judd Hirsch | won |
-| 1992 | Outstanding Director | Daniel Sullivan | nominated |
-| 1992 | Outstanding New Broadway Play | Conversations with My Father | nominated |
+| 1992 | Outer Critics Circle | Judd Hirsch | won |
+| 1992 | Outer Critics Circle | Daniel Sullivan | nominated |
+| 1992 | Outer Critics Circle | Conversations with My Father | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -830,7 +830,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
   - id: "playbill-7910-1953-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1953
     category: "Best Musical"
     result: "won"
@@ -845,7 +845,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
   - id: "playbill-7910-1953-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1953
     category: "Best Musical"
     result: "won"
@@ -860,7 +860,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
   - id: "playbill-7910-1953-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1953
     category: "Best Musical"
     result: "won"
@@ -875,7 +875,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
   - id: "playbill-7910-1953-best-musical-03"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1953
     category: "Best Musical"
     result: "won"
@@ -890,7 +890,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
   - id: "playbill-7910-1953-best-musical-04"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1953
     category: "Best Musical"
     result: "won"
@@ -905,7 +905,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
   - id: "playbill-7910-1953-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1953
     category: "Outstanding Musical"
     result: "won"
@@ -920,7 +920,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
   - id: "playbill-7910-1953-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -1206,13 +1206,13 @@ Awards: 13 wins, 0 nominations.
 | 1953 | Musical | Wonderful Town | won |
 | 1953 | Producer (Musical) | Robert Fryer | won |
 | 1953 | Scenic Designer | Raoul Pene Du Bois | won |
-| 1953 | Best Musical | Adolph Green | won |
-| 1953 | Best Musical | Betty Comden | won |
-| 1953 | Best Musical | Leonard Bernstein | won |
-| 1953 | Best Musical | Joseph A. Fields | won |
-| 1953 | Best Musical | Jerome Chodorov | won |
-| 1953 | Outstanding Musical | Wonderful Town | won |
-| 1953 | Theatre World Award | Edie Adams | won |
+| 1953 | New York Drama Critics' Circle | Adolph Green | won |
+| 1953 | New York Drama Critics' Circle | Betty Comden | won |
+| 1953 | New York Drama Critics' Circle | Leonard Bernstein | won |
+| 1953 | New York Drama Critics' Circle | Joseph A. Fields | won |
+| 1953 | New York Drama Critics' Circle | Jerome Chodorov | won |
+| 1953 | Outer Critics Circle | Wonderful Town | won |
+| 1953 | Theatre World Awards | Edie Adams | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

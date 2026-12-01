@@ -1049,7 +1049,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-3137-2005-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1064,7 +1064,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-shook-up-palace-theatre-vault-0000009141"
   - id: "playbill-3137-2005-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1079,7 +1079,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-shook-up-palace-theatre-vault-0000009141"
   - id: "playbill-3137-2005-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1094,7 +1094,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-shook-up-palace-theatre-vault-0000009141"
   - id: "playbill-3137-2005-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1109,7 +1109,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-shook-up-palace-theatre-vault-0000009141"
   - id: "playbill-3137-2005-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2005
     category: "Theatre World Award"
     result: "won"
@@ -1444,11 +1444,11 @@ Awards: 1 win, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2005 | Outstanding Set Design for a Musical | David Rockwell | nominated |
-| 2005 | Outstanding Actress in a Musical | Jenn Gambatese | nominated |
-| 2005 | Outstanding Actor in a Musical | Cheyenne Jackson | nominated |
-| 2005 | Outstanding New Broadway Musical | All Shook Up | nominated |
-| 2005 | Theatre World Award | Cheyenne Jackson | won |
+| 2005 | Drama Desk Award | David Rockwell | nominated |
+| 2005 | Outer Critics Circle | Jenn Gambatese | nominated |
+| 2005 | Outer Critics Circle | Cheyenne Jackson | nominated |
+| 2005 | Outer Critics Circle | All Shook Up | nominated |
+| 2005 | Theatre World Awards | Cheyenne Jackson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

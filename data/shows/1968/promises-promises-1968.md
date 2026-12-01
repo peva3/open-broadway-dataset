@@ -1070,7 +1070,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
   - id: "playbill-6785-1969-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -1085,7 +1085,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/promises-promises-shubert-theatre-vault-0000010478"
   - id: "playbill-6785-1969-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -1100,7 +1100,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/promises-promises-shubert-theatre-vault-0000010478"
   - id: "playbill-6785-1969-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Music"
     result: "won"
@@ -1115,7 +1115,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/promises-promises-shubert-theatre-vault-0000010478"
   - id: "playbill-6785-1969-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1969
     category: "Theatre World Award"
     result: "won"
@@ -1130,7 +1130,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/promises-promises-shubert-theatre-vault-0000010478"
   - id: "playbill-6785-1969-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1969
     category: "Theatre World Award"
     result: "won"
@@ -1467,11 +1467,11 @@ Awards: 7 wins, 6 nominations.
 | 1969 | Choreographer | Michael Bennett | nominated |
 | 1969 | Director (Musical) | Robert Moore | nominated |
 | 1969 | Musical | Promises, Promises | nominated |
-| 1969 | Outstanding Performance | Jerry Orbach | won |
-| 1969 | Outstanding Performance | Marian Mercer | won |
-| 1969 | Outstanding Music | Burt Bacharach | won |
-| 1969 | Theatre World Award | Marian Mercer | won |
-| 1969 | Theatre World Award | Jill O'Hara | won |
+| 1969 | Drama Desk Award | Jerry Orbach | won |
+| 1969 | Drama Desk Award | Marian Mercer | won |
+| 1969 | Drama Desk Award | Burt Bacharach | won |
+| 1969 | Theatre World Awards | Marian Mercer | won |
+| 1969 | Theatre World Awards | Jill O'Hara | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

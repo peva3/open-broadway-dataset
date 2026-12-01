@@ -415,7 +415,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329800-2010-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -430,7 +430,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brief-encounter-studio-54-vault-0000013662"
   - id: "playbill-329800-2011-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -445,7 +445,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brief-encounter-studio-54-vault-0000013662"
   - id: "playbill-329800-2011-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Set Design"
     result: "won"
@@ -460,7 +460,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brief-encounter-studio-54-vault-0000013662"
   - id: "playbill-329800-2011-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -695,10 +695,10 @@ Awards: 1 win, 5 nominations.
 | --- | --- | --- | --- |
 | 2011 | Actress (Play) | Hannah Yelland | nominated |
 | 2011 | Sound Design (Play) | Simon Baker | nominated |
-| 2010 | Distinguished Production of a Musical | Brief Encounter | nominated |
-| 2011 | Outstanding Lighting Design | Malcolm Rippeth | nominated |
-| 2011 | Outstanding Set Design | Neil Murray | won |
-| 2011 | Outstanding Director of a Play | Emma Rice | nominated |
+| 2010 | Drama League | Brief Encounter | nominated |
+| 2011 | Outer Critics Circle | Malcolm Rippeth | nominated |
+| 2011 | Outer Critics Circle | Neil Murray | won |
+| 2011 | Outer Critics Circle | Emma Rice | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

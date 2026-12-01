@@ -222,7 +222,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-6551-1996-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding Solo Performance"
     result: "won"
@@ -412,7 +412,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1996 | Outstanding Solo Performance | Patti LuPone | won |
+| 1996 | Outer Critics Circle | Patti LuPone | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

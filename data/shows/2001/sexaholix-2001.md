@@ -203,7 +203,7 @@ synopsis:
   url: "https://playbill.com/production/sexaholix-royale-theatre-vault-0000010185"
 awards:
   - id: "playbill-11514-2002-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -381,7 +381,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2002 | Outstanding Solo Performance | John Leguizamo | nominated |
+| 2002 | Outer Critics Circle | John Leguizamo | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

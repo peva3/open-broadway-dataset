@@ -775,7 +775,7 @@ synopsis:
   url: "https://playbill.com/production/girl-from-the-north-countrybelasco-theatre-2019-2020"
 awards:
   - id: "playbill-333145-2020-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1049,7 +1049,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2020 | Outstanding Production of a Musical | Conor McPherson | nominated |
+| 2020 | Drama League | Conor McPherson | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

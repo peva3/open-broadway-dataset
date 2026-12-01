@@ -569,7 +569,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-314533-1939-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1939
     category: "Best American Play"
     result: "nominated"
@@ -584,7 +584,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/our-town-henry-millers-theatre-vault-0000002470"
   - id: "playbill-314533-1938-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1938
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -807,8 +807,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1939 | Best American Play | Thornton Wilder | nominated |
-| 1938 | Pulitzer Prize for Drama | Thornton Wilder | won |
+| 1939 | New York Drama Critics' Circle | Thornton Wilder | nominated |
+| 1938 | Pulitzer Prize | Thornton Wilder | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

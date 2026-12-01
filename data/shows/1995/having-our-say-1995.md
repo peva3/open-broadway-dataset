@@ -438,7 +438,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
   - id: "playbill-324050-1995-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -453,7 +453,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/having-our-say-booth-theatre-vault-0000001675"
   - id: "playbill-324050-1995-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -657,8 +657,8 @@ Awards: 0 wins, 5 nominations.
 | 1995 | Actress (Play) | Mary Alice | nominated |
 | 1995 | Director (Play) | Emily Mann | nominated |
 | 1995 | Play | Having Our Say | nominated |
-| 1995 | Outstanding Actress in a Play | Mary Alice | nominated |
-| 1995 | Outstanding New Broadway Play | Having Our Say | nominated |
+| 1995 | Drama Desk Award | Mary Alice | nominated |
+| 1995 | Outer Critics Circle | Having Our Say | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -712,7 +712,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-311662-1999-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Music in a Play"
     result: "won"
@@ -727,7 +727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-vivian-beaumont-theatre-vault-0000011234"
   - id: "playbill-311662-1999-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -742,7 +742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-vivian-beaumont-theatre-vault-0000011234"
   - id: "playbill-311662-1999-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-vivian-beaumont-theatre-vault-0000011234"
   - id: "playbill-311662-1999-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -772,7 +772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-vivian-beaumont-theatre-vault-0000011234"
   - id: "playbill-311662-1999-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1999
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -1056,11 +1056,11 @@ Awards: 1 win, 9 nominations.
 | 1999 | Original Musical Score | Twelfth Night. | nominated |
 | 1999 | Revival (Play) | Twelfth Night. | nominated |
 | 1999 | Scenic Designer | Bob Crowley | nominated |
-| 1999 | Outstanding Music in a Play | Jeanine Tesori | won |
-| 1999 | Outstanding Set Design for a Play | Bob Crowley | nominated |
-| 1999 | Outstanding Lighting Design | Natasha Katz | nominated |
-| 1999 | Outstanding Costume Design | Catherine Zuber | nominated |
-| 1999 | Distinguished Production of a Revival | Twelfth Night | nominated |
+| 1999 | Drama Desk Award | Jeanine Tesori | won |
+| 1999 | Drama Desk Award | Bob Crowley | nominated |
+| 1999 | Drama Desk Award | Natasha Katz | nominated |
+| 1999 | Drama Desk Award | Catherine Zuber | nominated |
+| 1999 | Drama League | Twelfth Night | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

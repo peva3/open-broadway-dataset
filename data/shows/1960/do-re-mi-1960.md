@@ -862,7 +862,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
   - id: "playbill-4265-1961-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1961
     category: "Theatre World Award"
     result: "won"
@@ -1157,7 +1157,7 @@ Awards: 1 win, 5 nominations.
 | 1961 | Actress (Featured Role – Musical) | Nancy Dussault | nominated |
 | 1961 | Director (Musical) | Garson Kanin | nominated |
 | 1961 | Musical | Do Re Mi | nominated |
-| 1961 | Theatre World Award | Nancy Dussault | won |
+| 1961 | Theatre World Awards | Nancy Dussault | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

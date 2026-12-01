@@ -597,7 +597,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-329958-2012-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -612,7 +612,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
   - id: "playbill-329958-2012-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -627,7 +627,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
   - id: "playbill-329958-2012-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -642,7 +642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
   - id: "playbill-329958-2012-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -657,7 +657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
   - id: "playbill-329958-2012-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -672,7 +672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
   - id: "playbill-329958-2012-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -687,7 +687,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
   - id: "playbill-329958-2012-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -908,13 +908,13 @@ Awards: 2 wins, 7 nominations.
 | --- | --- | --- | --- |
 | 2012 | Actor (Play) | James Earl Jones | nominated |
 | 2012 | Revival (Play) | Gore Vidal's The Best Man | nominated |
-| 2012 | Outstanding Revival of a Play | The Best Man | nominated |
-| 2012 | Outstanding Featured Actress in a Play | Angela Lansbury | nominated |
-| 2012 | Outstanding Sound Design of a Play | John Gromada | won |
-| 2012 | Distinguished Revival of a Play | The Best Man | nominated |
-| 2012 | Outstanding Featured Actress in a Play | Angela Lansbury | nominated |
-| 2012 | Outstanding Featured Actor in a Play | James Earl Jones | won |
-| 2012 | Outstanding Revival of a Play | The Best Man | nominated |
+| 2012 | Drama Desk Award | The Best Man | nominated |
+| 2012 | Drama Desk Award | Angela Lansbury | nominated |
+| 2012 | Drama Desk Award | John Gromada | won |
+| 2012 | Drama League | The Best Man | nominated |
+| 2012 | Outer Critics Circle | Angela Lansbury | nominated |
+| 2012 | Outer Critics Circle | James Earl Jones | won |
+| 2012 | Outer Critics Circle | The Best Man | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

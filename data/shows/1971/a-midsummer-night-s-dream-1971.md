@@ -345,7 +345,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
   - id: "playbill-323525-1971-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Director"
     result: "won"
@@ -360,7 +360,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-midsummer-nights-dream-billy-rose-theatre-vault-0000002742"
   - id: "playbill-323525-1971-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Set Design"
     result: "won"
@@ -375,7 +375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-midsummer-nights-dream-billy-rose-theatre-vault-0000002742"
   - id: "playbill-323525-1971-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1971
     category: "Outstanding Play"
     result: "won"
@@ -570,9 +570,9 @@ Awards: 4 wins, 1 nomination.
 | --- | --- | --- | --- |
 | 1971 | Director (Play) | Peter Brook | won |
 | 1971 | Scenic Designer | Sally Jacobs | nominated |
-| 1971 | Outstanding Director | Peter Brook | won |
-| 1971 | Outstanding Set Design | Sally Jacobs | won |
-| 1971 | Outstanding Play | A Midsummer Night's Dream | won |
+| 1971 | Drama Desk Award | Peter Brook | won |
+| 1971 | Drama Desk Award | Sally Jacobs | won |
+| 1971 | Outer Critics Circle | A Midsummer Night's Dream | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

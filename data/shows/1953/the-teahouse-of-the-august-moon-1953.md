@@ -464,7 +464,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
   - id: "playbill-322854-1954-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1954
     category: "Best American Play"
     result: "won"
@@ -479,7 +479,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-teahouse-of-the-august-moon-martin-beck-theatre-vault-0000008274"
   - id: "playbill-322854-1954-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1954
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -702,8 +702,8 @@ Awards: 6 wins, 0 nominations.
 | 1954 | Play | The Teahouse of the August Moon | won |
 | 1954 | Producer (Play) | Maurice Evans and George Schaefer | won |
 | 1954 | Scenic Designer | Peter Larkin | won |
-| 1954 | Best American Play | John Patrick | won |
-| 1954 | Pulitzer Prize for Drama | John Patrick | won |
+| 1954 | New York Drama Critics' Circle | John Patrick | won |
+| 1954 | Pulitzer Prize | John Patrick | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

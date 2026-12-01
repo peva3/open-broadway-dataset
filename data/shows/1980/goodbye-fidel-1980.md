@@ -409,7 +409,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323618-1980-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -614,7 +614,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1980 | Outstanding Featured Actress in a Play | Pamela Brook | nominated |
+| 1980 | Drama Desk Award | Pamela Brook | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

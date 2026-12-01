@@ -333,7 +333,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-11488-2004-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -348,7 +348,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/match-plymouth-theatre-vault-0000009545"
   - id: "playbill-11488-2004-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -363,7 +363,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/match-plymouth-theatre-vault-0000009545"
   - id: "playbill-11488-2004-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -580,9 +580,9 @@ Awards: 1 win, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Play) | Frank Langella | nominated |
-| 2004 | Outstanding Actor in a Play | Frank Langella | nominated |
-| 2004 | Outstanding New Broadway Play | Match | nominated |
-| 2004 | Outstanding Actor in a Play | Frank Langella | won |
+| 2004 | Drama Desk Award | Frank Langella | nominated |
+| 2004 | Outer Critics Circle | Match | nominated |
+| 2004 | Outer Critics Circle | Frank Langella | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -380,7 +380,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-11433-2006-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -395,7 +395,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/faith-healer-booth-theatre-vault-0000001659"
   - id: "playbill-11433-2006-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2006
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -410,7 +410,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/faith-healer-booth-theatre-vault-0000001659"
   - id: "playbill-11433-2006-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -425,7 +425,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/faith-healer-booth-theatre-vault-0000001659"
   - id: "playbill-11433-2006-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2006
     category: "Theatre World Award"
     result: "won"
@@ -634,10 +634,10 @@ Awards: 2 wins, 6 nominations.
 | 2006 | Actor (Featured Role – Play) | Ian McDiarmid | won |
 | 2006 | Lighting Design (Play) | Mark Henderson | nominated |
 | 2006 | Revival (Play) | Faith Healer | nominated |
-| 2006 | Outstanding Actress in a Play | Cherry Jones | nominated |
-| 2006 | Distinguished Revival of a Play | Faith Healer | nominated |
-| 2006 | Outstanding Actor in a Play | Ian McDiarmid | nominated |
-| 2006 | Theatre World Award | Ian McDiarmid | won |
+| 2006 | Drama Desk Award | Cherry Jones | nominated |
+| 2006 | Drama League | Faith Healer | nominated |
+| 2006 | Outer Critics Circle | Ian McDiarmid | nominated |
+| 2006 | Theatre World Awards | Ian McDiarmid | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

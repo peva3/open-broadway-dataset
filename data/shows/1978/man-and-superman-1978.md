@@ -304,7 +304,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-323599-1979-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -319,7 +319,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/man-and-superman-circle-in-the-square-theatre-vault-0000003282"
   - id: "playbill-323599-1979-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -334,7 +334,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/man-and-superman-circle-in-the-square-theatre-vault-0000003282"
   - id: "playbill-323599-1979-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -349,7 +349,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/man-and-superman-circle-in-the-square-theatre-vault-0000003282"
   - id: "playbill-323599-1979-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1979
     category: "Theatre World Award"
     result: "won"
@@ -542,10 +542,10 @@ Awards: 1 win, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actress (Featured Role – Play) | Laurie Kennedy | nominated |
-| 1979 | Outstanding Featured Actress in a Play | Laurie Kennedy | nominated |
-| 1979 | Outstanding Featured Actor in a Play | Nicholas Woodeson | nominated |
-| 1979 | Outstanding Director of a Play | Stephen Porter | nominated |
-| 1979 | Theatre World Award | Laurie Kennedy | won |
+| 1979 | Drama Desk Award | Laurie Kennedy | nominated |
+| 1979 | Drama Desk Award | Nicholas Woodeson | nominated |
+| 1979 | Drama Desk Award | Stephen Porter | nominated |
+| 1979 | Theatre World Awards | Laurie Kennedy | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

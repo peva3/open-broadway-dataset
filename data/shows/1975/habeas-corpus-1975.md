@@ -292,7 +292,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-323303-1976-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -307,7 +307,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/habeas-corpus-martin-beck-theatre-vault-0000008235"
   - id: "playbill-323303-1976-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -504,8 +504,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Actor (Play) | Donald Sinden | nominated |
-| 1976 | Outstanding Featured Actress in a Play | June Havoc | nominated |
-| 1976 | Outstanding Featured Actress in a Play | Rachel Roberts | won |
+| 1976 | Drama Desk Award | June Havoc | nominated |
+| 1976 | Drama Desk Award | Rachel Roberts | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

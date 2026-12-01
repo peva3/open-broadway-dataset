@@ -864,7 +864,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329669-2011-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -879,7 +879,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
   - id: "playbill-329669-2011-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -894,7 +894,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
   - id: "playbill-329669-2011-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Music"
     result: "nominated"
@@ -909,7 +909,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
   - id: "playbill-329669-2011-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -924,7 +924,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
   - id: "playbill-329669-2011-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -939,7 +939,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
   - id: "playbill-329669-2011-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -954,7 +954,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
   - id: "playbill-329669-2011-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -969,7 +969,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
   - id: "playbill-329669-2011-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -984,7 +984,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
   - id: "playbill-329669-2011-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding New Score"
     result: "nominated"
@@ -999,7 +999,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
   - id: "playbill-329669-2011-outstanding-featured-actress-in-a-musical-02"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1014,7 +1014,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
   - id: "playbill-329669-2011-outstanding-featured-actress-in-a-musical-03"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1359,17 +1359,17 @@ Awards: 2 wins, 12 nominations.
 | 2011 | Actress (Featured Role – Musical) | Laura Benanti | nominated |
 | 2011 | Actress (Featured Role – Musical) | Patti LuPone | nominated |
 | 2011 | Original Musical Score | Women on the Verge of a Nervous Breakdown | nominated |
-| 2011 | Outstanding Orchestrations | Simon Hale | nominated |
-| 2011 | Outstanding Orchestrations | Jim Abbott | nominated |
-| 2011 | Outstanding Music | David Yazbek | nominated |
-| 2011 | Outstanding Featured Actress in a Musical | Patti LuPone | nominated |
-| 2011 | Outstanding Featured Actress in a Musical | Laura Benanti | won |
-| 2011 | Outstanding Featured Actor in a Musical | Brian Stokes Mitchell | nominated |
-| 2011 | Outstanding Actress in a Musical | Sherie Rene Scott | nominated |
-| 2011 | Outstanding New Broadway Musical | Women on the Verge of a Nervous Breakdown | nominated |
-| 2011 | Outstanding New Score | Women on the Verge of a Nervous Breakdown | nominated |
-| 2011 | Outstanding Featured Actress in a Musical | Patti LuPone | nominated |
-| 2011 | Outstanding Featured Actress in a Musical | Laura Benanti | won |
+| 2011 | Drama Desk Award | Simon Hale | nominated |
+| 2011 | Drama Desk Award | Jim Abbott | nominated |
+| 2011 | Drama Desk Award | David Yazbek | nominated |
+| 2011 | Drama Desk Award | Patti LuPone | nominated |
+| 2011 | Drama Desk Award | Laura Benanti | won |
+| 2011 | Drama Desk Award | Brian Stokes Mitchell | nominated |
+| 2011 | Drama Desk Award | Sherie Rene Scott | nominated |
+| 2011 | Outer Critics Circle | Women on the Verge of a Nervous Breakdown | nominated |
+| 2011 | Outer Critics Circle | Women on the Verge of a Nervous Breakdown | nominated |
+| 2011 | Outer Critics Circle | Patti LuPone | nominated |
+| 2011 | Outer Critics Circle | Laura Benanti | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

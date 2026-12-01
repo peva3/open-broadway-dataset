@@ -637,7 +637,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11358-2008-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -908,7 +908,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2008 | Distinguished Revival of a Play | The Ritz | nominated |
+| 2008 | Drama League | The Ritz | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

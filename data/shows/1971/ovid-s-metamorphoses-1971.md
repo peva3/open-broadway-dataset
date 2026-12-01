@@ -227,7 +227,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-6004-1971-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Director"
     result: "won"
@@ -242,7 +242,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ovids-metamorphoses-ambassador-theatre-vault-0000001006"
   - id: "playbill-6004-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -413,8 +413,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1971 | Outstanding Director | Paul Sills | won |
-| 1971 | Outstanding Performance | Paul Sand | won |
+| 1971 | Drama Desk Award | Paul Sills | won |
+| 1971 | Drama Desk Award | Paul Sand | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

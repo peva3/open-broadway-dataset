@@ -1040,7 +1040,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-7432-2005-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1055,7 +1055,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
   - id: "playbill-7432-2005-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1070,7 +1070,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
   - id: "playbill-7432-2005-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1085,7 +1085,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
   - id: "playbill-7432-2005-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1100,7 +1100,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
   - id: "playbill-7432-2005-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1115,7 +1115,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
   - id: "playbill-7432-2005-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1130,7 +1130,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
   - id: "playbill-7432-2005-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1145,7 +1145,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
   - id: "playbill-7432-2005-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1160,7 +1160,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
   - id: "playbill-7432-2005-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2005
     category: "Theatre World Award"
     result: "won"
@@ -1498,15 +1498,15 @@ Awards: 2 wins, 10 nominations.
 | 2005 | Actress (Musical) | Christina Applegate | nominated |
 | 2005 | Choreographer | Wayne Cilento | nominated |
 | 2005 | Revival (Musical) | Sweet Charity | nominated |
-| 2005 | Outstanding Set Design for a Musical | Scott Pask | nominated |
-| 2005 | Outstanding Featured Actor in a Musical | Denis O'Hare | won |
-| 2005 | Outstanding Revival of a Musical | Sweet Charity | nominated |
-| 2005 | Outstanding Actress in a Musical | Christina Applegate | nominated |
-| 2005 | Outstanding Choreography | Wayne Cilento | nominated |
-| 2005 | Outstanding Director of a Musical | Walter Bobbie | nominated |
-| 2005 | Outstanding Actor in a Musical | Denis O'Hare | nominated |
-| 2005 | Outstanding Revival of a Musical | Sweet Charity | nominated |
-| 2005 | Theatre World Award | Christina Applegate | won |
+| 2005 | Drama Desk Award | Scott Pask | nominated |
+| 2005 | Drama Desk Award | Denis O'Hare | won |
+| 2005 | Drama Desk Award | Sweet Charity | nominated |
+| 2005 | Drama Desk Award | Christina Applegate | nominated |
+| 2005 | Outer Critics Circle | Wayne Cilento | nominated |
+| 2005 | Outer Critics Circle | Walter Bobbie | nominated |
+| 2005 | Outer Critics Circle | Denis O'Hare | nominated |
+| 2005 | Outer Critics Circle | Sweet Charity | nominated |
+| 2005 | Theatre World Awards | Christina Applegate | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

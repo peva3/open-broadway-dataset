@@ -669,7 +669,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-3118-1983-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -684,7 +684,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/alice-in-wonderland-virginia-theatre-vault-0000005247"
   - id: "playbill-3118-1983-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1983
     category: "Theatre World Award"
     result: "won"
@@ -949,8 +949,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Costume Designer | Patricia Zipprodt | nominated |
-| 1983 | Outstanding Costume Design | Patricia Zipprodt | nominated |
-| 1983 | Theatre World Award | Kate Burton | won |
+| 1983 | Drama Desk Award | Patricia Zipprodt | nominated |
+| 1983 | Theatre World Awards | Kate Burton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

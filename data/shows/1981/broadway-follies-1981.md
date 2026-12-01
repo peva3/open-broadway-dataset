@@ -434,7 +434,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2872-1981-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -449,7 +449,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/broadway-follies-nederlander-theatre-vault-0000002723"
   - id: "playbill-2872-1981-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1981
     category: "Theatre World Award"
     result: "won"
@@ -662,8 +662,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1981 | Outstanding Featured Actor in a Musical | Michael Allen Davis | nominated |
-| 1981 | Theatre World Award | Michael Allen Davis | won |
+| 1981 | Drama Desk Award | Michael Allen Davis | nominated |
+| 1981 | Theatre World Awards | Michael Allen Davis | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

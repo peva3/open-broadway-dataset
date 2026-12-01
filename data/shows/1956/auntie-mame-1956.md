@@ -623,7 +623,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
   - id: "playbill-322928-1957-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1957
     category: "Theatre World Award"
     result: "won"
@@ -857,7 +857,7 @@ Awards: 2 wins, 3 nominations.
 | 1957 | Actress (Featured Role – Play) | Peggy Cass | won |
 | 1957 | Scenic Designer | Oliver Smith | nominated |
 | 1957 | Stage Technician | Joseph Harbuck, carpenter | nominated |
-| 1957 | Theatre World Award | Peggy Cass | won |
+| 1957 | Theatre World Awards | Peggy Cass | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

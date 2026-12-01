@@ -303,7 +303,7 @@ synopsis:
   url: "https://playbill.com/production/much-ado-about-nothing-music-box-theatre-vault-0000002646"
 awards:
   - id: "playbill-322025-1952-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1952
     category: "Theatre World Award"
     result: "won"
@@ -484,7 +484,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1952 | Theatre World Award | Eric Sinclair | won |
+| 1952 | Theatre World Awards | Eric Sinclair | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

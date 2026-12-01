@@ -535,7 +535,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
   - id: "playbill-323200-1969-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -550,7 +550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadrian-vii-helen-hayes-theatre-vault-0000004492"
   - id: "playbill-323200-1969-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1969
     category: "Best Play"
     result: "nominated"
@@ -768,8 +768,8 @@ Awards: 2 wins, 5 nominations.
 | 1969 | Costume Designer | Robert Fletcher | nominated |
 | 1969 | Director (Play) | Peter Dews | won |
 | 1969 | Play | Hadrian VII | nominated |
-| 1969 | Outstanding Performance | Alec McCowen | won |
-| 1969 | Best Play | Peter Luke | nominated |
+| 1969 | Drama Desk Award | Alec McCowen | won |
+| 1969 | New York Drama Critics' Circle | Peter Luke | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

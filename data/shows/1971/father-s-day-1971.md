@@ -247,7 +247,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
   - id: "playbill-321685-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -262,7 +262,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fathers-day-john-golden-theatre-vault-0000008427"
   - id: "playbill-321685-1971-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1971
     category: "Theatre World Award"
     result: "won"
@@ -440,8 +440,8 @@ Awards: 2 wins, 2 nominations.
 | --- | --- | --- | --- |
 | 1971 | Actress (Play) | Marian Seldes | nominated |
 | 1971 | Scenic Designer | Jo Mielziner | nominated |
-| 1971 | Outstanding Performance | Marian Seldes | won |
-| 1971 | Theatre World Award | Jennifer Salt | won |
+| 1971 | Drama Desk Award | Marian Seldes | won |
+| 1971 | Theatre World Awards | Jennifer Salt | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

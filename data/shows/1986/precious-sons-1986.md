@@ -311,7 +311,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
   - id: "playbill-311563-1986-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -326,7 +326,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
   - id: "playbill-311563-1986-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding New Play"
     result: "nominated"
@@ -341,7 +341,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
   - id: "playbill-311563-1986-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -356,7 +356,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
   - id: "playbill-311563-1986-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -371,7 +371,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
   - id: "playbill-311563-1986-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -386,7 +386,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
   - id: "playbill-311563-1986-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1986
     category: "Outstanding Debut Performance"
     result: "won"
@@ -401,7 +401,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
   - id: "playbill-311563-1986-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1986
     category: "Theatre World Award"
     result: "won"
@@ -599,13 +599,13 @@ Awards: 3 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1986 | Actor (Play) | Ed Harris | nominated |
-| 1986 | Outstanding Actor in a Play | Ed Harris | won |
-| 1986 | Outstanding New Play | Precious Sons | nominated |
-| 1986 | Outstanding Actress in a Play | Judith Ivey | nominated |
-| 1986 | Outstanding Featured Actor in a Play | Anthony Rapp | nominated |
-| 1986 | Outstanding Costume Design | Joseph G. Aulisi | nominated |
-| 1986 | Outstanding Debut Performance | Anthony Rapp | won |
-| 1986 | Theatre World Award | Ed Harris | won |
+| 1986 | Drama Desk Award | Ed Harris | won |
+| 1986 | Drama Desk Award | Precious Sons | nominated |
+| 1986 | Drama Desk Award | Judith Ivey | nominated |
+| 1986 | Drama Desk Award | Anthony Rapp | nominated |
+| 1986 | Drama Desk Award | Joseph G. Aulisi | nominated |
+| 1986 | Outer Critics Circle | Anthony Rapp | won |
+| 1986 | Theatre World Awards | Ed Harris | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

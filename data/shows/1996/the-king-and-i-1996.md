@@ -1983,7 +1983,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-5438-1996-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1998,7 +1998,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2013,7 +2013,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Costume Design"
     result: "won"
@@ -2028,7 +2028,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2043,7 +2043,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -2058,7 +2058,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -2073,7 +2073,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -2088,7 +2088,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1996
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -2103,7 +2103,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -2118,7 +2118,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding Set Design"
     result: "won"
@@ -2133,7 +2133,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding Costume Design"
     result: "won"
@@ -2148,7 +2148,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding Debut Performance"
     result: "won"
@@ -2163,7 +2163,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1996
     category: "Theatre World Award"
     result: "won"
@@ -2178,7 +2178,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
   - id: "playbill-5438-1996-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1996
     category: "Theatre World Award"
     result: "won"
@@ -2619,20 +2619,20 @@ Awards: 14 wins, 8 nominations.
 | 1996 | Lighting Designer | Nigel Levings | nominated |
 | 1996 | Revival (Musical) | The King and I | won |
 | 1996 | Scenic Designer | Brian Thomson | won |
-| 1996 | Outstanding Actor in a Musical | Lou Diamond Phillips | nominated |
-| 1996 | Outstanding Actress in a Musical | Donna Murphy | nominated |
-| 1996 | Outstanding Costume Design | Roger Kirk | won |
-| 1996 | Outstanding Lighting Design | Nigel Levings | nominated |
-| 1996 | Outstanding Set Design for a Musical | Brian Thomson | won |
-| 1996 | Outstanding Director of a Musical | Christopher Renshaw | won |
-| 1996 | Outstanding Revival of a Musical | The King and I | won |
-| 1996 | Distinguished Production of a Revival | The King and I | nominated |
-| 1996 | Outstanding Revival of a Musical | The King and I | won |
-| 1996 | Outstanding Set Design | The King and I | won |
-| 1996 | Outstanding Costume Design | The King and I | won |
-| 1996 | Outstanding Debut Performance | Lou Diamond Phillips | won |
-| 1996 | Theatre World Award | Joohee Choi | won |
-| 1996 | Theatre World Award | Lou Diamond Phillips | won |
+| 1996 | Drama Desk Award | Lou Diamond Phillips | nominated |
+| 1996 | Drama Desk Award | Donna Murphy | nominated |
+| 1996 | Drama Desk Award | Roger Kirk | won |
+| 1996 | Drama Desk Award | Nigel Levings | nominated |
+| 1996 | Drama Desk Award | Brian Thomson | won |
+| 1996 | Drama Desk Award | Christopher Renshaw | won |
+| 1996 | Drama Desk Award | The King and I | won |
+| 1996 | Drama League | The King and I | nominated |
+| 1996 | Outer Critics Circle | The King and I | won |
+| 1996 | Outer Critics Circle | The King and I | won |
+| 1996 | Outer Critics Circle | The King and I | won |
+| 1996 | Outer Critics Circle | Lou Diamond Phillips | won |
+| 1996 | Theatre World Awards | Joohee Choi | won |
+| 1996 | Theatre World Awards | Lou Diamond Phillips | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

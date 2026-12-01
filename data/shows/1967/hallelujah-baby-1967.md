@@ -624,7 +624,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
   - id: "playbill-4987-1967-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1967
     category: "Outstanding Debut Performance"
     result: "won"
@@ -639,7 +639,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hallelujah-baby-martin-beck-theatre-vault-0000008241"
   - id: "playbill-4987-1967-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1967
     category: "Theatre World Award"
     result: "won"
@@ -889,8 +889,8 @@ Awards: 7 wins, 4 nominations.
 | 1968 | Musical | Hallelujah, Baby! | won |
 | 1968 | Original Musical Score | Jule Styne, Betty Comden, and Adolph Green | won |
 | 1968 | Producer (Musical) | Albert Selden, Hal James, Jane C. Nusbaum, and Harry Rigby | won |
-| 1967 | Outstanding Debut Performance | Leslie Uggams | won |
-| 1967 | Theatre World Award | Leslie Uggams | won |
+| 1967 | Outer Critics Circle | Leslie Uggams | won |
+| 1967 | Theatre World Awards | Leslie Uggams | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

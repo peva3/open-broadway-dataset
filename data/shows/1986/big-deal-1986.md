@@ -697,7 +697,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
   - id: "playbill-3513-1986-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Choreography"
     result: "won"
@@ -712,7 +712,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-deal-broadway-theatre-vault-0000012259"
   - id: "playbill-3513-1986-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -727,7 +727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-deal-broadway-theatre-vault-0000012259"
   - id: "playbill-3513-1986-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -742,7 +742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-deal-broadway-theatre-vault-0000012259"
   - id: "playbill-3513-1986-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Musical"
     result: "nominated"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-deal-broadway-theatre-vault-0000012259"
   - id: "playbill-3513-1986-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -772,7 +772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-deal-broadway-theatre-vault-0000012259"
   - id: "playbill-3513-1986-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1986
     category: "Outstanding Choreography"
     result: "won"
@@ -1086,12 +1086,12 @@ Awards: 3 wins, 8 nominations.
 | 1986 | Choreographer | Bob Fosse | won |
 | 1986 | Director (Musical) | Bob Fosse | nominated |
 | 1986 | Musical | Big Deal | nominated |
-| 1986 | Outstanding Choreography | Bob Fosse | won |
-| 1986 | Outstanding Director of a Musical | Bob Fosse | nominated |
-| 1986 | Outstanding Actor in a Musical | Cleavant Derricks | nominated |
-| 1986 | Outstanding Musical | Big Deal | nominated |
-| 1986 | Outstanding Featured Actress in a Musical | Desiree Coleman | nominated |
-| 1986 | Outstanding Choreography | Bob Fosse | won |
+| 1986 | Drama Desk Award | Bob Fosse | won |
+| 1986 | Drama Desk Award | Bob Fosse | nominated |
+| 1986 | Drama Desk Award | Cleavant Derricks | nominated |
+| 1986 | Drama Desk Award | Big Deal | nominated |
+| 1986 | Drama Desk Award | Desiree Coleman | nominated |
+| 1986 | Outer Critics Circle | Bob Fosse | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

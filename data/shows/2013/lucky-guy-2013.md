@@ -648,7 +648,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330346-2013-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -663,7 +663,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987"
   - id: "playbill-330346-2013-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -678,7 +678,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987"
   - id: "playbill-330346-2013-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -693,7 +693,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987"
   - id: "playbill-330346-2013-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -708,7 +708,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987"
   - id: "playbill-330346-2013-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2013
     category: "Theatre World Award"
     result: "won"
@@ -950,11 +950,11 @@ Awards: 3 wins, 8 nominations.
 | 2013 | Lighting Design (Play) | Jules Fisher & Peggy Eisenhauer | won |
 | 2013 | Play | Lucky Guy | nominated |
 | 2013 | Scenic Design (Play) | David Rockwell | nominated |
-| 2013 | Outstanding Actor in a Play | Tom Hanks | nominated |
-| 2013 | Distinguished Production of a Play | Lucky Guy | nominated |
-| 2013 | Outstanding Actor in a Play | Tom Hanks | nominated |
-| 2013 | Outstanding New Broadway Play | Lucky Guy | nominated |
-| 2013 | Theatre World Award | Tom Hanks | won |
+| 2013 | Drama Desk Award | Tom Hanks | nominated |
+| 2013 | Drama League | Lucky Guy | nominated |
+| 2013 | Outer Critics Circle | Tom Hanks | nominated |
+| 2013 | Outer Critics Circle | Lucky Guy | nominated |
+| 2013 | Theatre World Awards | Tom Hanks | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

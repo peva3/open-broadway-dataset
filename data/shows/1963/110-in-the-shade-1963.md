@@ -655,7 +655,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
   - id: "playbill-6412-1964-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1964
     category: "Outstanding Performance"
     result: "won"
@@ -920,7 +920,7 @@ Awards: 1 win, 4 nominations.
 | 1964 | Actor (Featured Role – Musical) | Will Geer | nominated |
 | 1964 | Director (Musical) | Joseph Anthony | nominated |
 | 1964 | Original Musical Score | Harvey Schmidt and Tom Jones | nominated |
-| 1964 | Outstanding Performance | Inga Swenson | won |
+| 1964 | Outer Critics Circle | Inga Swenson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

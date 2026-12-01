@@ -407,7 +407,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332492-2019-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/burn-thishudson-theatre-2018-2019"
   - id: "playbill-332492-2019-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -437,7 +437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/burn-thishudson-theatre-2018-2019"
   - id: "playbill-332492-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -642,9 +642,9 @@ Awards: 0 wins, 6 nominations.
 | 2019 | Best Revival of a Play | Burn This | nominated |
 | 2019 | Best Performance by an Actor in a Leading Role in a Play | Adam Driver | nominated |
 | 2019 | Best Performance by an Actor in a Featured Role in a Play | Brandon Uranowitz | nominated |
-| 2019 | Outstanding Featured Actor in a Play | Brandon Uranowitz | nominated |
-| 2019 | Outstanding Revival of a Broadway or Off-Broadway Play | David Binder | nominated |
-| 2019 | Distinguished Performance | Adam Driver | nominated |
+| 2019 | Drama Desk Award | Brandon Uranowitz | nominated |
+| 2019 | Drama League | David Binder | nominated |
+| 2019 | Drama League | Adam Driver | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

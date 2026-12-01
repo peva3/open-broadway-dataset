@@ -1066,7 +1066,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1081,7 +1081,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1096,7 +1096,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1111,7 +1111,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Choreography in a Broadway Show"
     result: "won"
@@ -1126,7 +1126,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-in-a-broadway-show-01"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Choreography in a Broadway Show"
     result: "won"
@@ -1141,7 +1141,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-in-a-broadway-show-02"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Choreography in a Broadway Show"
     result: "won"
@@ -1156,7 +1156,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -1171,7 +1171,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Music"
     result: "nominated"
@@ -1186,7 +1186,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Choreography"
     result: "won"
@@ -1201,7 +1201,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Choreography"
     result: "won"
@@ -1216,7 +1216,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-02"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Choreography"
     result: "won"
@@ -1231,7 +1231,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-03"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Choreography"
     result: "won"
@@ -1246,7 +1246,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-04"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Choreography"
     result: "won"
@@ -1261,7 +1261,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1276,7 +1276,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -1291,7 +1291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1306,7 +1306,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1321,7 +1321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-score-00"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Score"
     result: "nominated"
@@ -1336,7 +1336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-score-01"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Score"
     result: "nominated"
@@ -1351,7 +1351,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-score-02"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Score"
     result: "nominated"
@@ -1366,7 +1366,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-05"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1381,7 +1381,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-06"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1396,7 +1396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-07"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1411,7 +1411,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-08"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1426,7 +1426,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1441,7 +1441,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1456,7 +1456,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
   - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1761,33 +1761,33 @@ Awards: 11 wins, 26 nominations.
 | 2022 | Best Costume Design of a Musical | Toni-Leslie James | nominated |
 | 2022 | Best Lighting Design of a Musical | Donald Holder | nominated |
 | 2022 | Best Choreography | Bill T. Jones | nominated |
-| 2022 | Outstanding Ensemble in a Broadway Show | Paradise Square | nominated |
-| 2022 | Outstanding Male Dancer in a Broadway Show | A.J. Shively | nominated |
-| 2022 | Outstanding Male Dancer in a Broadway Show | Sidney DuPont | nominated |
-| 2022 | Outstanding Choreography in a Broadway Show | Bill T. Jones | won |
-| 2022 | Outstanding Choreography in a Broadway Show | Garrett Coleman | won |
-| 2022 | Outstanding Choreography in a Broadway Show | Jason Oremus | won |
-| 2022 | Outstanding Wig and Hair Design | Matthew B. Armentrout | nominated |
-| 2022 | Outstanding Music | Jason Howland | nominated |
-| 2022 | Outstanding Choreography | Bill T. Jones | won |
-| 2022 | Outstanding Choreography | Garrett Coleman | won |
-| 2022 | Outstanding Choreography | Jason Oremus | won |
-| 2022 | Outstanding Choreography | Gelan Lambert | won |
-| 2022 | Outstanding Choreography | Chloe Davis | won |
-| 2022 | Outstanding Actress in a Musical | Joaquina Kalukango | won |
-| 2022 | Distinguished Performance | Joaquina Kalukango | nominated |
-| 2022 | Outstanding Director of a Musical | Moisés Kaufman | nominated |
-| 2022 | Outstanding Orchestrations | Jason Howland | won |
-| 2022 | Outstanding Score | Jason Howland | nominated |
-| 2022 | Outstanding Score | Nathan Tysen | nominated |
-| 2022 | Outstanding Score | Masi Asare | nominated |
-| 2022 | Outstanding Choreography | Bill T. Jones | nominated |
-| 2022 | Outstanding Choreography | Alex Sanchez | nominated |
-| 2022 | Outstanding Choreography | Garrett Coleman | nominated |
-| 2022 | Outstanding Choreography | Jason Oremus | nominated |
-| 2022 | Outstanding Featured Actor in a Musical | A.J. Shively | nominated |
-| 2022 | Outstanding Actress in a Musical | Joaquina Kalukango | nominated |
-| 2022 | Outstanding New Broadway Musical | Paradise Square | nominated |
+| 2022 | Chita Rivera Awards | Paradise Square | nominated |
+| 2022 | Chita Rivera Awards | A.J. Shively | nominated |
+| 2022 | Chita Rivera Awards | Sidney DuPont | nominated |
+| 2022 | Chita Rivera Awards | Bill T. Jones | won |
+| 2022 | Chita Rivera Awards | Garrett Coleman | won |
+| 2022 | Chita Rivera Awards | Jason Oremus | won |
+| 2022 | Drama Desk Award | Matthew B. Armentrout | nominated |
+| 2022 | Drama Desk Award | Jason Howland | nominated |
+| 2022 | Drama Desk Award | Bill T. Jones | won |
+| 2022 | Drama Desk Award | Garrett Coleman | won |
+| 2022 | Drama Desk Award | Jason Oremus | won |
+| 2022 | Drama Desk Award | Gelan Lambert | won |
+| 2022 | Drama Desk Award | Chloe Davis | won |
+| 2022 | Drama Desk Award | Joaquina Kalukango | won |
+| 2022 | Drama League | Joaquina Kalukango | nominated |
+| 2022 | Outer Critics Circle | Moisés Kaufman | nominated |
+| 2022 | Outer Critics Circle | Jason Howland | won |
+| 2022 | Outer Critics Circle | Jason Howland | nominated |
+| 2022 | Outer Critics Circle | Nathan Tysen | nominated |
+| 2022 | Outer Critics Circle | Masi Asare | nominated |
+| 2022 | Outer Critics Circle | Bill T. Jones | nominated |
+| 2022 | Outer Critics Circle | Alex Sanchez | nominated |
+| 2022 | Outer Critics Circle | Garrett Coleman | nominated |
+| 2022 | Outer Critics Circle | Jason Oremus | nominated |
+| 2022 | Outer Critics Circle | A.J. Shively | nominated |
+| 2022 | Outer Critics Circle | Joaquina Kalukango | nominated |
+| 2022 | Outer Critics Circle | Paradise Square | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

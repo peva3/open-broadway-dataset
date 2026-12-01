@@ -424,7 +424,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-311864-2000-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -439,7 +439,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/true-west-circle-in-the-square-theatre-vault-0000003224"
   - id: "playbill-311864-2000-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -454,7 +454,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/true-west-circle-in-the-square-theatre-vault-0000003224"
   - id: "playbill-311864-2000-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2000
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -469,7 +469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/true-west-circle-in-the-square-theatre-vault-0000003224"
   - id: "playbill-311864-2000-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -484,7 +484,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/true-west-circle-in-the-square-theatre-vault-0000003224"
   - id: "playbill-311864-2000-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Special Award"
     result: "won"
@@ -499,7 +499,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/true-west-circle-in-the-square-theatre-vault-0000003224"
   - id: "playbill-311864-2000-special-award-01"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Special Award"
     result: "won"
@@ -514,7 +514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/true-west-circle-in-the-square-theatre-vault-0000003224"
   - id: "playbill-311864-2000-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2000
     category: "Theatre World Award"
     result: "won"
@@ -725,13 +725,13 @@ Awards: 3 wins, 8 nominations.
 | 2000 | Actor (Play) | John C. Reilly | nominated |
 | 2000 | Director (Play) | Matthew Warchus | nominated |
 | 2000 | Play | True West | nominated |
-| 2000 | Outstanding Actor in a Play | Philip Seymour Hoffman | nominated |
-| 2000 | Outstanding Revival of a Play | Sam Shepard | nominated |
-| 2000 | Distinguished Production of a Revival | True West | nominated |
-| 2000 | Outstanding New Broadway Play | True West | nominated |
-| 2000 | Special Award | Philip Seymour Hoffman | won |
-| 2000 | Special Award | John C. Reilly | won |
-| 2000 | Theatre World Award | Philip Seymour Hoffman | won |
+| 2000 | Drama Desk Award | Philip Seymour Hoffman | nominated |
+| 2000 | Drama Desk Award | Sam Shepard | nominated |
+| 2000 | Drama League | True West | nominated |
+| 2000 | Outer Critics Circle | True West | nominated |
+| 2000 | Outer Critics Circle | Philip Seymour Hoffman | won |
+| 2000 | Outer Critics Circle | John C. Reilly | won |
+| 2000 | Theatre World Awards | Philip Seymour Hoffman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -582,7 +582,7 @@ synopsis:
   url: "https://playbill.com/production/the-tempest-broadhurst-theatre-vault-0000002004"
 awards:
   - id: "playbill-324430-1996-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -597,7 +597,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-tempest-broadhurst-theatre-vault-0000002004"
   - id: "playbill-324430-1996-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -612,7 +612,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-tempest-broadhurst-theatre-vault-0000002004"
   - id: "playbill-324430-1996-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -627,7 +627,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-tempest-broadhurst-theatre-vault-0000002004"
   - id: "playbill-324430-1996-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -890,10 +890,10 @@ Awards: 0 wins, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1996 | Outstanding Actor in a Play | Patrick Stewart | nominated |
-| 1996 | Outstanding Director of a Play | George C. Wolfe | nominated |
-| 1996 | Outstanding Costume Design | Toni-Leslie James | nominated |
-| 1996 | Outstanding Actor in a Play | Patrick Stewart | nominated |
+| 1996 | Drama Desk Award | Patrick Stewart | nominated |
+| 1996 | Drama Desk Award | George C. Wolfe | nominated |
+| 1996 | Drama Desk Award | Toni-Leslie James | nominated |
+| 1996 | Outer Critics Circle | Patrick Stewart | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

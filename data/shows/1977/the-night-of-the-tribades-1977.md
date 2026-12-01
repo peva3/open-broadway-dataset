@@ -218,7 +218,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323356-1978-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -396,7 +396,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1978 | Outstanding Featured Actress in a Play | Eileen Atkins | won |
+| 1978 | Drama Desk Award | Eileen Atkins | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -340,7 +340,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-324060-1997-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -545,7 +545,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1997 | Outstanding Featured Actress in a Play | Dana Ivey | won |
+| 1997 | Drama Desk Award | Dana Ivey | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

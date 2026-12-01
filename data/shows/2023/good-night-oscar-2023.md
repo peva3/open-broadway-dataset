@@ -467,7 +467,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-goodnightoscar-2023-04-09-2023-outstanding-featured-performance-in-a-play-00"
-    award: "Outstanding Featured Performance in a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Featured Performance in a Play"
     result: "nominated"
@@ -482,7 +482,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
   - id: "playbill-pb-goodnightoscar-2023-04-09-2023-outstanding-lead-performance-in-a-play-00"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lead Performance in a Play"
     result: "won"
@@ -497,7 +497,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
   - id: "playbill-pb-goodnightoscar-2023-04-09-2023-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -512,7 +512,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
   - id: "playbill-pb-goodnightoscar-2023-04-09-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -527,7 +527,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
   - id: "playbill-pb-goodnightoscar-2023-04-09-2023-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -542,7 +542,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
   - id: "playbill-pb-goodnightoscar-2023-04-09-2023-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "won"
@@ -557,7 +557,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
   - id: "playbill-pb-goodnightoscar-2023-04-09-2023-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -758,13 +758,13 @@ Awards: 3 wins, 7 nominations.
 | 2023 | Best Performance by an Actor in a Leading Role in a Play | Sean Hayes | won |
 | 2023 | Best Scenic Design of a Play | Rachel Hauck | nominated |
 | 2023 | Best Costume Design of a Play | Emilio Sosa | nominated |
-| 2023 | Outstanding Featured Performance in a Play | Emily Bergl | nominated |
-| 2023 | Outstanding Lead Performance in a Play | Sean Hayes | won |
-| 2023 | Outstanding Production of a Play | Doug Wright | nominated |
-| 2023 | Distinguished Performance | Sean Hayes | nominated |
-| 2023 | Outstanding New Broadway Play | Good Night, Oscar | nominated |
-| 2023 | Outstanding Lead Performer in a Broadway Play | Sean Hayes | won |
-| 2023 | Outstanding Sound Design | André Pluess | nominated |
+| 2023 | Drama Desk Award | Emily Bergl | nominated |
+| 2023 | Drama Desk Award | Sean Hayes | won |
+| 2023 | Drama League | Doug Wright | nominated |
+| 2023 | Drama League | Sean Hayes | nominated |
+| 2023 | Outer Critics Circle | Good Night, Oscar | nominated |
+| 2023 | Outer Critics Circle | Sean Hayes | won |
+| 2023 | Outer Critics Circle | André Pluess | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

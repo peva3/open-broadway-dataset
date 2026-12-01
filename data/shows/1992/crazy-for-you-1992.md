@@ -2244,7 +2244,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-4146-1992-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Set Design"
     result: "nominated"
@@ -2259,7 +2259,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Choreography"
     result: "won"
@@ -2274,7 +2274,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2289,7 +2289,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2304,7 +2304,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -2319,7 +2319,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -2334,7 +2334,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -2349,7 +2349,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Musical"
     result: "won"
@@ -2364,7 +2364,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -2379,7 +2379,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Choreography"
     result: "won"
@@ -2394,7 +2394,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Set Design"
     result: "won"
@@ -2409,7 +2409,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Costume Design"
     result: "won"
@@ -2424,7 +2424,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Lighting Design"
     result: "won"
@@ -2439,7 +2439,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
   - id: "playbill-4146-1992-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2818,20 +2818,20 @@ Awards: 10 wins, 13 nominations.
 | 1992 | Director (Musical) | Mike Ockrent | nominated |
 | 1992 | Lighting Designer | Paul Gallo | nominated |
 | 1992 | Musical | Crazy for You | won |
-| 1992 | Outstanding Set Design | Robin Wagner | nominated |
-| 1992 | Outstanding Choreography | Susan Stroman | won |
-| 1992 | Outstanding Director of a Musical | Mike Ockrent | nominated |
-| 1992 | Outstanding Featured Actor in a Musical | Bruce Adler | nominated |
-| 1992 | Outstanding Costume Design | William Ivey Long | nominated |
-| 1992 | Outstanding Featured Actress in a Musical | Michele Pawk | nominated |
-| 1992 | Outstanding Orchestrations | William David Brohn | nominated |
-| 1992 | Outstanding Musical | Roger Horchow | won |
-| 1992 | Outstanding New Broadway Musical | Crazy for You | won |
-| 1992 | Outstanding Choreography | Susan Stroman | won |
-| 1992 | Outstanding Set Design | Robin Wagner | won |
-| 1992 | Outstanding Costume Design | William Ivey Long | won |
-| 1992 | Outstanding Lighting Design | Paul Gallo | won |
-| 1992 | Outstanding Actor in a Musical | Harry Groener | nominated |
+| 1992 | Drama Desk Award | Robin Wagner | nominated |
+| 1992 | Drama Desk Award | Susan Stroman | won |
+| 1992 | Drama Desk Award | Mike Ockrent | nominated |
+| 1992 | Drama Desk Award | Bruce Adler | nominated |
+| 1992 | Drama Desk Award | William Ivey Long | nominated |
+| 1992 | Drama Desk Award | Michele Pawk | nominated |
+| 1992 | Drama Desk Award | William David Brohn | nominated |
+| 1992 | Drama Desk Award | Roger Horchow | won |
+| 1992 | Outer Critics Circle | Crazy for You | won |
+| 1992 | Outer Critics Circle | Susan Stroman | won |
+| 1992 | Outer Critics Circle | Robin Wagner | won |
+| 1992 | Outer Critics Circle | William Ivey Long | won |
+| 1992 | Outer Critics Circle | Paul Gallo | won |
+| 1992 | Outer Critics Circle | Harry Groener | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

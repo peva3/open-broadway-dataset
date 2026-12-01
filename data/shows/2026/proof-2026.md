@@ -360,7 +360,7 @@ synopsis:
   url: "https://playbill.com/production/proof-broadway-booth-theatre-2026"
 awards:
   - id: "playbill-pb-proof-2026-04-05-2026-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -375,7 +375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/proof-broadway-booth-theatre-2026"
   - id: "playbill-pb-proof-2026-04-05-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -390,7 +390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/proof-broadway-booth-theatre-2026"
   - id: "playbill-pb-proof-2026-04-05-2026-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -405,7 +405,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/proof-broadway-booth-theatre-2026"
   - id: "playbill-pb-proof-2026-04-05-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
-    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    award: "Theatre World Awards"
     year: 2026
     category: "Outstanding Broadway or Off-Broadway Debut Performance"
     result: "won"
@@ -602,10 +602,10 @@ Awards: 1 win, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2026 | Outstanding Revival of a Play | Proof | nominated |
-| 2026 | Distinguished Performance | Ayo Edebiri | nominated |
-| 2026 | Distinguished Performance | Kara Young | nominated |
-| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Ayo Edebiri | won |
+| 2026 | Drama League | Proof | nominated |
+| 2026 | Drama League | Ayo Edebiri | nominated |
+| 2026 | Drama League | Kara Young | nominated |
+| 2026 | Theatre World Awards | Ayo Edebiri | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

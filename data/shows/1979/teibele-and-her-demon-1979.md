@@ -231,7 +231,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-312480-1980-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -246,7 +246,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/teibele-and-her-demon-brooks-atkinson-theatre-vault-0000008030"
   - id: "playbill-312480-1980-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding New Play"
     result: "nominated"
@@ -261,7 +261,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/teibele-and-her-demon-brooks-atkinson-theatre-vault-0000008030"
   - id: "playbill-312480-1980-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Music in a Play"
     result: "nominated"
@@ -276,7 +276,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/teibele-and-her-demon-brooks-atkinson-theatre-vault-0000008030"
   - id: "playbill-312480-1980-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -291,7 +291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/teibele-and-her-demon-brooks-atkinson-theatre-vault-0000008030"
   - id: "playbill-312480-1980-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -471,11 +471,11 @@ Awards: 0 wins, 5 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1980 | Outstanding Actor in a Play | Teibele and Her Demon | nominated |
-| 1980 | Outstanding New Play | Teibele and Her Demon | nominated |
-| 1980 | Outstanding Music in a Play | Richard Peaslee | nominated |
-| 1980 | Outstanding Lighting Design | Duane Schuler | nominated |
-| 1980 | Outstanding Sound Design | Richard Peaslee | nominated |
+| 1980 | Drama Desk Award | Teibele and Her Demon | nominated |
+| 1980 | Drama Desk Award | Teibele and Her Demon | nominated |
+| 1980 | Drama Desk Award | Richard Peaslee | nominated |
+| 1980 | Drama Desk Award | Duane Schuler | nominated |
+| 1980 | Drama Desk Award | Richard Peaslee | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -878,7 +878,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-323699-1982-special-award-00"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 1982
     category: "Special Award"
     result: "won"
@@ -893,7 +893,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-and-adventures-of-nicholas-nickleby-plymouth-theatre-vault-0000009570"
   - id: "playbill-323699-1982-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1982
     category: "Best Play"
     result: "won"
@@ -908,7 +908,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-and-adventures-of-nicholas-nickleby-plymouth-theatre-vault-0000009570"
   - id: "playbill-323699-1982-special-citation-00"
-    award: "Special Citation"
+    award: "Outer Critics Circle"
     year: 1982
     category: "Special Citation"
     result: "won"
@@ -1194,9 +1194,9 @@ Awards: 7 wins, 4 nominations.
 | 1982 | Lighting Designer | David Hersey | nominated |
 | 1982 | Play | The Life and Adventures of Nicholas Nickleby | won |
 | 1982 | Scenic Designer | John Napier/Dermot Hayes | won |
-| 1982 | Special Award | The Royal Shakespeare Company | won |
-| 1982 | Best Play | David Edgar | won |
-| 1982 | Special Citation | The Life and Adventures of Nicholas Nickleby | won |
+| 1982 | Drama Desk Award | The Royal Shakespeare Company | won |
+| 1982 | New York Drama Critics' Circle | David Edgar | won |
+| 1982 | Outer Critics Circle | The Life and Adventures of Nicholas Nickleby | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

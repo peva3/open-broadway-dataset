@@ -669,7 +669,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-11465-2005-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -684,7 +684,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelve-angry-men-american-airlines-theatre-vault-0000010380"
   - id: "playbill-11465-2005-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -699,7 +699,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelve-angry-men-american-airlines-theatre-vault-0000010380"
   - id: "playbill-11465-2005-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -714,7 +714,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelve-angry-men-american-airlines-theatre-vault-0000010380"
   - id: "playbill-11465-2005-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2005
     category: "Distinguished Revival of a Play"
     result: "won"
@@ -729,7 +729,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelve-angry-men-american-airlines-theatre-vault-0000010380"
   - id: "playbill-11465-2005-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -744,7 +744,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelve-angry-men-american-airlines-theatre-vault-0000010380"
   - id: "playbill-11465-2005-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -984,12 +984,12 @@ Awards: 3 wins, 6 nominations.
 | 2005 | Actor (Play) | Philip Bosco | nominated |
 | 2005 | Director (Play) | Scott Ellis | nominated |
 | 2005 | Revival (Play) | Twelve Angry Men | nominated |
-| 2005 | Outstanding Featured Actor in a Play | Philip Bosco | nominated |
-| 2005 | Outstanding Revival of a Play | Twelve Angry Men | won |
-| 2005 | Outstanding Director of a Play | Scott Ellis | nominated |
-| 2005 | Distinguished Revival of a Play | Twelve Angry Men | won |
-| 2005 | Outstanding Featured Actor in a Play | Philip Bosco | nominated |
-| 2005 | Outstanding Revival of a Play | Twelve Angry Men | won |
+| 2005 | Drama Desk Award | Philip Bosco | nominated |
+| 2005 | Drama Desk Award | Twelve Angry Men | won |
+| 2005 | Drama Desk Award | Scott Ellis | nominated |
+| 2005 | Drama League | Twelve Angry Men | won |
+| 2005 | Outer Critics Circle | Philip Bosco | nominated |
+| 2005 | Outer Critics Circle | Twelve Angry Men | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -547,7 +547,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
   - id: "playbill-3522-1969-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Choreography"
     result: "won"
@@ -562,7 +562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-billy-rose-theatre-vault-0000002745"
   - id: "playbill-3522-1969-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Set Design"
     result: "won"
@@ -807,8 +807,8 @@ Awards: 2 wins, 2 nominations.
 | --- | --- | --- | --- |
 | 1970 | Choreographer | Grover Dale | nominated |
 | 1970 | Scenic Designer | Ming Cho Lee | nominated |
-| 1969 | Outstanding Choreography | Grover Dale | won |
-| 1969 | Outstanding Set Design | Ming Cho Lee | won |
+| 1969 | Drama Desk Award | Grover Dale | won |
+| 1969 | Drama Desk Award | Ming Cho Lee | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

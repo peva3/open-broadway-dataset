@@ -614,7 +614,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-4896-1979-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -871,7 +871,7 @@ Awards: 0 wins, 4 nominations.
 | 1979 | Actor (Musical) | Joel Grey | nominated |
 | 1979 | Actor (Featured Role – Musical) | Ron Holgate | nominated |
 | 1979 | Original Musical Score | The Grand Tour | nominated |
-| 1979 | Outstanding Actor in a Musical | Joel Grey | nominated |
+| 1979 | Drama Desk Award | Joel Grey | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -324,7 +324,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-skeletoncrew-2022-01-02-2022-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -339,7 +339,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skeleton-crewsamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-skeletoncrew-2022-01-02-2022-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -354,7 +354,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skeleton-crewsamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-skeletoncrew-2022-01-02-2022-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -369,7 +369,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skeleton-crewsamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-skeletoncrew-2022-01-02-2022-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -384,7 +384,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skeleton-crewsamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-skeletoncrew-2022-01-02-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -399,7 +399,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skeleton-crewsamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-skeletoncrew-2022-01-02-2022-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -414,7 +414,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skeleton-crewsamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-skeletoncrew-2022-01-02-2022-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -429,7 +429,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skeleton-crewsamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-skeletoncrew-2022-01-02-2022-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -444,7 +444,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skeleton-crewsamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-skeletoncrew-2022-01-02-2022-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -459,7 +459,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skeleton-crewsamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-skeletoncrew-2022-01-02-2022-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -474,7 +474,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skeleton-crewsamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-skeletoncrew-2022-01-02-2022-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -672,17 +672,17 @@ Awards: 2 wins, 12 nominations.
 | 2022 | Best Play | Skeleton Crew | nominated |
 | 2022 | Best Performance by an Actress in a Featured Role in a Play | Phylicia Rashad | won |
 | 2022 | Best Scenic Design of a Play | Michael Carnahan and Nicholas Hussong | nominated |
-| 2022 | Outstanding Revival of a Play | Skeleton Crew | nominated |
-| 2022 | Outstanding Actor in a Play | Brandon J. Dirden | nominated |
-| 2022 | Outstanding Actress in a Play | Phylicia Rashad | won |
-| 2022 | Outstanding Featured Actor in a Play | Joshua Boone | nominated |
-| 2022 | Distinguished Performance | Phylicia Rashad | nominated |
-| 2022 | Outstanding Revival of a Play | Skeleton Crew | nominated |
-| 2022 | Outstanding New Broadway Play | Skeleton Crew | nominated |
-| 2022 | Outstanding Featured Actor in a Play | Brandon J. Dirden | nominated |
-| 2022 | Outstanding Featured Actress in a Play | Chanté Adams | nominated |
-| 2022 | Outstanding Featured Actress in a Play | Phylicia Rashad | nominated |
-| 2022 | Outstanding Director of a Play | Ruben Santiago-Hudson | nominated |
+| 2022 | Drama Desk Award | Skeleton Crew | nominated |
+| 2022 | Drama Desk Award | Brandon J. Dirden | nominated |
+| 2022 | Drama Desk Award | Phylicia Rashad | won |
+| 2022 | Drama Desk Award | Joshua Boone | nominated |
+| 2022 | Drama League | Phylicia Rashad | nominated |
+| 2022 | Drama League | Skeleton Crew | nominated |
+| 2022 | Outer Critics Circle | Skeleton Crew | nominated |
+| 2022 | Outer Critics Circle | Brandon J. Dirden | nominated |
+| 2022 | Outer Critics Circle | Chanté Adams | nominated |
+| 2022 | Outer Critics Circle | Phylicia Rashad | nominated |
+| 2022 | Outer Critics Circle | Ruben Santiago-Hudson | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

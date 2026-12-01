@@ -901,7 +901,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
   - id: "playbill-7664-1953-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -1199,7 +1199,7 @@ Awards: 2 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1953 | Actor (Featured Role – Musical) | Hiram Sherman | won |
-| 1953 | Theatre World Award | Peter Kelley | won |
+| 1953 | Theatre World Awards | Peter Kelley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

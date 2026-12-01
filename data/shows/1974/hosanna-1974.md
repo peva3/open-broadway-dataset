@@ -112,7 +112,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321765-1975-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -127,7 +127,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hosanna-bijou-theatre-vault-0000001387"
   - id: "playbill-321765-1975-outstanding-new-play-foreign-00"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -284,8 +284,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Outstanding Actor in a Play | Richard Monette | nominated |
-| 1975 | Outstanding New Play (Foreign) | Hosanna | nominated |
+| 1975 | Drama Desk Award | Richard Monette | nominated |
+| 1975 | Drama Desk Award | Hosanna | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1529,7 +1529,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-7721-1996-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1544,7 +1544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/victor-victoria-marquis-theatre-vault-0000008190"
   - id: "playbill-7721-1996-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1559,7 +1559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/victor-victoria-marquis-theatre-vault-0000008190"
   - id: "playbill-7721-1996-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1574,7 +1574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/victor-victoria-marquis-theatre-vault-0000008190"
   - id: "playbill-7721-1996-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1996
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1589,7 +1589,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/victor-victoria-marquis-theatre-vault-0000008190"
   - id: "playbill-7721-1996-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1604,7 +1604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/victor-victoria-marquis-theatre-vault-0000008190"
   - id: "playbill-7721-1996-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1963,12 +1963,12 @@ Awards: 4 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Actress (Musical) | Julie Andrews | nominated |
-| 1996 | Outstanding Featured Actress in a Musical | Rachel York | won |
-| 1996 | Outstanding Set Design for a Musical | Robin Wagner | nominated |
-| 1996 | Outstanding Actress in a Musical | Julie Andrews | won |
-| 1996 | Distinguished Production of a Musical | Victor / Victoria | nominated |
-| 1996 | Outstanding New Broadway Musical | Victor / Victoria | won |
-| 1996 | Outstanding Actress in a Musical | Julie Andrews | won |
+| 1996 | Drama Desk Award | Rachel York | won |
+| 1996 | Drama Desk Award | Robin Wagner | nominated |
+| 1996 | Drama Desk Award | Julie Andrews | won |
+| 1996 | Drama League | Victor / Victoria | nominated |
+| 1996 | Outer Critics Circle | Victor / Victoria | won |
+| 1996 | Outer Critics Circle | Julie Andrews | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -578,7 +578,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331410-2016-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -593,7 +593,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/disaster-nederlander-theatre-vault-0000014149"
   - id: "playbill-331410-2016-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -865,8 +865,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actress (Featured Role – Musical) | Jennifer Simard | nominated |
-| 2016 | Outstanding Featured Actor in a Musical | Baylee Littrell | nominated |
-| 2016 | Outstanding Featured Actor in a Musical | Roger Bart | nominated |
+| 2016 | Drama Desk Award | Baylee Littrell | nominated |
+| 2016 | Outer Critics Circle | Roger Bart | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

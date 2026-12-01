@@ -297,7 +297,7 @@ synopsis:
   url: "https://playbill.com/production/true-westamerican-airlines-theatre-2018-2019"
 awards:
   - id: "playbill-332627-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -496,7 +496,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2019 | Distinguished Performance | Ethan Hawke | nominated |
+| 2019 | Drama League | Ethan Hawke | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

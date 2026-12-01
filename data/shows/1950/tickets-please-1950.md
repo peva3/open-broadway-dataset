@@ -396,7 +396,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2540-1950-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1950
     category: "Theatre World Award"
     result: "won"
@@ -604,7 +604,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1950 | Theatre World Award | Roger Price | won |
+| 1950 | Theatre World Awards | Roger Price | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

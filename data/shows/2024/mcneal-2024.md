@@ -314,7 +314,7 @@ synopsis:
   url: "https://playbill.com/production/mcneal-broadway-vivian-beaumont-theater-2024"
 awards:
   - id: "playbill-pb-mcneal-2024-09-08-2025-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -329,7 +329,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mcneal-broadway-vivian-beaumont-theater-2024"
   - id: "playbill-pb-mcneal-2024-09-08-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -523,8 +523,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2025 | Outstanding Projection and Video Design | Jake Barton | nominated |
-| 2025 | Distinguished Performance | Robert Downey Jr. | nominated |
+| 2025 | Drama Desk Award | Jake Barton | nominated |
+| 2025 | Drama League | Robert Downey Jr. | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

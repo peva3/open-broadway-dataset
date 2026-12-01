@@ -266,7 +266,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330622-2013-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -281,7 +281,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-testament-of-mary-walter-kerr-theatre-vault-0000013996"
   - id: "playbill-330622-2013-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -296,7 +296,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-testament-of-mary-walter-kerr-theatre-vault-0000013996"
   - id: "playbill-330622-2013-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -311,7 +311,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-testament-of-mary-walter-kerr-theatre-vault-0000013996"
   - id: "playbill-330622-2013-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -499,10 +499,10 @@ Awards: 1 win, 6 nominations.
 | 2013 | Lighting Design (Play) | Jennifer Tipton | nominated |
 | 2013 | Play | The Testament of Mary | nominated |
 | 2013 | Sound Design (Play) | Mel Mercier | nominated |
-| 2013 | Outstanding Sound Design of a Play | Mel Mercier | won |
-| 2013 | Distinguished Production of a Play | The Testament of Mary | nominated |
-| 2013 | Outstanding New Broadway Play | The Testament of Mary | nominated |
-| 2013 | Outstanding Solo Performance | Fiona Shaw | nominated |
+| 2013 | Drama Desk Award | Mel Mercier | won |
+| 2013 | Drama League | The Testament of Mary | nominated |
+| 2013 | Outer Critics Circle | The Testament of Mary | nominated |
+| 2013 | Outer Critics Circle | Fiona Shaw | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

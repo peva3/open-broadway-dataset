@@ -689,7 +689,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-6317-1932-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1932
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -704,7 +704,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/of-thee-i-sing-music-box-theatre-vault-0000002686"
   - id: "playbill-6317-1932-pulitzer-prize-for-drama-01"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1932
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -719,7 +719,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/of-thee-i-sing-music-box-theatre-vault-0000002686"
   - id: "playbill-6317-1932-pulitzer-prize-for-drama-02"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1932
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -957,9 +957,9 @@ Awards: 3 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1932 | Pulitzer Prize for Drama | Ira Gershwin | won |
-| 1932 | Pulitzer Prize for Drama | George S. Kaufman | won |
-| 1932 | Pulitzer Prize for Drama | Morrie Ryskind | won |
+| 1932 | Pulitzer Prize | Ira Gershwin | won |
+| 1932 | Pulitzer Prize | George S. Kaufman | won |
+| 1932 | Pulitzer Prize | Morrie Ryskind | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -905,7 +905,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-330089-2015-best-male-dancer-00"
-    award: "Best Male Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Male Dancer"
     result: "nominated"
@@ -920,7 +920,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-best-male-dancer-01"
-    award: "Best Male Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Male Dancer"
     result: "nominated"
@@ -935,7 +935,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-best-male-dancer-02"
-    award: "Best Male Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Male Dancer"
     result: "nominated"
@@ -950,7 +950,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-best-male-dancer-03"
-    award: "Best Male Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Male Dancer"
     result: "nominated"
@@ -965,7 +965,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-best-choreographer-00"
-    award: "Best Choreographer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Choreographer"
     result: "nominated"
@@ -980,7 +980,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Choreography"
     result: "nominated"
@@ -995,7 +995,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1010,7 +1010,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1025,7 +1025,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1040,7 +1040,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1055,7 +1055,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1070,7 +1070,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1085,7 +1085,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1100,7 +1100,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1115,7 +1115,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1130,7 +1130,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1145,7 +1145,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1160,7 +1160,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1175,7 +1175,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1190,7 +1190,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1205,7 +1205,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063"
   - id: "playbill-330089-2015-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1515,27 +1515,27 @@ Awards: 3 wins, 23 nominations.
 | 2015 | Costume Design (Musical) | William Ivey Long | nominated |
 | 2015 | Revival (Musical) | On the Twentieth Century | nominated |
 | 2015 | Scenic Design (Musical) | David Rockwell | nominated |
-| 2015 | Best Male Dancer | Phillip Attmore | nominated |
-| 2015 | Best Male Dancer | Rick Faugno | nominated |
-| 2015 | Best Male Dancer | Drew King | nominated |
-| 2015 | Best Male Dancer | Richard Riaz Yoder | nominated |
-| 2015 | Best Choreographer | Warren Carlyle | nominated |
-| 2015 | Outstanding Choreography | Warren Carlyle | nominated |
-| 2015 | Outstanding Featured Actor in a Musical | Andy Karl | nominated |
-| 2015 | Outstanding Revival of a Musical | On the Twentieth Century | nominated |
-| 2015 | Outstanding Actress in a Musical | Kristin Chenoweth | won |
-| 2015 | Distinguished Revival of a Musical | On the Twentieth Century | nominated |
-| 2015 | Distinguished Performance | Kristin Chenoweth | nominated |
-| 2015 | Distinguished Performance | Andy Karl | nominated |
-| 2015 | Outstanding Choreographer | Warren Carlyle | nominated |
-| 2015 | Outstanding Set Design | David Rockwell | nominated |
-| 2015 | Outstanding Costume Design | William Ivey Long | nominated |
-| 2015 | Outstanding Actor in a Musical | Peter Gallagher | nominated |
-| 2015 | Outstanding Actress in a Musical | Kristin Chenoweth | won |
-| 2015 | Outstanding Featured Actor in a Musical | Andy Karl | won |
-| 2015 | Outstanding Featured Actress in a Musical | Mary Louise Wilson | nominated |
-| 2015 | Outstanding Revival of a Musical | On the Twentieth Century | nominated |
-| 2015 | Outstanding Director of a Musical | Scott Ellis | nominated |
+| 2015 | Astaire Awards | Phillip Attmore | nominated |
+| 2015 | Astaire Awards | Rick Faugno | nominated |
+| 2015 | Astaire Awards | Drew King | nominated |
+| 2015 | Astaire Awards | Richard Riaz Yoder | nominated |
+| 2015 | Astaire Awards | Warren Carlyle | nominated |
+| 2015 | Drama Desk Award | Warren Carlyle | nominated |
+| 2015 | Drama Desk Award | Andy Karl | nominated |
+| 2015 | Drama Desk Award | On the Twentieth Century | nominated |
+| 2015 | Drama Desk Award | Kristin Chenoweth | won |
+| 2015 | Drama League | On the Twentieth Century | nominated |
+| 2015 | Drama League | Kristin Chenoweth | nominated |
+| 2015 | Drama League | Andy Karl | nominated |
+| 2015 | Outer Critics Circle | Warren Carlyle | nominated |
+| 2015 | Outer Critics Circle | David Rockwell | nominated |
+| 2015 | Outer Critics Circle | William Ivey Long | nominated |
+| 2015 | Outer Critics Circle | Peter Gallagher | nominated |
+| 2015 | Outer Critics Circle | Kristin Chenoweth | won |
+| 2015 | Outer Critics Circle | Andy Karl | won |
+| 2015 | Outer Critics Circle | Mary Louise Wilson | nominated |
+| 2015 | Outer Critics Circle | On the Twentieth Century | nominated |
+| 2015 | Outer Critics Circle | Scott Ellis | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

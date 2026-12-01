@@ -196,7 +196,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323825-1984-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -211,7 +211,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-golden-age-jack-lawrence-theatre-vault-0000013413"
   - id: "playbill-323825-1984-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -384,8 +384,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1984 | Outstanding Costume Design | Jane Greenwood | nominated |
-| 1984 | Outstanding Actress in a Play | Irene Worth | nominated |
+| 1984 | Drama Desk Award | Jane Greenwood | nominated |
+| 1984 | Drama Desk Award | Irene Worth | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -414,7 +414,7 @@ synopsis:
   url: "https://playbill.com/production/significant-other-booth-theatre-2016-2017"
 awards:
   - id: "playbill-331575-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -627,7 +627,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2017 | Distinguished Performance | Gideon Glick | nominated |
+| 2017 | Drama League | Gideon Glick | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

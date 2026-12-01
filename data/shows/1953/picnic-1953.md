@@ -235,7 +235,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
   - id: "playbill-322844-1953-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1953
     category: "Best American Play"
     result: "won"
@@ -250,7 +250,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/picnic-music-box-theatre-vault-0000002643"
   - id: "playbill-322844-1953-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1953
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -265,7 +265,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/picnic-music-box-theatre-vault-0000002643"
   - id: "playbill-322844-1953-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -280,7 +280,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/picnic-music-box-theatre-vault-0000002643"
   - id: "playbill-322844-1953-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -466,10 +466,10 @@ Awards: 5 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1953 | Director [Play or Musical] | Joshua Logan | won |
-| 1953 | Best American Play | William Inge | won |
-| 1953 | Pulitzer Prize for Drama | William Inge | won |
-| 1953 | Theatre World Award | Paul Newman | won |
-| 1953 | Theatre World Award | Eileen Heckart | won |
+| 1953 | New York Drama Critics' Circle | William Inge | won |
+| 1953 | Pulitzer Prize | William Inge | won |
+| 1953 | Theatre World Awards | Paul Newman | won |
+| 1953 | Theatre World Awards | Eileen Heckart | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

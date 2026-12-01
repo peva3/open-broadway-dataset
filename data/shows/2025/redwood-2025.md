@@ -544,7 +544,7 @@ synopsis:
   url: "https://playbill.com/production/redwood-broadway-nederlander-theatre-2025"
 awards:
   - id: "playbill-pb-redwood-2025-01-26-2025-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/redwood-broadway-nederlander-theatre-2025"
   - id: "playbill-pb-redwood-2025-01-26-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/redwood-broadway-nederlander-theatre-2025"
   - id: "playbill-pb-redwood-2025-01-26-2025-outstanding-video-projections-00"
-    award: "Outstanding Video/Projections"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Video/Projections"
     result: "nominated"
@@ -797,9 +797,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2025 | Outstanding Projection and Video Design | Hana S. Kim | nominated |
-| 2025 | Distinguished Performance | Idina Menzel | nominated |
-| 2025 | Outstanding Video/Projections | Hana S. Kim | nominated |
+| 2025 | Drama Desk Award | Hana S. Kim | nominated |
+| 2025 | Drama League | Idina Menzel | nominated |
+| 2025 | Outer Critics Circle | Hana S. Kim | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

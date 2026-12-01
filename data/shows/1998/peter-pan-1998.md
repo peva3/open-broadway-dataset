@@ -852,7 +852,7 @@ synopsis:
   url: "https://playbill.com/production/peter-pan-marquis-theatre-vault-0000008186"
 awards:
   - id: "playbill-6600-1999-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1177,7 +1177,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1999 | Outstanding Revival of a Musical | Peter Pan | won |
+| 1999 | Outer Critics Circle | Peter Pan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

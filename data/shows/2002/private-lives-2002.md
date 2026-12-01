@@ -439,7 +439,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-311696-2002-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -454,7 +454,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/private-lives-richard-rodgers-theatre-vault-0000003068"
   - id: "playbill-311696-2002-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -469,7 +469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/private-lives-richard-rodgers-theatre-vault-0000003068"
   - id: "playbill-311696-2002-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -484,7 +484,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/private-lives-richard-rodgers-theatre-vault-0000003068"
   - id: "playbill-311696-2002-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -499,7 +499,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/private-lives-richard-rodgers-theatre-vault-0000003068"
   - id: "playbill-311696-2002-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -514,7 +514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/private-lives-richard-rodgers-theatre-vault-0000003068"
   - id: "playbill-311696-2002-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/private-lives-richard-rodgers-theatre-vault-0000003068"
   - id: "playbill-311696-2002-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/private-lives-richard-rodgers-theatre-vault-0000003068"
   - id: "playbill-311696-2002-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/private-lives-richard-rodgers-theatre-vault-0000003068"
   - id: "playbill-311696-2002-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2002
     category: "Theatre World Award"
     result: "won"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/private-lives-richard-rodgers-theatre-vault-0000003068"
   - id: "playbill-311696-2002-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2002
     category: "Theatre World Award"
     result: "won"
@@ -788,16 +788,16 @@ Awards: 8 wins, 8 nominations.
 | 2002 | Director (Play) | Howard Davies | nominated |
 | 2002 | Revival (Play) | Private Lives | won |
 | 2002 | Scenic Designer | Tim Hatley | won |
-| 2002 | Outstanding Lighting Design | Peter Mumford | nominated |
-| 2002 | Outstanding Costume Design | Jenny Beavan | nominated |
-| 2002 | Outstanding Set Design for a Play | Tim Hatley | won |
-| 2002 | Outstanding Director of a Play | Howard Davies | nominated |
-| 2002 | Outstanding Actress in a Play | Lindsay Duncan | won |
-| 2002 | Outstanding Actor in a Play | Alan Rickman | nominated |
-| 2002 | Outstanding Revival of a Play | Private Lives | won |
-| 2002 | Distinguished Production of a Revival | Private Lives | nominated |
-| 2002 | Theatre World Award | Adam Godley | won |
-| 2002 | Theatre World Award | Emma Fielding | won |
+| 2002 | Drama Desk Award | Peter Mumford | nominated |
+| 2002 | Drama Desk Award | Jenny Beavan | nominated |
+| 2002 | Drama Desk Award | Tim Hatley | won |
+| 2002 | Drama Desk Award | Howard Davies | nominated |
+| 2002 | Drama Desk Award | Lindsay Duncan | won |
+| 2002 | Drama Desk Award | Alan Rickman | nominated |
+| 2002 | Drama Desk Award | Private Lives | won |
+| 2002 | Drama League | Private Lives | nominated |
+| 2002 | Theatre World Awards | Adam Godley | won |
+| 2002 | Theatre World Awards | Emma Fielding | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

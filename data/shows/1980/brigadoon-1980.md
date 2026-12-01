@@ -665,7 +665,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-3695-1981-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -929,7 +929,7 @@ Awards: 0 wins, 4 nominations.
 | 1981 | Actor (Musical) | Martin Vidnovic | nominated |
 | 1981 | Actress (Musical) | Meg Bussert | nominated |
 | 1981 | Revival | Brigadoon | nominated |
-| 1981 | Outstanding Actor in a Musical | Martin Vidnovic | nominated |
+| 1981 | Drama Desk Award | Martin Vidnovic | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

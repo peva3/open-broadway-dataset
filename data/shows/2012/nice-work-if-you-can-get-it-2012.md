@@ -1359,7 +1359,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-329976-2012-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1374,7 +1374,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1389,7 +1389,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1404,7 +1404,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1419,7 +1419,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1434,7 +1434,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1449,7 +1449,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1464,7 +1464,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1479,7 +1479,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1494,7 +1494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1509,7 +1509,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1524,7 +1524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Musical"
     result: "nominated"
@@ -1539,7 +1539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1554,7 +1554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1569,7 +1569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1584,7 +1584,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1599,7 +1599,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1614,7 +1614,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1629,7 +1629,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1644,7 +1644,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1659,7 +1659,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1674,7 +1674,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1689,7 +1689,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
   - id: "playbill-329976-2012-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Set Design"
     result: "nominated"
@@ -2006,29 +2006,29 @@ Awards: 7 wins, 26 nominations.
 | 2012 | Musical | Nice Work If You Can Get It | nominated |
 | 2012 | Orchestrations | Bill Elliott | nominated |
 | 2012 | Sound Design (Musical) | Brian Ronan | nominated |
-| 2012 | Outstanding Choreographer in a Broadway Show | Kathleen Marshall | nominated |
-| 2012 | Outstanding Male Dancer in a Broadway Show | Matthew Broderick | nominated |
-| 2012 | Outstanding Male Dancer in a Broadway Show | Robert Hartwell | nominated |
-| 2012 | Outstanding Female Dancer in a Broadway Show | Kelli O'Hara | nominated |
-| 2012 | Outstanding Costume Design | Martin Pakledinaz | nominated |
-| 2012 | Outstanding Orchestrations | Bill Elliott | nominated |
-| 2012 | Outstanding Book of a Musical | Joe DiPietro | won |
-| 2012 | Outstanding Choreography | Kathleen Marshall | nominated |
-| 2012 | Outstanding Featured Actor in a Musical | Michael McGrath | won |
-| 2012 | Outstanding Featured Actress in a Musical | Judy Kaye | won |
-| 2012 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
-| 2012 | Outstanding Musical | Nice Work If You Can Get It | nominated |
-| 2012 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
-| 2012 | Distinguished Production of a Musical | Nice Work If You Can Get It | nominated |
-| 2012 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
-| 2012 | Outstanding Costume Design | Martin Pakledinaz | nominated |
-| 2012 | Outstanding Choreographer | Kathleen Marshall | nominated |
-| 2012 | Outstanding Book of a Musical | Joe DiPietro | nominated |
-| 2012 | Outstanding Featured Actress in a Musical | Judy Kaye | won |
-| 2012 | Outstanding Featured Actor in a Musical | Michael McGrath | won |
-| 2012 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
-| 2012 | Outstanding Featured Actor in a Musical | Chris Sullivan | nominated |
-| 2012 | Outstanding Set Design | Derek McLane | nominated |
+| 2012 | Astaire Awards | Kathleen Marshall | nominated |
+| 2012 | Astaire Awards | Matthew Broderick | nominated |
+| 2012 | Astaire Awards | Robert Hartwell | nominated |
+| 2012 | Astaire Awards | Kelli O'Hara | nominated |
+| 2012 | Drama Desk Award | Martin Pakledinaz | nominated |
+| 2012 | Drama Desk Award | Bill Elliott | nominated |
+| 2012 | Drama Desk Award | Joe DiPietro | won |
+| 2012 | Drama Desk Award | Kathleen Marshall | nominated |
+| 2012 | Drama Desk Award | Michael McGrath | won |
+| 2012 | Drama Desk Award | Judy Kaye | won |
+| 2012 | Drama Desk Award | Kathleen Marshall | nominated |
+| 2012 | Drama Desk Award | Nice Work If You Can Get It | nominated |
+| 2012 | Drama Desk Award | Kelli O'Hara | nominated |
+| 2012 | Drama League | Nice Work If You Can Get It | nominated |
+| 2012 | Outer Critics Circle | Kelli O'Hara | nominated |
+| 2012 | Outer Critics Circle | Martin Pakledinaz | nominated |
+| 2012 | Outer Critics Circle | Kathleen Marshall | nominated |
+| 2012 | Outer Critics Circle | Joe DiPietro | nominated |
+| 2012 | Outer Critics Circle | Judy Kaye | won |
+| 2012 | Outer Critics Circle | Michael McGrath | won |
+| 2012 | Outer Critics Circle | Kathleen Marshall | nominated |
+| 2012 | Outer Critics Circle | Chris Sullivan | nominated |
+| 2012 | Outer Critics Circle | Derek McLane | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

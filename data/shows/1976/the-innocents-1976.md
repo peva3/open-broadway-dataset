@@ -254,7 +254,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-323578-1977-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Set Design"
     result: "nominated"
@@ -438,7 +438,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Lighting Designer | Neil Peter Jampolis | nominated |
-| 1977 | Outstanding Set Design | John Lee Beatty | nominated |
+| 1977 | Drama Desk Award | John Lee Beatty | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

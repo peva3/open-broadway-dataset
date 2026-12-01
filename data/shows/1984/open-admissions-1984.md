@@ -339,7 +339,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-312422-1984-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -354,7 +354,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/open-admissions-music-box-theatre-vault-0000013340"
   - id: "playbill-312422-1984-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -369,7 +369,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/open-admissions-music-box-theatre-vault-0000013340"
   - id: "playbill-312422-1984-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1984
     category: "Theatre World Award"
     result: "won"
@@ -574,9 +574,9 @@ Awards: 1 win, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actor (Play) | Calvin Levels | nominated |
-| 1984 | Outstanding Featured Actor in a Play | Calvin Levels | nominated |
-| 1984 | Outstanding Actress in a Play | Marilyn Rockafellow | nominated |
-| 1984 | Theatre World Award | Calvin Levels | won |
+| 1984 | Drama Desk Award | Calvin Levels | nominated |
+| 1984 | Drama Desk Award | Marilyn Rockafellow | nominated |
+| 1984 | Theatre World Awards | Calvin Levels | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

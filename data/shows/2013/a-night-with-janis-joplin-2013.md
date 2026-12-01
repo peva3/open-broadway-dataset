@@ -621,7 +621,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330737-2014-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2014
     category: "Theatre World Award"
     result: "won"
@@ -895,7 +895,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actress (Musical) | Mary Bridget Davies | nominated |
-| 2014 | Theatre World Award | Mary Bridget Davies | won |
+| 2014 | Theatre World Awards | Mary Bridget Davies | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

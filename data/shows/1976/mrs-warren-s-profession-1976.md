@@ -265,7 +265,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-323566-1976-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -446,7 +446,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 1976 | Actress (Play) | Lynn Redgrave | nominated |
 | 1976 | Actor (Featured Role – Play) | Edward Herrmann | won |
-| 1976 | Outstanding Featured Actor in a Play | Edward Herrmann | nominated |
+| 1976 | Drama Desk Award | Edward Herrmann | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

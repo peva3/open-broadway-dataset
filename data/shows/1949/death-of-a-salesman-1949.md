@@ -390,7 +390,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
   - id: "playbill-322755-1949-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1949
     category: "Best American Play"
     result: "won"
@@ -405,7 +405,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-morosco-theatre-vault-0000002446"
   - id: "playbill-322755-1949-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1949
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -420,7 +420,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-morosco-theatre-vault-0000002446"
   - id: "playbill-322755-1949-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1949
     category: "Theatre World Award"
     result: "won"
@@ -624,9 +624,9 @@ Awards: 9 wins, 0 nominations.
 | 1949 | Play | Death of a Salesman | won |
 | 1949 | Producer (Play) | Kermit Bloomgarden and Walter Fried | won |
 | 1949 | Scenic Designer | Jo Mielziner | won |
-| 1949 | Best American Play | Arthur Miller | won |
-| 1949 | Pulitzer Prize for Drama | Arthur Miller | won |
-| 1949 | Theatre World Award | Cameron Mitchell | won |
+| 1949 | New York Drama Critics' Circle | Arthur Miller | won |
+| 1949 | Pulitzer Prize | Arthur Miller | won |
+| 1949 | Theatre World Awards | Cameron Mitchell | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

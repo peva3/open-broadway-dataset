@@ -780,7 +780,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329921-2011-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -795,7 +795,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/baby-its-you-broadhurst-theatre-vault-0000013713"
   - id: "playbill-329921-2011-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -810,7 +810,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/baby-its-you-broadhurst-theatre-vault-0000013713"
   - id: "playbill-329921-2011-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1116,9 +1116,9 @@ Awards: 0 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actress (Musical) | Beth Leavel | nominated |
-| 2011 | Outstanding Actress in a Musical | Beth Leavel | nominated |
-| 2011 | Outstanding Actress in a Musical | Beth Leavel | nominated |
-| 2011 | Outstanding Costume Design | Lizz Wolf | nominated |
+| 2011 | Drama Desk Award | Beth Leavel | nominated |
+| 2011 | Outer Critics Circle | Beth Leavel | nominated |
+| 2011 | Outer Critics Circle | Lizz Wolf | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

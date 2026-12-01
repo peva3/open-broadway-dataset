@@ -710,7 +710,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
   - id: "playbill-4575-1959-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1959
     category: "Theatre World Award"
     result: "won"
@@ -981,7 +981,7 @@ Awards: 2 wins, 5 nominations.
 | 1959 | Conductor and Musical Director | Salvatore Dell'Isola | won |
 | 1959 | Costume Designer | Irene Sharaff | nominated |
 | 1959 | Musical | Flower Drum Song | nominated |
-| 1959 | Theatre World Award | Pat Suzuki | won |
+| 1959 | Theatre World Awards | Pat Suzuki | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

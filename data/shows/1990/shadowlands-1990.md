@@ -435,7 +435,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-323967-1991-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -450,7 +450,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/shadowlands-brooks-atkinson-theatre-vault-0000008009"
   - id: "playbill-323967-1991-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -652,8 +652,8 @@ Awards: 2 wins, 2 nominations.
 | --- | --- | --- | --- |
 | 1991 | Actor (Play) | Nigel Hawthorne | won |
 | 1991 | Play | Shadowlands | nominated |
-| 1991 | Outstanding New Broadway Play | Shadowlands | nominated |
-| 1991 | Outstanding Actor in a Play | Nigel Hawthorne | won |
+| 1991 | Outer Critics Circle | Shadowlands | nominated |
+| 1991 | Outer Critics Circle | Nigel Hawthorne | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

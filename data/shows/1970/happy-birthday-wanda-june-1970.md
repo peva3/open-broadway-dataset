@@ -253,7 +253,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321681-1971-most-promising-playwright-00"
-    award: "Most Promising Playwright"
+    award: "Drama Desk Award"
     year: 1971
     category: "Most Promising Playwright"
     result: "won"
@@ -426,7 +426,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1971 | Most Promising Playwright | Kurt Vonnegut, Jr. | won |
+| 1971 | Drama Desk Award | Kurt Vonnegut, Jr. | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

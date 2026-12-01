@@ -327,7 +327,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-321729-1973-most-promising-playwright-00"
-    award: "Most Promising Playwright"
+    award: "Drama Desk Award"
     year: 1973
     category: "Most Promising Playwright"
     result: "won"
@@ -342,7 +342,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-of-mrs-lincoln-anta-playhouse-vault-0000005264"
   - id: "playbill-321729-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -357,7 +357,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-of-mrs-lincoln-anta-playhouse-vault-0000005264"
   - id: "playbill-321729-1973-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1973
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -372,7 +372,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-of-mrs-lincoln-anta-playhouse-vault-0000005264"
   - id: "playbill-321729-1973-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1973
     category: "Theatre World Award"
     result: "won"
@@ -558,10 +558,10 @@ Awards: 6 wins, 0 nominations.
 | --- | --- | --- | --- |
 | 1973 | Actress (Play) | Julie Harris | won |
 | 1973 | Actress (Featured Role – Play) | Leora Dana | won |
-| 1973 | Most Promising Playwright | James Prideaux | won |
-| 1973 | Outstanding Performance | Julie Harris | won |
-| 1973 | Outstanding Actress in a Play | Julie Harris | won |
-| 1973 | Theatre World Award | Brian Farrell | won |
+| 1973 | Drama Desk Award | James Prideaux | won |
+| 1973 | Drama Desk Award | Julie Harris | won |
+| 1973 | Outer Critics Circle | Julie Harris | won |
+| 1973 | Theatre World Awards | Brian Farrell | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

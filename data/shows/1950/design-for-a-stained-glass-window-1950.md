@@ -232,7 +232,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321093-1950-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1950
     category: "Theatre World Award"
     result: "won"
@@ -247,7 +247,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/design-for-a-stained-glass-window-mansfield-theatre-vault-0000008075"
   - id: "playbill-321093-1950-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1950
     category: "Theatre World Award"
     result: "won"
@@ -407,8 +407,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1950 | Theatre World Award | Charles Nolte | won |
-| 1950 | Theatre World Award | Charlton Heston | won |
+| 1950 | Theatre World Awards | Charles Nolte | won |
+| 1950 | Theatre World Awards | Charlton Heston | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

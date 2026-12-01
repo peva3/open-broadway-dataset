@@ -170,7 +170,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
   - id: "playbill-323354-1978-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1978
     category: "Unique Theatrical Experience"
     result: "won"
@@ -349,7 +349,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Actress (Play) | Estelle Parsons | nominated |
-| 1978 | Unique Theatrical Experience | Estelle Parsons | won |
+| 1978 | Drama Desk Award | Estelle Parsons | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

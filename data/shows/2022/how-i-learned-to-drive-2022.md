@@ -349,7 +349,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -364,7 +364,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -379,7 +379,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -394,7 +394,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -409,7 +409,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-special-achievement-award-00"
-    award: "Special Achievement Award"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Special Achievement Award"
     result: "won"
@@ -424,7 +424,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-special-achievement-award-01"
-    award: "Special Achievement Award"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Special Achievement Award"
     result: "won"
@@ -439,7 +439,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-special-achievement-award-02"
-    award: "Special Achievement Award"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Special Achievement Award"
     result: "won"
@@ -638,13 +638,13 @@ Awards: 4 wins, 6 nominations.
 | 2022 | Best Revival of a Play | How I Learned to Drive | nominated |
 | 2022 | Best Performance by an Actor in a Leading Role in a Play | David Morse | nominated |
 | 2022 | Best Performance by an Actress in a Leading Role in a Play | Mary-Louise Parker | nominated |
-| 2022 | Outstanding Revival of a Play | How I Learned to Drive | won |
-| 2022 | Distinguished Performance | David Morse | nominated |
-| 2022 | Outstanding Revival of a Play | How I Learned to Drive | nominated |
-| 2022 | Outstanding Revival of a Broadway or Off-Broadway Play | How I Learned to Drive | nominated |
-| 2022 | Special Achievement Award | Johanna Day | won |
-| 2022 | Special Achievement Award | David Morse | won |
-| 2022 | Special Achievement Award | Mary-Louise Parker | won |
+| 2022 | Drama Desk Award | How I Learned to Drive | won |
+| 2022 | Drama League | David Morse | nominated |
+| 2022 | Drama League | How I Learned to Drive | nominated |
+| 2022 | Outer Critics Circle | How I Learned to Drive | nominated |
+| 2022 | Outer Critics Circle | Johanna Day | won |
+| 2022 | Outer Critics Circle | David Morse | won |
+| 2022 | Outer Critics Circle | Mary-Louise Parker | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

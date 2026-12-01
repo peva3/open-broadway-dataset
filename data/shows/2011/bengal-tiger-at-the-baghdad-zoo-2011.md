@@ -480,7 +480,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329878-2011-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -495,7 +495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
   - id: "playbill-329878-2011-outstanding-sound-design-of-a-play-01"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -510,7 +510,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
   - id: "playbill-329878-2011-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Lighting Design"
     result: "won"
@@ -525,7 +525,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
   - id: "playbill-329878-2011-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Set Design"
     result: "nominated"
@@ -540,7 +540,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
   - id: "playbill-329878-2011-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Music in a Play"
     result: "nominated"
@@ -555,7 +555,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
   - id: "playbill-329878-2011-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -570,7 +570,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
   - id: "playbill-329878-2011-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Play"
     result: "nominated"
@@ -585,7 +585,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
   - id: "playbill-329878-2011-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -600,7 +600,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
   - id: "playbill-329878-2011-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -615,7 +615,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
   - id: "playbill-329878-2011-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -630,7 +630,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
   - id: "playbill-329878-2011-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Set Design"
     result: "nominated"
@@ -645,7 +645,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
   - id: "playbill-329878-2011-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2011
     category: "Theatre World Award"
     result: "won"
@@ -875,18 +875,18 @@ Awards: 4 wins, 11 nominations.
 | 2011 | Actor (Featured Role – Play) | Arian Moayed | nominated |
 | 2011 | Lighting Design (Play) | David Lander | nominated |
 | 2011 | Sound Design (Play) | Acme Sound Partners and Cricket S. Myers | nominated |
-| 2011 | Outstanding Sound Design of a Play | Cricket S. Myers | won |
-| 2011 | Outstanding Sound Design of a Play | Acme Sound Partners | won |
-| 2011 | Outstanding Lighting Design | David Lander | won |
-| 2011 | Outstanding Set Design | Derek McLane | nominated |
-| 2011 | Outstanding Music in a Play | Kathryn Bostic | nominated |
-| 2011 | Outstanding Director of a Play | Moisés Kaufman | nominated |
-| 2011 | Outstanding Play | Rajiv Joseph | nominated |
-| 2011 | Distinguished Production of a Play | Bengal Tiger at the Baghdad Zoo | nominated |
-| 2011 | Outstanding New Broadway Play | Bengal Tiger at the Baghdad Zoo | nominated |
-| 2011 | Outstanding Lighting Design | David Lander | nominated |
-| 2011 | Outstanding Set Design | Derek McLane | nominated |
-| 2011 | Theatre World Award | Arian Moayed | won |
+| 2011 | Drama Desk Award | Cricket S. Myers | won |
+| 2011 | Drama Desk Award | Acme Sound Partners | won |
+| 2011 | Drama Desk Award | David Lander | won |
+| 2011 | Drama Desk Award | Derek McLane | nominated |
+| 2011 | Drama Desk Award | Kathryn Bostic | nominated |
+| 2011 | Drama Desk Award | Moisés Kaufman | nominated |
+| 2011 | Drama Desk Award | Rajiv Joseph | nominated |
+| 2011 | Drama League | Bengal Tiger at the Baghdad Zoo | nominated |
+| 2011 | Outer Critics Circle | Bengal Tiger at the Baghdad Zoo | nominated |
+| 2011 | Outer Critics Circle | David Lander | nominated |
+| 2011 | Outer Critics Circle | Derek McLane | nominated |
+| 2011 | Theatre World Awards | Arian Moayed | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -317,7 +317,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-marjorieprime-2025-11-23-2026-ensemble-award-00"
-    award: "Ensemble Award"
+    award: "Drama Desk Award"
     year: 2026
     category: "Ensemble Award"
     result: "won"
@@ -332,7 +332,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-marjorieprime-2025-11-23-2026-ensemble-award-01"
-    award: "Ensemble Award"
+    award: "Drama Desk Award"
     year: 2026
     category: "Ensemble Award"
     result: "won"
@@ -347,7 +347,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-marjorieprime-2025-11-23-2026-ensemble-award-02"
-    award: "Ensemble Award"
+    award: "Drama Desk Award"
     year: 2026
     category: "Ensemble Award"
     result: "won"
@@ -362,7 +362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-marjorieprime-2025-11-23-2026-ensemble-award-03"
-    award: "Ensemble Award"
+    award: "Drama Desk Award"
     year: 2026
     category: "Ensemble Award"
     result: "won"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-marjorieprime-2025-11-23-2026-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -392,7 +392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-marjorieprime-2025-11-23-2026-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -582,12 +582,12 @@ Awards: 4 wins, 4 nominations.
 | --- | --- | --- | --- |
 | 2026 | Best Performance by an Actor in a Featured Role in a Play | Danny Burstein | nominated |
 | 2026 | Best Performance by an Actress in a Featured Role in a Play | June Squibb | nominated |
-| 2026 | Ensemble Award | Danny Burstein | won |
-| 2026 | Ensemble Award | Christopher Lowell | won |
-| 2026 | Ensemble Award | Cynthia Nixon | won |
-| 2026 | Ensemble Award | June Squibb | won |
-| 2026 | Outstanding Revival of a Play | Marjorie Prime | nominated |
-| 2026 | Outstanding Featured Performer in a Broadway Play | Danny Burstein | nominated |
+| 2026 | Drama Desk Award | Danny Burstein | won |
+| 2026 | Drama Desk Award | Christopher Lowell | won |
+| 2026 | Drama Desk Award | Cynthia Nixon | won |
+| 2026 | Drama Desk Award | June Squibb | won |
+| 2026 | Outer Critics Circle | Marjorie Prime | nominated |
+| 2026 | Outer Critics Circle | Danny Burstein | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

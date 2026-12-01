@@ -497,7 +497,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-11531-2000-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Director of a Play"
     result: "won"
@@ -512,7 +512,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
   - id: "playbill-11531-2000-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Play"
     result: "won"
@@ -527,7 +527,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
   - id: "playbill-11531-2000-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2000
     category: "Distinguished Production of a Play"
     result: "won"
@@ -542,7 +542,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
   - id: "playbill-11531-2000-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Drama League"
     year: 2000
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -557,7 +557,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
   - id: "playbill-11531-2000-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 2000
     category: "Best Foreign Play"
     result: "won"
@@ -572,7 +572,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
   - id: "playbill-11531-2000-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -587,7 +587,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
   - id: "playbill-11531-2000-outstanding-new-broadway-play-01"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -788,13 +788,13 @@ Awards: 9 wins, 1 nomination.
 | 2000 | Actress (Featured Role – Play) | Blair Brown | won |
 | 2000 | Director (Play) | Michael Blakemore | won |
 | 2000 | Play | Copenhagen | won |
-| 2000 | Outstanding Director of a Play | Michael Blakemore | won |
-| 2000 | Outstanding Play | Michael Frayn | won |
-| 2000 | Distinguished Production of a Play | Copenhagen | won |
-| 2000 | Outstanding New Broadway Play | Copenhagen | won |
-| 2000 | Best Foreign Play | Michael Frayn | won |
-| 2000 | Outstanding Director of a Play | Michael Blakemore | nominated |
-| 2000 | Outstanding New Broadway Play | Copenhagen | won |
+| 2000 | Drama Desk Award | Michael Blakemore | won |
+| 2000 | Drama Desk Award | Michael Frayn | won |
+| 2000 | Drama League | Copenhagen | won |
+| 2000 | Drama League | Copenhagen | won |
+| 2000 | New York Drama Critics' Circle | Michael Frayn | won |
+| 2000 | Outer Critics Circle | Michael Blakemore | nominated |
+| 2000 | Outer Critics Circle | Copenhagen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

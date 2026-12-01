@@ -444,7 +444,7 @@ synopsis:
   url: "https://playbill.com/production/by-jeeves-helen-hayes-theatre-vault-0000006705"
 awards:
   - id: "playbill-3753-2002-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2002
     category: "Theatre World Award"
     result: "won"
@@ -695,7 +695,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2002 | Theatre World Award | Martin Jarvis | won |
+| 2002 | Theatre World Awards | Martin Jarvis | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

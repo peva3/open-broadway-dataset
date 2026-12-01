@@ -844,7 +844,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-3479-1994-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -859,7 +859,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/the-best-little-whorehouse-goes-public-lunt-fontanne-theatre-vault-0000005019"
   - id: "playbill-3479-1994-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -874,7 +874,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/the-best-little-whorehouse-goes-public-lunt-fontanne-theatre-vault-0000005019"
   - id: "playbill-3479-1994-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1169,9 +1169,9 @@ Awards: 0 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1994 | Actress (Musical) | Dee Hoty | nominated |
-| 1994 | Outstanding Costume Design | Bob Mackie | nominated |
-| 1994 | Outstanding Orchestrations | Peter Matz | nominated |
-| 1994 | Outstanding New Broadway Musical | The Best Little Whorehouse Goes Public | nominated |
+| 1994 | Drama Desk Award | Bob Mackie | nominated |
+| 1994 | Drama Desk Award | Peter Matz | nominated |
+| 1994 | Outer Critics Circle | The Best Little Whorehouse Goes Public | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

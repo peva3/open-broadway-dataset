@@ -400,7 +400,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-323263-1973-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Set Design"
     result: "won"
@@ -415,7 +415,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-changing-room-morosco-theatre-vault-0000002397"
   - id: "playbill-323263-1973-most-promising-performer-00"
-    award: "Most Promising Performer"
+    award: "Drama Desk Award"
     year: 1973
     category: "Most Promising Performer"
     result: "won"
@@ -430,7 +430,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-changing-room-morosco-theatre-vault-0000002397"
   - id: "playbill-323263-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -445,7 +445,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-changing-room-morosco-theatre-vault-0000002397"
   - id: "playbill-323263-1973-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Director"
     result: "won"
@@ -460,7 +460,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-changing-room-morosco-theatre-vault-0000002397"
   - id: "playbill-323263-1973-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1973
     category: "Best Play"
     result: "won"
@@ -661,11 +661,11 @@ Awards: 6 wins, 3 nominations.
 | 1973 | Director (Play) | Michael Rudman | nominated |
 | 1973 | Play | The Changing Room | nominated |
 | 1973 | Scenic Designer | David Jenkins | nominated |
-| 1973 | Outstanding Set Design | David Jenkins | won |
-| 1973 | Most Promising Performer | Tom Atkins | won |
-| 1973 | Outstanding Performance | John Lithgow | won |
-| 1973 | Outstanding Director | Michael Rudman | won |
-| 1973 | Best Play | David Storey | won |
+| 1973 | Drama Desk Award | David Jenkins | won |
+| 1973 | Drama Desk Award | Tom Atkins | won |
+| 1973 | Drama Desk Award | John Lithgow | won |
+| 1973 | Drama Desk Award | Michael Rudman | won |
+| 1973 | New York Drama Critics' Circle | David Storey | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

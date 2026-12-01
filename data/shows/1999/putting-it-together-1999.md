@@ -540,7 +540,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-6802-2000-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -807,7 +807,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actor (Musical) | George Hearn | nominated |
-| 2000 | Outstanding Revival of a Musical | Putting It Together | nominated |
+| 2000 | Outer Critics Circle | Putting It Together | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

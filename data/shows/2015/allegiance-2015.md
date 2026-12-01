@@ -756,7 +756,7 @@ synopsis:
   url: "https://playbill.com/productions/allegiance-longacre-theatre-vault-0000014103"
 awards:
   - id: "playbill-331204-2016-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -1035,7 +1035,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2016 | Outstanding Costume Design of a Musical | Alejo Vietti | nominated |
+| 2016 | Drama Desk Award | Alejo Vietti | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

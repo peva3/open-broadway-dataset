@@ -454,7 +454,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-11542-1988-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -469,7 +469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-streetcar-named-desire-circle-in-the-square-theatre-vault-0000003255"
   - id: "playbill-11542-1988-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1988
     category: "Theatre World Award"
     result: "won"
@@ -689,8 +689,8 @@ Awards: 1 win, 4 nominations.
 | 1988 | Actress (Play) | Blythe Danner | nominated |
 | 1988 | Actress (Play) | Frances McDormand | nominated |
 | 1988 | Revival | A Streetcar Named Desire | nominated |
-| 1988 | Outstanding Featured Actress in a Play | Frances McDormand | nominated |
-| 1988 | Theatre World Award | Aidan Quinn | won |
+| 1988 | Drama Desk Award | Frances McDormand | nominated |
+| 1988 | Theatre World Awards | Aidan Quinn | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -634,7 +634,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2971-1991-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1991
     category: "Theatre World Award"
     result: "won"
@@ -895,7 +895,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1991 | Theatre World Award | Kenny Neal | won |
+| 1991 | Theatre World Awards | Kenny Neal | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

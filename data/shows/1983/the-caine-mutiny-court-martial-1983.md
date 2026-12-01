@@ -381,7 +381,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-324326-1983-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -396,7 +396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caine-mutiny-court-martial-circle-in-the-square-theatre-vault-0000003267"
   - id: "playbill-324326-1983-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -411,7 +411,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caine-mutiny-court-martial-circle-in-the-square-theatre-vault-0000003267"
   - id: "playbill-324326-1983-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Revival"
     result: "nominated"
@@ -426,7 +426,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caine-mutiny-court-martial-circle-in-the-square-theatre-vault-0000003267"
   - id: "playbill-324326-1983-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -441,7 +441,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caine-mutiny-court-martial-circle-in-the-square-theatre-vault-0000003267"
   - id: "playbill-324326-1983-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -647,11 +647,11 @@ Awards: 0 wins, 6 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Revival | The Caine Mutiny Court-Martial | nominated |
-| 1983 | Outstanding Featured Actor in a Play | Michael Moriarty | nominated |
-| 1983 | Outstanding Director of a Play | Arthur Sherman | nominated |
-| 1983 | Outstanding Revival | The Caine Mutiny Court-Martial | nominated |
-| 1983 | Outstanding Featured Actor in a Play | Stephen Joyce | nominated |
-| 1983 | Outstanding Actor in a Play | John Rubinstein | nominated |
+| 1983 | Drama Desk Award | Michael Moriarty | nominated |
+| 1983 | Drama Desk Award | Arthur Sherman | nominated |
+| 1983 | Drama Desk Award | The Caine Mutiny Court-Martial | nominated |
+| 1983 | Drama Desk Award | Stephen Joyce | nominated |
+| 1983 | Drama Desk Award | John Rubinstein | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

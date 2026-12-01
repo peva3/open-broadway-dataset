@@ -1246,7 +1246,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lyrics"
     result: "won"
@@ -1261,7 +1261,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lyrics"
     result: "won"
@@ -1276,7 +1276,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1291,7 +1291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1306,7 +1306,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1321,7 +1321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Scenic Design of a Musical"
     result: "won"
@@ -1336,7 +1336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-scenic-design-of-a-musical-01"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Scenic Design of a Musical"
     result: "won"
@@ -1351,7 +1351,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Music"
     result: "won"
@@ -1366,7 +1366,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Music"
     result: "won"
@@ -1381,7 +1381,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Musical"
     result: "won"
@@ -1396,7 +1396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -1411,7 +1411,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-lead-performance-in-a-musical-01"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -1426,7 +1426,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "won"
@@ -1441,7 +1441,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "won"
@@ -1456,7 +1456,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -1471,7 +1471,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -1486,7 +1486,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "won"
@@ -1501,7 +1501,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "won"
@@ -1516,7 +1516,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2025
     category: "Best Musical"
     result: "won"
@@ -1531,7 +1531,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2025
     category: "Best Musical"
     result: "won"
@@ -1546,7 +1546,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-direction-of-a-musical-02"
-    award: "Outstanding Direction of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "won"
@@ -1561,7 +1561,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1576,7 +1576,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1591,7 +1591,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-book-of-a-musical-02"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1606,7 +1606,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-book-of-a-musical-03"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1621,7 +1621,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-score-00"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Score"
     result: "won"
@@ -1636,7 +1636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-score-01"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Score"
     result: "won"
@@ -1651,7 +1651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1666,7 +1666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -1681,7 +1681,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1696,7 +1696,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1711,7 +1711,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
   - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2025
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1954,38 +1954,38 @@ Awards: 28 wins, 14 nominations.
 | 2025 | Best Sound Design of a Musical | Peter Hylenski | nominated |
 | 2025 | Best Direction of a Musical | Michael Arden | won |
 | 2025 | Best Orchestrations | Will Aronson | nominated |
-| 2025 | Outstanding Lyrics | Will Aronson | won |
-| 2025 | Outstanding Lyrics | Hue Park | won |
-| 2025 | Outstanding Book of a Musical | Will Aronson | won |
-| 2025 | Outstanding Book of a Musical | Hue Park | won |
-| 2025 | Outstanding Orchestrations | Will Aronson | nominated |
-| 2025 | Outstanding Scenic Design of a Musical | Dane Laffrey | won |
-| 2025 | Outstanding Scenic Design of a Musical | George Reeve | won |
-| 2025 | Outstanding Music | Will Aronson | won |
-| 2025 | Outstanding Music | Hue Park | won |
-| 2025 | Outstanding Musical | Maybe Happy Ending | won |
-| 2025 | Outstanding Lead Performance in a Musical | Darren Criss | nominated |
-| 2025 | Outstanding Lead Performance in a Musical | Helen J Shen | nominated |
-| 2025 | Outstanding Direction of a Musical | Michael Arden | won |
-| 2025 | Outstanding Direction of a Musical | Michael Arden | won |
-| 2025 | Distinguished Performance | Darren Criss | nominated |
-| 2025 | Distinguished Performance | Helen J Shen | nominated |
-| 2025 | Outstanding Production of a Musical | Will Aronson | won |
-| 2025 | Outstanding Production of a Musical | Hue Park | won |
-| 2025 | Best Musical | Will Aronson | won |
-| 2025 | Best Musical | Hue Park | won |
-| 2025 | Outstanding Direction of a Musical | Michael Arden | won |
-| 2025 | Outstanding New Broadway Musical | Maybe Happy Ending | won |
-| 2025 | Outstanding Lead Performer in a Broadway Musical | Darren Criss | nominated |
-| 2025 | Outstanding Book of a Musical | Will Aronson | won |
-| 2025 | Outstanding Book of a Musical | Hue Park | won |
-| 2025 | Outstanding Score | Will Aronson | won |
-| 2025 | Outstanding Score | Hue Park | won |
-| 2025 | Outstanding Orchestrations | Will Aronson | nominated |
-| 2025 | Outstanding Scenic Design | Dane Laffrey | nominated |
-| 2025 | Outstanding Lighting Design | Ben Stanton | nominated |
-| 2025 | Outstanding Sound Design | Peter Hylenski | nominated |
-| 2025 | Outstanding Debut Performance | Helen J Shen | won |
+| 2025 | Drama Desk Award | Will Aronson | won |
+| 2025 | Drama Desk Award | Hue Park | won |
+| 2025 | Drama Desk Award | Will Aronson | won |
+| 2025 | Drama Desk Award | Hue Park | won |
+| 2025 | Drama Desk Award | Will Aronson | nominated |
+| 2025 | Drama Desk Award | Dane Laffrey | won |
+| 2025 | Drama Desk Award | George Reeve | won |
+| 2025 | Drama Desk Award | Will Aronson | won |
+| 2025 | Drama Desk Award | Hue Park | won |
+| 2025 | Drama Desk Award | Maybe Happy Ending | won |
+| 2025 | Drama Desk Award | Darren Criss | nominated |
+| 2025 | Drama Desk Award | Helen J Shen | nominated |
+| 2025 | Drama Desk Award | Michael Arden | won |
+| 2025 | Drama League | Michael Arden | won |
+| 2025 | Drama League | Darren Criss | nominated |
+| 2025 | Drama League | Helen J Shen | nominated |
+| 2025 | Drama League | Will Aronson | won |
+| 2025 | Drama League | Hue Park | won |
+| 2025 | New York Drama Critics' Circle | Will Aronson | won |
+| 2025 | New York Drama Critics' Circle | Hue Park | won |
+| 2025 | Outer Critics Circle | Michael Arden | won |
+| 2025 | Outer Critics Circle | Maybe Happy Ending | won |
+| 2025 | Outer Critics Circle | Darren Criss | nominated |
+| 2025 | Outer Critics Circle | Will Aronson | won |
+| 2025 | Outer Critics Circle | Hue Park | won |
+| 2025 | Outer Critics Circle | Will Aronson | won |
+| 2025 | Outer Critics Circle | Hue Park | won |
+| 2025 | Outer Critics Circle | Will Aronson | nominated |
+| 2025 | Outer Critics Circle | Dane Laffrey | nominated |
+| 2025 | Outer Critics Circle | Ben Stanton | nominated |
+| 2025 | Outer Critics Circle | Peter Hylenski | nominated |
+| 2025 | Theatre World Awards | Helen J Shen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

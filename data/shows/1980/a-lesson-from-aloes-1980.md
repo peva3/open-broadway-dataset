@@ -214,7 +214,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-311818-1981-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1981
     category: "Best Play"
     result: "won"
@@ -399,7 +399,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1981 | Play | A Lesson From Aloes | nominated |
-| 1981 | Best Play | Athol Fugard | won |
+| 1981 | New York Drama Critics' Circle | Athol Fugard | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

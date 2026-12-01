@@ -991,7 +991,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-3767-1988-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1006,7 +1006,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-imperial-theatre-vault-0000006036"
   - id: "playbill-3767-1988-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Revival"
     result: "nominated"
@@ -1021,7 +1021,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-imperial-theatre-vault-0000006036"
   - id: "playbill-3767-1988-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1331,9 +1331,9 @@ Awards: 0 wins, 7 nominations.
 | 1988 | Actress (Featured Role – Musical) | Alyson Reid | nominated |
 | 1988 | Actress (Featured Role – Musical) | Regina Resnik | nominated |
 | 1988 | Revival | Cabaret | nominated |
-| 1988 | Outstanding Director of a Musical | Harold Prince | nominated |
-| 1988 | Outstanding Revival | Cabaret | nominated |
-| 1988 | Outstanding Actor in a Musical | Joel Grey | nominated |
+| 1988 | Drama Desk Award | Harold Prince | nominated |
+| 1988 | Drama Desk Award | Cabaret | nominated |
+| 1988 | Drama Desk Award | Joel Grey | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

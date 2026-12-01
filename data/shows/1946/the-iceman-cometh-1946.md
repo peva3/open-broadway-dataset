@@ -274,7 +274,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322708-1947-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1947
     category: "Best American Play"
     result: "nominated"
@@ -454,7 +454,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1947 | Best American Play | Eugene O'Neill | nominated |
+| 1947 | New York Drama Critics' Circle | Eugene O'Neill | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

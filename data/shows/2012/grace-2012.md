@@ -354,7 +354,7 @@ synopsis:
   url: "https://playbill.com/production/grace-cort-theatre-vault-0000013959"
 awards:
   - id: "playbill-330383-2013-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -554,7 +554,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2013 | Outstanding New Broadway Play | Grace | nominated |
+| 2013 | Outer Critics Circle | Grace | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -520,7 +520,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11368-2007-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Music in a Play"
     result: "nominated"
@@ -535,7 +535,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
   - id: "playbill-11368-2007-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -550,7 +550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
   - id: "playbill-11368-2007-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -565,7 +565,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
   - id: "playbill-11368-2007-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Play"
     result: "nominated"
@@ -580,7 +580,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
   - id: "playbill-11368-2007-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -595,7 +595,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
   - id: "playbill-11368-2007-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -610,7 +610,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
   - id: "playbill-11368-2007-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -625,7 +625,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
   - id: "playbill-11368-2007-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -640,7 +640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
   - id: "playbill-11368-2007-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -655,7 +655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
   - id: "playbill-11368-2007-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -895,16 +895,16 @@ Awards: 3 wins, 10 nominations.
 | 2007 | Actor (Play) | Frank Langella | won |
 | 2007 | Director (Play) | Michael Grandage | nominated |
 | 2007 | Play | Frost/Nixon | nominated |
-| 2007 | Outstanding Music in a Play | Adam Cork | nominated |
-| 2007 | Outstanding Director of a Play | Michael Grandage | nominated |
-| 2007 | Outstanding Actor in a Play | Frank Langella | won |
-| 2007 | Outstanding Play | Peter Morgan | nominated |
-| 2007 | Distinguished Production of a Play | Frost/Nixon | nominated |
-| 2007 | Outstanding New Broadway Play | Frost/Nixon | nominated |
-| 2007 | Outstanding Featured Actor in a Play | Stephen Kunken | nominated |
-| 2007 | Outstanding Actor in a Play | Frank Langella | won |
-| 2007 | Outstanding Lighting Design | Neil Austin | nominated |
-| 2007 | Outstanding Director of a Play | Michael Grandage | nominated |
+| 2007 | Drama Desk Award | Adam Cork | nominated |
+| 2007 | Drama Desk Award | Michael Grandage | nominated |
+| 2007 | Drama Desk Award | Frank Langella | won |
+| 2007 | Drama Desk Award | Peter Morgan | nominated |
+| 2007 | Drama League | Frost/Nixon | nominated |
+| 2007 | Outer Critics Circle | Frost/Nixon | nominated |
+| 2007 | Outer Critics Circle | Stephen Kunken | nominated |
+| 2007 | Outer Critics Circle | Frank Langella | won |
+| 2007 | Outer Critics Circle | Neil Austin | nominated |
+| 2007 | Outer Critics Circle | Michael Grandage | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

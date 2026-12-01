@@ -246,7 +246,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-320922-1946-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1946
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -261,7 +261,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/state-of-the-union-hudson-theatre-vault-0000005856"
   - id: "playbill-320922-1946-pulitzer-prize-for-drama-01"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1946
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -436,8 +436,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1946 | Pulitzer Prize for Drama | Russel Crouse | won |
-| 1946 | Pulitzer Prize for Drama | Howard Lindsay | won |
+| 1946 | Pulitzer Prize | Russel Crouse | won |
+| 1946 | Pulitzer Prize | Howard Lindsay | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -874,7 +874,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
   - id: "playbill-5151-1962-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1962
     category: "Best Musical"
     result: "won"
@@ -889,7 +889,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
   - id: "playbill-5151-1962-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1962
     category: "Best Musical"
     result: "won"
@@ -904,7 +904,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
   - id: "playbill-5151-1962-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1962
     category: "Best Musical"
     result: "won"
@@ -919,7 +919,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
   - id: "playbill-5151-1962-best-musical-03"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1962
     category: "Best Musical"
     result: "won"
@@ -934,7 +934,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
   - id: "playbill-5151-1962-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1962
     category: "Special Award"
     result: "won"
@@ -949,7 +949,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
   - id: "playbill-5151-1962-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1962
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -964,7 +964,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
   - id: "playbill-5151-1962-pulitzer-prize-for-drama-01"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1962
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1261,13 +1261,13 @@ Awards: 14 wins, 1 nomination.
 | 1962 | Musical | How to Succeed in Business Without Really Trying | won |
 | 1962 | Original Musical Score | Frank Loesser | nominated |
 | 1962 | Producer (Musical) | Cy Feuer and Ernest Martin | won |
-| 1962 | Best Musical | Frank Loesser | won |
-| 1962 | Best Musical | Abe Burrows | won |
-| 1962 | Best Musical | Jack Weinstock | won |
-| 1962 | Best Musical | Willie Gilbert | won |
-| 1962 | Special Award | Rudy Vallee | won |
-| 1962 | Pulitzer Prize for Drama | Frank Loesser | won |
-| 1962 | Pulitzer Prize for Drama | Abe Burrows | won |
+| 1962 | New York Drama Critics' Circle | Frank Loesser | won |
+| 1962 | New York Drama Critics' Circle | Abe Burrows | won |
+| 1962 | New York Drama Critics' Circle | Jack Weinstock | won |
+| 1962 | New York Drama Critics' Circle | Willie Gilbert | won |
+| 1962 | Outer Critics Circle | Rudy Vallee | won |
+| 1962 | Pulitzer Prize | Frank Loesser | won |
+| 1962 | Pulitzer Prize | Abe Burrows | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

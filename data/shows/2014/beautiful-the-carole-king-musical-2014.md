@@ -2583,7 +2583,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330673-2014-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -2598,7 +2598,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
   - id: "playbill-330673-2014-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Musical"
     result: "nominated"
@@ -2613,7 +2613,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
   - id: "playbill-330673-2014-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -2628,7 +2628,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
   - id: "playbill-330673-2014-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -2643,7 +2643,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
   - id: "playbill-330673-2014-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -2658,7 +2658,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
   - id: "playbill-330673-2014-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -2673,7 +2673,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
   - id: "playbill-330673-2014-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -2688,7 +2688,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
   - id: "playbill-330673-2014-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -2703,7 +2703,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
   - id: "playbill-330673-2014-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2718,7 +2718,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
   - id: "playbill-330673-2014-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2733,7 +2733,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
   - id: "playbill-330673-2014-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -2748,7 +2748,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
   - id: "playbill-330673-2014-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -2763,7 +2763,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
   - id: "playbill-330673-2014-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -3131,19 +3131,19 @@ Awards: 5 wins, 15 nominations.
 | 2014 | Musical | Beautiful - The Carole King Musical | nominated |
 | 2014 | Orchestrations | Steve Sidwell | nominated |
 | 2014 | Sound Design (Musical) | Brian Ronan | won |
-| 2014 | Outstanding Choreographer in a Broadway Show | Josh Prince | nominated |
-| 2014 | Outstanding Musical | Beautiful: The Carole King Musical | nominated |
-| 2014 | Outstanding Actress in a Musical | Jessie Mueller | won |
-| 2014 | Outstanding Featured Actress in a Musical | Anika Larsen | won |
-| 2014 | Outstanding Orchestrations | Steve Sidwell | nominated |
-| 2014 | Outstanding Book of a Musical | Douglas McGrath | nominated |
-| 2014 | Outstanding Sound Design of a Musical | Brian Ronan | won |
-| 2014 | Distinguished Production of a Musical | Beautiful: The Carole King Musical | nominated |
-| 2014 | Outstanding Actress in a Musical | Jessie Mueller | nominated |
-| 2014 | Outstanding Featured Actor in a Musical | Jarrod Spector | nominated |
-| 2014 | Outstanding Featured Actress in a Musical | Anika Larsen | nominated |
-| 2014 | Outstanding New Broadway Musical | Beautiful: The Carole King Musical | nominated |
-| 2014 | Outstanding Book of a Musical | Douglas McGrath | nominated |
+| 2014 | Astaire Awards | Josh Prince | nominated |
+| 2014 | Drama Desk Award | Beautiful: The Carole King Musical | nominated |
+| 2014 | Drama Desk Award | Jessie Mueller | won |
+| 2014 | Drama Desk Award | Anika Larsen | won |
+| 2014 | Drama Desk Award | Steve Sidwell | nominated |
+| 2014 | Drama Desk Award | Douglas McGrath | nominated |
+| 2014 | Drama Desk Award | Brian Ronan | won |
+| 2014 | Drama League | Beautiful: The Carole King Musical | nominated |
+| 2014 | Outer Critics Circle | Jessie Mueller | nominated |
+| 2014 | Outer Critics Circle | Jarrod Spector | nominated |
+| 2014 | Outer Critics Circle | Anika Larsen | nominated |
+| 2014 | Outer Critics Circle | Beautiful: The Carole King Musical | nominated |
+| 2014 | Outer Critics Circle | Douglas McGrath | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

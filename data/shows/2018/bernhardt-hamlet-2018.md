@@ -421,7 +421,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332659-2019-outstanding-costume-design-for-a-play-00"
-    award: "Outstanding Costume Design for a Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Costume Design for a Play"
     result: "won"
@@ -436,7 +436,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bernhardt-hamlet-american-airlines-theatre-2018-2019"
   - id: "playbill-332659-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -451,7 +451,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bernhardt-hamlet-american-airlines-theatre-2018-2019"
   - id: "playbill-332659-2019-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -668,9 +668,9 @@ Awards: 1 win, 4 nominations.
 | --- | --- | --- | --- |
 | 2019 | Best Performance by an Actress in a Leading Role in a Play | Janet McTeer | nominated |
 | 2019 | Best Costume Design of a Play | Toni-Leslie James | nominated |
-| 2019 | Outstanding Costume Design for a Play | Toni-Leslie James | won |
-| 2019 | Distinguished Performance | Janet McTeer | nominated |
-| 2019 | Outstanding Scenic Design | Beowulf Boritt | nominated |
+| 2019 | Drama Desk Award | Toni-Leslie James | won |
+| 2019 | Drama League | Janet McTeer | nominated |
+| 2019 | Outer Critics Circle | Beowulf Boritt | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

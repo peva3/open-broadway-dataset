@@ -1326,7 +1326,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11185-2007-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Musical"
     result: "nominated"
@@ -1341,7 +1341,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1356,7 +1356,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1371,7 +1371,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1386,7 +1386,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1401,7 +1401,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1416,7 +1416,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1431,7 +1431,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1446,7 +1446,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1461,7 +1461,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-lyrics-02"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1476,7 +1476,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Music"
     result: "nominated"
@@ -1491,7 +1491,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1506,7 +1506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1521,7 +1521,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1536,7 +1536,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1551,7 +1551,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1566,7 +1566,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1581,7 +1581,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-featured-actress-in-a-musical-02"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1596,7 +1596,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1611,7 +1611,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding New Score"
     result: "nominated"
@@ -1626,7 +1626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding New Score"
     result: "nominated"
@@ -1641,7 +1641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
   - id: "playbill-11185-2007-outstanding-new-score-02"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding New Score"
     result: "nominated"
@@ -2008,28 +2008,28 @@ Awards: 5 wins, 25 nominations.
 | 2007 | Director (Musical) | Scott Ellis | nominated |
 | 2007 | Musical | Curtains | nominated |
 | 2007 | Original Musical Score | Curtains | nominated |
-| 2007 | Outstanding Musical | Curtains | nominated |
-| 2007 | Outstanding Actor in a Musical | David Hyde Pierce | nominated |
-| 2007 | Outstanding Featured Actress in a Musical | Karen Ziemba | nominated |
-| 2007 | Outstanding Book of a Musical | Rupert Holmes | won |
-| 2007 | Outstanding Book of a Musical | Peter Stone | won |
-| 2007 | Outstanding Costume Design | William Ivey Long | nominated |
-| 2007 | Outstanding Featured Actress in a Musical | Debra Monk | won |
-| 2007 | Outstanding Lyrics | John Kander | nominated |
-| 2007 | Outstanding Lyrics | Fred Ebb | nominated |
-| 2007 | Outstanding Lyrics | Rupert Holmes | nominated |
-| 2007 | Outstanding Music | John Kander | nominated |
-| 2007 | Outstanding Orchestrations | William David Brohn | nominated |
-| 2007 | Outstanding Set Design for a Musical | Anna Louizos | nominated |
-| 2007 | Distinguished Production of a Musical | Curtains | nominated |
-| 2007 | Outstanding Choreography | Rob Ashford | nominated |
-| 2007 | Outstanding Actor in a Musical | David Hyde Pierce | nominated |
-| 2007 | Outstanding Featured Actor in a Musical | Jason Danieley | nominated |
-| 2007 | Outstanding Featured Actress in a Musical | Karen Ziemba | won |
-| 2007 | Outstanding New Broadway Musical | Curtains | nominated |
-| 2007 | Outstanding New Score | John Kander | nominated |
-| 2007 | Outstanding New Score | Fred Ebb | nominated |
-| 2007 | Outstanding New Score | Rupert Holmes | nominated |
+| 2007 | Drama Desk Award | Curtains | nominated |
+| 2007 | Drama Desk Award | David Hyde Pierce | nominated |
+| 2007 | Drama Desk Award | Karen Ziemba | nominated |
+| 2007 | Drama Desk Award | Rupert Holmes | won |
+| 2007 | Drama Desk Award | Peter Stone | won |
+| 2007 | Drama Desk Award | William Ivey Long | nominated |
+| 2007 | Drama Desk Award | Debra Monk | won |
+| 2007 | Drama Desk Award | John Kander | nominated |
+| 2007 | Drama Desk Award | Fred Ebb | nominated |
+| 2007 | Drama Desk Award | Rupert Holmes | nominated |
+| 2007 | Drama Desk Award | John Kander | nominated |
+| 2007 | Drama Desk Award | William David Brohn | nominated |
+| 2007 | Drama Desk Award | Anna Louizos | nominated |
+| 2007 | Drama League | Curtains | nominated |
+| 2007 | Outer Critics Circle | Rob Ashford | nominated |
+| 2007 | Outer Critics Circle | David Hyde Pierce | nominated |
+| 2007 | Outer Critics Circle | Jason Danieley | nominated |
+| 2007 | Outer Critics Circle | Karen Ziemba | won |
+| 2007 | Outer Critics Circle | Curtains | nominated |
+| 2007 | Outer Critics Circle | John Kander | nominated |
+| 2007 | Outer Critics Circle | Fred Ebb | nominated |
+| 2007 | Outer Critics Circle | Rupert Holmes | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

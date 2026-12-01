@@ -272,7 +272,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-323530-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -287,7 +287,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mourning-becomes-electra-circle-in-the-square-theatre-vault-0000003306"
   - id: "playbill-323530-1973-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -476,8 +476,8 @@ Awards: 2 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actress (Play) | Colleen Dewhurst | nominated |
-| 1973 | Outstanding Performance | Pamela Payton-Wright | won |
-| 1973 | Outstanding Performance | Colleen Dewhurst | won |
+| 1973 | Drama Desk Award | Pamela Payton-Wright | won |
+| 1973 | Drama Desk Award | Colleen Dewhurst | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

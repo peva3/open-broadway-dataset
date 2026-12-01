@@ -320,7 +320,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
   - id: "playbill-322953-1958-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1958
     category: "Theatre World Award"
     result: "won"
@@ -507,7 +507,7 @@ Awards: 1 win, 5 nominations.
 | 1958 | Director [Play or Musical] | Elia Kazan | nominated |
 | 1958 | Play | The Dark at the Top of the Stairs | nominated |
 | 1958 | Scenic Designer | Ben Edwards | nominated |
-| 1958 | Theatre World Award | Tim Everett | won |
+| 1958 | Theatre World Awards | Tim Everett | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

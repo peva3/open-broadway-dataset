@@ -221,7 +221,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-311810-1983-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1983
     category: "Theatre World Award"
     result: "won"
@@ -392,7 +392,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 1983 | Director (Play) | Marshall W. Mason | nominated |
 | 1983 | Play | Angels Fall | nominated |
-| 1983 | Theatre World Award | Brian Tarantina | won |
+| 1983 | Theatre World Awards | Brian Tarantina | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

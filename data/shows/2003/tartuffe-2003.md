@@ -596,7 +596,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-311687-2003-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -611,7 +611,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tartuffe-american-airlines-theatre-vault-0000010387"
   - id: "playbill-311687-2003-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -626,7 +626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tartuffe-american-airlines-theatre-vault-0000010387"
   - id: "playbill-311687-2003-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -641,7 +641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tartuffe-american-airlines-theatre-vault-0000010387"
   - id: "playbill-311687-2003-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -656,7 +656,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tartuffe-american-airlines-theatre-vault-0000010387"
   - id: "playbill-311687-2003-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -915,11 +915,11 @@ Awards: 0 wins, 7 nominations.
 | --- | --- | --- | --- |
 | 2003 | Actor (Play) | Brian Bedford | nominated |
 | 2003 | Actress (Featured Role – Play) | Kathryn Meisle | nominated |
-| 2003 | Distinguished Production of a Revival | Tartuffe | nominated |
-| 2003 | Outstanding Revival of a Play | Tartuffe | nominated |
-| 2003 | Outstanding Featured Actress in a Play | Tartuffe | nominated |
-| 2003 | Outstanding Featured Actress in a Play | Kathryn Meisle | nominated |
-| 2003 | Outstanding Actor in a Play | Brian Bedford | nominated |
+| 2003 | Drama League | Tartuffe | nominated |
+| 2003 | Outer Critics Circle | Tartuffe | nominated |
+| 2003 | Outer Critics Circle | Tartuffe | nominated |
+| 2003 | Outer Critics Circle | Kathryn Meisle | nominated |
+| 2003 | Outer Critics Circle | Brian Bedford | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

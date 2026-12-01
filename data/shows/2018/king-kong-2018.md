@@ -1320,7 +1320,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332102-2019-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1335,7 +1335,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
   - id: "playbill-332102-2019-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Projection Design"
     result: "won"
@@ -1350,7 +1350,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
   - id: "playbill-332102-2019-outstanding-puppet-design-00"
-    award: "Outstanding Puppet Design"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Puppet Design"
     result: "won"
@@ -1365,7 +1365,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
   - id: "playbill-332102-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1380,7 +1380,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
   - id: "playbill-332102-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1395,7 +1395,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
   - id: "playbill-332102-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1410,7 +1410,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
   - id: "playbill-332102-2019-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1425,7 +1425,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
   - id: "playbill-332102-2019-outstanding-projection-design-01"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Projection Design"
     result: "won"
@@ -1440,7 +1440,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
   - id: "playbill-332102-2019-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Sound Design"
     result: "won"
@@ -1455,7 +1455,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
   - id: "playbill-332102-2019-special-achievement-award-00"
-    award: "Special Achievement Award"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Special Achievement Award"
     result: "won"
@@ -1470,7 +1470,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
   - id: "playbill-332102-2019-special-achievement-award-01"
-    award: "Special Achievement Award"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Special Achievement Award"
     result: "won"
@@ -1485,7 +1485,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
   - id: "playbill-332102-2019-special-achievement-award-02"
-    award: "Special Achievement Award"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Special Achievement Award"
     result: "won"
@@ -1826,18 +1826,18 @@ Awards: 8 wins, 7 nominations.
 | 2019 | Best Scenic Design of a Musical | Peter England | nominated |
 | 2019 | Best Lighting Design of a Musical | Peter Mumford | nominated |
 | 2019 | Best Sound Design of a Musical | Peter Hylenski | nominated |
-| 2019 | Outstanding Ensemble in a Broadway Show | Mike Baerga | won |
-| 2019 | Outstanding Projection Design | Peter England | won |
-| 2019 | Outstanding Puppet Design | Sonny Tilders | won |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Marius de Vries | nominated |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Jack Thorne | nominated |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Eddie Perfect | nominated |
-| 2019 | Outstanding Lighting Design | Peter Mumford | nominated |
-| 2019 | Outstanding Projection Design | Peter England | won |
-| 2019 | Outstanding Sound Design | Peter Hylenski | won |
-| 2019 | Special Achievement Award | Peter England | won |
-| 2019 | Special Achievement Award | Sonny Tilders | won |
-| 2019 | Special Achievement Award | Gavin Robins | won |
+| 2019 | Chita Rivera Awards | Mike Baerga | won |
+| 2019 | Drama Desk Award | Peter England | won |
+| 2019 | Drama Desk Award | Sonny Tilders | won |
+| 2019 | Drama League | Marius de Vries | nominated |
+| 2019 | Drama League | Jack Thorne | nominated |
+| 2019 | Drama League | Eddie Perfect | nominated |
+| 2019 | Outer Critics Circle | Peter Mumford | nominated |
+| 2019 | Outer Critics Circle | Peter England | won |
+| 2019 | Outer Critics Circle | Peter Hylenski | won |
+| 2019 | Outer Critics Circle | Peter England | won |
+| 2019 | Outer Critics Circle | Sonny Tilders | won |
+| 2019 | Outer Critics Circle | Gavin Robins | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

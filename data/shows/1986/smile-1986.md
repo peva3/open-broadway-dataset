@@ -715,7 +715,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-7210-1987-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -730,7 +730,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/smile-lunt-fontanne-theatre-vault-0000005032"
   - id: "playbill-7210-1987-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1005,8 +1005,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Book (Musical) | Smile | nominated |
-| 1987 | Outstanding Featured Actor in a Musical | Michael O'Gorman | nominated |
-| 1987 | Outstanding Costume Design | William Ivey Long | nominated |
+| 1987 | Drama Desk Award | Michael O'Gorman | nominated |
+| 1987 | Drama Desk Award | William Ivey Long | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

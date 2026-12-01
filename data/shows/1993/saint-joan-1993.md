@@ -573,7 +573,7 @@ synopsis:
   url: "https://playbill.com/production/saint-joan-lyceum-theatre-vault-0000007110"
 awards:
   - id: "playbill-324401-1993-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -817,7 +817,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1993 | Outstanding Actress in a Play | Maryann Plunkett | nominated |
+| 1993 | Outer Critics Circle | Maryann Plunkett | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

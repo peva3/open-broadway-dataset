@@ -338,7 +338,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-11486-2004-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -353,7 +353,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caretaker-american-airlines-theatre-vault-0000010383"
   - id: "playbill-11486-2004-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -368,7 +368,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caretaker-american-airlines-theatre-vault-0000010383"
   - id: "playbill-11486-2004-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -586,9 +586,9 @@ Awards: 0 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Featured Role – Play) | Aidan Gillen | nominated |
-| 2004 | Outstanding Featured Actor in a Play | Aidan Gillen | nominated |
-| 2004 | Outstanding Revival of a Play | The Caretaker | nominated |
-| 2004 | Outstanding Featured Actor in a Play | Aidan Gillen | nominated |
+| 2004 | Drama Desk Award | Aidan Gillen | nominated |
+| 2004 | Outer Critics Circle | The Caretaker | nominated |
+| 2004 | Outer Critics Circle | Aidan Gillen | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

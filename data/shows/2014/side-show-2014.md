@@ -757,7 +757,7 @@ synopsis:
   url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
 awards:
   - id: "playbill-331103-2015-best-female-dancer-00"
-    award: "Best Female Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Female Dancer"
     result: "nominated"
@@ -772,7 +772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
   - id: "playbill-331103-2015-best-female-dancer-01"
-    award: "Best Female Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Female Dancer"
     result: "nominated"
@@ -787,7 +787,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
   - id: "playbill-331103-2015-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -802,7 +802,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
   - id: "playbill-331103-2015-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -817,7 +817,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
   - id: "playbill-331103-2015-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -832,7 +832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
   - id: "playbill-331103-2015-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -847,7 +847,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
   - id: "playbill-331103-2015-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -862,7 +862,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
   - id: "playbill-331103-2015-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1150,14 +1150,14 @@ Awards: 0 wins, 8 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2015 | Best Female Dancer | Emily Padgett | nominated |
-| 2015 | Best Female Dancer | Erin Davie | nominated |
-| 2015 | Outstanding Actress in a Musical | Erin Davie | nominated |
-| 2015 | Outstanding Actor in a Musical | Ryan Silverman | nominated |
-| 2015 | Outstanding Revival of a Musical | Side Show | nominated |
-| 2015 | Outstanding Sound Design of a Musical | Peter Hylenski | nominated |
-| 2015 | Outstanding Director of a Musical | Bill Condon | nominated |
-| 2015 | Outstanding Revival of a Musical | Side Show | nominated |
+| 2015 | Astaire Awards | Emily Padgett | nominated |
+| 2015 | Astaire Awards | Erin Davie | nominated |
+| 2015 | Drama Desk Award | Erin Davie | nominated |
+| 2015 | Drama Desk Award | Ryan Silverman | nominated |
+| 2015 | Drama Desk Award | Side Show | nominated |
+| 2015 | Drama Desk Award | Peter Hylenski | nominated |
+| 2015 | Drama Desk Award | Bill Condon | nominated |
+| 2015 | Outer Critics Circle | Side Show | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

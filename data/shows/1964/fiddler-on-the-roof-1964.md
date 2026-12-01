@@ -1731,7 +1731,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
   - id: "playbill-4488-1965-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1965
     category: "Best Musical"
     result: "won"
@@ -1746,7 +1746,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-imperial-theatre-vault-0000006051"
   - id: "playbill-4488-1965-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1965
     category: "Best Musical"
     result: "won"
@@ -1761,7 +1761,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-imperial-theatre-vault-0000006051"
   - id: "playbill-4488-1965-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1965
     category: "Best Musical"
     result: "won"
@@ -1776,7 +1776,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-imperial-theatre-vault-0000006051"
   - id: "playbill-4488-1965-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1965
     category: "Outstanding Performance"
     result: "won"
@@ -2194,10 +2194,10 @@ Awards: 13 wins, 1 nomination.
 | 1965 | Original Musical Score | Jerry Bock and Sheldon Harnick | won |
 | 1965 | Producer (Musical) | Harold Prince | won |
 | 1965 | Scenic Designer | Boris Aronson | nominated |
-| 1965 | Best Musical | Jerry Bock | won |
-| 1965 | Best Musical | Sheldon Harnick | won |
-| 1965 | Best Musical | Joseph Stein | won |
-| 1965 | Outstanding Performance | Zero Mostel | won |
+| 1965 | New York Drama Critics' Circle | Jerry Bock | won |
+| 1965 | New York Drama Critics' Circle | Sheldon Harnick | won |
+| 1965 | New York Drama Critics' Circle | Joseph Stein | won |
+| 1965 | Outer Critics Circle | Zero Mostel | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

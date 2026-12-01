@@ -403,7 +403,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-7161-1977-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -418,7 +418,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/side-by-side-by-sondheim-music-box-theatre-vault-0000002599"
   - id: "playbill-7161-1977-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1977
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -638,8 +638,8 @@ Awards: 0 wins, 7 nominations.
 | 1977 | Actress (Featured Role – Musical) | Millicent Martin | nominated |
 | 1977 | Actress (Featured Role – Musical) | Julie N. McKenzie | nominated |
 | 1977 | Musical | Side by Side by Sondheim | nominated |
-| 1977 | Outstanding Actress in a Musical | Julia McKenzie | nominated |
-| 1977 | Unique Theatrical Experience | Ruth Mitchell | nominated |
+| 1977 | Drama Desk Award | Julia McKenzie | nominated |
+| 1977 | Drama Desk Award | Ruth Mitchell | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

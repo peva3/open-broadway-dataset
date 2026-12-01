@@ -309,7 +309,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -324,7 +324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
   - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-featured-performance-in-a-play-00"
-    award: "Outstanding Featured Performance in a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Featured Performance in a Play"
     result: "won"
@@ -339,7 +339,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
   - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-featured-performance-in-a-play-01"
-    award: "Outstanding Featured Performance in a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Featured Performance in a Play"
     result: "nominated"
@@ -354,7 +354,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
   - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -369,7 +369,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
   - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -384,7 +384,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
   - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-direction-of-a-play-01"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -399,7 +399,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
   - id: "playbill-pb-beckyshaw-2026-03-22-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -414,7 +414,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
   - id: "playbill-pb-beckyshaw-2026-03-22-2026-best-individual-performance-00"
-    award: "Best Individual Performance"
+    award: "New York Drama Critics' Circle"
     year: 2026
     category: "Best Individual Performance"
     result: "won"
@@ -429,7 +429,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
   - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-revival-of-a-play-02"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -444,7 +444,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
   - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-direction-of-a-play-02"
-    award: "Outstanding Direction of a Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -459,7 +459,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
   - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
-    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    award: "Theatre World Awards"
     year: 2026
     category: "Outstanding Broadway or Off-Broadway Debut Performance"
     result: "won"
@@ -474,7 +474,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
   - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-broadway-or-off-broadway-debut-performance-01"
-    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    award: "Theatre World Awards"
     year: 2026
     category: "Outstanding Broadway or Off-Broadway Debut Performance"
     result: "won"
@@ -666,18 +666,18 @@ Awards: 5 wins, 9 nominations.
 | --- | --- | --- | --- |
 | 2026 | Best Revival of a Play | Becky Shaw | nominated |
 | 2026 | Best Performance by an Actor in a Featured Role in a Play | Alden Ehrenreich | won |
-| 2026 | Outstanding Revival of a Play | Becky Shaw | nominated |
-| 2026 | Outstanding Featured Performance in a Play | Alden Ehrenreich | won |
-| 2026 | Outstanding Featured Performance in a Play | Linda Emond | nominated |
-| 2026 | Outstanding Direction of a Play | Trip Cullman | nominated |
-| 2026 | Outstanding Revival of a Play | Becky Shaw | nominated |
-| 2026 | Outstanding Direction of a Play | Trip Cullman | nominated |
-| 2026 | Distinguished Performance | Alden Ehrenreich | nominated |
-| 2026 | Best Individual Performance | Alden Ehrenreich | won |
-| 2026 | Outstanding Revival of a Play | Becky Shaw | nominated |
-| 2026 | Outstanding Direction of a Play | Trip Cullman | nominated |
-| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Madeline Brewer | won |
-| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Alden Ehrenreich | won |
+| 2026 | Drama Desk Award | Becky Shaw | nominated |
+| 2026 | Drama Desk Award | Alden Ehrenreich | won |
+| 2026 | Drama Desk Award | Linda Emond | nominated |
+| 2026 | Drama Desk Award | Trip Cullman | nominated |
+| 2026 | Drama League | Becky Shaw | nominated |
+| 2026 | Drama League | Trip Cullman | nominated |
+| 2026 | Drama League | Alden Ehrenreich | nominated |
+| 2026 | New York Drama Critics' Circle | Alden Ehrenreich | won |
+| 2026 | Outer Critics Circle | Becky Shaw | nominated |
+| 2026 | Outer Critics Circle | Trip Cullman | nominated |
+| 2026 | Theatre World Awards | Madeline Brewer | won |
+| 2026 | Theatre World Awards | Alden Ehrenreich | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -953,7 +953,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
   - id: "playbill-11551-1986-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 1986
     category: "John Gassner Award"
     result: "won"
@@ -968,7 +968,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/im-not-rappaport-booth-theatre-vault-0000013333"
   - id: "playbill-11551-1986-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1986
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -983,7 +983,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/im-not-rappaport-booth-theatre-vault-0000013333"
   - id: "playbill-11551-1986-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1986
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -1206,9 +1206,9 @@ Awards: 6 wins, 0 nominations.
 | 1986 | Actor (Play) | Judd Hirsch | won |
 | 1986 | Lighting Designer | Pat Collins | won |
 | 1986 | Play | I'm Not Rappaport | won |
-| 1986 | John Gassner Award | Herb Gardner | won |
-| 1986 | Outstanding New Broadway Play | I'm Not Rappaport | won |
-| 1986 | Outstanding Actor in a Play | Judd Hirsch | won |
+| 1986 | Outer Critics Circle | Herb Gardner | won |
+| 1986 | Outer Critics Circle | I'm Not Rappaport | won |
+| 1986 | Outer Critics Circle | Judd Hirsch | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

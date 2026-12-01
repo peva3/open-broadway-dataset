@@ -461,7 +461,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2899-1984-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1984
     category: "Unique Theatrical Experience"
     result: "won"
@@ -673,7 +673,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1984 | Unique Theatrical Experience | La Tragedie de Carmen | won |
+| 1984 | Drama Desk Award | La Tragedie de Carmen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -388,7 +388,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-324355-1987-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -591,7 +591,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Actor (Play) | Philip Bosco | nominated |
-| 1987 | Outstanding Actor in a Play | Victor Garber | nominated |
+| 1987 | Drama Desk Award | Victor Garber | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

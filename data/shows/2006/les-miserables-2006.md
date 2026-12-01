@@ -1499,7 +1499,7 @@ synopsis:
   url: "https://playbill.com/production/les-miserables-broadhurst-theatre-vault-0000001991"
 awards:
   - id: "playbill-10662-2007-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1514,7 +1514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadhurst-theatre-vault-0000001991"
   - id: "playbill-10662-2007-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1529,7 +1529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadhurst-theatre-vault-0000001991"
   - id: "playbill-10662-2007-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1544,7 +1544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadhurst-theatre-vault-0000001991"
   - id: "playbill-10662-2007-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1944,10 +1944,10 @@ Awards: 0 wins, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2007 | Outstanding Featured Actress in a Musical | Celia Keenan-Bolger | nominated |
-| 2007 | Outstanding Featured Actor in a Musical | Aaron Lazar | nominated |
-| 2007 | Outstanding Revival of a Musical | Les Misérables | nominated |
-| 2007 | Distinguished Revival of a Musical | Les Misérables | nominated |
+| 2007 | Drama Desk Award | Celia Keenan-Bolger | nominated |
+| 2007 | Drama Desk Award | Aaron Lazar | nominated |
+| 2007 | Drama Desk Award | Les Misérables | nominated |
+| 2007 | Drama League | Les Misérables | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

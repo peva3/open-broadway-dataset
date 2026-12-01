@@ -492,7 +492,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-2850-1979-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1979
     category: "Theatre World Award"
     result: "won"
@@ -721,7 +721,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actor (Featured Role – Play) | Edward James Olmos | nominated |
-| 1979 | Theatre World Award | Edward James Olmos | won |
+| 1979 | Theatre World Awards | Edward James Olmos | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

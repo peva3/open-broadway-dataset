@@ -1282,7 +1282,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330230-2013-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1297,7 +1297,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1312,7 +1312,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1327,7 +1327,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Costume Design"
     result: "won"
@@ -1342,7 +1342,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1357,7 +1357,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1372,7 +1372,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1387,7 +1387,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1402,7 +1402,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1417,7 +1417,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1432,7 +1432,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1447,7 +1447,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1462,7 +1462,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1477,7 +1477,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1492,7 +1492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1507,7 +1507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1522,7 +1522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
   - id: "playbill-330230-2013-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Costume Design"
     result: "won"
@@ -1894,23 +1894,23 @@ Awards: 5 wins, 21 nominations.
 | 2013 | Orchestrations | Danny Troob | nominated |
 | 2013 | Revival (Musical) | Rodgers + Hammerstein's Cinderella | nominated |
 | 2013 | Sound Design (Musical) | Nevin Steinberg | nominated |
-| 2013 | Outstanding Choreographer in a Broadway Show | Josh Rhodes | nominated |
-| 2013 | Outstanding Female Dancer in a Broadway Show | Laura Osnes | nominated |
-| 2013 | Outstanding Male Dancer in a Broadway Show | Andy Mills | nominated |
-| 2013 | Outstanding Costume Design | William Ivey Long | won |
-| 2013 | Outstanding Orchestrations | Danny Troob | won |
-| 2013 | Outstanding Revival of a Musical | Cinderella | nominated |
-| 2013 | Outstanding Actress in a Musical | Laura Osnes | won |
-| 2013 | Outstanding Choreography | Josh Rhodes | nominated |
-| 2013 | Distinguished Revival of a Musical | Cinderella | nominated |
-| 2013 | Outstanding Lighting Design | Kenneth Posner | nominated |
-| 2013 | Outstanding Actor in a Musical | Santino Fontana | nominated |
-| 2013 | Outstanding Actress in a Musical | Laura Osnes | nominated |
-| 2013 | Outstanding Featured Actress in a Musical | Victoria Clark | nominated |
-| 2013 | Outstanding Book of a Musical | Douglas Carter Beane | nominated |
-| 2013 | Outstanding Revival of a Musical | Cinderella | nominated |
-| 2013 | Outstanding Choreographer | Josh Rhodes | nominated |
-| 2013 | Outstanding Costume Design | William Ivey Long | won |
+| 2013 | Astaire Awards | Josh Rhodes | nominated |
+| 2013 | Astaire Awards | Laura Osnes | nominated |
+| 2013 | Astaire Awards | Andy Mills | nominated |
+| 2013 | Drama Desk Award | William Ivey Long | won |
+| 2013 | Drama Desk Award | Danny Troob | won |
+| 2013 | Drama Desk Award | Cinderella | nominated |
+| 2013 | Drama Desk Award | Laura Osnes | won |
+| 2013 | Drama Desk Award | Josh Rhodes | nominated |
+| 2013 | Drama League | Cinderella | nominated |
+| 2013 | Outer Critics Circle | Kenneth Posner | nominated |
+| 2013 | Outer Critics Circle | Santino Fontana | nominated |
+| 2013 | Outer Critics Circle | Laura Osnes | nominated |
+| 2013 | Outer Critics Circle | Victoria Clark | nominated |
+| 2013 | Outer Critics Circle | Douglas Carter Beane | nominated |
+| 2013 | Outer Critics Circle | Cinderella | nominated |
+| 2013 | Outer Critics Circle | Josh Rhodes | nominated |
+| 2013 | Outer Critics Circle | William Ivey Long | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

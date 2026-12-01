@@ -874,7 +874,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-6651-1973-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Costume Design"
     result: "won"
@@ -889,7 +889,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
   - id: "playbill-6651-1973-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Director"
     result: "won"
@@ -904,7 +904,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
   - id: "playbill-6651-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -919,7 +919,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
   - id: "playbill-6651-1973-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Set Design"
     result: "won"
@@ -934,7 +934,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
   - id: "playbill-6651-1973-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Choreography"
     result: "won"
@@ -949,7 +949,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
   - id: "playbill-6651-1973-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1973
     category: "Best Musical"
     result: "nominated"
@@ -964,7 +964,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
   - id: "playbill-6651-1973-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1973
     category: "Best Musical"
     result: "nominated"
@@ -979,7 +979,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
   - id: "playbill-6651-1973-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1973
     category: "Best Musical"
     result: "nominated"
@@ -994,7 +994,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
   - id: "playbill-6651-1973-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1973
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1009,7 +1009,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
   - id: "playbill-6651-1973-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1973
     category: "Theatre World Award"
     result: "won"
@@ -1303,16 +1303,16 @@ Awards: 12 wins, 9 nominations.
 | 1973 | Musical | Pippin | nominated |
 | 1973 | Original Musical Score | Pippin | nominated |
 | 1973 | Scenic Designer | Tony Walton | won |
-| 1973 | Outstanding Costume Design | Patricia Zipprodt | won |
-| 1973 | Outstanding Director | Bob Fosse | won |
-| 1973 | Outstanding Performance | Ben Vereen | won |
-| 1973 | Outstanding Set Design | Tony Walton | won |
-| 1973 | Outstanding Choreography | Bob Fosse | won |
-| 1973 | Best Musical | Bob Fosse | nominated |
-| 1973 | Best Musical | Stephen Schwartz | nominated |
-| 1973 | Best Musical | Roger O. Hirson | nominated |
-| 1973 | Outstanding Director of a Musical | Bob Fosse | won |
-| 1973 | Theatre World Award | John Rubinstein | won |
+| 1973 | Drama Desk Award | Patricia Zipprodt | won |
+| 1973 | Drama Desk Award | Bob Fosse | won |
+| 1973 | Drama Desk Award | Ben Vereen | won |
+| 1973 | Drama Desk Award | Tony Walton | won |
+| 1973 | Drama Desk Award | Bob Fosse | won |
+| 1973 | New York Drama Critics' Circle | Bob Fosse | nominated |
+| 1973 | New York Drama Critics' Circle | Stephen Schwartz | nominated |
+| 1973 | New York Drama Critics' Circle | Roger O. Hirson | nominated |
+| 1973 | Outer Critics Circle | Bob Fosse | won |
+| 1973 | Theatre World Awards | John Rubinstein | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

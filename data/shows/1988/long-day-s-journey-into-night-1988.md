@@ -267,7 +267,7 @@ synopsis:
   url: "https://playbill.com/production/long-days-journey-into-night-neil-simon-theatre-vault-0000000865"
 awards:
   - id: "playbill-323666-1989-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Lighting Design"
     result: "won"
@@ -282,7 +282,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-neil-simon-theatre-vault-0000000865"
   - id: "playbill-323666-1989-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Revival"
     result: "nominated"
@@ -297,7 +297,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-neil-simon-theatre-vault-0000000865"
   - id: "playbill-323666-1989-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -499,9 +499,9 @@ Awards: 1 win, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1989 | Outstanding Lighting Design | Jennifer Tipton | won |
-| 1989 | Outstanding Revival | Long Day's Journey Into Night | nominated |
-| 1989 | Outstanding Actress in a Play | Colleen Dewhurst | nominated |
+| 1989 | Drama Desk Award | Jennifer Tipton | won |
+| 1989 | Drama Desk Award | Long Day's Journey Into Night | nominated |
+| 1989 | Drama Desk Award | Colleen Dewhurst | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

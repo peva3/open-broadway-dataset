@@ -300,7 +300,7 @@ synopsis:
   url: "https://playbill.com/production/ghetto-klown-lyceum-theatre-vault-0000013719"
 awards:
   - id: "playbill-329907-2011-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Solo Performance"
     result: "won"
@@ -315,7 +315,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ghetto-klown-lyceum-theatre-vault-0000013719"
   - id: "playbill-329907-2011-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Solo Performance"
     result: "won"
@@ -510,8 +510,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2011 | Outstanding Solo Performance | John Leguizamo | won |
-| 2011 | Outstanding Solo Performance | John Leguizamo | won |
+| 2011 | Drama Desk Award | John Leguizamo | won |
+| 2011 | Outer Critics Circle | John Leguizamo | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

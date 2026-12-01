@@ -671,7 +671,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-311847-2002-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -686,7 +686,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993"
   - id: "playbill-311847-2002-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -701,7 +701,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993"
   - id: "playbill-311847-2002-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -716,7 +716,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993"
   - id: "playbill-311847-2002-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -731,7 +731,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993"
   - id: "playbill-311847-2002-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -746,7 +746,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993"
   - id: "playbill-311847-2002-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -994,12 +994,12 @@ Awards: 2 wins, 6 nominations.
 | --- | --- | --- | --- |
 | 2002 | Actress (Featured Role – Play) | Katie Finneran | won |
 | 2002 | Revival (Play) | Noises Off | nominated |
-| 2002 | Outstanding Featured Actress in a Play | Katie Finneran | nominated |
-| 2002 | Outstanding Revival of a Play | Noises Off | nominated |
-| 2002 | Distinguished Production of a Revival | Noises Off | nominated |
-| 2002 | Outstanding Revival of a Play | Noises Off | nominated |
-| 2002 | Outstanding Featured Actress in a Play | Katie Finneran | won |
-| 2002 | Outstanding Director of a Play | Jeremy Sams | nominated |
+| 2002 | Drama Desk Award | Katie Finneran | nominated |
+| 2002 | Drama Desk Award | Noises Off | nominated |
+| 2002 | Drama League | Noises Off | nominated |
+| 2002 | Outer Critics Circle | Noises Off | nominated |
+| 2002 | Outer Critics Circle | Katie Finneran | won |
+| 2002 | Outer Critics Circle | Jeremy Sams | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

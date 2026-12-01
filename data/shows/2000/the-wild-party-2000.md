@@ -801,7 +801,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-7858-2000-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -816,7 +816,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235"
   - id: "playbill-7858-2000-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -831,7 +831,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235"
   - id: "playbill-7858-2000-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -846,7 +846,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235"
   - id: "playbill-7858-2000-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2000
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -861,7 +861,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235"
   - id: "playbill-7858-2000-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2000
     category: "Theatre World Award"
     result: "won"
@@ -1172,11 +1172,11 @@ Awards: 1 win, 11 nominations.
 | 2000 | Lighting Designer | Jules Fisher & Peggy Eisenhauer | nominated |
 | 2000 | Musical | The Wild Party | nominated |
 | 2000 | Original Musical Score | The Wild Party | nominated |
-| 2000 | Outstanding Actress in a Musical | Toni Collette | nominated |
-| 2000 | Outstanding Featured Actress in a Musical | Eartha Kitt | nominated |
-| 2000 | Outstanding Actor in a Musical | Mandy Patinkin | nominated |
-| 2000 | Distinguished Production of a Musical | The Wild Party | nominated |
-| 2000 | Theatre World Award | Toni Collette | won |
+| 2000 | Drama Desk Award | Toni Collette | nominated |
+| 2000 | Drama Desk Award | Eartha Kitt | nominated |
+| 2000 | Drama Desk Award | Mandy Patinkin | nominated |
+| 2000 | Drama League | The Wild Party | nominated |
+| 2000 | Theatre World Awards | Toni Collette | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

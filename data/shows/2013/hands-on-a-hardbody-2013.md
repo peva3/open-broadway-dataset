@@ -663,7 +663,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330373-2013-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -678,7 +678,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Musical"
     result: "nominated"
@@ -693,7 +693,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -708,7 +708,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -723,7 +723,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -738,7 +738,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -753,7 +753,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -768,7 +768,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -783,7 +783,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Choreography"
     result: "nominated"
@@ -798,7 +798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Music"
     result: "nominated"
@@ -813,7 +813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Music"
     result: "nominated"
@@ -828,7 +828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -843,7 +843,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Score"
     result: "nominated"
@@ -858,7 +858,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Score"
     result: "nominated"
@@ -873,7 +873,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -888,7 +888,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -903,7 +903,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
   - id: "playbill-330373-2013-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2013
     category: "Theatre World Award"
     result: "won"
@@ -1173,23 +1173,23 @@ Awards: 2 wins, 18 nominations.
 | 2013 | Actor (Featured Role – Musical) | Keith Carradine | nominated |
 | 2013 | Actress (Featured Role – Musical) | Keala Settle | nominated |
 | 2013 | Original Musical Score | Hands on a Hardbody | nominated |
-| 2013 | Outstanding Choreographer in a Broadway Show | Sergio Trujillo | nominated |
-| 2013 | Outstanding Musical | Hands on a Hardbody | nominated |
-| 2013 | Outstanding Sound Design of a Musical | Steve Canyon Kennedy | won |
-| 2013 | Outstanding Book of a Musical | Doug Wright | nominated |
-| 2013 | Outstanding Orchestrations | Trey Anastasio | nominated |
-| 2013 | Outstanding Orchestrations | Don Hart | nominated |
-| 2013 | Outstanding Featured Actor in a Musical | Keith Carradine | nominated |
-| 2013 | Outstanding Featured Actress in a Musical | Keala Settle | nominated |
-| 2013 | Outstanding Choreography | Sergio Trujillo | nominated |
-| 2013 | Outstanding Music | Amanda Green | nominated |
-| 2013 | Outstanding Music | Trey Anastasio | nominated |
-| 2013 | Outstanding Lyrics | Amanda Green | nominated |
-| 2013 | Outstanding New Score | Amanda Green | nominated |
-| 2013 | Outstanding New Score | Trey Anastasio | nominated |
-| 2013 | Outstanding Featured Actress in a Musical | Keala Settle | nominated |
-| 2013 | Outstanding New Broadway Musical | Hands on a Hardbody | nominated |
-| 2013 | Theatre World Award | Keala Settle | won |
+| 2013 | Astaire Awards | Sergio Trujillo | nominated |
+| 2013 | Drama Desk Award | Hands on a Hardbody | nominated |
+| 2013 | Drama Desk Award | Steve Canyon Kennedy | won |
+| 2013 | Drama Desk Award | Doug Wright | nominated |
+| 2013 | Drama Desk Award | Trey Anastasio | nominated |
+| 2013 | Drama Desk Award | Don Hart | nominated |
+| 2013 | Drama Desk Award | Keith Carradine | nominated |
+| 2013 | Drama Desk Award | Keala Settle | nominated |
+| 2013 | Drama Desk Award | Sergio Trujillo | nominated |
+| 2013 | Drama Desk Award | Amanda Green | nominated |
+| 2013 | Drama Desk Award | Trey Anastasio | nominated |
+| 2013 | Drama Desk Award | Amanda Green | nominated |
+| 2013 | Outer Critics Circle | Amanda Green | nominated |
+| 2013 | Outer Critics Circle | Trey Anastasio | nominated |
+| 2013 | Outer Critics Circle | Keala Settle | nominated |
+| 2013 | Outer Critics Circle | Hands on a Hardbody | nominated |
+| 2013 | Theatre World Awards | Keala Settle | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

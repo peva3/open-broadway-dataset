@@ -433,7 +433,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331034-2015-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2015
     category: "Theatre World Award"
     result: "won"
@@ -641,7 +641,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Play | Disgraced | nominated |
-| 2015 | Theatre World Award | Karen Pittman | won |
+| 2015 | Theatre World Awards | Karen Pittman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

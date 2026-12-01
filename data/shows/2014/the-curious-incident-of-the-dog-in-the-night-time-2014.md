@@ -1112,7 +1112,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331009-2015-best-male-dancer-00"
-    award: "Best Male Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Male Dancer"
     result: "nominated"
@@ -1127,7 +1127,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-best-choreographer-00"
-    award: "Best Choreographer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Choreographer"
     result: "nominated"
@@ -1142,7 +1142,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-best-choreographer-01"
-    award: "Best Choreographer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Choreographer"
     result: "nominated"
@@ -1157,7 +1157,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1172,7 +1172,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -1187,7 +1187,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-sound-design-of-a-play-01"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -1202,7 +1202,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1217,7 +1217,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Projection Design"
     result: "won"
@@ -1232,7 +1232,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Play"
     result: "won"
@@ -1247,7 +1247,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -1262,7 +1262,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1277,7 +1277,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Production of a Play"
     result: "won"
@@ -1292,7 +1292,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -1307,7 +1307,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1322,7 +1322,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -1337,7 +1337,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -1352,7 +1352,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1367,7 +1367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Set Design"
     result: "won"
@@ -1382,7 +1382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
   - id: "playbill-331009-2015-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2015
     category: "Theatre World Award"
     result: "won"
@@ -1637,25 +1637,25 @@ Awards: 19 wins, 6 nominations.
 | 2015 | Lighting Design (Play) | Paule Constable | won |
 | 2015 | Play | The Curious Incident of the Dog in the Night-Time | won |
 | 2015 | Scenic Design (Play) | Bunny Christie, Finn Ross | won |
-| 2015 | Best Male Dancer | Alex Sharp | nominated |
-| 2015 | Best Choreographer | Steven Hoggett | nominated |
-| 2015 | Best Choreographer | Scott Graham | nominated |
-| 2015 | Outstanding Lighting Design | Paule Constable | won |
-| 2015 | Outstanding Sound Design of a Play | Ian Dickinson | won |
-| 2015 | Outstanding Sound Design of a Play | Autograph | won |
-| 2015 | Outstanding Director of a Play | Marianne Elliott | won |
-| 2015 | Outstanding Projection Design | Finn Ross | won |
-| 2015 | Outstanding Play | Simon Stephens | won |
-| 2015 | Outstanding Actor in a Play | Alex Sharp | won |
-| 2015 | Distinguished Performance | Alex Sharp | nominated |
-| 2015 | Distinguished Production of a Play | The Curious Incident of the Dog in the Night-Time | won |
-| 2015 | Outstanding New Broadway Play | The Curious Incident of the Dog in the Night-Time | won |
-| 2015 | Outstanding Lighting Design | Paule Constable | won |
-| 2015 | Outstanding Actor in a Play | Alex Sharp | won |
-| 2015 | Outstanding Featured Actress in a Play | Francesca Faridany | nominated |
-| 2015 | Outstanding Director of a Play | Marianne Elliott | won |
-| 2015 | Outstanding Set Design | Bunny Christie | won |
-| 2015 | Theatre World Award | Alex Sharp | won |
+| 2015 | Astaire Awards | Alex Sharp | nominated |
+| 2015 | Astaire Awards | Steven Hoggett | nominated |
+| 2015 | Astaire Awards | Scott Graham | nominated |
+| 2015 | Drama Desk Award | Paule Constable | won |
+| 2015 | Drama Desk Award | Ian Dickinson | won |
+| 2015 | Drama Desk Award | Autograph | won |
+| 2015 | Drama Desk Award | Marianne Elliott | won |
+| 2015 | Drama Desk Award | Finn Ross | won |
+| 2015 | Drama Desk Award | Simon Stephens | won |
+| 2015 | Drama Desk Award | Alex Sharp | won |
+| 2015 | Drama League | Alex Sharp | nominated |
+| 2015 | Drama League | The Curious Incident of the Dog in the Night-Time | won |
+| 2015 | Outer Critics Circle | The Curious Incident of the Dog in the Night-Time | won |
+| 2015 | Outer Critics Circle | Paule Constable | won |
+| 2015 | Outer Critics Circle | Alex Sharp | won |
+| 2015 | Outer Critics Circle | Francesca Faridany | nominated |
+| 2015 | Outer Critics Circle | Marianne Elliott | won |
+| 2015 | Outer Critics Circle | Bunny Christie | won |
+| 2015 | Theatre World Awards | Alex Sharp | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

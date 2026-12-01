@@ -437,7 +437,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331138-2016-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -452,7 +452,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/therese-raquin-studio-54-vault-0000014088"
   - id: "playbill-331138-2016-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -467,7 +467,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/therese-raquin-studio-54-vault-0000014088"
   - id: "playbill-331138-2016-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Set Design"
     result: "nominated"
@@ -686,9 +686,9 @@ Awards: 0 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Scenic Design (Play) | Beowulf Boritt | nominated |
-| 2016 | Outstanding New Broadway Play | Thérèse Raquin | nominated |
-| 2016 | Outstanding Featured Actress in a Play | Judith Light | nominated |
-| 2016 | Outstanding Set Design | Beowulf Boritt | nominated |
+| 2016 | Outer Critics Circle | Thérèse Raquin | nominated |
+| 2016 | Outer Critics Circle | Judith Light | nominated |
+| 2016 | Outer Critics Circle | Beowulf Boritt | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

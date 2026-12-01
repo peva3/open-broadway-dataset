@@ -219,7 +219,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-322155-1975-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -234,7 +234,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/private-lives-46th-street-theatre-vault-0000003097"
   - id: "playbill-322155-1975-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Outstanding Performance"
     result: "won"
@@ -404,8 +404,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actress (Play) | Maggie Smith | nominated |
-| 1975 | Outstanding Actress in a Play | Maggie Smith | nominated |
-| 1975 | Outstanding Performance | Maggie Smith | won |
+| 1975 | Drama Desk Award | Maggie Smith | nominated |
+| 1975 | Outer Critics Circle | Maggie Smith | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

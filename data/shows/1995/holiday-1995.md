@@ -341,7 +341,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-324432-1996-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -555,7 +555,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Actor (Featured Role – Play) | Reg Rogers | nominated |
-| 1996 | Outstanding Featured Actor in a Play | Reg Rogers | nominated |
+| 1996 | Drama Desk Award | Reg Rogers | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

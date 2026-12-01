@@ -1114,7 +1114,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-6521-1999-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1129,7 +1129,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1144,7 +1144,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1159,7 +1159,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1174,7 +1174,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1189,7 +1189,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-new-musical-00"
-    award: "Outstanding New Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding New Musical"
     result: "won"
@@ -1204,7 +1204,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-new-musical-01"
-    award: "Outstanding New Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding New Musical"
     result: "won"
@@ -1219,7 +1219,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1234,7 +1234,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1249,7 +1249,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1264,7 +1264,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1279,7 +1279,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Music"
     result: "won"
@@ -1294,7 +1294,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1309,7 +1309,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1324,7 +1324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1999
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1339,7 +1339,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1999
     category: "Best Musical"
     result: "won"
@@ -1354,7 +1354,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1999
     category: "Best Musical"
     result: "won"
@@ -1369,7 +1369,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1384,7 +1384,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
   - id: "playbill-6521-1999-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1733,25 +1733,25 @@ Awards: 11 wins, 17 nominations.
 | 1999 | Orchestrations | Don Sebesky | nominated |
 | 1999 | Original Musical Score | Parade. | won |
 | 1999 | Scenic Designer | Ricardo Hernandez | nominated |
-| 1999 | Outstanding Lighting Design | Howell Binkley | nominated |
-| 1999 | Outstanding Director of a Musical | Harold Prince | nominated |
-| 1999 | Outstanding Choreography | Patricia Birch | nominated |
-| 1999 | Outstanding Book of a Musical | Alfred Uhry | won |
-| 1999 | Outstanding Orchestrations | Don Sebesky | won |
-| 1999 | Outstanding New Musical | Jason Robert Brown | won |
-| 1999 | Outstanding New Musical | Alfred Uhry | won |
-| 1999 | Outstanding Actor in a Musical | Brent Carver | won |
-| 1999 | Outstanding Actress in a Musical | Carolee Carmello | won |
-| 1999 | Outstanding Featured Actor in a Musical | Rufus Bonds, Jr. | nominated |
-| 1999 | Outstanding Lyrics | Jason Robert Brown | nominated |
-| 1999 | Outstanding Music | Jason Robert Brown | won |
-| 1999 | Outstanding Set Design for a Musical | Riccardo Hernández | nominated |
-| 1999 | Outstanding Sound Design | Jonathan Deans | nominated |
-| 1999 | Distinguished Production of a Musical | Parade | nominated |
-| 1999 | Best Musical | Jason Robert Brown | won |
-| 1999 | Best Musical | Alfred Uhry | won |
-| 1999 | Outstanding Actor in a Musical | Brent Carver | nominated |
-| 1999 | Outstanding New Broadway Musical | Parade | nominated |
+| 1999 | Drama Desk Award | Howell Binkley | nominated |
+| 1999 | Drama Desk Award | Harold Prince | nominated |
+| 1999 | Drama Desk Award | Patricia Birch | nominated |
+| 1999 | Drama Desk Award | Alfred Uhry | won |
+| 1999 | Drama Desk Award | Don Sebesky | won |
+| 1999 | Drama Desk Award | Jason Robert Brown | won |
+| 1999 | Drama Desk Award | Alfred Uhry | won |
+| 1999 | Drama Desk Award | Brent Carver | won |
+| 1999 | Drama Desk Award | Carolee Carmello | won |
+| 1999 | Drama Desk Award | Rufus Bonds, Jr. | nominated |
+| 1999 | Drama Desk Award | Jason Robert Brown | nominated |
+| 1999 | Drama Desk Award | Jason Robert Brown | won |
+| 1999 | Drama Desk Award | Riccardo Hernández | nominated |
+| 1999 | Drama Desk Award | Jonathan Deans | nominated |
+| 1999 | Drama League | Parade | nominated |
+| 1999 | New York Drama Critics' Circle | Jason Robert Brown | won |
+| 1999 | New York Drama Critics' Circle | Alfred Uhry | won |
+| 1999 | Outer Critics Circle | Brent Carver | nominated |
+| 1999 | Outer Critics Circle | Parade | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -410,7 +410,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-324327-1983-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -425,7 +425,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/you-cant-take-it-with-you-plymouth-theatre-vault-0000009567"
   - id: "playbill-324327-1983-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Outer Critics Circle"
     year: 1983
     category: "Outstanding Revival"
     result: "won"
@@ -632,8 +632,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1983 | Outstanding Featured Actress in a Play | Maureen Anderman | nominated |
-| 1983 | Outstanding Revival | You Can't Take It With You | won |
+| 1983 | Drama Desk Award | Maureen Anderman | nominated |
+| 1983 | Outer Critics Circle | You Can't Take It With You | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

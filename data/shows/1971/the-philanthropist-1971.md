@@ -265,7 +265,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
   - id: "playbill-321684-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -444,7 +444,7 @@ Awards: 1 win, 4 nominations.
 | 1971 | Actor (Featured Role – Play) | Ed Zimmermann | nominated |
 | 1971 | Play | The Philanthropist | nominated |
 | 1971 | Producer (Play) | David Merrick | nominated |
-| 1971 | Outstanding Performance | Alec McCowen | won |
+| 1971 | Drama Desk Award | Alec McCowen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

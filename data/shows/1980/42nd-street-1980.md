@@ -1885,7 +1885,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-4629-1981-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Musical"
     result: "nominated"
@@ -1900,7 +1900,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-winter-garden-theatre-vault-0000011531"
   - id: "playbill-4629-1981-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Choreography"
     result: "won"
@@ -1915,7 +1915,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-winter-garden-theatre-vault-0000011531"
   - id: "playbill-4629-1981-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1930,7 +1930,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-winter-garden-theatre-vault-0000011531"
   - id: "playbill-4629-1981-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Costume Design"
     result: "won"
@@ -1945,7 +1945,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/42nd-street-winter-garden-theatre-vault-0000011531"
   - id: "playbill-4629-1981-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1981
     category: "Theatre World Award"
     result: "won"
@@ -2261,11 +2261,11 @@ Awards: 5 wins, 8 nominations.
 | 1981 | Director (Musical) | Gower Champion | nominated |
 | 1981 | Lighting Designer | Tharon Musser | nominated |
 | 1981 | Musical | 42nd Street | won |
-| 1981 | Outstanding Musical | 42nd Street | nominated |
-| 1981 | Outstanding Choreography | Gower Champion | won |
-| 1981 | Outstanding Featured Actor in a Musical | Lee Roy Reams | nominated |
-| 1981 | Outstanding Costume Design | Theoni V. Aldredge | won |
-| 1981 | Theatre World Award | Wanda Richert | won |
+| 1981 | Drama Desk Award | 42nd Street | nominated |
+| 1981 | Drama Desk Award | Gower Champion | won |
+| 1981 | Drama Desk Award | Lee Roy Reams | nominated |
+| 1981 | Drama Desk Award | Theoni V. Aldredge | won |
+| 1981 | Theatre World Awards | Wanda Richert | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

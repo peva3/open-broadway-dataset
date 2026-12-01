@@ -452,7 +452,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-311694-2003-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -653,7 +653,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2003 | Actor (Play) | Stanley Tucci | nominated |
 | 2003 | Revival (Play) | Frankie and Johnny in the Clair de Lune | nominated |
-| 2003 | Distinguished Production of a Revival | Frankie and Johnny in the Clair de Lune | nominated |
+| 2003 | Drama League | Frankie and Johnny in the Clair de Lune | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -379,7 +379,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-312450-1981-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -584,7 +584,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1981 | Outstanding Actress in a Play | Joan Copeland | won |
+| 1981 | Drama Desk Award | Joan Copeland | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

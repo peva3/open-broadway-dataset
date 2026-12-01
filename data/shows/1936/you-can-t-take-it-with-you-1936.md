@@ -276,7 +276,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-320505-1937-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1937
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -291,7 +291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/you-cant-take-it-with-you-booth-theatre-vault-0000001799"
   - id: "playbill-320505-1937-pulitzer-prize-for-drama-01"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1937
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -474,8 +474,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1937 | Pulitzer Prize for Drama | George S. Kaufman | won |
-| 1937 | Pulitzer Prize for Drama | Moss Hart | won |
+| 1937 | Pulitzer Prize | George S. Kaufman | won |
+| 1937 | Pulitzer Prize | Moss Hart | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

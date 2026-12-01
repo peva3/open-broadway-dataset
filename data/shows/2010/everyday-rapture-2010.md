@@ -499,7 +499,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-329738-2010-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -514,7 +514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/everyday-rapture-american-airlines-theatre-vault-0000010365"
   - id: "playbill-329738-2010-outstanding-sound-design-of-a-musical-01"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/everyday-rapture-american-airlines-theatre-vault-0000010365"
   - id: "playbill-329738-2010-outstanding-sound-design-of-a-musical-02"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/everyday-rapture-american-airlines-theatre-vault-0000010365"
   - id: "playbill-329738-2010-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/everyday-rapture-american-airlines-theatre-vault-0000010365"
   - id: "playbill-329738-2010-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Musical"
     result: "nominated"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/everyday-rapture-american-airlines-theatre-vault-0000010365"
   - id: "playbill-329738-2010-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -589,7 +589,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/everyday-rapture-american-airlines-theatre-vault-0000010365"
   - id: "playbill-329738-2010-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -604,7 +604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/everyday-rapture-american-airlines-theatre-vault-0000010365"
   - id: "playbill-329738-2010-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -869,14 +869,14 @@ Awards: 0 wins, 10 nominations.
 | --- | --- | --- | --- |
 | 2010 | Actress (Musical) | Sherie Rene Scott | nominated |
 | 2010 | Book (Musical) | Dick Scanlan and Sherie Rene Scott | nominated |
-| 2010 | Outstanding Sound Design of a Musical | Kurt Fischer | nominated |
-| 2010 | Outstanding Sound Design of a Musical | Ashley Hanson | nominated |
-| 2010 | Outstanding Sound Design of a Musical | Brian Ronan | nominated |
-| 2010 | Outstanding Orchestrations | Tom Kitt | nominated |
-| 2010 | Outstanding Musical | Everyday Rapture | nominated |
-| 2010 | Outstanding Book of a Musical | Dick Scanlan | nominated |
-| 2010 | Outstanding Book of a Musical | Sherie Rene Scott | nominated |
-| 2010 | Outstanding Actress in a Musical | Sherie Rene Scott | nominated |
+| 2010 | Drama Desk Award | Kurt Fischer | nominated |
+| 2010 | Drama Desk Award | Ashley Hanson | nominated |
+| 2010 | Drama Desk Award | Brian Ronan | nominated |
+| 2010 | Drama Desk Award | Tom Kitt | nominated |
+| 2010 | Drama Desk Award | Everyday Rapture | nominated |
+| 2010 | Drama Desk Award | Dick Scanlan | nominated |
+| 2010 | Drama Desk Award | Sherie Rene Scott | nominated |
+| 2010 | Drama Desk Award | Sherie Rene Scott | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -273,7 +273,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-324364-1989-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -288,7 +288,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juno-and-the-paycock-john-golden-theatre-vault-0000008394"
   - id: "playbill-324364-1989-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Revival"
     result: "nominated"
@@ -491,8 +491,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1989 | Outstanding Actor in a Play | Juno and the Paycock | nominated |
-| 1989 | Outstanding Revival | Juno and the Paycock | nominated |
+| 1989 | Drama Desk Award | Juno and the Paycock | nominated |
+| 1989 | Drama Desk Award | Juno and the Paycock | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

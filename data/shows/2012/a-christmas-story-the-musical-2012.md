@@ -587,7 +587,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330369-2013-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Musical"
     result: "nominated"
@@ -602,7 +602,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
   - id: "playbill-330369-2013-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Music"
     result: "nominated"
@@ -617,7 +617,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
   - id: "playbill-330369-2013-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Music"
     result: "nominated"
@@ -632,7 +632,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
   - id: "playbill-330369-2013-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Choreography"
     result: "nominated"
@@ -647,7 +647,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
   - id: "playbill-330369-2013-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -662,7 +662,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
   - id: "playbill-330369-2013-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -677,7 +677,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
   - id: "playbill-330369-2013-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -692,7 +692,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
   - id: "playbill-330369-2013-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -707,7 +707,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
   - id: "playbill-330369-2013-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1003,15 +1003,15 @@ Awards: 0 wins, 12 nominations.
 | 2013 | Book (Musical) | Joseph Robinette | nominated |
 | 2013 | Musical | A Christmas Story, The Musical | nominated |
 | 2013 | Original Musical Score | A Christmas Story, The Musical | nominated |
-| 2013 | Outstanding Musical | A Christmas Story, The Musical | nominated |
-| 2013 | Outstanding Music | Justin Paul | nominated |
-| 2013 | Outstanding Music | Benj Pasek | nominated |
-| 2013 | Outstanding Choreography | Warren Carlyle | nominated |
-| 2013 | Outstanding Featured Actor in a Musical | John Bolton | nominated |
-| 2013 | Outstanding Orchestrations | Larry Blank | nominated |
-| 2013 | Outstanding Book of a Musical | Joseph Robinette | nominated |
-| 2013 | Outstanding New Broadway Musical | A Christmas Story, The Musical | nominated |
-| 2013 | Outstanding Featured Actor in a Musical | Dan Lauria | nominated |
+| 2013 | Drama Desk Award | A Christmas Story, The Musical | nominated |
+| 2013 | Drama Desk Award | Justin Paul | nominated |
+| 2013 | Drama Desk Award | Benj Pasek | nominated |
+| 2013 | Drama Desk Award | Warren Carlyle | nominated |
+| 2013 | Drama Desk Award | John Bolton | nominated |
+| 2013 | Drama Desk Award | Larry Blank | nominated |
+| 2013 | Drama Desk Award | Joseph Robinette | nominated |
+| 2013 | Outer Critics Circle | A Christmas Story, The Musical | nominated |
+| 2013 | Outer Critics Circle | Dan Lauria | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

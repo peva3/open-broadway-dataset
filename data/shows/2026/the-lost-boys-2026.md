@@ -1043,7 +1043,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-lighting-design-of-a-musical-00"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lighting Design of a Musical"
     result: "won"
@@ -1058,7 +1058,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-lighting-design-of-a-musical-01"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lighting Design of a Musical"
     result: "won"
@@ -1073,7 +1073,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -1088,7 +1088,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-fight-choreography-00"
-    award: "Outstanding Fight Choreography"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Fight Choreography"
     result: "nominated"
@@ -1103,7 +1103,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Scenic Design of a Musical"
     result: "won"
@@ -1118,7 +1118,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1133,7 +1133,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1148,7 +1148,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1163,7 +1163,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1178,7 +1178,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1193,7 +1193,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -1208,7 +1208,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -1223,7 +1223,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1238,7 +1238,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1253,7 +1253,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1268,7 +1268,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1283,7 +1283,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1298,7 +1298,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Scenic Design"
     result: "won"
@@ -1313,7 +1313,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1328,7 +1328,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1343,7 +1343,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-score-00"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Score"
     result: "nominated"
@@ -1358,7 +1358,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1373,7 +1373,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1388,7 +1388,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -1403,7 +1403,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-featured-performer-in-a-broadway-musical-01"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -1418,7 +1418,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1433,7 +1433,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1448,7 +1448,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
   - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
-    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    award: "Theatre World Awards"
     year: 2026
     category: "Outstanding Broadway or Off-Broadway Debut Performance"
     result: "won"
@@ -1718,34 +1718,34 @@ Awards: 11 wins, 29 nominations.
 | 2026 | Best Direction of a Musical | Michael Arden | nominated |
 | 2026 | Best Choreography | Lauren Yalango-Grant and Christopher Cree Grant | nominated |
 | 2026 | Best Orchestrations | Ethan Popp, Adrianne "AG" Gonzalez, Gabriel Mann, Kyler England | nominated |
-| 2026 | Outstanding Lighting Design of a Musical | Jen Schriever | won |
-| 2026 | Outstanding Lighting Design of a Musical | Michael Arden | won |
-| 2026 | Outstanding Wig and Hair Design | David Brian Brown | nominated |
-| 2026 | Outstanding Fight Choreography | Sordelet, Inc. | nominated |
-| 2026 | Outstanding Scenic Design of a Musical | Dane Laffrey | won |
-| 2026 | Outstanding Choreography | Lauren Yalango-Grant | nominated |
-| 2026 | Outstanding Choreography | Christopher Cree Grant | nominated |
-| 2026 | Outstanding Production of a Musical | David Hornsby | nominated |
-| 2026 | Outstanding Production of a Musical | Chris Hoch | nominated |
-| 2026 | Outstanding Production of a Musical | The Rescues | nominated |
-| 2026 | Distinguished Performance | Ali Louis Bourzgui | nominated |
-| 2026 | Distinguished Performance | Shoshana Bean | nominated |
-| 2026 | Outstanding Direction of a Musical | Michael Arden | nominated |
-| 2026 | Outstanding Sound Design | Adam Fisher | nominated |
-| 2026 | Outstanding Lighting Design | Jen Schriever | won |
-| 2026 | Outstanding Lighting Design | Michael Arden | won |
-| 2026 | Outstanding Costume Design | Ryan Park | nominated |
-| 2026 | Outstanding Scenic Design | Dane Laffrey | won |
-| 2026 | Outstanding Orchestrations | Ethan Popp | nominated |
-| 2026 | Outstanding Orchestrations | The Rescues | nominated |
-| 2026 | Outstanding Score | The Rescues | nominated |
-| 2026 | Outstanding Book of a Musical | David Hornsby | nominated |
-| 2026 | Outstanding Book of a Musical | Chris Hoch | nominated |
-| 2026 | Outstanding Featured Performer in a Broadway Musical | Benjamin Pajak | nominated |
-| 2026 | Outstanding Featured Performer in a Broadway Musical | Ali Louis Bourzgui | nominated |
-| 2026 | Outstanding Direction of a Musical | Michael Arden | nominated |
-| 2026 | Outstanding New Broadway Musical | The Lost Boys | nominated |
-| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | LJ Benet | won |
+| 2026 | Drama Desk Award | Jen Schriever | won |
+| 2026 | Drama Desk Award | Michael Arden | won |
+| 2026 | Drama Desk Award | David Brian Brown | nominated |
+| 2026 | Drama Desk Award | Sordelet, Inc. | nominated |
+| 2026 | Drama Desk Award | Dane Laffrey | won |
+| 2026 | Drama Desk Award | Lauren Yalango-Grant | nominated |
+| 2026 | Drama Desk Award | Christopher Cree Grant | nominated |
+| 2026 | Drama League | David Hornsby | nominated |
+| 2026 | Drama League | Chris Hoch | nominated |
+| 2026 | Drama League | The Rescues | nominated |
+| 2026 | Drama League | Ali Louis Bourzgui | nominated |
+| 2026 | Drama League | Shoshana Bean | nominated |
+| 2026 | Drama League | Michael Arden | nominated |
+| 2026 | Outer Critics Circle | Adam Fisher | nominated |
+| 2026 | Outer Critics Circle | Jen Schriever | won |
+| 2026 | Outer Critics Circle | Michael Arden | won |
+| 2026 | Outer Critics Circle | Ryan Park | nominated |
+| 2026 | Outer Critics Circle | Dane Laffrey | won |
+| 2026 | Outer Critics Circle | Ethan Popp | nominated |
+| 2026 | Outer Critics Circle | The Rescues | nominated |
+| 2026 | Outer Critics Circle | The Rescues | nominated |
+| 2026 | Outer Critics Circle | David Hornsby | nominated |
+| 2026 | Outer Critics Circle | Chris Hoch | nominated |
+| 2026 | Outer Critics Circle | Benjamin Pajak | nominated |
+| 2026 | Outer Critics Circle | Ali Louis Bourzgui | nominated |
+| 2026 | Outer Critics Circle | Michael Arden | nominated |
+| 2026 | Outer Critics Circle | The Lost Boys | nominated |
+| 2026 | Theatre World Awards | LJ Benet | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

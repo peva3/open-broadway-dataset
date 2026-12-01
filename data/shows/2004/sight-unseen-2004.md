@@ -365,7 +365,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-11475-2005-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -380,7 +380,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sight-unseen-biltmore-theatre-vault-0000001523"
   - id: "playbill-11475-2005-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -603,8 +603,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actress (Play) | Laura Linney | nominated |
-| 2005 | Outstanding Actress in a Play | Laura Linney | nominated |
-| 2005 | Outstanding Actress in a Play | Laura Linney | nominated |
+| 2005 | Drama Desk Award | Laura Linney | nominated |
+| 2005 | Outer Critics Circle | Laura Linney | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

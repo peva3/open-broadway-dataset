@@ -1004,7 +1004,7 @@ synopsis:
   url: "https://playbill.com/production/dr-seuss-how-the-grinch-stole-christmas-hilton-theatre-vault-0000004678"
 awards:
   - id: "playbill-10796-2007-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1352,7 +1352,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2007 | Outstanding Costume Design | Robert Morgan | nominated |
+| 2007 | Drama Desk Award | Robert Morgan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

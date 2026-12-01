@@ -287,7 +287,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311725-1985-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -478,7 +478,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1985 | Outstanding Costume Design | Ann Roth | nominated |
+| 1985 | Drama Desk Award | Ann Roth | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

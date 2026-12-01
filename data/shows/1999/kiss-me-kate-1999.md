@@ -1723,7 +1723,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-5472-2000-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1738,7 +1738,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1753,7 +1753,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1768,7 +1768,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1783,7 +1783,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1798,7 +1798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1813,7 +1813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1828,7 +1828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1843,7 +1843,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Costume Design"
     result: "won"
@@ -1858,7 +1858,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -1873,7 +1873,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2000
     category: "Distinguished Production of a Revival"
     result: "won"
@@ -1888,7 +1888,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1903,7 +1903,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1918,7 +1918,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1933,7 +1933,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1948,7 +1948,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1963,7 +1963,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1978,7 +1978,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1993,7 +1993,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
   - id: "playbill-5472-2000-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Set Design"
     result: "won"
@@ -2376,25 +2376,25 @@ Awards: 16 wins, 15 nominations.
 | 2000 | Orchestrations | Don Sebesky | won |
 | 2000 | Revival (Musical) | Kiss Me, Kate | won |
 | 2000 | Scenic Designer | Robin Wagner | nominated |
-| 2000 | Outstanding Revival of a Musical | Kiss Me, Kate | won |
-| 2000 | Outstanding Featured Actor in a Musical | Michael Mulheren | nominated |
-| 2000 | Outstanding Featured Actor in a Musical | Lee Wilkof | nominated |
-| 2000 | Outstanding Actress in a Musical | Marin Mazzie | nominated |
-| 2000 | Outstanding Actor in a Musical | Brian Stokes Mitchell | won |
-| 2000 | Outstanding Choreography | Kathleen Marshall | nominated |
-| 2000 | Outstanding Director of a Musical | Michael Blakemore | won |
-| 2000 | Outstanding Orchestrations | Don Sebesky | won |
-| 2000 | Outstanding Costume Design | Martin Pakledinaz | won |
-| 2000 | Outstanding Set Design for a Musical | Robin Wagner | won |
-| 2000 | Distinguished Production of a Revival | Kiss Me, Kate | won |
-| 2000 | Outstanding Featured Actor in a Musical | Michael Berresse | nominated |
-| 2000 | Outstanding Revival of a Musical | Kiss Me, Kate | won |
-| 2000 | Outstanding Actor in a Musical | Brian Stokes Mitchell | won |
-| 2000 | Outstanding Actress in a Musical | Marin Mazzie | won |
-| 2000 | Outstanding Choreography | Kathleen Marshall | nominated |
-| 2000 | Outstanding Costume Design | Martin Pakledinaz | nominated |
-| 2000 | Outstanding Director of a Musical | Michael Blakemore | nominated |
-| 2000 | Outstanding Set Design | Robin Wagner | won |
+| 2000 | Drama Desk Award | Kiss Me, Kate | won |
+| 2000 | Drama Desk Award | Michael Mulheren | nominated |
+| 2000 | Drama Desk Award | Lee Wilkof | nominated |
+| 2000 | Drama Desk Award | Marin Mazzie | nominated |
+| 2000 | Drama Desk Award | Brian Stokes Mitchell | won |
+| 2000 | Drama Desk Award | Kathleen Marshall | nominated |
+| 2000 | Drama Desk Award | Michael Blakemore | won |
+| 2000 | Drama Desk Award | Don Sebesky | won |
+| 2000 | Drama Desk Award | Martin Pakledinaz | won |
+| 2000 | Drama Desk Award | Robin Wagner | won |
+| 2000 | Drama League | Kiss Me, Kate | won |
+| 2000 | Outer Critics Circle | Michael Berresse | nominated |
+| 2000 | Outer Critics Circle | Kiss Me, Kate | won |
+| 2000 | Outer Critics Circle | Brian Stokes Mitchell | won |
+| 2000 | Outer Critics Circle | Marin Mazzie | won |
+| 2000 | Outer Critics Circle | Kathleen Marshall | nominated |
+| 2000 | Outer Critics Circle | Martin Pakledinaz | nominated |
+| 2000 | Outer Critics Circle | Michael Blakemore | nominated |
+| 2000 | Outer Critics Circle | Robin Wagner | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

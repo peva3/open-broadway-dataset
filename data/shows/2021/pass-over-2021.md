@@ -263,7 +263,7 @@ synopsis:
   url: "https://playbill.com/production/pass-overaugust-wilson-theatre-2021-2022"
 awards:
   - id: "playbill-pb-passover-2021-08-08-2022-outstanding-scenic-design-for-a-play-00"
-    award: "Outstanding Scenic Design for a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Scenic Design for a Play"
     result: "nominated"
@@ -440,7 +440,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2022 | Outstanding Scenic Design for a Play | Wilson Chin | nominated |
+| 2022 | Drama Desk Award | Wilson Chin | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

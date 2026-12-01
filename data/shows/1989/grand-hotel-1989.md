@@ -1169,7 +1169,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-4892-1990-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Music"
     result: "nominated"
@@ -1184,13 +1184,13 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Music"
     result: "nominated"
     recipient: "Robert Wright"
     recipient_type: "person"
-    person_id: "95018"
+    person_id: "95017"
     productions:
       - "Grand Hotel"
     production_ids:
@@ -1199,7 +1199,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-music-02"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Music"
     result: "nominated"
@@ -1214,7 +1214,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Costume Design"
     result: "won"
@@ -1229,7 +1229,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1244,7 +1244,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1259,13 +1259,13 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Lyrics"
     result: "nominated"
     recipient: "Robert Wright"
     recipient_type: "person"
-    person_id: "95018"
+    person_id: "95017"
     productions:
       - "Grand Hotel"
     production_ids:
@@ -1274,7 +1274,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-lyrics-02"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1289,7 +1289,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1304,7 +1304,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1319,7 +1319,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Choreography"
     result: "won"
@@ -1334,7 +1334,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Musical"
     result: "nominated"
@@ -1349,7 +1349,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1364,7 +1364,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1379,7 +1379,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1394,7 +1394,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1409,7 +1409,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1424,7 +1424,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1439,7 +1439,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
   - id: "playbill-4892-1990-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Director"
     result: "nominated"
@@ -1786,25 +1786,25 @@ Awards: 11 wins, 20 nominations.
 | 1990 | Musical | Grand Hotel, The Musical | nominated |
 | 1990 | Original Musical Score | Grand Hotel, The Musical | nominated |
 | 1990 | Scenic Designer | Tony Walton | nominated |
-| 1990 | Outstanding Music | Maury Yeston | nominated |
-| 1990 | Outstanding Music | Robert Wright | nominated |
-| 1990 | Outstanding Music | George Forrest | nominated |
-| 1990 | Outstanding Costume Design | Santo Loquasto | won |
-| 1990 | Outstanding Lighting Design | Jules Fisher | won |
-| 1990 | Outstanding Lyrics | Maury Yeston | nominated |
-| 1990 | Outstanding Lyrics | Robert Wright | nominated |
-| 1990 | Outstanding Lyrics | George Forrest | nominated |
-| 1990 | Outstanding Orchestrations | Peter Matz | nominated |
-| 1990 | Outstanding Set Design | Tony Walton | nominated |
-| 1990 | Outstanding Choreography | Tommy Tune | won |
-| 1990 | Outstanding Musical | Grand Hotel | nominated |
-| 1990 | Outstanding Actor in a Musical | David Carroll | nominated |
-| 1990 | Outstanding Featured Actor in a Musical | Michael Jeter | won |
-| 1990 | Outstanding Featured Actress in a Musical | Jane Krakowski | nominated |
-| 1990 | Outstanding Director of a Musical | Tommy Tune | won |
-| 1990 | Outstanding Actor in a Musical | Michael Jeter | won |
-| 1990 | Outstanding New Broadway Musical | Grand Hotel | nominated |
-| 1990 | Outstanding Director | Tommy Tune | nominated |
+| 1990 | Drama Desk Award | Maury Yeston | nominated |
+| 1990 | Drama Desk Award | Robert Wright | nominated |
+| 1990 | Drama Desk Award | George Forrest | nominated |
+| 1990 | Drama Desk Award | Santo Loquasto | won |
+| 1990 | Drama Desk Award | Jules Fisher | won |
+| 1990 | Drama Desk Award | Maury Yeston | nominated |
+| 1990 | Drama Desk Award | Robert Wright | nominated |
+| 1990 | Drama Desk Award | George Forrest | nominated |
+| 1990 | Drama Desk Award | Peter Matz | nominated |
+| 1990 | Drama Desk Award | Tony Walton | nominated |
+| 1990 | Drama Desk Award | Tommy Tune | won |
+| 1990 | Drama Desk Award | Grand Hotel | nominated |
+| 1990 | Drama Desk Award | David Carroll | nominated |
+| 1990 | Drama Desk Award | Michael Jeter | won |
+| 1990 | Drama Desk Award | Jane Krakowski | nominated |
+| 1990 | Drama Desk Award | Tommy Tune | won |
+| 1990 | Outer Critics Circle | Michael Jeter | won |
+| 1990 | Outer Critics Circle | Grand Hotel | nominated |
+| 1990 | Outer Critics Circle | Tommy Tune | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

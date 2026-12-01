@@ -783,7 +783,7 @@ synopsis:
   url: "https://playbill.com/production/burn-the-floor-longacre-theatre-vault-0000006848"
 awards:
   - id: "playbill-324657-2010-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2010
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1049,7 +1049,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2010 | Outstanding Male Dancer in a Broadway Show | Maksim Chmerkovskiy | nominated |
+| 2010 | Astaire Awards | Maksim Chmerkovskiy | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

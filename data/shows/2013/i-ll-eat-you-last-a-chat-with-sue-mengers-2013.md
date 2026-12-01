@@ -289,7 +289,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-330621-2013-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -304,7 +304,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ill-eat-you-last-a-chat-with-sue-mengers-booth-theatre-vault-0000013995"
   - id: "playbill-330621-2013-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -319,7 +319,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ill-eat-you-last-a-chat-with-sue-mengers-booth-theatre-vault-0000013995"
   - id: "playbill-330621-2013-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -500,9 +500,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2013 | Outstanding Solo Performance | Bette Midler | nominated |
-| 2013 | Distinguished Production of a Play | I'll Eat You Last: A Chat With Sue Mengers | nominated |
-| 2013 | Outstanding Solo Performance | Bette Midler | nominated |
+| 2013 | Drama Desk Award | Bette Midler | nominated |
+| 2013 | Drama League | I'll Eat You Last: A Chat With Sue Mengers | nominated |
+| 2013 | Outer Critics Circle | Bette Midler | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

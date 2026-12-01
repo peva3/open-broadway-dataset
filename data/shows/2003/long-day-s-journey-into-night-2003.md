@@ -509,7 +509,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-311607-2003-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -524,7 +524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-plymouth-theatre-vault-0000009547"
   - id: "playbill-311607-2003-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Director of a Play"
     result: "won"
@@ -539,7 +539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-plymouth-theatre-vault-0000009547"
   - id: "playbill-311607-2003-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -554,7 +554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-plymouth-theatre-vault-0000009547"
   - id: "playbill-311607-2003-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -569,7 +569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-plymouth-theatre-vault-0000009547"
   - id: "playbill-311607-2003-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -584,7 +584,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-plymouth-theatre-vault-0000009547"
   - id: "playbill-311607-2003-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -806,12 +806,12 @@ Awards: 6 wins, 7 nominations.
 | 2003 | Director (Play) | Robert Falls | nominated |
 | 2003 | Revival (Play) | Long Day's Journey into Night | won |
 | 2003 | Scenic Designer | Santo Loquasto | nominated |
-| 2003 | Outstanding Revival of a Play | Long Day's Journey Into Night | won |
-| 2003 | Outstanding Director of a Play | Robert Falls | won |
-| 2003 | Outstanding Featured Actor in a Play | Philip Seymour Hoffman | nominated |
-| 2003 | Outstanding Actress in a Play | Vanessa Redgrave | won |
-| 2003 | Outstanding Actor in a Play | Brian Dennehy | nominated |
-| 2003 | Distinguished Production of a Revival | Long Day's Journey Into Night | nominated |
+| 2003 | Drama Desk Award | Long Day's Journey Into Night | won |
+| 2003 | Drama Desk Award | Robert Falls | won |
+| 2003 | Drama Desk Award | Philip Seymour Hoffman | nominated |
+| 2003 | Drama Desk Award | Vanessa Redgrave | won |
+| 2003 | Drama Desk Award | Brian Dennehy | nominated |
+| 2003 | Drama League | Long Day's Journey Into Night | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

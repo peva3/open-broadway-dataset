@@ -909,7 +909,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-329661-2010-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2010
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -924,7 +924,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
   - id: "playbill-329661-2010-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2010
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -939,7 +939,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
   - id: "playbill-329661-2010-outstanding-male-dancer-in-a-broadway-show-02"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2010
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "won"
@@ -954,7 +954,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
   - id: "playbill-329661-2010-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2010
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -969,7 +969,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
   - id: "playbill-329661-2010-outstanding-female-dancer-in-a-broadway-show-01"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2010
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -984,7 +984,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
   - id: "playbill-329661-2010-outstanding-female-dancer-in-a-broadway-show-02"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2010
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -999,7 +999,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
   - id: "playbill-329661-2010-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2010
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1014,7 +1014,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
   - id: "playbill-329661-2010-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Choreography"
     result: "won"
@@ -1029,7 +1029,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
   - id: "playbill-329661-2010-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1044,7 +1044,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
   - id: "playbill-329661-2010-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1364,16 +1364,16 @@ Awards: 2 wins, 10 nominations.
 | --- | --- | --- | --- |
 | 2010 | Actress (Featured Role – Musical) | Karine Plantadit | nominated |
 | 2010 | Choreographer | Twyla Tharp | nominated |
-| 2010 | Outstanding Male Dancer in a Broadway Show | John Selya | nominated |
-| 2010 | Outstanding Male Dancer in a Broadway Show | Keith Roberts | nominated |
-| 2010 | Outstanding Male Dancer in a Broadway Show | Charlie Neshyba-Hodges | won |
-| 2010 | Outstanding Female Dancer in a Broadway Show | Holley Farmer | nominated |
-| 2010 | Outstanding Female Dancer in a Broadway Show | Laura Mead | nominated |
-| 2010 | Outstanding Female Dancer in a Broadway Show | Karine Plantadit | nominated |
-| 2010 | Outstanding Choreographer in a Broadway Show | Twyla Tharp | nominated |
-| 2010 | Outstanding Choreography | Twyla Tharp | won |
-| 2010 | Distinguished Production of a Musical | Come Fly Away | nominated |
-| 2010 | Outstanding New Broadway Musical | Come Fly Away | nominated |
+| 2010 | Astaire Awards | John Selya | nominated |
+| 2010 | Astaire Awards | Keith Roberts | nominated |
+| 2010 | Astaire Awards | Charlie Neshyba-Hodges | won |
+| 2010 | Astaire Awards | Holley Farmer | nominated |
+| 2010 | Astaire Awards | Laura Mead | nominated |
+| 2010 | Astaire Awards | Karine Plantadit | nominated |
+| 2010 | Astaire Awards | Twyla Tharp | nominated |
+| 2010 | Drama Desk Award | Twyla Tharp | won |
+| 2010 | Drama League | Come Fly Away | nominated |
+| 2010 | Outer Critics Circle | Come Fly Away | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

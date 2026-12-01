@@ -374,7 +374,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-323337-1977-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -389,7 +389,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sly-fox-broadhurst-theatre-vault-0000002020"
   - id: "playbill-323337-1977-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -404,7 +404,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sly-fox-broadhurst-theatre-vault-0000002020"
   - id: "playbill-323337-1977-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -419,7 +419,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sly-fox-broadhurst-theatre-vault-0000002020"
   - id: "playbill-323337-1977-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -434,7 +434,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sly-fox-broadhurst-theatre-vault-0000002020"
   - id: "playbill-323337-1977-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Set Design"
     result: "nominated"
@@ -646,11 +646,11 @@ Awards: 1 win, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actor (Featured Role – Play) | Bob Dishy | nominated |
-| 1977 | Outstanding Featured Actor in a Play | Bob Dishy | won |
-| 1977 | Outstanding Featured Actress in a Play | Gretchen Wyler | nominated |
-| 1977 | Outstanding Featured Actor in a Play | Hector Elizondo | nominated |
-| 1977 | Outstanding Costume Design | Albert Wolsky | nominated |
-| 1977 | Outstanding Set Design | George Jenkins | nominated |
+| 1977 | Drama Desk Award | Bob Dishy | won |
+| 1977 | Drama Desk Award | Gretchen Wyler | nominated |
+| 1977 | Drama Desk Award | Hector Elizondo | nominated |
+| 1977 | Drama Desk Award | Albert Wolsky | nominated |
+| 1977 | Drama Desk Award | George Jenkins | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

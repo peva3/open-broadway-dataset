@@ -529,7 +529,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-323582-1977-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
   - id: "playbill-323582-1977-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Lighting Design"
     result: "won"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
   - id: "playbill-323582-1977-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
   - id: "playbill-323582-1977-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Set Design"
     result: "won"
@@ -589,7 +589,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
   - id: "playbill-323582-1977-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Special Award"
     result: "won"
@@ -604,7 +604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
   - id: "playbill-323582-1977-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Outstanding Director of a Play"
     result: "won"
@@ -619,7 +619,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
   - id: "playbill-323582-1977-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Outstanding Set Design"
     result: "won"
@@ -634,7 +634,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
   - id: "playbill-323582-1977-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1977
     category: "Theatre World Award"
     result: "won"
@@ -863,14 +863,14 @@ Awards: 9 wins, 4 nominations.
 | 1977 | Lighting Designer | Jennifer Tipton | won |
 | 1977 | Revival | The Cherry Orchard | nominated |
 | 1977 | Scenic Designer | Santo Loquasto | nominated |
-| 1977 | Outstanding Actress in a Play | Irene Worth | won |
-| 1977 | Outstanding Lighting Design | Jennifer Tipton | won |
-| 1977 | Outstanding Featured Actress in a Play | Meryl Streep | nominated |
-| 1977 | Outstanding Set Design | Santo Loquasto | won |
-| 1977 | Special Award | Elizabeth Swados | won |
-| 1977 | Outstanding Director of a Play | Andrei Serban | won |
-| 1977 | Outstanding Set Design | Santo Loquasto | won |
-| 1977 | Theatre World Award | Michael Cristofer | won |
+| 1977 | Drama Desk Award | Irene Worth | won |
+| 1977 | Drama Desk Award | Jennifer Tipton | won |
+| 1977 | Drama Desk Award | Meryl Streep | nominated |
+| 1977 | Drama Desk Award | Santo Loquasto | won |
+| 1977 | Outer Critics Circle | Elizabeth Swados | won |
+| 1977 | Outer Critics Circle | Andrei Serban | won |
+| 1977 | Outer Critics Circle | Santo Loquasto | won |
+| 1977 | Theatre World Awards | Michael Cristofer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

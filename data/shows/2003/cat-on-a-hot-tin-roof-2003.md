@@ -483,7 +483,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-11479-2004-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -498,7 +498,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cat-on-a-hot-tin-roof-music-box-theatre-vault-0000002570"
   - id: "playbill-11479-2004-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -513,7 +513,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cat-on-a-hot-tin-roof-music-box-theatre-vault-0000002570"
   - id: "playbill-11479-2004-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -528,7 +528,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cat-on-a-hot-tin-roof-music-box-theatre-vault-0000002570"
   - id: "playbill-11479-2004-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -543,7 +543,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cat-on-a-hot-tin-roof-music-box-theatre-vault-0000002570"
   - id: "playbill-11479-2004-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -778,11 +778,11 @@ Awards: 2 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actress (Featured Role – Play) | Margo Martindale | nominated |
-| 2004 | Outstanding Featured Actor in a Play | Ned Beatty | won |
-| 2004 | Outstanding Featured Actress in a Play | Margo Martindale | nominated |
-| 2004 | Distinguished Revival of a Play | Cat on a Hot Tin Roof | nominated |
-| 2004 | Outstanding Featured Actress in a Play | Margo Martindale | nominated |
-| 2004 | Outstanding Featured Actor in a Play | Ned Beatty | won |
+| 2004 | Drama Desk Award | Ned Beatty | won |
+| 2004 | Drama Desk Award | Margo Martindale | nominated |
+| 2004 | Drama League | Cat on a Hot Tin Roof | nominated |
+| 2004 | Outer Critics Circle | Margo Martindale | nominated |
+| 2004 | Outer Critics Circle | Ned Beatty | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

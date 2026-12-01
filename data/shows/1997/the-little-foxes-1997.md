@@ -444,7 +444,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-324450-1997-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -459,7 +459,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-vivian-beaumont-theatre-vault-0000011237"
   - id: "playbill-324450-1997-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -474,7 +474,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-vivian-beaumont-theatre-vault-0000011237"
   - id: "playbill-324450-1997-outstanding-featured-actor-in-a-play-02"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -489,7 +489,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-vivian-beaumont-theatre-vault-0000011237"
   - id: "playbill-324450-1997-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Set Design"
     result: "nominated"
@@ -504,7 +504,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-vivian-beaumont-theatre-vault-0000011237"
   - id: "playbill-324450-1997-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -738,11 +738,11 @@ Awards: 1 win, 6 nominations.
 | --- | --- | --- | --- |
 | 1997 | Actor (Featured Role – Play) | Brian Murray | nominated |
 | 1997 | Scenic Designer | John Lee Beatty | nominated |
-| 1997 | Outstanding Featured Actor in a Play | Brian Murray | won |
-| 1997 | Outstanding Featured Actor in a Play | Brian Murray | nominated |
-| 1997 | Outstanding Featured Actor in a Play | Brian Kerwin | nominated |
-| 1997 | Outstanding Set Design | John Lee Beatty | nominated |
-| 1997 | Outstanding Revival of a Play | The Little Foxes | nominated |
+| 1997 | Drama Desk Award | Brian Murray | won |
+| 1997 | Outer Critics Circle | Brian Murray | nominated |
+| 1997 | Outer Critics Circle | Brian Kerwin | nominated |
+| 1997 | Outer Critics Circle | John Lee Beatty | nominated |
+| 1997 | Outer Critics Circle | The Little Foxes | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

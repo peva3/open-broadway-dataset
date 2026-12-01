@@ -3227,7 +3227,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330410-2013-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -3242,7 +3242,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -3257,7 +3257,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -3272,7 +3272,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -3287,7 +3287,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -3302,7 +3302,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -3317,7 +3317,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -3332,7 +3332,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -3347,7 +3347,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -3362,7 +3362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -3377,7 +3377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -3392,7 +3392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -3407,7 +3407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Score"
     result: "won"
@@ -3422,7 +3422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -3437,7 +3437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
   - id: "playbill-330410-2013-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -3880,21 +3880,21 @@ Awards: 11 wins, 17 nominations.
 | 2013 | Original Musical Score | Kinky Boots | won |
 | 2013 | Scenic Design (Musical) | David Rockwell | nominated |
 | 2013 | Sound Design (Musical) | John Shivers | won |
-| 2013 | Outstanding Choreographer in a Broadway Show | Jerry Mitchell | nominated |
-| 2013 | Outstanding Male Dancer in a Broadway Show | Billy Porter | nominated |
-| 2013 | Outstanding Male Dancer in a Broadway Show | Charlie Sutton | nominated |
-| 2013 | Outstanding Actor in a Musical | Billy Porter | won |
-| 2013 | Outstanding Featured Actress in a Musical | Annaleigh Ashford | nominated |
-| 2013 | Distinguished Production of a Musical | Kinky Boots | won |
-| 2013 | Outstanding Costume Design | Gregg Barnes | nominated |
-| 2013 | Outstanding Actor in a Musical | Billy Porter | won |
-| 2013 | Outstanding Featured Actor in a Musical | Daniel Stewart Sherman | nominated |
-| 2013 | Outstanding Featured Actress in a Musical | Annaleigh Ashford | nominated |
-| 2013 | Outstanding New Broadway Musical | Kinky Boots | won |
-| 2013 | Outstanding Book of a Musical | Harvey Fierstein | nominated |
-| 2013 | Outstanding New Score | Cyndi Lauper | won |
-| 2013 | Outstanding Director of a Musical | Jerry Mitchell | nominated |
-| 2013 | Outstanding Choreographer | Jerry Mitchell | nominated |
+| 2013 | Astaire Awards | Jerry Mitchell | nominated |
+| 2013 | Astaire Awards | Billy Porter | nominated |
+| 2013 | Astaire Awards | Charlie Sutton | nominated |
+| 2013 | Drama Desk Award | Billy Porter | won |
+| 2013 | Drama Desk Award | Annaleigh Ashford | nominated |
+| 2013 | Drama League | Kinky Boots | won |
+| 2013 | Outer Critics Circle | Gregg Barnes | nominated |
+| 2013 | Outer Critics Circle | Billy Porter | won |
+| 2013 | Outer Critics Circle | Daniel Stewart Sherman | nominated |
+| 2013 | Outer Critics Circle | Annaleigh Ashford | nominated |
+| 2013 | Outer Critics Circle | Kinky Boots | won |
+| 2013 | Outer Critics Circle | Harvey Fierstein | nominated |
+| 2013 | Outer Critics Circle | Cyndi Lauper | won |
+| 2013 | Outer Critics Circle | Jerry Mitchell | nominated |
+| 2013 | Outer Critics Circle | Jerry Mitchell | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

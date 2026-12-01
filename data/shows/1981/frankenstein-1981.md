@@ -360,7 +360,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323723-1981-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Lighting Design"
     result: "won"
@@ -375,7 +375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frankenstein-palace-theatre-vault-0000009150"
   - id: "playbill-323723-1981-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Lighting Design"
     result: "won"
@@ -390,7 +390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frankenstein-palace-theatre-vault-0000009150"
   - id: "playbill-323723-1981-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Set Design"
     result: "nominated"
@@ -597,9 +597,9 @@ Awards: 2 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1981 | Outstanding Lighting Design | Robby Monk | won |
-| 1981 | Outstanding Lighting Design | Jules Fisher | won |
-| 1981 | Outstanding Set Design | Douglas W. Schmidt | nominated |
+| 1981 | Drama Desk Award | Robby Monk | won |
+| 1981 | Drama Desk Award | Jules Fisher | won |
+| 1981 | Drama Desk Award | Douglas W. Schmidt | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

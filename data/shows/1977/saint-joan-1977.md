@@ -431,7 +431,7 @@ synopsis:
   url: "https://playbill.com/production/saint-joan-circle-in-the-square-theatre-vault-0000003286"
 awards:
   - id: "playbill-323594-1978-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -643,7 +643,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1978 | Outstanding Costume Design | Zack Brown | nominated |
+| 1978 | Drama Desk Award | Zack Brown | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

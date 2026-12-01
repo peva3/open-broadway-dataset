@@ -758,7 +758,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-7192-1976-outstanding-music-and-lyrics-00"
-    award: "Outstanding Music and Lyrics"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Music and Lyrics"
     result: "nominated"
@@ -1028,7 +1028,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1976 | Outstanding Music and Lyrics | Leonard Bernstein | nominated |
+| 1976 | Drama Desk Award | Leonard Bernstein | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

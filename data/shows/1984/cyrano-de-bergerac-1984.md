@@ -746,7 +746,7 @@ synopsis:
   url: "https://playbill.com/production/cyrano-de-bergerac-george-gershwin-theatre-vault-0000011046"
 awards:
   - id: "playbill-324338-1985-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Sound Design"
     result: "won"
@@ -761,7 +761,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cyrano-de-bergerac-george-gershwin-theatre-vault-0000011046"
   - id: "playbill-324338-1985-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -1036,8 +1036,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1985 | Outstanding Sound Design | Nigel Hess | won |
-| 1985 | Outstanding Actor in a Play | Derek Jacobi | nominated |
+| 1985 | Drama Desk Award | Nigel Hess | won |
+| 1985 | Drama Desk Award | Derek Jacobi | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

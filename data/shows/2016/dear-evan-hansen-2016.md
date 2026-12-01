@@ -2147,7 +2147,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331542-2017-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Musical"
     result: "won"
@@ -2162,7 +2162,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dear-evan-hansenmusic-box-theatre-2016-2017"
   - id: "playbill-331542-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "won"
@@ -2177,7 +2177,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dear-evan-hansenmusic-box-theatre-2016-2017"
   - id: "playbill-331542-2017-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -2516,9 +2516,9 @@ Awards: 8 wins, 4 nominations.
 | 2017 | Musical | Dear Evan Hansen | won |
 | 2017 | Orchestrations | Alex Lacamoire | won |
 | 2017 | Original Musical Score | Dear Evan Hansen | won |
-| 2017 | Outstanding Musical | Dear Evan Hansen | won |
-| 2017 | Distinguished Performance | Ben Platt | won |
-| 2017 | Distinguished Performance | Rachel Bay Jones | nominated |
+| 2017 | Drama League | Dear Evan Hansen | won |
+| 2017 | Drama League | Ben Platt | won |
+| 2017 | Drama League | Rachel Bay Jones | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -196,7 +196,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-314015-1939-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1939
     category: "Best Foreign Play"
     result: "won"
@@ -362,7 +362,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1939 | Best Foreign Play | Paul Vincent Carroll | won |
+| 1939 | New York Drama Critics' Circle | Paul Vincent Carroll | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

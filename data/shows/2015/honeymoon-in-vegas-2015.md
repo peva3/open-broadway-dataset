@@ -788,7 +788,7 @@ synopsis:
   url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
 awards:
   - id: "playbill-330261-2015-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -803,7 +803,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
   - id: "playbill-330261-2015-outstanding-sound-design-of-a-musical-01"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -818,7 +818,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
   - id: "playbill-330261-2015-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -833,7 +833,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
   - id: "playbill-330261-2015-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -848,7 +848,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
   - id: "playbill-330261-2015-outstanding-orchestrations-02"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -863,7 +863,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
   - id: "playbill-330261-2015-outstanding-orchestrations-03"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -878,7 +878,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
   - id: "playbill-330261-2015-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -893,7 +893,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
   - id: "playbill-330261-2015-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Music"
     result: "nominated"
@@ -908,7 +908,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
   - id: "playbill-330261-2015-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -923,7 +923,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
   - id: "playbill-330261-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1206,16 +1206,16 @@ Awards: 0 wins, 10 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2015 | Outstanding Sound Design of a Musical | Drew Levy | nominated |
-| 2015 | Outstanding Sound Design of a Musical | Scott Lehrer | nominated |
-| 2015 | Outstanding Orchestrations | Jason Robert Brown | nominated |
-| 2015 | Outstanding Orchestrations | Don Sebesky | nominated |
-| 2015 | Outstanding Orchestrations | Larry Blank | nominated |
-| 2015 | Outstanding Orchestrations | Charlie Rosen | nominated |
-| 2015 | Outstanding Lyrics | Jason Robert Brown | nominated |
-| 2015 | Outstanding Music | Jason Robert Brown | nominated |
-| 2015 | Outstanding Featured Actress in a Musical | Nancy Opel | nominated |
-| 2015 | Distinguished Performance | Rob McClure | nominated |
+| 2015 | Drama Desk Award | Drew Levy | nominated |
+| 2015 | Drama Desk Award | Scott Lehrer | nominated |
+| 2015 | Drama Desk Award | Jason Robert Brown | nominated |
+| 2015 | Drama Desk Award | Don Sebesky | nominated |
+| 2015 | Drama Desk Award | Larry Blank | nominated |
+| 2015 | Drama Desk Award | Charlie Rosen | nominated |
+| 2015 | Drama Desk Award | Jason Robert Brown | nominated |
+| 2015 | Drama Desk Award | Jason Robert Brown | nominated |
+| 2015 | Drama Desk Award | Nancy Opel | nominated |
+| 2015 | Drama League | Rob McClure | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

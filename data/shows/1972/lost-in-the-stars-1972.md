@@ -677,7 +677,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-5719-1972-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -692,7 +692,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lost-in-the-stars-imperial-theatre-vault-0000006045"
   - id: "playbill-5719-1972-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1972
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -932,8 +932,8 @@ Awards: 2 wins, 2 nominations.
 | --- | --- | --- | --- |
 | 1973 | Actor (Musical) | Brock Peters | nominated |
 | 1973 | Actor (Featured Role – Musical) | Gilbert Price | nominated |
-| 1972 | Outstanding Performance | Brock Peters | won |
-| 1972 | Outstanding Actor in a Musical | Brock Peters | won |
+| 1972 | Drama Desk Award | Brock Peters | won |
+| 1972 | Outer Critics Circle | Brock Peters | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1031,7 +1031,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
   - id: "playbill-3759-1960-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1960
     category: "Outstanding Musical"
     result: "won"
@@ -1347,7 +1347,7 @@ Awards: 6 wins, 4 nominations.
 | 1961 | Musical | Bye, Bye Birdie | won |
 | 1961 | Producer (Musical) | Edward Padula | won |
 | 1961 | Scenic Design (Musical) | Robert Randolph | nominated |
-| 1960 | Outstanding Musical | Bye Bye Birdie | won |
+| 1960 | Outer Critics Circle | Bye Bye Birdie | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

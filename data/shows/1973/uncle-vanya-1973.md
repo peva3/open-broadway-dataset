@@ -299,7 +299,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-323535-1974-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -485,7 +485,7 @@ Awards: 1 win, 3 nominations.
 | 1974 | Actor (Play) | George C. Scott | nominated |
 | 1974 | Actor (Play) | Nicol Williamson | nominated |
 | 1974 | Director (Play) | Mike Nichols | nominated |
-| 1974 | Outstanding Performance | Nicol Williamson | won |
+| 1974 | Drama Desk Award | Nicol Williamson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

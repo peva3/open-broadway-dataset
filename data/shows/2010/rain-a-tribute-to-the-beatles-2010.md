@@ -543,7 +543,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-329804-2011-outstanding-musical-revue-00"
-    award: "Outstanding Musical Revue"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Musical Revue"
     result: "won"
@@ -761,7 +761,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2011 | Outstanding Musical Revue | Rain: A Tribute to the Beatles | won |
+| 2011 | Drama Desk Award | Rain: A Tribute to the Beatles | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

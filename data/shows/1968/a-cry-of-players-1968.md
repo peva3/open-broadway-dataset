@@ -496,7 +496,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323195-1969-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -710,7 +710,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1969 | Outstanding Performance | Frank Langella | won |
+| 1969 | Drama Desk Award | Frank Langella | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

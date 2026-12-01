@@ -218,7 +218,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-323625-1980-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -233,7 +233,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/betrayal-trafalgar-theatre-vault-0000002725"
   - id: "playbill-323625-1980-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1980
     category: "Best Foreign Play"
     result: "won"
@@ -413,8 +413,8 @@ Awards: 1 win, 3 nominations.
 | --- | --- | --- | --- |
 | 1980 | Actress (Play) | Blythe Danner | nominated |
 | 1980 | Director (Play) | Peter Hall | nominated |
-| 1980 | Outstanding Actress in a Play | Blythe Danner | nominated |
-| 1980 | Best Foreign Play | Harold Pinter | won |
+| 1980 | Drama Desk Award | Blythe Danner | nominated |
+| 1980 | New York Drama Critics' Circle | Harold Pinter | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

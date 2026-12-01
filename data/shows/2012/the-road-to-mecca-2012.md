@@ -317,7 +317,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-330024-2012-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -522,7 +522,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Lighting Design (Play) | Peter Kaczorowski | nominated |
-| 2012 | Outstanding Featured Actor in a Play | Jim Dale | nominated |
+| 2012 | Drama Desk Award | Jim Dale | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

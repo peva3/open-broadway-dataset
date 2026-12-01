@@ -801,7 +801,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
   - id: "playbill-5437-1996-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1093,7 +1093,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 1985 | Actress (Featured Role – Musical) | Mary Beth Peil | nominated |
 | 1985 | Director (Musical) | Mitch Leigh | nominated |
-| 1996 | Outstanding Lighting Design | The King and I | won |
+| 1996 | Outer Critics Circle | The King and I | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

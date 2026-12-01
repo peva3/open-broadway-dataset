@@ -507,7 +507,7 @@ synopsis:
   url: "https://playbill.com/production/jackie-belasco-theatre-vault-0000010765"
 awards:
   - id: "playbill-312379-1998-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jackie-belasco-theatre-vault-0000010765"
   - id: "playbill-312379-1998-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1998
     category: "Theatre World Award"
     result: "won"
@@ -751,8 +751,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1998 | Outstanding New Broadway Play | Jackie | nominated |
-| 1998 | Theatre World Award | Margaret Colin | won |
+| 1998 | Outer Critics Circle | Jackie | nominated |
+| 1998 | Theatre World Awards | Margaret Colin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

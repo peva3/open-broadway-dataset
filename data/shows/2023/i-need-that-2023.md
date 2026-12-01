@@ -253,7 +253,7 @@ synopsis:
   url: "https://playbill.com/production/i-need-that-broadway-american-airlines-theatre-2023"
 awards:
   - id: "playbill-pb-ineedthat-2023-10-15-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -437,7 +437,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2024 | Distinguished Performance | Danny DeVito | nominated |
+| 2024 | Drama League | Danny DeVito | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

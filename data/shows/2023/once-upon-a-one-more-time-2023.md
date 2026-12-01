@@ -746,7 +746,7 @@ synopsis:
   url: "https://playbill.com/production/once-upon-a-one-more-time-broadway-marquis-theatre-2023"
 awards:
   - id: "playbill-pb-onceuponaonemoretime-2023-05-14-2024-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -761,7 +761,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-upon-a-one-more-time-broadway-marquis-theatre-2023"
   - id: "playbill-pb-onceuponaonemoretime-2023-05-14-2024-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -1019,8 +1019,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2024 | Outstanding Costume Design of a Musical | Loren Elstein | nominated |
-| 2024 | Outstanding Featured Performer in a Broadway Musical | Justin Guarini | nominated |
+| 2024 | Drama Desk Award | Loren Elstein | nominated |
+| 2024 | Outer Critics Circle | Justin Guarini | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

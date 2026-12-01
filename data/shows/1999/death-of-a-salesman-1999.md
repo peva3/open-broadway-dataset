@@ -727,7 +727,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-11497-1999-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -742,7 +742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
   - id: "playbill-11497-1999-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
   - id: "playbill-11497-1999-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -772,7 +772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
   - id: "playbill-11497-1999-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -787,7 +787,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
   - id: "playbill-11497-1999-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -802,7 +802,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
   - id: "playbill-11497-1999-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Music in a Play"
     result: "nominated"
@@ -817,7 +817,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
   - id: "playbill-11497-1999-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -832,7 +832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
   - id: "playbill-11497-1999-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1999
     category: "Distinguished Production of a Revival"
     result: "won"
@@ -847,7 +847,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
   - id: "playbill-11497-1999-outstanding-featured-actor-in-a-play-02"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -862,7 +862,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
   - id: "playbill-11497-1999-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -877,7 +877,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
   - id: "playbill-11497-1999-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -892,7 +892,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
   - id: "playbill-11497-1999-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -907,7 +907,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
   - id: "playbill-11497-1999-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -1158,19 +1158,19 @@ Awards: 9 wins, 10 nominations.
 | 1999 | Actress (Featured Role – Play) | Elizabeth Franz | won |
 | 1999 | Director (Play) | Robert Falls | won |
 | 1999 | Revival (Play) | Death of a Salesman | won |
-| 1999 | Outstanding Actress in a Play | Elizabeth Franz | nominated |
-| 1999 | Outstanding Actor in a Play | Brian Dennehy | won |
-| 1999 | Outstanding Featured Actor in a Play | Howard Witt | nominated |
-| 1999 | Outstanding Featured Actor in a Play | Kevin Anderson | won |
-| 1999 | Outstanding Director of a Play | Robert Falls | nominated |
-| 1999 | Outstanding Music in a Play | Richard Woodbury | nominated |
-| 1999 | Outstanding Revival of a Play | Death of a Salesman | won |
-| 1999 | Distinguished Production of a Revival | Death of a Salesman | won |
-| 1999 | Outstanding Featured Actor in a Play | Kevin Anderson | won |
-| 1999 | Outstanding Actor in a Play | Brian Dennehy | nominated |
-| 1999 | Outstanding Revival of a Play | Death of a Salesman | nominated |
-| 1999 | Outstanding Actress in a Play | Elizabeth Franz | nominated |
-| 1999 | Outstanding Director of a Play | Robert Falls | nominated |
+| 1999 | Drama Desk Award | Elizabeth Franz | nominated |
+| 1999 | Drama Desk Award | Brian Dennehy | won |
+| 1999 | Drama Desk Award | Howard Witt | nominated |
+| 1999 | Drama Desk Award | Kevin Anderson | won |
+| 1999 | Drama Desk Award | Robert Falls | nominated |
+| 1999 | Drama Desk Award | Richard Woodbury | nominated |
+| 1999 | Drama Desk Award | Death of a Salesman | won |
+| 1999 | Drama League | Death of a Salesman | won |
+| 1999 | Outer Critics Circle | Kevin Anderson | won |
+| 1999 | Outer Critics Circle | Brian Dennehy | nominated |
+| 1999 | Outer Critics Circle | Death of a Salesman | nominated |
+| 1999 | Outer Critics Circle | Elizabeth Franz | nominated |
+| 1999 | Outer Critics Circle | Robert Falls | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

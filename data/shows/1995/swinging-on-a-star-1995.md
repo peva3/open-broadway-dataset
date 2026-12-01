@@ -505,7 +505,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-7451-1996-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -520,7 +520,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swinging-on-a-star-music-box-theatre-vault-0000002580"
   - id: "playbill-7451-1996-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -535,7 +535,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swinging-on-a-star-music-box-theatre-vault-0000002580"
   - id: "playbill-7451-1996-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Choreography"
     result: "nominated"
@@ -550,7 +550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swinging-on-a-star-music-box-theatre-vault-0000002580"
   - id: "playbill-7451-1996-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -565,7 +565,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swinging-on-a-star-music-box-theatre-vault-0000002580"
   - id: "playbill-7451-1996-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -580,7 +580,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swinging-on-a-star-music-box-theatre-vault-0000002580"
   - id: "playbill-7451-1996-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1996
     category: "Theatre World Award"
     result: "won"
@@ -831,12 +831,12 @@ Awards: 1 win, 6 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Musical | Swinging on a Star | nominated |
-| 1996 | Outstanding Featured Actor in a Musical | Lewis Cleale | nominated |
-| 1996 | Outstanding Featured Actor in a Musical | Michael McGrath | nominated |
-| 1996 | Outstanding Choreography | Kathleen Marshall | nominated |
-| 1996 | Outstanding Featured Actress in a Musical | Kathy Fitzgerald | nominated |
-| 1996 | Outstanding New Broadway Musical | Swinging on a Star | nominated |
-| 1996 | Theatre World Award | Michael McGrath | won |
+| 1996 | Drama Desk Award | Lewis Cleale | nominated |
+| 1996 | Drama Desk Award | Michael McGrath | nominated |
+| 1996 | Drama Desk Award | Kathleen Marshall | nominated |
+| 1996 | Drama Desk Award | Kathy Fitzgerald | nominated |
+| 1996 | Outer Critics Circle | Swinging on a Star | nominated |
+| 1996 | Theatre World Awards | Michael McGrath | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

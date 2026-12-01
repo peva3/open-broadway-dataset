@@ -509,7 +509,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-311855-2001-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -524,7 +524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
   - id: "playbill-311855-2001-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -539,7 +539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
   - id: "playbill-311855-2001-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2001
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -554,7 +554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
   - id: "playbill-311855-2001-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -569,7 +569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
   - id: "playbill-311855-2001-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -584,7 +584,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
   - id: "playbill-311855-2001-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -599,7 +599,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
   - id: "playbill-311855-2001-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -829,13 +829,13 @@ Awards: 0 wins, 9 nominations.
 | --- | --- | --- | --- |
 | 2001 | Actor (Featured Role – Play) | Michael Hayden | nominated |
 | 2001 | Actress (Featured Role – Play) | Marthe Keller | nominated |
-| 2001 | Outstanding Featured Actor in a Play | Maximilian Schell | nominated |
-| 2001 | Outstanding Featured Actress in a Play | Marthe Keller | nominated |
-| 2001 | Distinguished Production of a Play | Judgment at Nuremberg | nominated |
-| 2001 | Outstanding New Broadway Play | Judgment at Nuremberg | nominated |
-| 2001 | Outstanding Actress in a Play | Marthe Keller | nominated |
-| 2001 | Outstanding Actor in a Play | George Grizzard | nominated |
-| 2001 | Outstanding Director of a Play | John Tillinger | nominated |
+| 2001 | Drama Desk Award | Maximilian Schell | nominated |
+| 2001 | Drama Desk Award | Marthe Keller | nominated |
+| 2001 | Drama League | Judgment at Nuremberg | nominated |
+| 2001 | Outer Critics Circle | Judgment at Nuremberg | nominated |
+| 2001 | Outer Critics Circle | Marthe Keller | nominated |
+| 2001 | Outer Critics Circle | George Grizzard | nominated |
+| 2001 | Outer Critics Circle | John Tillinger | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -579,7 +579,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-4098-1996-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -847,7 +847,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1996 | Actress (Featured Role – Musical) | Veanne Cox | nominated |
 | 1996 | Revival (Musical) | Company | nominated |
-| 1996 | Outstanding Featured Actress in a Musical | Veanne Cox | nominated |
+| 1996 | Drama Desk Award | Veanne Cox | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

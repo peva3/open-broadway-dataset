@@ -456,7 +456,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
   - id: "playbill-4318-1966-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1966
     category: "Theatre World Award"
     result: "won"
@@ -667,7 +667,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1966 | Scenic Designer | David Hays | nominated |
-| 1966 | Theatre World Award | Lesley Ann Warren | won |
+| 1966 | Theatre World Awards | Lesley Ann Warren | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

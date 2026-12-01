@@ -485,7 +485,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332861-2019-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -500,7 +500,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gary-a-sequel-to-titus-andronicusbooth-theatre-2018-2019"
   - id: "playbill-332861-2019-outstanding-production-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -515,7 +515,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gary-a-sequel-to-titus-andronicusbooth-theatre-2018-2019"
   - id: "playbill-332861-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -726,9 +726,9 @@ Awards: 0 wins, 10 nominations.
 | 2019 | Best Costume Design of a Play | Ann Roth | nominated |
 | 2019 | Best Lighting Design of a Play | Jules Fisher + Peggy Eisenhauer | nominated |
 | 2019 | Best Direction of a Play | George C. Wolfe | nominated |
-| 2019 | Outstanding Wig and Hair Design | Campbell Young Associates | nominated |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Play | Taylor Mac | nominated |
-| 2019 | Distinguished Performance | Julie White | nominated |
+| 2019 | Drama Desk Award | Campbell Young Associates | nominated |
+| 2019 | Drama League | Taylor Mac | nominated |
+| 2019 | Drama League | Julie White | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

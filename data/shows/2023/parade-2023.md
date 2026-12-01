@@ -913,7 +913,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-parade-2023-02-26-2023-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -928,7 +928,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
   - id: "playbill-pb-parade-2023-02-26-2023-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -943,7 +943,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
   - id: "playbill-pb-parade-2023-02-26-2023-outstanding-lighting-design-of-a-musical-00"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lighting Design of a Musical"
     result: "nominated"
@@ -958,7 +958,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
   - id: "playbill-pb-parade-2023-02-26-2023-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -973,7 +973,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
   - id: "playbill-pb-parade-2023-02-26-2023-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -988,7 +988,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
   - id: "playbill-pb-parade-2023-02-26-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -1003,7 +1003,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
   - id: "playbill-pb-parade-2023-02-26-2023-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2023
     category: "Special Citation"
     result: "won"
@@ -1018,7 +1018,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
   - id: "playbill-pb-parade-2023-02-26-2023-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1033,7 +1033,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
   - id: "playbill-pb-parade-2023-02-26-2023-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -1048,7 +1048,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
   - id: "playbill-pb-parade-2023-02-26-2023-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1063,7 +1063,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
   - id: "playbill-pb-parade-2023-02-26-2023-outstanding-revival-of-a-musical-02"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1327,17 +1327,17 @@ Awards: 6 wins, 11 nominations.
 | 2023 | Best Costume Design of a Musical | Susan Hilferty | nominated |
 | 2023 | Best Lighting Design of a Musical | Heather Gilbert | nominated |
 | 2023 | Best Direction of a Musical | Michael Arden | won |
-| 2023 | Outstanding Revival of a Musical | Parade | won |
-| 2023 | Outstanding Lead Performance in a Musical | Micaela Diamond | nominated |
-| 2023 | Outstanding Lighting Design of a Musical | Heather Gilbert | nominated |
-| 2023 | Outstanding Sound Design of a Musical | Jon Weston | nominated |
-| 2023 | Outstanding Revival of a Musical | Parade | nominated |
-| 2023 | Distinguished Performance | Micaela Diamond | nominated |
-| 2023 | Special Citation | Parade | won |
-| 2023 | Outstanding Director of a Musical | Michael Arden | won |
-| 2023 | Outstanding Projection and Video Design | Sven Ortel | nominated |
-| 2023 | Outstanding Lead Performer in a Broadway Musical | Micaela Diamond | nominated |
-| 2023 | Outstanding Revival of a Musical | Parade | won |
+| 2023 | Drama Desk Award | Parade | won |
+| 2023 | Drama Desk Award | Micaela Diamond | nominated |
+| 2023 | Drama Desk Award | Heather Gilbert | nominated |
+| 2023 | Drama Desk Award | Jon Weston | nominated |
+| 2023 | Drama League | Parade | nominated |
+| 2023 | Drama League | Micaela Diamond | nominated |
+| 2023 | New York Drama Critics' Circle | Parade | won |
+| 2023 | Outer Critics Circle | Michael Arden | won |
+| 2023 | Outer Critics Circle | Sven Ortel | nominated |
+| 2023 | Outer Critics Circle | Micaela Diamond | nominated |
+| 2023 | Outer Critics Circle | Parade | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1642,7 +1642,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
   - id: "playbill-5050-1970-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -1657,7 +1657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-st-james-theatre-vault-0000004200"
   - id: "playbill-5050-1964-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1964
     category: "Best Musical"
     result: "won"
@@ -1672,7 +1672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-st-james-theatre-vault-0000004200"
   - id: "playbill-5050-1964-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1964
     category: "Best Musical"
     result: "won"
@@ -1687,7 +1687,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-st-james-theatre-vault-0000004200"
   - id: "playbill-5050-1968-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1968
     category: "Outstanding Performance"
     result: "won"
@@ -1702,7 +1702,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-st-james-theatre-vault-0000004200"
   - id: "playbill-5050-1968-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1968
     category: "Outstanding Performance"
     result: "won"
@@ -1717,7 +1717,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-st-james-theatre-vault-0000004200"
   - id: "playbill-5050-1968-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1968
     category: "Theatre World Award"
     result: "won"
@@ -2186,12 +2186,12 @@ Awards: 16 wins, 1 nomination.
 | 1964 | Original Musical Score | Jerry Herman | won |
 | 1964 | Producer (Musical) | David Merrick | won |
 | 1964 | Scenic Designer | Oliver Smith | won |
-| 1970 | Outstanding Performance | Ethel Merman | won |
-| 1964 | Best Musical | Jerry Herman | won |
-| 1964 | Best Musical | Michael Stewart | won |
-| 1968 | Outstanding Performance | Cab Calloway | won |
-| 1968 | Outstanding Performance | Pearl Bailey | won |
-| 1968 | Theatre World Award | Jack Crowder | won |
+| 1970 | Drama Desk Award | Ethel Merman | won |
+| 1964 | New York Drama Critics' Circle | Jerry Herman | won |
+| 1964 | New York Drama Critics' Circle | Michael Stewart | won |
+| 1968 | Outer Critics Circle | Cab Calloway | won |
+| 1968 | Outer Critics Circle | Pearl Bailey | won |
+| 1968 | Theatre World Awards | Jack Crowder | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

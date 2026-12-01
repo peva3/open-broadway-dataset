@@ -974,7 +974,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332192-2019-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -989,7 +989,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
   - id: "playbill-332192-2019-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1004,7 +1004,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
   - id: "playbill-332192-2019-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "won"
@@ -1019,7 +1019,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
   - id: "playbill-332192-2019-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1034,7 +1034,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
   - id: "playbill-332192-2019-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1049,7 +1049,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
   - id: "playbill-332192-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1064,7 +1064,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
   - id: "playbill-332192-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -1079,7 +1079,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
   - id: "playbill-332192-2019-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -1094,7 +1094,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
   - id: "playbill-332192-2019-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1109,7 +1109,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
   - id: "playbill-332192-2019-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1124,7 +1124,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
   - id: "playbill-332192-2019-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1418,17 +1418,17 @@ Awards: 2 wins, 21 nominations.
 | 2019 | Best Direction of a Musical | Des McAnuff | nominated |
 | 2019 | Best Choreography | Sergio Trujillo | won |
 | 2019 | Best Orchestrations | Harold Wheeler | nominated |
-| 2019 | Outstanding Choreography in a Broadway Show | Sergio Trujillo | nominated |
-| 2019 | Outstanding Ensemble in a Broadway Show | Ain't Too Proud—The Life and Times of the Temptations | nominated |
-| 2019 | Outstanding Male Dancer in a Broadway Show | Ephraim Sykes | won |
-| 2019 | Outstanding Male Dancer in a Broadway Show | Jeremy Pope | nominated |
-| 2019 | Outstanding Book of a Musical | Dominique Morisseau | nominated |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Dominique Morisseau | nominated |
-| 2019 | Distinguished Performance | Jeremy Pope | nominated |
-| 2019 | Distinguished Performance | Ephraim Sykes | nominated |
-| 2019 | Outstanding Orchestrations | Harold Wheeler | nominated |
-| 2019 | Outstanding Choreographer | Sergio Trujillo | nominated |
-| 2019 | Outstanding Featured Actor in a Musical | Ephraim Sykes | nominated |
+| 2019 | Chita Rivera Awards | Sergio Trujillo | nominated |
+| 2019 | Chita Rivera Awards | Ain't Too Proud—The Life and Times of the Temptations | nominated |
+| 2019 | Chita Rivera Awards | Ephraim Sykes | won |
+| 2019 | Chita Rivera Awards | Jeremy Pope | nominated |
+| 2019 | Drama Desk Award | Dominique Morisseau | nominated |
+| 2019 | Drama League | Dominique Morisseau | nominated |
+| 2019 | Drama League | Jeremy Pope | nominated |
+| 2019 | Drama League | Ephraim Sykes | nominated |
+| 2019 | Outer Critics Circle | Harold Wheeler | nominated |
+| 2019 | Outer Critics Circle | Sergio Trujillo | nominated |
+| 2019 | Outer Critics Circle | Ephraim Sykes | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

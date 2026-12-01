@@ -243,7 +243,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
   - id: "playbill-323236-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -258,7 +258,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-gingerbread-lady-plymouth-theatre-vault-0000009594"
   - id: "playbill-323236-1971-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1971
     category: "Theatre World Award"
     result: "won"
@@ -444,8 +444,8 @@ Awards: 3 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1971 | Actress (Play) | Maureen Stapleton | won |
-| 1971 | Outstanding Performance | Maureen Stapleton | won |
-| 1971 | Theatre World Award | Ayn Ruymen | won |
+| 1971 | Drama Desk Award | Maureen Stapleton | won |
+| 1971 | Theatre World Awards | Ayn Ruymen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -447,7 +447,7 @@ synopsis:
   url: "https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478"
 awards:
   - id: "playbill-5404-2000-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -462,7 +462,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478"
   - id: "playbill-5404-2000-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -477,7 +477,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478"
   - id: "playbill-5404-2000-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Choreography"
     result: "nominated"
@@ -492,7 +492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478"
   - id: "playbill-5404-2000-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Choreography"
     result: "nominated"
@@ -507,7 +507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478"
   - id: "playbill-5404-2000-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2000
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -742,11 +742,11 @@ Awards: 0 wins, 5 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2000 | Outstanding Orchestrations | Taliep Petersen | nominated |
-| 2000 | Outstanding Featured Actor in a Musical | Alistair Izobell | nominated |
-| 2000 | Outstanding Choreography | Jody J. Abrahams | nominated |
-| 2000 | Outstanding Choreography | Loukmaan Adams | nominated |
-| 2000 | Distinguished Production of a Musical | Kat and the Kings | nominated |
+| 2000 | Drama Desk Award | Taliep Petersen | nominated |
+| 2000 | Drama Desk Award | Alistair Izobell | nominated |
+| 2000 | Drama Desk Award | Jody J. Abrahams | nominated |
+| 2000 | Drama Desk Award | Loukmaan Adams | nominated |
+| 2000 | Drama League | Kat and the Kings | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

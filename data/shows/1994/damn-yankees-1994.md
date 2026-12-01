@@ -1217,7 +1217,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-4168-1994-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1232,7 +1232,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/damn-yankees-marquis-theatre-vault-0000008191"
   - id: "playbill-4168-1994-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1247,7 +1247,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/damn-yankees-marquis-theatre-vault-0000008191"
   - id: "playbill-4168-1994-outstanding-supporting-actor-in-a-musical-00"
-    award: "Outstanding Supporting Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Supporting Actor in a Musical"
     result: "won"
@@ -1262,7 +1262,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/damn-yankees-marquis-theatre-vault-0000008191"
   - id: "playbill-4168-1994-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Choreography"
     result: "won"
@@ -1277,7 +1277,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/damn-yankees-marquis-theatre-vault-0000008191"
   - id: "playbill-4168-1994-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1994
     category: "Theatre World Award"
     result: "won"
@@ -1610,11 +1610,11 @@ Awards: 4 wins, 5 nominations.
 | 1994 | Actor (Featured Role – Musical) | Jarrod Emick | won |
 | 1994 | Choreographer | Rob Marshall | nominated |
 | 1994 | Revival (Musical) | Damn Yankees | nominated |
-| 1994 | Outstanding Revival of a Musical | Damn Yankees | nominated |
-| 1994 | Outstanding Orchestrations | Damn Yankees | nominated |
-| 1994 | Outstanding Supporting Actor in a Musical | Jarrod Emick | won |
-| 1994 | Outstanding Choreography | Rob Marshall | won |
-| 1994 | Theatre World Award | Jarrod Emick | won |
+| 1994 | Drama Desk Award | Damn Yankees | nominated |
+| 1994 | Drama Desk Award | Damn Yankees | nominated |
+| 1994 | Drama Desk Award | Jarrod Emick | won |
+| 1994 | Outer Critics Circle | Rob Marshall | won |
+| 1994 | Theatre World Awards | Jarrod Emick | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -499,7 +499,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-311610-2003-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -514,7 +514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
   - id: "playbill-311610-2003-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
   - id: "playbill-311610-2003-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
   - id: "playbill-311610-2003-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Set Design"
     result: "nominated"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
   - id: "playbill-311610-2003-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 2003
     category: "John Gassner Award"
     result: "won"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
   - id: "playbill-311610-2003-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -589,7 +589,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
   - id: "playbill-311610-2003-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -604,7 +604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
   - id: "playbill-311610-2003-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -619,7 +619,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
   - id: "playbill-311610-2003-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -634,7 +634,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
   - id: "playbill-311610-2003-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -649,7 +649,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
   - id: "playbill-311610-2003-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -664,7 +664,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
   - id: "playbill-311610-2003-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -892,18 +892,18 @@ Awards: 2 wins, 12 nominations.
 | --- | --- | --- | --- |
 | 2003 | Actress (Play) | Jayne Atkinson | nominated |
 | 2003 | Play | Enchanted April | nominated |
-| 2003 | Outstanding Costume Design | Jess Goldstein | nominated |
-| 2003 | Outstanding Actress in a Play | Jayne Atkinson | nominated |
-| 2003 | Distinguished Production of a Play | Enchanted April | nominated |
-| 2003 | Outstanding Set Design | Tony Straiges | nominated |
-| 2003 | John Gassner Award | Matthew Barber | won |
-| 2003 | Outstanding Director of a Play | Michael Wilson | nominated |
-| 2003 | Outstanding New Broadway Play | Enchanted April | nominated |
-| 2003 | Outstanding Featured Actor in a Play | Daniel Gerroll | nominated |
-| 2003 | Outstanding Featured Actor in a Play | Michael Cumpsty | nominated |
-| 2003 | Outstanding Actress in a Play | Jayne Atkinson | won |
-| 2003 | Outstanding Lighting Design | Rui Rita | nominated |
-| 2003 | Outstanding Costume Design | Jess Goldstein | nominated |
+| 2003 | Drama Desk Award | Jess Goldstein | nominated |
+| 2003 | Drama Desk Award | Jayne Atkinson | nominated |
+| 2003 | Drama League | Enchanted April | nominated |
+| 2003 | Outer Critics Circle | Tony Straiges | nominated |
+| 2003 | Outer Critics Circle | Matthew Barber | won |
+| 2003 | Outer Critics Circle | Michael Wilson | nominated |
+| 2003 | Outer Critics Circle | Enchanted April | nominated |
+| 2003 | Outer Critics Circle | Daniel Gerroll | nominated |
+| 2003 | Outer Critics Circle | Michael Cumpsty | nominated |
+| 2003 | Outer Critics Circle | Jayne Atkinson | won |
+| 2003 | Outer Critics Circle | Rui Rita | nominated |
+| 2003 | Outer Critics Circle | Jess Goldstein | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

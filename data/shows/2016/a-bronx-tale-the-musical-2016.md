@@ -1132,7 +1132,7 @@ synopsis:
   url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
 awards:
   - id: "playbill-331547-2017-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1147,7 +1147,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
   - id: "playbill-331547-2017-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1162,7 +1162,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
   - id: "playbill-331547-2017-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1177,7 +1177,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
   - id: "playbill-331547-2017-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1192,7 +1192,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
   - id: "playbill-331547-2017-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1207,7 +1207,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
   - id: "playbill-331547-2017-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Score"
     result: "nominated"
@@ -1222,7 +1222,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
   - id: "playbill-331547-2017-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Score"
     result: "nominated"
@@ -1237,7 +1237,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
   - id: "playbill-331547-2017-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1560,14 +1560,14 @@ Awards: 0 wins, 8 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2017 | Outstanding Choreography in a Broadway Show | Sergio Trujillo | nominated |
-| 2017 | Outstanding Ensemble in a Broadway Show | Gilbert L. Bailey II | nominated |
-| 2017 | Outstanding Actor in a Musical | Nick Cordero | nominated |
-| 2017 | Outstanding New Broadway Musical | A Bronx Tale The Musical | nominated |
-| 2017 | Outstanding Book of a Musical | Chazz Palminteri | nominated |
-| 2017 | Outstanding New Score | Glenn Slater | nominated |
-| 2017 | Outstanding New Score | Alan Menken | nominated |
-| 2017 | Outstanding Actor in a Musical | Nick Cordero | nominated |
+| 2017 | Chita Rivera Awards | Sergio Trujillo | nominated |
+| 2017 | Chita Rivera Awards | Gilbert L. Bailey II | nominated |
+| 2017 | Drama Desk Award | Nick Cordero | nominated |
+| 2017 | Outer Critics Circle | A Bronx Tale The Musical | nominated |
+| 2017 | Outer Critics Circle | Chazz Palminteri | nominated |
+| 2017 | Outer Critics Circle | Glenn Slater | nominated |
+| 2017 | Outer Critics Circle | Alan Menken | nominated |
+| 2017 | Outer Critics Circle | Nick Cordero | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

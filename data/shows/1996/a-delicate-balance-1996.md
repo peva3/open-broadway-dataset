@@ -590,7 +590,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-311793-1996-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Director of a Play"
     result: "won"
@@ -605,7 +605,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552"
   - id: "playbill-311793-1996-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -620,7 +620,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552"
   - id: "playbill-311793-1996-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -635,7 +635,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552"
   - id: "playbill-311793-1996-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -650,7 +650,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552"
   - id: "playbill-311793-1996-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -665,7 +665,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552"
   - id: "playbill-311793-1996-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1996
     category: "Distinguished Production of a Revival"
     result: "won"
@@ -903,12 +903,12 @@ Awards: 7 wins, 6 nominations.
 | 1996 | Director (Play) | Gerald Gutierrez | won |
 | 1996 | Revival (Play) | A Delicate Balance | won |
 | 1996 | Scenic Designer | John Lee Beatty | nominated |
-| 1996 | Outstanding Director of a Play | Gerald Gutierrez | won |
-| 1996 | Outstanding Revival of a Play | A Delicate Balance | won |
-| 1996 | Outstanding Featured Actress in a Play | Elaine Stritch | won |
-| 1996 | Outstanding Actress in a Play | Rosemary Harris | nominated |
-| 1996 | Outstanding Actor in a Play | George Grizzard | nominated |
-| 1996 | Distinguished Production of a Revival | A Delicate Balance | won |
+| 1996 | Drama Desk Award | Gerald Gutierrez | won |
+| 1996 | Drama Desk Award | A Delicate Balance | won |
+| 1996 | Drama Desk Award | Elaine Stritch | won |
+| 1996 | Drama Desk Award | Rosemary Harris | nominated |
+| 1996 | Drama Desk Award | George Grizzard | nominated |
+| 1996 | Drama League | A Delicate Balance | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

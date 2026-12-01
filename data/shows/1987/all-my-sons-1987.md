@@ -324,7 +324,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-311724-1987-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Outer Critics Circle"
     year: 1987
     category: "Outstanding Revival"
     result: "won"
@@ -532,7 +532,7 @@ Awards: 2 wins, 2 nominations.
 | 1987 | Actor (Play) | Richard Kiley | nominated |
 | 1987 | Actor (Featured Role – Play) | Jamey Sheridan | nominated |
 | 1987 | Revival | All My Sons | won |
-| 1987 | Outstanding Revival | All My Sons | won |
+| 1987 | Outer Critics Circle | All My Sons | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

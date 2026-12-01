@@ -201,7 +201,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323412-1980-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1980
     category: "Theatre World Award"
     result: "won"
@@ -368,7 +368,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1980 | Theatre World Award | Susan Kellermann | won |
+| 1980 | Theatre World Awards | Susan Kellermann | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

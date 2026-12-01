@@ -480,7 +480,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-potusorbehindeverygreatdumbassaresevenwo-2022-04-17-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -495,7 +495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/potus-or-behind-every-great-dumbass-are-seven-women-trying-to-keep-him-alive-broadway-sam-s-shubert-theatre-2022"
   - id: "playbill-pb-potusorbehindeverygreatdumbassaresevenwo-2022-04-17-2022-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -510,7 +510,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/potus-or-behind-every-great-dumbass-are-seven-women-trying-to-keep-him-alive-broadway-sam-s-shubert-theatre-2022"
   - id: "playbill-pb-potusorbehindeverygreatdumbassaresevenwo-2022-04-17-2022-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -716,9 +716,9 @@ Awards: 0 wins, 6 nominations.
 | 2022 | Best Performance by an Actress in a Featured Role in a Play | Rachel Dratch | nominated |
 | 2022 | Best Performance by an Actress in a Featured Role in a Play | Julie White | nominated |
 | 2022 | Best Scenic Design of a Play | Beowulf Boritt | nominated |
-| 2022 | Distinguished Performance | Rachel Dratch | nominated |
-| 2022 | Distinguished Performance | Julie White | nominated |
-| 2022 | Outstanding Production of a Play | POTUS: Or, Behind Every Great Dumbass Are Seven Women Trying to Keep Him Alive | nominated |
+| 2022 | Drama League | Rachel Dratch | nominated |
+| 2022 | Drama League | Julie White | nominated |
+| 2022 | Drama League | POTUS: Or, Behind Every Great Dumbass Are Seven Women Trying to Keep Him Alive | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

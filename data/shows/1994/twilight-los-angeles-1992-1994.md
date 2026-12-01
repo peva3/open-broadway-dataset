@@ -296,7 +296,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-324022-1994-outstanding-special-effects-00"
-    award: "Outstanding Special Effects"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Special Effects"
     result: "nominated"
@@ -311,7 +311,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485"
   - id: "playbill-324022-1994-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -326,7 +326,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485"
   - id: "playbill-324022-1994-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Solo Performance"
     result: "won"
@@ -341,7 +341,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485"
   - id: "playbill-324022-1994-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1994
     category: "Special Citation"
     result: "won"
@@ -356,7 +356,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485"
   - id: "playbill-324022-1994-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Director of a Play"
     result: "won"
@@ -371,7 +371,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485"
   - id: "playbill-324022-1994-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1994
     category: "Theatre World Award"
     result: "won"
@@ -571,12 +571,12 @@ Awards: 4 wins, 4 nominations.
 | --- | --- | --- | --- |
 | 1994 | Actress (Play) | Anna Deavere Smith | nominated |
 | 1994 | Play | Twilight: Los Angeles, 1992 | nominated |
-| 1994 | Outstanding Special Effects | batwin + robin productions | nominated |
-| 1994 | Outstanding Sound Design | John Gromada | nominated |
-| 1994 | Outstanding Solo Performance | Anna Deavere Smith | won |
-| 1994 | Special Citation | Anna Deavere Smith | won |
-| 1994 | Outstanding Director of a Play | George C. Wolfe | won |
-| 1994 | Theatre World Award | Anna Deavere Smith | won |
+| 1994 | Drama Desk Award | batwin + robin productions | nominated |
+| 1994 | Drama Desk Award | John Gromada | nominated |
+| 1994 | Drama Desk Award | Anna Deavere Smith | won |
+| 1994 | New York Drama Critics' Circle | Anna Deavere Smith | won |
+| 1994 | Outer Critics Circle | George C. Wolfe | won |
+| 1994 | Theatre World Awards | Anna Deavere Smith | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

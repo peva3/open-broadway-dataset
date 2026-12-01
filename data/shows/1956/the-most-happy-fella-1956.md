@@ -894,7 +894,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
   - id: "playbill-6084-1957-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1957
     category: "Best Musical"
     result: "won"
@@ -909,7 +909,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-most-happy-fella-imperial-theatre-vault-0000006057"
   - id: "playbill-6084-1956-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1956
     category: "Theatre World Award"
     result: "won"
@@ -1191,8 +1191,8 @@ Awards: 2 wins, 6 nominations.
 | 1957 | Conductor and Musical Director | Herbert Greene | nominated |
 | 1957 | Director [Play or Musical] | Joseph Anthony | nominated |
 | 1957 | Musical | The Most Happy Fella | nominated |
-| 1957 | Best Musical | Frank Loesser | won |
-| 1956 | Theatre World Award | Susan Johnson | won |
+| 1957 | New York Drama Critics' Circle | Frank Loesser | won |
+| 1956 | Theatre World Awards | Susan Johnson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

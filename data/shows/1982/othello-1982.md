@@ -432,7 +432,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-324314-1982-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -447,7 +447,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/othellobroadway-winter-garden-theatre-1982"
   - id: "playbill-324314-1982-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -462,7 +462,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/othellobroadway-winter-garden-theatre-1982"
   - id: "playbill-324314-1982-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -693,9 +693,9 @@ Awards: 2 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1982 | Actor (Play) | Christopher Plummer | nominated |
 | 1982 | Revival | Othello | won |
-| 1982 | Outstanding Actor in a Play | Christopher Plummer | won |
-| 1982 | Outstanding Costume Design | Robert Fletcher | nominated |
-| 1982 | Outstanding Featured Actress in a Play | Aideen O'Kelly | nominated |
+| 1982 | Drama Desk Award | Christopher Plummer | won |
+| 1982 | Drama Desk Award | Robert Fletcher | nominated |
+| 1982 | Drama Desk Award | Aideen O'Kelly | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

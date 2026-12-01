@@ -301,7 +301,7 @@ synopsis:
   url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
 awards:
   - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-wig-and-hair-00"
-    award: "Outstanding Wig and Hair"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Wig and Hair"
     result: "nominated"
@@ -316,7 +316,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
   - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-lighting-design-of-a-play-00"
-    award: "Outstanding Lighting Design of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lighting Design of a Play"
     result: "nominated"
@@ -331,7 +331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
   - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-featured-performance-in-a-play-00"
-    award: "Outstanding Featured Performance in a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Featured Performance in a Play"
     result: "nominated"
@@ -346,7 +346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
   - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-featured-performance-in-a-play-01"
-    award: "Outstanding Featured Performance in a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Featured Performance in a Play"
     result: "nominated"
@@ -361,7 +361,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
   - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -376,7 +376,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
   - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -391,7 +391,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
   - id: "playbill-pb-thepianolesson-2022-09-25-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -406,7 +406,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
   - id: "playbill-pb-thepianolesson-2022-09-25-2023-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -421,7 +421,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
   - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -436,7 +436,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
   - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-featured-performer-in-a-broadway-play-01"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -451,7 +451,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
   - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2023
     category: "Outstanding Debut Performance"
     result: "won"
@@ -628,17 +628,17 @@ Awards: 2 wins, 9 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2023 | Outstanding Wig and Hair | Cookie Jordan | nominated |
-| 2023 | Outstanding Lighting Design of a Play | Japhy Weideman | nominated |
-| 2023 | Outstanding Featured Performance in a Play | Danielle Brooks | nominated |
-| 2023 | Outstanding Featured Performance in a Play | Ray Fisher | nominated |
-| 2023 | Outstanding Revival of a Play | The Piano Lesson | won |
-| 2023 | Outstanding Revival of a Play | The Piano Lesson | nominated |
-| 2023 | Distinguished Performance | Danielle Brooks | nominated |
-| 2023 | Distinguished Performance | John David Washington | nominated |
-| 2023 | Outstanding Featured Performer in a Broadway Play | Danielle Brooks | nominated |
-| 2023 | Outstanding Featured Performer in a Broadway Play | Michael Potts | nominated |
-| 2023 | Outstanding Debut Performance | John David Washington | won |
+| 2023 | Drama Desk Award | Cookie Jordan | nominated |
+| 2023 | Drama Desk Award | Japhy Weideman | nominated |
+| 2023 | Drama Desk Award | Danielle Brooks | nominated |
+| 2023 | Drama Desk Award | Ray Fisher | nominated |
+| 2023 | Drama Desk Award | The Piano Lesson | won |
+| 2023 | Drama League | The Piano Lesson | nominated |
+| 2023 | Drama League | Danielle Brooks | nominated |
+| 2023 | Drama League | John David Washington | nominated |
+| 2023 | Outer Critics Circle | Danielle Brooks | nominated |
+| 2023 | Outer Critics Circle | Michael Potts | nominated |
+| 2023 | Theatre World Awards | John David Washington | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

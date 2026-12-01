@@ -1430,7 +1430,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-4110-2000-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Musical"
     result: "won"
@@ -1445,7 +1445,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1460,7 +1460,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Choreography"
     result: "won"
@@ -1475,7 +1475,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1490,7 +1490,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1505,7 +1505,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1520,7 +1520,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1535,7 +1535,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1550,7 +1550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Drama League"
     year: 2000
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1565,7 +1565,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2000
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -1580,7 +1580,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2000
     category: "Best Musical"
     result: "nominated"
@@ -1595,7 +1595,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1610,7 +1610,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1625,7 +1625,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-new-broadway-musical-01"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1640,7 +1640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1655,7 +1655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-featured-actress-in-a-musical-02"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1670,7 +1670,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Choreography"
     result: "won"
@@ -1685,7 +1685,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
   - id: "playbill-4110-2000-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1975,24 +1975,24 @@ Awards: 15 wins, 10 nominations.
 | 2000 | Choreographer | Susan Stroman | won |
 | 2000 | Director (Musical) | Susan Stroman | nominated |
 | 2000 | Musical | Contact | won |
-| 2000 | Outstanding Musical | Contact | won |
-| 2000 | Outstanding Featured Actress in a Musical | Karen Ziemba | won |
-| 2000 | Outstanding Choreography | Susan Stroman | won |
-| 2000 | Outstanding Director of a Musical | Susan Stroman | nominated |
-| 2000 | Outstanding Actor in a Musical | Boyd Gaines | nominated |
-| 2000 | Outstanding Featured Actor in a Musical | Jason Antoon | nominated |
-| 2000 | Outstanding Lighting Design | Peter Kaczorowski | won |
-| 2000 | Outstanding Set Design for a Musical | Thomas Lynch | nominated |
-| 2000 | Outstanding New Broadway Musical | Contact | won |
-| 2000 | Distinguished Production of a Musical | Contact | won |
-| 2000 | Best Musical | John Weidman | nominated |
-| 2000 | Outstanding Featured Actress in a Musical | Deborah Yates | nominated |
-| 2000 | Outstanding Lighting Design | Peter Kaczorowski | won |
-| 2000 | Outstanding New Broadway Musical | Contact | won |
-| 2000 | Outstanding Featured Actor in a Musical | Boyd Gaines | nominated |
-| 2000 | Outstanding Featured Actress in a Musical | Karen Ziemba | won |
-| 2000 | Outstanding Choreography | Susan Stroman | won |
-| 2000 | Outstanding Director of a Musical | Susan Stroman | won |
+| 2000 | Drama Desk Award | Contact | won |
+| 2000 | Drama Desk Award | Karen Ziemba | won |
+| 2000 | Drama Desk Award | Susan Stroman | won |
+| 2000 | Drama Desk Award | Susan Stroman | nominated |
+| 2000 | Drama Desk Award | Boyd Gaines | nominated |
+| 2000 | Drama Desk Award | Jason Antoon | nominated |
+| 2000 | Drama Desk Award | Peter Kaczorowski | won |
+| 2000 | Drama Desk Award | Thomas Lynch | nominated |
+| 2000 | Drama League | Contact | won |
+| 2000 | Drama League | Contact | won |
+| 2000 | New York Drama Critics' Circle | John Weidman | nominated |
+| 2000 | Outer Critics Circle | Deborah Yates | nominated |
+| 2000 | Outer Critics Circle | Peter Kaczorowski | won |
+| 2000 | Outer Critics Circle | Contact | won |
+| 2000 | Outer Critics Circle | Boyd Gaines | nominated |
+| 2000 | Outer Critics Circle | Karen Ziemba | won |
+| 2000 | Outer Critics Circle | Susan Stroman | won |
+| 2000 | Outer Critics Circle | Susan Stroman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

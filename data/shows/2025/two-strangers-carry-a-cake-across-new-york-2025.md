@@ -720,7 +720,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lyrics"
     result: "won"
@@ -735,7 +735,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lyrics"
     result: "won"
@@ -750,7 +750,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -765,7 +765,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Musical"
     result: "nominated"
@@ -780,7 +780,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -795,7 +795,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -810,7 +810,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -825,7 +825,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-score-00"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Score"
     result: "nominated"
@@ -840,7 +840,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-score-01"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Score"
     result: "nominated"
@@ -855,7 +855,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -870,7 +870,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -885,7 +885,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -900,7 +900,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -915,7 +915,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
   - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
-    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    award: "Theatre World Awards"
     year: 2026
     category: "Outstanding Broadway or Off-Broadway Debut Performance"
     result: "won"
@@ -1128,20 +1128,20 @@ Awards: 3 wins, 19 nominations.
 | 2026 | Best Scenic Design of a Musical | Soutra Gilmour | nominated |
 | 2026 | Best Direction of a Musical | Tim Jackson | nominated |
 | 2026 | Best Orchestrations | Lux Pyramid | nominated |
-| 2026 | Outstanding Lyrics | Jim Barne | won |
-| 2026 | Outstanding Lyrics | Kit Buchan | won |
-| 2026 | Outstanding Lead Performance in a Musical | Sam Tutty | nominated |
-| 2026 | Outstanding Musical | Two Strangers (Carry a Cake Across New York) | nominated |
-| 2026 | Outstanding Production of a Musical | Jim Barne | nominated |
-| 2026 | Outstanding Production of a Musical | Kit Buchan | nominated |
-| 2026 | Distinguished Performance | Christiani Pitts | nominated |
-| 2026 | Outstanding Score | Jim Barne | nominated |
-| 2026 | Outstanding Score | Kit Buchan | nominated |
-| 2026 | Outstanding Book of a Musical | Jim Barne | nominated |
-| 2026 | Outstanding Book of a Musical | Kit Buchan | nominated |
-| 2026 | Outstanding Lead Performer in a Broadway Musical | Sam Tutty | nominated |
-| 2026 | Outstanding New Broadway Musical | Two Strangers (Carry a Cake Across New York) | nominated |
-| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Sam Tutty | won |
+| 2026 | Drama Desk Award | Jim Barne | won |
+| 2026 | Drama Desk Award | Kit Buchan | won |
+| 2026 | Drama Desk Award | Sam Tutty | nominated |
+| 2026 | Drama Desk Award | Two Strangers (Carry a Cake Across New York) | nominated |
+| 2026 | Drama League | Jim Barne | nominated |
+| 2026 | Drama League | Kit Buchan | nominated |
+| 2026 | Drama League | Christiani Pitts | nominated |
+| 2026 | Outer Critics Circle | Jim Barne | nominated |
+| 2026 | Outer Critics Circle | Kit Buchan | nominated |
+| 2026 | Outer Critics Circle | Jim Barne | nominated |
+| 2026 | Outer Critics Circle | Kit Buchan | nominated |
+| 2026 | Outer Critics Circle | Sam Tutty | nominated |
+| 2026 | Outer Critics Circle | Two Strangers (Carry a Cake Across New York) | nominated |
+| 2026 | Theatre World Awards | Sam Tutty | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

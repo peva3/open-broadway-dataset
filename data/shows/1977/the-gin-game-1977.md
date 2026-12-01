@@ -211,7 +211,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
   - id: "playbill-323355-1978-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -226,7 +226,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-gin-game-john-golden-theatre-vault-0000008410"
   - id: "playbill-323355-1978-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -241,7 +241,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-gin-game-john-golden-theatre-vault-0000008410"
   - id: "playbill-323355-1978-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -256,7 +256,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-gin-game-john-golden-theatre-vault-0000008410"
   - id: "playbill-323355-1978-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding New Play"
     result: "nominated"
@@ -271,7 +271,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-gin-game-john-golden-theatre-vault-0000008410"
   - id: "playbill-323355-1978-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Set Design"
     result: "nominated"
@@ -286,7 +286,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-gin-game-john-golden-theatre-vault-0000008410"
   - id: "playbill-323355-1978-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -301,7 +301,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-gin-game-john-golden-theatre-vault-0000008410"
   - id: "playbill-323355-1978-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1978
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -477,13 +477,13 @@ Awards: 3 wins, 8 nominations.
 | 1978 | Actress (Play) | Jessica Tandy | won |
 | 1978 | Director (Play) | Mike Nichols | nominated |
 | 1978 | Play | The Gin Game | nominated |
-| 1978 | Outstanding Director of a Play | Mike Nichols | nominated |
-| 1978 | Outstanding Actress in a Play | Jessica Tandy | won |
-| 1978 | Outstanding Actor in a Play | Hume Cronyn | nominated |
-| 1978 | Outstanding New Play | The Gin Game | nominated |
-| 1978 | Outstanding Set Design | David Mitchell | nominated |
-| 1978 | Outstanding Lighting Design | Ronald Wallace | nominated |
-| 1978 | Pulitzer Prize for Drama | D.L. Coburn | won |
+| 1978 | Drama Desk Award | Mike Nichols | nominated |
+| 1978 | Drama Desk Award | Jessica Tandy | won |
+| 1978 | Drama Desk Award | Hume Cronyn | nominated |
+| 1978 | Drama Desk Award | The Gin Game | nominated |
+| 1978 | Drama Desk Award | David Mitchell | nominated |
+| 1978 | Drama Desk Award | Ronald Wallace | nominated |
+| 1978 | Pulitzer Prize | D.L. Coburn | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

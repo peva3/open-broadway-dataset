@@ -517,7 +517,7 @@ synopsis:
   url: "https://playbill.com/production/stephen-sondheims-old-friends-broadway-samuel-j-friedman-theatre-2025"
 awards:
   - id: "playbill-pb-stephensondheimsoldfriends-2025-03-30-2025-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -532,7 +532,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stephen-sondheims-old-friends-broadway-samuel-j-friedman-theatre-2025"
   - id: "playbill-pb-stephensondheimsoldfriends-2025-03-30-2025-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -547,7 +547,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stephen-sondheims-old-friends-broadway-samuel-j-friedman-theatre-2025"
   - id: "playbill-pb-stephensondheimsoldfriends-2025-03-30-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -562,7 +562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stephen-sondheims-old-friends-broadway-samuel-j-friedman-theatre-2025"
   - id: "playbill-pb-stephensondheimsoldfriends-2025-03-30-2025-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -800,10 +800,10 @@ Awards: 0 wins, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2025 | Outstanding Sound Design of a Musical | Mick Potter | nominated |
-| 2025 | Outstanding Production of a Musical | Cameron Mackintosh | nominated |
-| 2025 | Distinguished Performance | Beth Leavel | nominated |
-| 2025 | Distinguished Performance | Lea Salonga | nominated |
+| 2025 | Drama Desk Award | Mick Potter | nominated |
+| 2025 | Drama League | Cameron Mackintosh | nominated |
+| 2025 | Drama League | Beth Leavel | nominated |
+| 2025 | Drama League | Lea Salonga | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

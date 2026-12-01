@@ -958,7 +958,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331203-2016-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -973,7 +973,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
   - id: "playbill-331203-2016-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -988,7 +988,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
   - id: "playbill-331203-2016-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1003,7 +1003,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
   - id: "playbill-331203-2016-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1018,7 +1018,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
   - id: "playbill-331203-2016-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1033,7 +1033,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
   - id: "playbill-331203-2016-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1048,7 +1048,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
   - id: "playbill-331203-2016-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -1063,7 +1063,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
   - id: "playbill-331203-2016-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Revival of a Musical"
     result: "won"
@@ -1078,7 +1078,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
   - id: "playbill-331203-2016-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1093,7 +1093,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
   - id: "playbill-331203-2016-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1108,7 +1108,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
   - id: "playbill-331203-2016-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1123,7 +1123,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
   - id: "playbill-331203-2016-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2016
     category: "Theatre World Award"
     result: "won"
@@ -1138,7 +1138,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
   - id: "playbill-331203-2016-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2016
     category: "Theatre World Award"
     result: "won"
@@ -1415,19 +1415,19 @@ Awards: 8 wins, 9 nominations.
 | 2016 | Actress (Featured Role – Musical) | Danielle Brooks | nominated |
 | 2016 | Director (Musical) | John Doyle | nominated |
 | 2016 | Revival (Musical) | The Color Purple | won |
-| 2016 | Outstanding Revival of a Musical | The Color Purple | nominated |
-| 2016 | Outstanding Actress in a Musical | Cynthia Erivo | won |
-| 2016 | Outstanding Featured Actress in a Musical | Danielle Brooks | nominated |
-| 2016 | Outstanding Director of a Musical | John Doyle | won |
-| 2016 | Outstanding Orchestrations | Joseph Joubert | nominated |
-| 2016 | Outstanding Orchestrations | Catherine Jayes | nominated |
-| 2016 | Outstanding Lighting Design for a Musical | Jane Cox | nominated |
-| 2016 | Distinguished Revival of a Musical | The Color Purple | won |
-| 2016 | Outstanding Actress in a Musical | Cynthia Erivo | won |
-| 2016 | Outstanding Featured Actress in a Musical | Danielle Brooks | nominated |
-| 2016 | Outstanding Revival of a Musical | The Color Purple | nominated |
-| 2016 | Theatre World Award | Cynthia Erivo | won |
-| 2016 | Theatre World Award | Danielle Brooks | won |
+| 2016 | Drama Desk Award | The Color Purple | nominated |
+| 2016 | Drama Desk Award | Cynthia Erivo | won |
+| 2016 | Drama Desk Award | Danielle Brooks | nominated |
+| 2016 | Drama Desk Award | John Doyle | won |
+| 2016 | Drama Desk Award | Joseph Joubert | nominated |
+| 2016 | Drama Desk Award | Catherine Jayes | nominated |
+| 2016 | Drama Desk Award | Jane Cox | nominated |
+| 2016 | Drama League | The Color Purple | won |
+| 2016 | Outer Critics Circle | Cynthia Erivo | won |
+| 2016 | Outer Critics Circle | Danielle Brooks | nominated |
+| 2016 | Outer Critics Circle | The Color Purple | nominated |
+| 2016 | Theatre World Awards | Cynthia Erivo | won |
+| 2016 | Theatre World Awards | Danielle Brooks | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

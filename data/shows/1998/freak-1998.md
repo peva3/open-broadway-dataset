@@ -296,7 +296,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-324089-1998-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Solo Performance"
     result: "won"
@@ -311,7 +311,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/freak-cort-theatre-vault-0000003481"
   - id: "playbill-324089-1998-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Solo Performance"
     result: "won"
@@ -496,8 +496,8 @@ Awards: 2 wins, 2 nominations.
 | --- | --- | --- | --- |
 | 1998 | Actor (Play) | John Leguizamo | nominated |
 | 1998 | Play | Freak | nominated |
-| 1998 | Outstanding Solo Performance | John Leguizamo | won |
-| 1998 | Outstanding Solo Performance | John Leguizamo | won |
+| 1998 | Drama Desk Award | John Leguizamo | won |
+| 1998 | Outer Critics Circle | John Leguizamo | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

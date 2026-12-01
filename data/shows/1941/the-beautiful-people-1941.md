@@ -149,7 +149,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-320669-1941-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1941
     category: "Best American Play"
     result: "nominated"
@@ -301,7 +301,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1941 | Best American Play | William Saroyan | nominated |
+| 1941 | New York Drama Critics' Circle | William Saroyan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

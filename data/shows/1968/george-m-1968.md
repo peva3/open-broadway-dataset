@@ -619,7 +619,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
   - id: "playbill-4749-1968-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1968
     category: "Outstanding Musical"
     result: "won"
@@ -634,7 +634,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/george-m-palace-theatre-vault-0000009179"
   - id: "playbill-4749-1968-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1968
     category: "Outstanding Performance"
     result: "won"
@@ -649,7 +649,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/george-m-palace-theatre-vault-0000009179"
   - id: "playbill-4749-1968-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1968
     category: "Theatre World Award"
     result: "won"
@@ -900,9 +900,9 @@ Awards: 4 wins, 1 nomination.
 | --- | --- | --- | --- |
 | 1969 | Actor (Musical) | Joel Grey | nominated |
 | 1969 | Choreographer | Joe Layton | won |
-| 1968 | Outstanding Musical | George M! | won |
-| 1968 | Outstanding Performance | Joel Grey | won |
-| 1968 | Theatre World Award | Bernadette Peters | won |
+| 1968 | Outer Critics Circle | George M! | won |
+| 1968 | Outer Critics Circle | Joel Grey | won |
+| 1968 | Theatre World Awards | Bernadette Peters | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

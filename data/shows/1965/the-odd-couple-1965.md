@@ -340,7 +340,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
   - id: "playbill-11548-1965-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1965
     category: "Best Play"
     result: "nominated"
@@ -532,7 +532,7 @@ Awards: 4 wins, 2 nominations.
 | 1965 | Director (Play) | Mike Nichols | won |
 | 1965 | Play | The Odd Couple | nominated |
 | 1965 | Scenic Designer | Oliver Smith | won |
-| 1965 | Best Play | Neil Simon | nominated |
+| 1965 | New York Drama Critics' Circle | Neil Simon | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -597,7 +597,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-4035-2001-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Music"
     result: "nominated"
@@ -612,7 +612,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-class-act-ambassador-theatre-vault-0000000973"
   - id: "playbill-4035-2001-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -627,7 +627,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-class-act-ambassador-theatre-vault-0000000973"
   - id: "playbill-4035-2001-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -642,7 +642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-class-act-ambassador-theatre-vault-0000000973"
   - id: "playbill-4035-2001-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -657,7 +657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-class-act-ambassador-theatre-vault-0000000973"
   - id: "playbill-4035-2001-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -919,11 +919,11 @@ Awards: 0 wins, 10 nominations.
 | 2001 | Musical | A Class Act | nominated |
 | 2001 | Orchestrations | Larry Hochman | nominated |
 | 2001 | Original Musical Score | A Class Act | nominated |
-| 2001 | Outstanding Music | Edward Kleban | nominated |
-| 2001 | Outstanding Lyrics | Edward Kleban | nominated |
-| 2001 | Outstanding Featured Actress in a Musical | Randy Graff | nominated |
-| 2001 | Outstanding New Broadway Musical | A Class Act | nominated |
-| 2001 | Outstanding Actress in a Musical | Randy Graff | nominated |
+| 2001 | Drama Desk Award | Edward Kleban | nominated |
+| 2001 | Drama Desk Award | Edward Kleban | nominated |
+| 2001 | Drama Desk Award | Randy Graff | nominated |
+| 2001 | Outer Critics Circle | A Class Act | nominated |
+| 2001 | Outer Critics Circle | Randy Graff | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

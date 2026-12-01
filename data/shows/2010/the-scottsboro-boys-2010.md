@@ -890,7 +890,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329768-2011-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -905,7 +905,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-scottsboro-boys-lyceum-theatre-vault-0000013656"
   - id: "playbill-329768-2011-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -920,7 +920,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-scottsboro-boys-lyceum-theatre-vault-0000013656"
   - id: "playbill-329768-2011-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Choreographer in a Broadway Show"
     result: "won"
@@ -1228,9 +1228,9 @@ Awards: 1 win, 14 nominations.
 | 2011 | Original Musical Score | The Scottsboro Boys | nominated |
 | 2011 | Scenic Design (Musical) | Beowulf Boritt | nominated |
 | 2011 | Sound Design (Musical) | Peter Hylenski | nominated |
-| 2011 | Outstanding Male Dancer in a Broadway Show | Joshua Henry | nominated |
-| 2011 | Outstanding Male Dancer in a Broadway Show | Colman Domingo | nominated |
-| 2011 | Outstanding Choreographer in a Broadway Show | Susan Stroman | won |
+| 2011 | Astaire Awards | Joshua Henry | nominated |
+| 2011 | Astaire Awards | Colman Domingo | nominated |
+| 2011 | Astaire Awards | Susan Stroman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

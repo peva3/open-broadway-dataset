@@ -176,7 +176,7 @@ synopsis:
   url: "https://playbill.com/production/fallen-angels-playhouse-theatre-vault-0000009364"
 awards:
   - id: "playbill-322053-1956-special-citation-00"
-    award: "Special Citation"
+    award: "Outer Critics Circle"
     year: 1956
     category: "Special Citation"
     result: "won"
@@ -345,7 +345,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1956 | Special Citation | Alice Pearce | won |
+| 1956 | Outer Critics Circle | Alice Pearce | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

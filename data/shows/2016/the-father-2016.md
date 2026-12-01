@@ -341,7 +341,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331360-2016-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -356,7 +356,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-father-samuel-j-friedman-theatre-vault-0000014140"
   - id: "playbill-331360-2016-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -371,7 +371,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-father-samuel-j-friedman-theatre-vault-0000014140"
   - id: "playbill-331360-2016-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -386,7 +386,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-father-samuel-j-friedman-theatre-vault-0000014140"
   - id: "playbill-331360-2016-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -586,10 +586,10 @@ Awards: 3 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2016 | Actor (Play) | Frank Langella | won |
 | 2016 | Play | The Father | nominated |
-| 2016 | Outstanding Actor in a Play | Frank Langella | won |
-| 2016 | Distinguished Production of a Play | The Father | nominated |
-| 2016 | Outstanding Actor in a Play | Frank Langella | won |
-| 2016 | Outstanding New Broadway Play | The Father | nominated |
+| 2016 | Drama Desk Award | Frank Langella | won |
+| 2016 | Drama League | The Father | nominated |
+| 2016 | Outer Critics Circle | Frank Langella | won |
+| 2016 | Outer Critics Circle | The Father | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

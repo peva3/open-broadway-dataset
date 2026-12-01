@@ -423,7 +423,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-7524-1991-outstanding-musical-revue-00"
-    award: "Outstanding Musical Revue"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Musical Revue"
     result: "nominated"
@@ -438,7 +438,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/those-were-the-days-edison-theatre-vault-0000013328"
   - id: "playbill-7524-1991-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -660,8 +660,8 @@ Awards: 1 win, 3 nominations.
 | --- | --- | --- | --- |
 | 1991 | Actor (Featured Role – Musical) | Bruce Adler | nominated |
 | 1991 | Director (Musical) | Eleanor Reissa | nominated |
-| 1991 | Outstanding Musical Revue | Those Were the Days | nominated |
-| 1991 | Outstanding Featured Actor in a Musical | Bruce Adler | won |
+| 1991 | Drama Desk Award | Those Were the Days | nominated |
+| 1991 | Drama Desk Award | Bruce Adler | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

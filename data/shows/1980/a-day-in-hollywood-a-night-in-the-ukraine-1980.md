@@ -520,7 +520,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-4196-1980-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Choreography"
     result: "won"
@@ -535,7 +535,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-hollywood-a-night-in-the-ukraine-john-golden-theatre-vault-0000008404"
   - id: "playbill-4196-1980-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -550,7 +550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-hollywood-a-night-in-the-ukraine-john-golden-theatre-vault-0000008404"
   - id: "playbill-4196-1980-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding Director"
     result: "won"
@@ -565,7 +565,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-hollywood-a-night-in-the-ukraine-john-golden-theatre-vault-0000008404"
   - id: "playbill-4196-1980-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding Choreography"
     result: "won"
@@ -820,10 +820,10 @@ Awards: 5 wins, 8 nominations.
 | 1980 | Musical | A Day in Hollywood/A Night in the Ukraine | nominated |
 | 1980 | Original Musical Score | A Day in Hollywood/A Night in the Ukraine | nominated |
 | 1980 | Scenic Designer | Tony Walton | nominated |
-| 1980 | Outstanding Choreography | Tommy Tune | won |
-| 1980 | Outstanding Featured Actress in a Musical | Peggy Hewett | nominated |
-| 1980 | Outstanding Director | Tommy Tune | won |
-| 1980 | Outstanding Choreography | Tommy Tune | won |
+| 1980 | Drama Desk Award | Tommy Tune | won |
+| 1980 | Drama Desk Award | Peggy Hewett | nominated |
+| 1980 | Outer Critics Circle | Tommy Tune | won |
+| 1980 | Outer Critics Circle | Tommy Tune | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

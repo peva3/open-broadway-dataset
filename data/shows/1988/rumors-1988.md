@@ -689,7 +689,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-323944-1989-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -903,7 +903,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actress (Featured Role – Play) | Christine Baranski | won |
-| 1989 | Outstanding Costume Design | Joseph G. Aulisi | nominated |
+| 1989 | Drama Desk Award | Joseph G. Aulisi | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

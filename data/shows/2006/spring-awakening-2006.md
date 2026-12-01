@@ -1566,7 +1566,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-10980-2007-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1581,7 +1581,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1596,7 +1596,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1611,7 +1611,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Musical"
     result: "won"
@@ -1626,7 +1626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1641,7 +1641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1656,7 +1656,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1671,7 +1671,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1686,7 +1686,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Lyrics"
     result: "won"
@@ -1701,7 +1701,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Music"
     result: "won"
@@ -1716,7 +1716,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -1731,7 +1731,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Drama League"
     year: 2007
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1746,7 +1746,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2007
     category: "Best Musical"
     result: "won"
@@ -1761,7 +1761,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2007
     category: "Best Musical"
     result: "won"
@@ -1776,7 +1776,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1791,7 +1791,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-new-broadway-musical-01"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1806,7 +1806,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding New Score"
     result: "won"
@@ -1821,7 +1821,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
   - id: "playbill-10980-2007-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2007
     category: "Theatre World Award"
     result: "won"
@@ -2158,24 +2158,24 @@ Awards: 20 wins, 9 nominations.
 | 2007 | Orchestrations | Duncan Sheik | won |
 | 2007 | Original Musical Score | Spring Awakening | won |
 | 2007 | Scenic Design (Musical) | Christine Jones | nominated |
-| 2007 | Outstanding Actor in a Musical | John Gallagher, Jr. | nominated |
-| 2007 | Outstanding Book of a Musical | Steven Sater | nominated |
-| 2007 | Outstanding Orchestrations | Duncan Sheik | nominated |
-| 2007 | Outstanding Musical | Spring Awakening | won |
-| 2007 | Outstanding Actor in a Musical | Jonathan Groff | nominated |
-| 2007 | Outstanding Director of a Musical | Michael Mayer | won |
-| 2007 | Outstanding Choreography | Bill T. Jones | nominated |
-| 2007 | Outstanding Actress in a Musical | Lea Michele | nominated |
-| 2007 | Outstanding Lyrics | Steven Sater | won |
-| 2007 | Outstanding Music | Duncan Sheik | won |
-| 2007 | Distinguished Production of a Musical | Spring Awakening | won |
-| 2007 | Outstanding New Broadway Musical | Spring Awakening | won |
-| 2007 | Best Musical | Steven Sater | won |
-| 2007 | Best Musical | Duncan Sheik | won |
-| 2007 | Outstanding Director of a Musical | Michael Mayer | won |
-| 2007 | Outstanding New Broadway Musical | Spring Awakening | won |
-| 2007 | Outstanding New Score | Spring Awakening | won |
-| 2007 | Theatre World Award | Jonathan Groff | won |
+| 2007 | Drama Desk Award | John Gallagher, Jr. | nominated |
+| 2007 | Drama Desk Award | Steven Sater | nominated |
+| 2007 | Drama Desk Award | Duncan Sheik | nominated |
+| 2007 | Drama Desk Award | Spring Awakening | won |
+| 2007 | Drama Desk Award | Jonathan Groff | nominated |
+| 2007 | Drama Desk Award | Michael Mayer | won |
+| 2007 | Drama Desk Award | Bill T. Jones | nominated |
+| 2007 | Drama Desk Award | Lea Michele | nominated |
+| 2007 | Drama Desk Award | Steven Sater | won |
+| 2007 | Drama Desk Award | Duncan Sheik | won |
+| 2007 | Drama League | Spring Awakening | won |
+| 2007 | Drama League | Spring Awakening | won |
+| 2007 | New York Drama Critics' Circle | Steven Sater | won |
+| 2007 | New York Drama Critics' Circle | Duncan Sheik | won |
+| 2007 | Outer Critics Circle | Michael Mayer | won |
+| 2007 | Outer Critics Circle | Spring Awakening | won |
+| 2007 | Outer Critics Circle | Spring Awakening | won |
+| 2007 | Theatre World Awards | Jonathan Groff | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

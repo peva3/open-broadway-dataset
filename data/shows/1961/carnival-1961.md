@@ -739,7 +739,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
   - id: "playbill-3860-1961-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1961
     category: "Best Musical"
     result: "won"
@@ -754,7 +754,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carnival-imperial-theatre-vault-0000006053"
   - id: "playbill-3860-1961-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1961
     category: "Best Musical"
     result: "won"
@@ -769,7 +769,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carnival-imperial-theatre-vault-0000006053"
   - id: "playbill-3860-1961-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1961
     category: "Special Award"
     result: "won"
@@ -1045,9 +1045,9 @@ Awards: 5 wins, 5 nominations.
 | 1962 | Musical | Carnival | nominated |
 | 1962 | Producer (Musical) | David Merrick | nominated |
 | 1962 | Scenic Designer | Will Steven Armstrong | won |
-| 1961 | Best Musical | Bob Merrill | won |
-| 1961 | Best Musical | Michael Stewart | won |
-| 1961 | Special Award | Gower Champion | won |
+| 1961 | New York Drama Critics' Circle | Bob Merrill | won |
+| 1961 | New York Drama Critics' Circle | Michael Stewart | won |
+| 1961 | Outer Critics Circle | Gower Champion | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

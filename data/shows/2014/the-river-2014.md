@@ -304,7 +304,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-331006-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -494,7 +494,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2015 | Distinguished Performance | Cush Jumbo | nominated |
+| 2015 | Drama League | Cush Jumbo | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -366,7 +366,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11510-1974-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -558,7 +558,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1974 | Outstanding Performance | Brian Bedford | won |
+| 1974 | Drama Desk Award | Brian Bedford | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

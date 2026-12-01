@@ -294,7 +294,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-2797-1975-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -309,7 +309,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-belasco-theatre-vault-0000010788"
   - id: "playbill-2797-1975-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -324,7 +324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-belasco-theatre-vault-0000010788"
   - id: "playbill-2797-1975-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1975
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -520,9 +520,9 @@ Awards: 0 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Lighting Designer | Chip Monk | nominated |
-| 1975 | Outstanding Featured Actress in a Musical | Boni Enten | nominated |
-| 1975 | Outstanding Actor in a Musical | Tim Curry | nominated |
-| 1975 | Unique Theatrical Experience | The Rocky Horror Show | nominated |
+| 1975 | Drama Desk Award | Boni Enten | nominated |
+| 1975 | Drama Desk Award | Tim Curry | nominated |
+| 1975 | Drama Desk Award | The Rocky Horror Show | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

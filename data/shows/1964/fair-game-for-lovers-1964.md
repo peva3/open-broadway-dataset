@@ -215,7 +215,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321479-1964-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1964
     category: "Theatre World Award"
     result: "won"
@@ -377,7 +377,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1964 | Theatre World Award | Alan Alda | won |
+| 1964 | Theatre World Awards | Alan Alda | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

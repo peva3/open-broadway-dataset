@@ -1454,7 +1454,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-3713-1996-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1469,7 +1469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
   - id: "playbill-3713-1996-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Musical"
     result: "nominated"
@@ -1484,7 +1484,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
   - id: "playbill-3713-1996-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1499,7 +1499,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
   - id: "playbill-3713-1996-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1514,7 +1514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
   - id: "playbill-3713-1996-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Choreography"
     result: "won"
@@ -1529,7 +1529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
   - id: "playbill-3713-1996-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1544,7 +1544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
   - id: "playbill-3713-1996-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1996
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1840,13 +1840,13 @@ Awards: 7 wins, 9 nominations.
 | 1996 | Lighting Designer | Jules Fisher and Peggy Eisenhauer | won |
 | 1996 | Musical | Bring in 'da Noise/Bring in 'da Funk | nominated |
 | 1996 | Original Musical Score | Bring in 'da Noise/Bring in 'da Funk | nominated |
-| 1996 | Outstanding Director of a Musical | George C. Wolfe | nominated |
-| 1996 | Outstanding Musical | Bring in 'da Noise, Bring in 'da Funk | nominated |
-| 1996 | Outstanding Lighting Design | Jules Fisher | won |
-| 1996 | Outstanding Lighting Design | Peggy Eisenhauer | won |
-| 1996 | Outstanding Choreography | Savion Glover | won |
-| 1996 | Outstanding Actor in a Musical | Savion Glover | nominated |
-| 1996 | Distinguished Production of a Musical | Bring in 'da Noise, Bring in 'da Funk | nominated |
+| 1996 | Drama Desk Award | George C. Wolfe | nominated |
+| 1996 | Drama Desk Award | Bring in 'da Noise, Bring in 'da Funk | nominated |
+| 1996 | Drama Desk Award | Jules Fisher | won |
+| 1996 | Drama Desk Award | Peggy Eisenhauer | won |
+| 1996 | Drama Desk Award | Savion Glover | won |
+| 1996 | Drama Desk Award | Savion Glover | nominated |
+| 1996 | Drama League | Bring in 'da Noise, Bring in 'da Funk | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

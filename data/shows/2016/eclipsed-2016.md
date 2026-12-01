@@ -481,7 +481,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331413-2016-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -496,7 +496,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146"
   - id: "playbill-331413-2016-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -511,7 +511,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146"
   - id: "playbill-331413-2016-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -526,7 +526,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146"
   - id: "playbill-331413-2016-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -541,7 +541,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146"
   - id: "playbill-331413-2016-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -556,7 +556,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146"
   - id: "playbill-331413-2016-outstanding-featured-actress-in-a-play-02"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -571,7 +571,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146"
   - id: "playbill-331413-2016-outstanding-featured-actress-in-a-play-03"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -586,7 +586,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146"
   - id: "playbill-331413-2016-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2016
     category: "Theatre World Award"
     result: "won"
@@ -800,14 +800,14 @@ Awards: 4 wins, 10 nominations.
 | 2016 | Costume Design (Play) | Clint Ramos | won |
 | 2016 | Director (Play) | Liesl Tommy | nominated |
 | 2016 | Play | Eclipsed | nominated |
-| 2016 | Outstanding Featured Actress in a Play | Saycon Sengbloh | won |
-| 2016 | Distinguished Production of a Play | Eclipsed | nominated |
-| 2016 | Outstanding Actress in a Play | Lupita Nyong'o | nominated |
-| 2016 | Outstanding New Broadway Play | Eclipsed | nominated |
-| 2016 | Outstanding Featured Actress in a Play | Pascale Armand | won |
-| 2016 | Outstanding Featured Actress in a Play | Zainab Jah | nominated |
-| 2016 | Outstanding Featured Actress in a Play | Saycon Sengbloh | nominated |
-| 2016 | Theatre World Award | Lupita Nyong'o | won |
+| 2016 | Drama Desk Award | Saycon Sengbloh | won |
+| 2016 | Drama League | Eclipsed | nominated |
+| 2016 | Outer Critics Circle | Lupita Nyong'o | nominated |
+| 2016 | Outer Critics Circle | Eclipsed | nominated |
+| 2016 | Outer Critics Circle | Pascale Armand | won |
+| 2016 | Outer Critics Circle | Zainab Jah | nominated |
+| 2016 | Outer Critics Circle | Saycon Sengbloh | nominated |
+| 2016 | Theatre World Awards | Lupita Nyong'o | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

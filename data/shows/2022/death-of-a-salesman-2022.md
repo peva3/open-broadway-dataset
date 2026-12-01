@@ -481,7 +481,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -496,7 +496,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
   - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-lead-performance-in-a-play-00"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lead Performance in a Play"
     result: "nominated"
@@ -511,7 +511,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
   - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-lead-performance-in-a-play-01"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lead Performance in a Play"
     result: "nominated"
@@ -526,7 +526,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
   - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -541,7 +541,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
   - id: "playbill-pb-deathofasalesman-2022-09-18-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -556,7 +556,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
   - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -571,7 +571,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
   - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -784,13 +784,13 @@ Awards: 0 wins, 9 nominations.
 | --- | --- | --- | --- |
 | 2023 | Best Performance by an Actor in a Leading Role in a Play | Wendell Pierce | nominated |
 | 2023 | Best Lighting Design of a Play | Jen Schriever | nominated |
-| 2023 | Outstanding Direction of a Musical | Miranda Cromwell | nominated |
-| 2023 | Outstanding Lead Performance in a Play | Sharon D Clarke | nominated |
-| 2023 | Outstanding Lead Performance in a Play | Wendell Pierce | nominated |
-| 2023 | Outstanding Revival of a Play | Death of a Salesman | nominated |
-| 2023 | Distinguished Performance | Sharon D Clarke | nominated |
-| 2023 | Outstanding Revival of a Play | Death of a Salesman | nominated |
-| 2023 | Outstanding Featured Performer in a Broadway Play | Sharon D Clarke | nominated |
+| 2023 | Drama Desk Award | Miranda Cromwell | nominated |
+| 2023 | Drama Desk Award | Sharon D Clarke | nominated |
+| 2023 | Drama Desk Award | Wendell Pierce | nominated |
+| 2023 | Drama Desk Award | Death of a Salesman | nominated |
+| 2023 | Drama League | Sharon D Clarke | nominated |
+| 2023 | Outer Critics Circle | Death of a Salesman | nominated |
+| 2023 | Outer Critics Circle | Sharon D Clarke | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

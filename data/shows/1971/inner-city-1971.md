@@ -250,7 +250,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-2744-1972-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -426,7 +426,7 @@ Awards: 2 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actress (Featured Role – Musical) | Linda Hopkins | won |
-| 1972 | Outstanding Performance | Linda Hopkins | won |
+| 1972 | Drama Desk Award | Linda Hopkins | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

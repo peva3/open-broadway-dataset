@@ -203,7 +203,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-323300-1976-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding New Play"
     result: "nominated"
@@ -218,7 +218,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kennedys-children-john-golden-theatre-vault-0000008414"
   - id: "playbill-323300-1976-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Set Design"
     result: "nominated"
@@ -233,7 +233,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kennedys-children-john-golden-theatre-vault-0000008414"
   - id: "playbill-323300-1976-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -409,9 +409,9 @@ Awards: 1 win, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Actress (Featured Role – Play) | Shirley Knight | won |
-| 1976 | Outstanding New Play | Kennedy's Children | nominated |
-| 1976 | Outstanding Set Design | Santo Loquasto | nominated |
-| 1976 | Outstanding Featured Actress in a Play | Kaiulani Lee | nominated |
+| 1976 | Drama Desk Award | Kennedy's Children | nominated |
+| 1976 | Drama Desk Award | Santo Loquasto | nominated |
+| 1976 | Drama Desk Award | Kaiulani Lee | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -670,7 +670,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330820-2014-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -685,7 +685,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
   - id: "playbill-330820-2014-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -700,7 +700,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
   - id: "playbill-330820-2014-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Play"
     result: "won"
@@ -715,7 +715,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
   - id: "playbill-330820-2014-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -730,7 +730,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
   - id: "playbill-330820-2014-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -745,7 +745,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
   - id: "playbill-330820-2014-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Production of a Play"
     result: "won"
@@ -760,7 +760,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
   - id: "playbill-330820-2014-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 2014
     category: "Best American Play"
     result: "won"
@@ -775,7 +775,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
   - id: "playbill-330820-2014-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -790,7 +790,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
   - id: "playbill-330820-2014-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -805,7 +805,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
   - id: "playbill-330820-2014-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -820,7 +820,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
   - id: "playbill-330820-2014-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -835,7 +835,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
   - id: "playbill-330820-2014-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2014
     category: "Theatre World Award"
     result: "won"
@@ -1083,18 +1083,18 @@ Awards: 9 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 2014 | Actor (Play) | Bryan Cranston | won |
 | 2014 | Play | All The Way | won |
-| 2014 | Outstanding Sound Design of a Play | Paul James Prendergast | nominated |
-| 2014 | Outstanding Projection Design | Shawn Sagady | nominated |
-| 2014 | Outstanding Play | Robert Schenkkan | won |
-| 2014 | Outstanding Director of a Play | Bill Rauch | nominated |
-| 2014 | Outstanding Actor in a Play | Bryan Cranston | won |
-| 2014 | Distinguished Production of a Play | All The Way | won |
-| 2014 | Best American Play | Robert Schenkkan | won |
-| 2014 | Outstanding Director of a Play | Bill Rauch | nominated |
-| 2014 | Outstanding Actor in a Play | Bryan Cranston | won |
-| 2014 | Outstanding New Broadway Play | All The Way | won |
-| 2014 | Outstanding Featured Actor in a Play | John McMartin | nominated |
-| 2014 | Theatre World Award | Bryan Cranston | won |
+| 2014 | Drama Desk Award | Paul James Prendergast | nominated |
+| 2014 | Drama Desk Award | Shawn Sagady | nominated |
+| 2014 | Drama Desk Award | Robert Schenkkan | won |
+| 2014 | Drama Desk Award | Bill Rauch | nominated |
+| 2014 | Drama Desk Award | Bryan Cranston | won |
+| 2014 | Drama League | All The Way | won |
+| 2014 | New York Drama Critics' Circle | Robert Schenkkan | won |
+| 2014 | Outer Critics Circle | Bill Rauch | nominated |
+| 2014 | Outer Critics Circle | Bryan Cranston | won |
+| 2014 | Outer Critics Circle | All The Way | won |
+| 2014 | Outer Critics Circle | John McMartin | nominated |
+| 2014 | Theatre World Awards | Bryan Cranston | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

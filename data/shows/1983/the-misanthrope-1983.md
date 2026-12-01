@@ -269,7 +269,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-324320-1983-special-award-00"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 1983
     category: "Special Award"
     result: "won"
@@ -284,7 +284,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-misanthrope-circle-in-the-square-theatre-vault-0000003268"
   - id: "playbill-324320-1983-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -470,8 +470,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1983 | Special Award | Richard Wilbur | won |
-| 1983 | Outstanding Featured Actor in a Play | Stephen D. Newman | nominated |
+| 1983 | Drama Desk Award | Richard Wilbur | won |
+| 1983 | Drama Desk Award | Stephen D. Newman | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

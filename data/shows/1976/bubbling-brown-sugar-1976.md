@@ -656,7 +656,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-3729-1976-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Choreography"
     result: "nominated"
@@ -671,7 +671,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
   - id: "playbill-3729-1976-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -686,7 +686,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
   - id: "playbill-3729-1976-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -701,7 +701,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
   - id: "playbill-3729-1976-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -716,7 +716,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
   - id: "playbill-3729-1976-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1976
     category: "Outstanding Performance"
     result: "won"
@@ -731,7 +731,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
   - id: "playbill-3729-1976-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1976
     category: "Theatre World Award"
     result: "won"
@@ -746,7 +746,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
   - id: "playbill-3729-1976-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1976
     category: "Theatre World Award"
     result: "won"
@@ -1011,13 +1011,13 @@ Awards: 4 wins, 6 nominations.
 | 1976 | Actress (Musical) | Vivian Reed | nominated |
 | 1976 | Choreographer | Billy Wilson | nominated |
 | 1976 | Musical | Bubbling Brown Sugar | nominated |
-| 1976 | Outstanding Choreography | Billy Wilson | nominated |
-| 1976 | Outstanding Featured Actress in a Musical | Vivian Reed | won |
-| 1976 | Outstanding Featured Actor in a Musical | Barry Preston | nominated |
-| 1976 | Outstanding Costume Design | Bernard Johnson | nominated |
-| 1976 | Outstanding Performance | Vivian Reed | won |
-| 1976 | Theatre World Award | Chip Garnett | won |
-| 1976 | Theatre World Award | Vivian Reed | won |
+| 1976 | Drama Desk Award | Billy Wilson | nominated |
+| 1976 | Drama Desk Award | Vivian Reed | won |
+| 1976 | Drama Desk Award | Barry Preston | nominated |
+| 1976 | Drama Desk Award | Bernard Johnson | nominated |
+| 1976 | Outer Critics Circle | Vivian Reed | won |
+| 1976 | Theatre World Awards | Chip Garnett | won |
+| 1976 | Theatre World Awards | Vivian Reed | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

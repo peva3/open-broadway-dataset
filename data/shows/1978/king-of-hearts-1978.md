@@ -539,7 +539,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-5449-1979-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Set Design"
     result: "nominated"
@@ -554,7 +554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-of-hearts-minskoff-theatre-vault-0000002358"
   - id: "playbill-5449-1979-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -569,7 +569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-of-hearts-minskoff-theatre-vault-0000002358"
   - id: "playbill-5449-1979-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Costume Design"
     result: "won"
@@ -818,9 +818,9 @@ Awards: 1 win, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actress (Featured Role – Musical) | Millicent Martin | nominated |
-| 1979 | Outstanding Set Design | Santo Loquasto | nominated |
-| 1979 | Outstanding Featured Actor in a Musical | Bob Gunton | nominated |
-| 1979 | Outstanding Costume Design | Patricia Zipprodt | won |
+| 1979 | Drama Desk Award | Santo Loquasto | nominated |
+| 1979 | Drama Desk Award | Bob Gunton | nominated |
+| 1979 | Drama Desk Award | Patricia Zipprodt | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

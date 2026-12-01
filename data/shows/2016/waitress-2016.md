@@ -2144,7 +2144,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331376-2016-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -2159,7 +2159,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
   - id: "playbill-331376-2016-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Musical"
     result: "nominated"
@@ -2174,7 +2174,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
   - id: "playbill-331376-2016-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -2189,7 +2189,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
   - id: "playbill-331376-2016-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Music"
     result: "nominated"
@@ -2204,7 +2204,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
   - id: "playbill-331376-2016-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -2219,7 +2219,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
   - id: "playbill-331376-2016-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -2234,7 +2234,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
   - id: "playbill-331376-2016-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2249,7 +2249,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
   - id: "playbill-331376-2016-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -2264,7 +2264,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
   - id: "playbill-331376-2016-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2279,7 +2279,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
   - id: "playbill-331376-2016-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding New Score"
     result: "nominated"
@@ -2294,7 +2294,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
   - id: "playbill-331376-2016-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -2652,17 +2652,17 @@ Awards: 2 wins, 13 nominations.
 | 2016 | Actor (Featured Role – Musical) | Christopher Fitzgerald | nominated |
 | 2016 | Musical | Waitress | nominated |
 | 2016 | Original Musical Score | Waitress | nominated |
-| 2016 | Outstanding Choreographer in a Broadway Show | Lorin Latarro | nominated |
-| 2016 | Outstanding Musical | Waitress | nominated |
-| 2016 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | won |
-| 2016 | Outstanding Music | Sara Bareilles | nominated |
-| 2016 | Outstanding Lyrics | Sara Bareilles | nominated |
-| 2016 | Outstanding Book of a Musical | Jessie Nelson | nominated |
-| 2016 | Outstanding Actress in a Musical | Jessie Mueller | nominated |
-| 2016 | Distinguished Production of a Musical | Waitress | nominated |
-| 2016 | Outstanding Actress in a Musical | Jessie Mueller | nominated |
-| 2016 | Outstanding New Score | Waitress | nominated |
-| 2016 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | won |
+| 2016 | Astaire Awards | Lorin Latarro | nominated |
+| 2016 | Drama Desk Award | Waitress | nominated |
+| 2016 | Drama Desk Award | Christopher Fitzgerald | won |
+| 2016 | Drama Desk Award | Sara Bareilles | nominated |
+| 2016 | Drama Desk Award | Sara Bareilles | nominated |
+| 2016 | Drama Desk Award | Jessie Nelson | nominated |
+| 2016 | Drama Desk Award | Jessie Mueller | nominated |
+| 2016 | Drama League | Waitress | nominated |
+| 2016 | Outer Critics Circle | Jessie Mueller | nominated |
+| 2016 | Outer Critics Circle | Waitress | nominated |
+| 2016 | Outer Critics Circle | Christopher Fitzgerald | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -243,7 +243,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-311814-1982-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -258,7 +258,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/agnes-of-god-music-box-theatre-vault-0000002596"
   - id: "playbill-311814-1982-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1982
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -440,8 +440,8 @@ Awards: 3 wins, 1 nomination.
 | --- | --- | --- | --- |
 | 1982 | Actress (Play) | Geraldine Page | nominated |
 | 1982 | Actress (Featured Role – Play) | Amanda Plummer | won |
-| 1982 | Outstanding Featured Actress in a Play | Amanda Plummer | won |
-| 1982 | Outstanding Actress in a Play | Amanda Plummer | won |
+| 1982 | Drama Desk Award | Amanda Plummer | won |
+| 1982 | Outer Critics Circle | Amanda Plummer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

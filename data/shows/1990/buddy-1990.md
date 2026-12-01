@@ -604,7 +604,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-2960-1991-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -619,7 +619,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/buddy-shubert-theatre-vault-0000010468"
   - id: "playbill-2960-1991-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -634,7 +634,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/buddy-shubert-theatre-vault-0000010468"
   - id: "playbill-2960-1991-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -649,7 +649,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/buddy-shubert-theatre-vault-0000010468"
   - id: "playbill-2960-1991-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1991
     category: "Theatre World Award"
     result: "won"
@@ -899,10 +899,10 @@ Awards: 1 win, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1991 | Actor (Musical) | Paul Hipp | nominated |
-| 1991 | Outstanding Actor in a Musical | Paul Hipp | nominated |
-| 1991 | Outstanding New Broadway Musical | Buddy | nominated |
-| 1991 | Outstanding Actor in a Musical | Paul Hipp | nominated |
-| 1991 | Theatre World Award | Paul Hipp | won |
+| 1991 | Drama Desk Award | Paul Hipp | nominated |
+| 1991 | Outer Critics Circle | Buddy | nominated |
+| 1991 | Outer Critics Circle | Paul Hipp | nominated |
+| 1991 | Theatre World Awards | Paul Hipp | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

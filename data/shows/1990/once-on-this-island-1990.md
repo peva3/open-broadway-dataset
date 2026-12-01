@@ -783,7 +783,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-6398-1991-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -798,7 +798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-island-booth-theatre-vault-0000001681"
   - id: "playbill-6398-1991-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -813,7 +813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-island-booth-theatre-vault-0000001681"
   - id: "playbill-6398-1991-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -828,7 +828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-island-booth-theatre-vault-0000001681"
   - id: "playbill-6398-1991-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1991
     category: "Theatre World Award"
     result: "won"
@@ -1070,10 +1070,10 @@ Awards: 1 win, 11 nominations.
 | 1991 | Lighting Designer | Allen Lee Hughes | nominated |
 | 1991 | Musical | Once on this Island | nominated |
 | 1991 | Original Musical Score | Once on this Island | nominated |
-| 1991 | Outstanding Actress in a Musical | LaChanze | nominated |
-| 1991 | Outstanding New Broadway Musical | Once On This Island | nominated |
-| 1991 | Outstanding Actress in a Musical | LaChanze | nominated |
-| 1991 | Theatre World Award | LaChanze | won |
+| 1991 | Drama Desk Award | LaChanze | nominated |
+| 1991 | Outer Critics Circle | Once On This Island | nominated |
+| 1991 | Outer Critics Circle | LaChanze | nominated |
+| 1991 | Theatre World Awards | LaChanze | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

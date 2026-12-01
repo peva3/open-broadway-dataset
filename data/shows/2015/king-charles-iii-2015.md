@@ -488,7 +488,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331278-2016-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Play"
     result: "nominated"
@@ -503,7 +503,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
   - id: "playbill-331278-2016-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -518,7 +518,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
   - id: "playbill-331278-2016-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -533,7 +533,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
   - id: "playbill-331278-2016-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -548,7 +548,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
   - id: "playbill-331278-2016-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -563,7 +563,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
   - id: "playbill-331278-2016-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -578,7 +578,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
   - id: "playbill-331278-2016-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -801,13 +801,13 @@ Awards: 0 wins, 12 nominations.
 | 2016 | Costume Design (Play) | Tom Scutt | nominated |
 | 2016 | Director (Play) | Rupert Goold | nominated |
 | 2016 | Play | King Charles III | nominated |
-| 2016 | Outstanding Play | Mike Bartlett | nominated |
-| 2016 | Outstanding Actor in a Play | Tim Pigott-Smith | nominated |
-| 2016 | Outstanding Director of a Play | Rupert Goold | nominated |
-| 2016 | Distinguished Production of a Play | King Charles III | nominated |
-| 2016 | Outstanding Costume Design | Tom Scutt | nominated |
-| 2016 | Outstanding Director of a Play | Rupert Goold | nominated |
-| 2016 | Outstanding New Broadway Play | King Charles III | nominated |
+| 2016 | Drama Desk Award | Mike Bartlett | nominated |
+| 2016 | Drama Desk Award | Tim Pigott-Smith | nominated |
+| 2016 | Drama Desk Award | Rupert Goold | nominated |
+| 2016 | Drama League | King Charles III | nominated |
+| 2016 | Outer Critics Circle | Tom Scutt | nominated |
+| 2016 | Outer Critics Circle | Rupert Goold | nominated |
+| 2016 | Outer Critics Circle | King Charles III | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -330,7 +330,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-323259-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -531,7 +531,7 @@ Awards: 1 win, 3 nominations.
 | 1973 | Actor (Play) | Jack Albertson | nominated |
 | 1973 | Director (Play) | Alan Arkin | nominated |
 | 1973 | Play | The Sunshine Boys | nominated |
-| 1973 | Outstanding Performance | Jack Albertson | won |
+| 1973 | Drama Desk Award | Jack Albertson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

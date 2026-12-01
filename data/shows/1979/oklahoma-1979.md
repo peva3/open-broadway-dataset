@@ -785,7 +785,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-6354-1980-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -800,7 +800,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-palace-theatre-vault-0000009151"
   - id: "playbill-6354-1980-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -815,7 +815,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-palace-theatre-vault-0000009151"
   - id: "playbill-6354-1980-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1980
     category: "Theatre World Award"
     result: "won"
@@ -1099,9 +1099,9 @@ Awards: 1 win, 4 nominations.
 | --- | --- | --- | --- |
 | 1980 | Actress (Musical) | Christine Andreas | nominated |
 | 1980 | Actor (Featured Role – Musical) | Harry Groener | nominated |
-| 1980 | Outstanding Featured Actor in a Musical | Harry Groener | nominated |
-| 1980 | Outstanding Featured Actor in a Musical | Martin Vidnovic | nominated |
-| 1980 | Theatre World Award | Harry Groener | won |
+| 1980 | Drama Desk Award | Harry Groener | nominated |
+| 1980 | Drama Desk Award | Martin Vidnovic | nominated |
+| 1980 | Theatre World Awards | Harry Groener | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

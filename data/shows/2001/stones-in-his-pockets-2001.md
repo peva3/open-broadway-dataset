@@ -383,7 +383,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-311854-2001-special-award-00"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2001
     category: "Special Award"
     result: "won"
@@ -398,7 +398,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stones-in-his-pockets-john-golden-theatre-vault-0000008383"
   - id: "playbill-311854-2001-special-award-01"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2001
     category: "Special Award"
     result: "won"
@@ -413,7 +413,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stones-in-his-pockets-john-golden-theatre-vault-0000008383"
   - id: "playbill-311854-2001-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2001
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -428,7 +428,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stones-in-his-pockets-john-golden-theatre-vault-0000008383"
   - id: "playbill-311854-2001-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -443,7 +443,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stones-in-his-pockets-john-golden-theatre-vault-0000008383"
   - id: "playbill-311854-2001-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -649,11 +649,11 @@ Awards: 2 wins, 6 nominations.
 | 2001 | Actor (Play) | Seán Campion | nominated |
 | 2001 | Actor (Play) | Conleth Hill | nominated |
 | 2001 | Director (Play) | Ian McElhinney | nominated |
-| 2001 | Special Award | Seán Campion | won |
-| 2001 | Special Award | Conleth Hill | won |
-| 2001 | Distinguished Production of a Play | Stones in His Pockets | nominated |
-| 2001 | Outstanding New Broadway Play | Stones in His Pockets | nominated |
-| 2001 | Outstanding Director of a Play | Ian McElhinney | nominated |
+| 2001 | Drama Desk Award | Seán Campion | won |
+| 2001 | Drama Desk Award | Conleth Hill | won |
+| 2001 | Drama League | Stones in His Pockets | nominated |
+| 2001 | Outer Critics Circle | Stones in His Pockets | nominated |
+| 2001 | Outer Critics Circle | Ian McElhinney | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

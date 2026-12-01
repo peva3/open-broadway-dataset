@@ -877,7 +877,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-311576-2000-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -892,7 +892,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-tale-of-the-allergists-wife-ethel-barrymore-theatre-vault-0000004297"
   - id: "playbill-311576-2000-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Play"
     result: "nominated"
@@ -1121,8 +1121,8 @@ Awards: 0 wins, 5 nominations.
 | 2001 | Actress (Play) | Linda Lavin | nominated |
 | 2001 | Actress (Featured Role – Play) | Michele Lee | nominated |
 | 2001 | Play | The Tale of the Allergist's Wife | nominated |
-| 2000 | Outstanding Actress in a Play | Linda Lavin | nominated |
-| 2000 | Outstanding Play | Charles Busch | nominated |
+| 2000 | Drama Desk Award | Linda Lavin | nominated |
+| 2000 | Drama Desk Award | Charles Busch | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -320,7 +320,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-unclevanya-2024-04-07-2024-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -335,7 +335,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/uncle-vanya-broadway-vivian-beaumont-theater-2024"
   - id: "playbill-pb-unclevanya-2024-04-07-2024-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -350,7 +350,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/uncle-vanya-broadway-vivian-beaumont-theater-2024"
   - id: "playbill-pb-unclevanya-2024-04-07-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -365,7 +365,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/uncle-vanya-broadway-vivian-beaumont-theater-2024"
   - id: "playbill-pb-unclevanya-2024-04-07-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -565,10 +565,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Performance by an Actor in a Leading Role in a Play | William Jackson Harper | nominated |
-| 2024 | Outstanding Revival of a Play | Uncle Vanya | nominated |
-| 2024 | Outstanding Direction of a Play | Lila Neugebauer | nominated |
-| 2024 | Distinguished Performance | Steve Carell | nominated |
-| 2024 | Distinguished Performance | William Jackson Harper | nominated |
+| 2024 | Drama League | Uncle Vanya | nominated |
+| 2024 | Drama League | Lila Neugebauer | nominated |
+| 2024 | Drama League | Steve Carell | nominated |
+| 2024 | Drama League | William Jackson Harper | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -969,7 +969,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Dancer in a Broadway Show"
     result: "won"
@@ -984,7 +984,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-featured-performance-in-a-musical-00"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Featured Performance in a Musical"
     result: "nominated"
@@ -999,7 +999,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1014,7 +1014,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -1029,7 +1029,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1044,7 +1044,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1059,7 +1059,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Musical"
     result: "won"
@@ -1074,7 +1074,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1089,7 +1089,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1104,7 +1104,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -1119,7 +1119,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1134,7 +1134,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -1149,7 +1149,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1164,7 +1164,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
   - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-revival-of-a-musical-02"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1441,20 +1441,20 @@ Awards: 3 wins, 16 nominations.
 | 2025 | Best Performance by an Actor in a Featured Role in a Musical | Danny Burstein | nominated |
 | 2025 | Best Performance by an Actress in a Featured Role in a Musical | Joy Woods | nominated |
 | 2025 | Best Choreography | Camille A. Brown | nominated |
-| 2025 | Outstanding Dancer in a Broadway Show | Kevin Csolak | won |
-| 2025 | Outstanding Featured Performance in a Musical | Lesli Margherita | nominated |
-| 2025 | Outstanding Sound Design of a Musical | Scott Lehrer | nominated |
-| 2025 | Outstanding Costume Design of a Musical | Toni-Leslie James | nominated |
-| 2025 | Outstanding Choreography | Camille A. Brown | nominated |
-| 2025 | Outstanding Direction of a Musical | George C. Wolfe | nominated |
-| 2025 | Outstanding Lead Performance in a Musical | Audra McDonald | won |
-| 2025 | Outstanding Revival of a Musical | Gypsy | won |
-| 2025 | Outstanding Revival of a Musical | Gypsy | nominated |
-| 2025 | Distinguished Performance | Joy Woods | nominated |
-| 2025 | Outstanding Direction of a Musical | George C. Wolfe | nominated |
-| 2025 | Outstanding Featured Performer in a Broadway Musical | Danny Burstein | nominated |
-| 2025 | Outstanding Lead Performer in a Broadway Musical | Audra McDonald | nominated |
-| 2025 | Outstanding Revival of a Musical | Gypsy | nominated |
+| 2025 | Chita Rivera Awards | Kevin Csolak | won |
+| 2025 | Drama Desk Award | Lesli Margherita | nominated |
+| 2025 | Drama Desk Award | Scott Lehrer | nominated |
+| 2025 | Drama Desk Award | Toni-Leslie James | nominated |
+| 2025 | Drama Desk Award | Camille A. Brown | nominated |
+| 2025 | Drama Desk Award | George C. Wolfe | nominated |
+| 2025 | Drama Desk Award | Audra McDonald | won |
+| 2025 | Drama Desk Award | Gypsy | won |
+| 2025 | Drama League | Gypsy | nominated |
+| 2025 | Drama League | Joy Woods | nominated |
+| 2025 | Drama League | George C. Wolfe | nominated |
+| 2025 | Outer Critics Circle | Danny Burstein | nominated |
+| 2025 | Outer Critics Circle | Audra McDonald | nominated |
+| 2025 | Outer Critics Circle | Gypsy | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

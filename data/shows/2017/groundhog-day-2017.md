@@ -926,7 +926,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331275-2017-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -941,7 +941,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
   - id: "playbill-331275-2017-outstanding-choreography-in-a-broadway-show-01"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -956,7 +956,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
   - id: "playbill-331275-2017-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -971,7 +971,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
   - id: "playbill-331275-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -986,7 +986,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
   - id: "playbill-331275-2017-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Musical"
     result: "nominated"
@@ -1001,7 +1001,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
   - id: "playbill-331275-2017-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1016,7 +1016,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
   - id: "playbill-331275-2017-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1031,7 +1031,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
   - id: "playbill-331275-2017-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1046,7 +1046,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
   - id: "playbill-331275-2017-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Score"
     result: "nominated"
@@ -1061,7 +1061,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
   - id: "playbill-331275-2017-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1076,7 +1076,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
   - id: "playbill-331275-2017-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2017
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1371,17 +1371,17 @@ Awards: 3 wins, 15 nominations.
 | 2017 | Musical | Groundhog Day The Musical | nominated |
 | 2017 | Original Musical Score | Groundhog Day The Musical | nominated |
 | 2017 | Scenic Design (Musical) | Rob Howell | nominated |
-| 2017 | Outstanding Choreography in a Broadway Show | Peter Darling | nominated |
-| 2017 | Outstanding Choreography in a Broadway Show | Ellen Kane | nominated |
-| 2017 | Outstanding Actor in a Musical | Andy Karl | won |
-| 2017 | Distinguished Performance | Andy Karl | nominated |
-| 2017 | Outstanding Musical | Groundhog Day | nominated |
-| 2017 | Outstanding New Broadway Musical | Groundhog Day | nominated |
-| 2017 | Outstanding Actor in a Musical | Andy Karl | won |
-| 2017 | Outstanding Director of a Musical | Matthew Warchus | nominated |
-| 2017 | Outstanding New Score | Tim Minchin | nominated |
-| 2017 | Outstanding Book of a Musical | Danny Rubin | nominated |
-| 2017 | Outstanding Debut Performance | Barrett Doss | won |
+| 2017 | Chita Rivera Awards | Peter Darling | nominated |
+| 2017 | Chita Rivera Awards | Ellen Kane | nominated |
+| 2017 | Drama Desk Award | Andy Karl | won |
+| 2017 | Drama League | Andy Karl | nominated |
+| 2017 | Drama League | Groundhog Day | nominated |
+| 2017 | Outer Critics Circle | Groundhog Day | nominated |
+| 2017 | Outer Critics Circle | Andy Karl | won |
+| 2017 | Outer Critics Circle | Matthew Warchus | nominated |
+| 2017 | Outer Critics Circle | Tim Minchin | nominated |
+| 2017 | Outer Critics Circle | Danny Rubin | nominated |
+| 2017 | Theatre World Awards | Barrett Doss | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

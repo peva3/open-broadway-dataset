@@ -218,7 +218,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11543-1973-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1973
     category: "Outstanding Director of a Play"
     result: "won"
@@ -396,7 +396,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1973 | Outstanding Director of a Play | Ellis Rabb | won |
+| 1973 | Outer Critics Circle | Ellis Rabb | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -617,7 +617,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-311572-1983-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding New Play"
     result: "nominated"
@@ -632,7 +632,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871"
   - id: "playbill-311572-1983-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -647,7 +647,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871"
   - id: "playbill-311572-1983-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1983
     category: "Best Play"
     result: "won"
@@ -662,7 +662,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871"
   - id: "playbill-311572-1983-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1983
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -677,7 +677,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871"
   - id: "playbill-311572-1983-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1983
     category: "Theatre World Award"
     result: "won"
@@ -939,11 +939,11 @@ Awards: 5 wins, 4 nominations.
 | 1983 | Actor (Featured Role – Play) | Zeljko Ivanek | nominated |
 | 1983 | Actress (Featured Role – Play) | Elizabeth Franz | nominated |
 | 1983 | Director (Play) | Gene Saks | won |
-| 1983 | Outstanding New Play | Brighton Beach Memoirs | nominated |
-| 1983 | Outstanding Actor in a Play | Matthew Broderick | nominated |
-| 1983 | Best Play | Neil Simon | won |
-| 1983 | Outstanding New Broadway Play | Brighton Beach Memoirs | won |
-| 1983 | Theatre World Award | Matthew Broderick | won |
+| 1983 | Drama Desk Award | Brighton Beach Memoirs | nominated |
+| 1983 | Drama Desk Award | Matthew Broderick | nominated |
+| 1983 | New York Drama Critics' Circle | Neil Simon | won |
+| 1983 | Outer Critics Circle | Brighton Beach Memoirs | won |
+| 1983 | Theatre World Awards | Matthew Broderick | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

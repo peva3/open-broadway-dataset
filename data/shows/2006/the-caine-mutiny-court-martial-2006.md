@@ -446,7 +446,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-11426-2006-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -461,7 +461,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
   - id: "playbill-11426-2006-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -476,7 +476,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
   - id: "playbill-11426-2006-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -491,7 +491,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
   - id: "playbill-11426-2006-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2006
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -506,7 +506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
   - id: "playbill-11426-2006-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -521,7 +521,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
   - id: "playbill-11426-2006-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -536,7 +536,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
   - id: "playbill-11426-2006-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -768,13 +768,13 @@ Awards: 0 wins, 8 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Actor (Play) | Zeljko Ivanek | nominated |
-| 2006 | Outstanding Director of a Play | Jerry Zaks | nominated |
-| 2006 | Outstanding Actor in a Play | Željko Ivanek | nominated |
-| 2006 | Outstanding Revival of a Play | The Caine Mutiny Court-Martial | nominated |
-| 2006 | Distinguished Revival of a Play | The Caine Mutiny Court-Martial | nominated |
-| 2006 | Outstanding Actor in a Play | Željko Ivanek | nominated |
-| 2006 | Outstanding Revival of a Play | The Caine Mutiny Court-Martial | nominated |
-| 2006 | Outstanding Director of a Play | Jerry Zaks | nominated |
+| 2006 | Drama Desk Award | Jerry Zaks | nominated |
+| 2006 | Drama Desk Award | Željko Ivanek | nominated |
+| 2006 | Drama Desk Award | The Caine Mutiny Court-Martial | nominated |
+| 2006 | Drama League | The Caine Mutiny Court-Martial | nominated |
+| 2006 | Outer Critics Circle | Željko Ivanek | nominated |
+| 2006 | Outer Critics Circle | The Caine Mutiny Court-Martial | nominated |
+| 2006 | Outer Critics Circle | Jerry Zaks | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

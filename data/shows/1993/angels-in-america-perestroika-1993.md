@@ -589,7 +589,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-311784-1994-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Play"
     result: "won"
@@ -604,7 +604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
   - id: "playbill-311784-1994-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -619,7 +619,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
   - id: "playbill-311784-1994-outstanding-supporting-actor-in-a-play-00"
-    award: "Outstanding Supporting Actor in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Supporting Actor in a Play"
     result: "nominated"
@@ -634,7 +634,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
   - id: "playbill-311784-1994-outstanding-supporting-actress-in-a-play-00"
-    award: "Outstanding Supporting Actress in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Supporting Actress in a Play"
     result: "nominated"
@@ -649,7 +649,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
   - id: "playbill-311784-1994-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -664,7 +664,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
   - id: "playbill-311784-1994-outstanding-supporting-actor-in-a-play-01"
-    award: "Outstanding Supporting Actor in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Supporting Actor in a Play"
     result: "won"
@@ -679,7 +679,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
   - id: "playbill-311784-1994-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1994
     category: "Best Play"
     result: "nominated"
@@ -694,7 +694,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
   - id: "playbill-311784-1994-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Director of a Play"
     result: "won"
@@ -709,7 +709,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
   - id: "playbill-311784-1994-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -935,15 +935,15 @@ Awards: 8 wins, 7 nominations.
 | 1994 | Director (Play) | George C. Wolfe | nominated |
 | 1994 | Lighting Designer | Jules Fisher | nominated |
 | 1994 | Play | Angels in America: Perestroika | won |
-| 1994 | Outstanding Play | Tony Kushner | won |
-| 1994 | Outstanding Actor in a Play | Stephen Spinella | won |
-| 1994 | Outstanding Supporting Actor in a Play | Ron Leibman | nominated |
-| 1994 | Outstanding Supporting Actress in a Play | Marcia Gay Harden | nominated |
-| 1994 | Outstanding Actress in a Play | Kathleen Chalfant | nominated |
-| 1994 | Outstanding Supporting Actor in a Play | Jeffrey Wright | won |
-| 1994 | Best Play | Tony Kushner | nominated |
-| 1994 | Outstanding Director of a Play | George C. Wolfe | won |
-| 1994 | Outstanding New Broadway Play | Angels in America: Perestroika | won |
+| 1994 | Drama Desk Award | Tony Kushner | won |
+| 1994 | Drama Desk Award | Stephen Spinella | won |
+| 1994 | Drama Desk Award | Ron Leibman | nominated |
+| 1994 | Drama Desk Award | Marcia Gay Harden | nominated |
+| 1994 | Drama Desk Award | Kathleen Chalfant | nominated |
+| 1994 | Drama Desk Award | Jeffrey Wright | won |
+| 1994 | New York Drama Critics' Circle | Tony Kushner | nominated |
+| 1994 | Outer Critics Circle | George C. Wolfe | won |
+| 1994 | Outer Critics Circle | Angels in America: Perestroika | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -524,7 +524,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-329980-2012-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -539,7 +539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-streetcar-named-desire-broadhurst-theatre-vault-0000013873"
   - id: "playbill-329980-2012-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -761,8 +761,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Costume Design (Play) | Paul Tazewell | nominated |
-| 2012 | Outstanding Featured Actress in a Play | Daphne Rubin-Vega | nominated |
-| 2012 | Outstanding Actress in a Play | Nicole Ari Parker | nominated |
+| 2012 | Outer Critics Circle | Daphne Rubin-Vega | nominated |
+| 2012 | Outer Critics Circle | Nicole Ari Parker | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

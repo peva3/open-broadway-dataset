@@ -782,7 +782,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329875-2011-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -797,7 +797,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-people-in-the-picture-studio-54-vault-0000013727"
   - id: "playbill-329875-2011-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Music"
     result: "nominated"
@@ -812,7 +812,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-people-in-the-picture-studio-54-vault-0000013727"
   - id: "playbill-329875-2011-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Music"
     result: "nominated"
@@ -827,7 +827,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-people-in-the-picture-studio-54-vault-0000013727"
   - id: "playbill-329875-2011-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -842,7 +842,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-people-in-the-picture-studio-54-vault-0000013727"
   - id: "playbill-329875-2011-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -857,7 +857,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-people-in-the-picture-studio-54-vault-0000013727"
   - id: "playbill-329875-2011-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1186,12 +1186,12 @@ Awards: 0 wins, 7 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actress (Musical) | Donna Murphy | nominated |
-| 2011 | Outstanding Book of a Musical | Iris Rainer Dart | nominated |
-| 2011 | Outstanding Music | Mike Stoller | nominated |
-| 2011 | Outstanding Music | Artie Butler | nominated |
-| 2011 | Outstanding Actress in a Musical | Donna Murphy | nominated |
-| 2011 | Distinguished Production of a Musical | The People in the Picture | nominated |
-| 2011 | Outstanding Actress in a Musical | Donna Murphy | nominated |
+| 2011 | Drama Desk Award | Iris Rainer Dart | nominated |
+| 2011 | Drama Desk Award | Mike Stoller | nominated |
+| 2011 | Drama Desk Award | Artie Butler | nominated |
+| 2011 | Drama Desk Award | Donna Murphy | nominated |
+| 2011 | Drama League | The People in the Picture | nominated |
+| 2011 | Outer Critics Circle | Donna Murphy | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -432,7 +432,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-11431-2006-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2006
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -447,7 +447,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rabbit-hole-biltmore-theatre-vault-0000001518"
   - id: "playbill-11431-2006-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -462,7 +462,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rabbit-hole-biltmore-theatre-vault-0000001518"
   - id: "playbill-11431-2007-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2007
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -692,9 +692,9 @@ Awards: 2 wins, 6 nominations.
 | 2006 | Director (Play) | Daniel Sullivan | nominated |
 | 2006 | Play | Rabbit Hole | nominated |
 | 2006 | Scenic Design (Play) | John Lee Beatty | nominated |
-| 2006 | Distinguished Production of a Play | Rabbit Hole | nominated |
-| 2006 | Outstanding Actress in a Play | Cynthia Nixon | nominated |
-| 2007 | Pulitzer Prize for Drama | David Lindsay-Abaire | won |
+| 2006 | Drama League | Rabbit Hole | nominated |
+| 2006 | Outer Critics Circle | Cynthia Nixon | nominated |
+| 2007 | Pulitzer Prize | David Lindsay-Abaire | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -644,7 +644,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-311689-2003-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -659,7 +659,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
   - id: "playbill-311689-2003-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -674,7 +674,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
   - id: "playbill-311689-2003-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -689,7 +689,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
   - id: "playbill-311689-2003-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Set Design"
     result: "nominated"
@@ -704,7 +704,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
   - id: "playbill-311689-2003-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -719,7 +719,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
   - id: "playbill-311689-2003-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -734,7 +734,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
   - id: "playbill-311689-2003-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -749,7 +749,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
   - id: "playbill-311689-2003-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -764,7 +764,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
   - id: "playbill-311689-2003-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -779,7 +779,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
   - id: "playbill-311689-2003-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1037,16 +1037,16 @@ Awards: 1 win, 14 nominations.
 | 2003 | Costume Designer | Catherine Zuber | nominated |
 | 2003 | Revival (Play) | Dinner at Eight | nominated |
 | 2003 | Scenic Designer | John Lee Beatty | nominated |
-| 2003 | Outstanding Set Design for a Play | John Lee Beatty | won |
-| 2003 | Outstanding Costume Design | Catherine Zuber | nominated |
-| 2003 | Outstanding Revival of a Play | Dinner at Eight | nominated |
-| 2003 | Outstanding Set Design | John Lee Beatty | nominated |
-| 2003 | Outstanding Director of a Play | Gerald Gutierrez | nominated |
-| 2003 | Outstanding Revival of a Play | Dinner at Eight | nominated |
-| 2003 | Outstanding Featured Actress in a Play | Emily Skinner | nominated |
-| 2003 | Outstanding Featured Actress in a Play | Marian Seldes | nominated |
-| 2003 | Outstanding Actress in a Play | Christine Ebersole | nominated |
-| 2003 | Outstanding Costume Design | Catherine Zuber | nominated |
+| 2003 | Drama Desk Award | John Lee Beatty | won |
+| 2003 | Drama Desk Award | Catherine Zuber | nominated |
+| 2003 | Drama Desk Award | Dinner at Eight | nominated |
+| 2003 | Outer Critics Circle | John Lee Beatty | nominated |
+| 2003 | Outer Critics Circle | Gerald Gutierrez | nominated |
+| 2003 | Outer Critics Circle | Dinner at Eight | nominated |
+| 2003 | Outer Critics Circle | Emily Skinner | nominated |
+| 2003 | Outer Critics Circle | Marian Seldes | nominated |
+| 2003 | Outer Critics Circle | Christine Ebersole | nominated |
+| 2003 | Outer Critics Circle | Catherine Zuber | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

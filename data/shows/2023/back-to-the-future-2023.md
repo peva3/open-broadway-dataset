@@ -1186,7 +1186,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-backtothefuture-2023-07-02-2024-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1201,7 +1201,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/back-to-the-future-broadway-winter-garden-theatre-2023"
   - id: "playbill-pb-backtothefuture-2023-07-02-2024-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -1216,7 +1216,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/back-to-the-future-broadway-winter-garden-theatre-2023"
   - id: "playbill-pb-backtothefuture-2023-07-02-2024-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1231,7 +1231,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/back-to-the-future-broadway-winter-garden-theatre-2023"
   - id: "playbill-pb-backtothefuture-2023-07-02-2024-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1246,7 +1246,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/back-to-the-future-broadway-winter-garden-theatre-2023"
   - id: "playbill-pb-backtothefuture-2023-07-02-2024-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1261,7 +1261,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/back-to-the-future-broadway-winter-garden-theatre-2023"
   - id: "playbill-pb-backtothefuture-2023-07-02-2024-outstanding-video-projections-00"
-    award: "Outstanding Video/Projections"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Video/Projections"
     result: "nominated"
@@ -1556,12 +1556,12 @@ Awards: 0 wins, 8 nominations.
 | --- | --- | --- | --- |
 | 2024 | Best Performance by an Actor in a Featured Role in a Musical | Roger Bart | nominated |
 | 2024 | Best Scenic Design of a Musical | Tim Hatley and Finn Ross | nominated |
-| 2024 | Outstanding Lead Performer in a Broadway Musical | Casey Likes | nominated |
-| 2024 | Outstanding Featured Performer in a Broadway Musical | Roger Bart | nominated |
-| 2024 | Outstanding Lighting Design | Tim Lutkin | nominated |
-| 2024 | Outstanding Lighting Design | Hugh Vanstone | nominated |
-| 2024 | Outstanding Sound Design | Gareth Owen | nominated |
-| 2024 | Outstanding Video/Projections | Finn Ross | nominated |
+| 2024 | Outer Critics Circle | Casey Likes | nominated |
+| 2024 | Outer Critics Circle | Roger Bart | nominated |
+| 2024 | Outer Critics Circle | Tim Lutkin | nominated |
+| 2024 | Outer Critics Circle | Hugh Vanstone | nominated |
+| 2024 | Outer Critics Circle | Gareth Owen | nominated |
+| 2024 | Outer Critics Circle | Finn Ross | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

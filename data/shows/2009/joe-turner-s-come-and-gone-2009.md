@@ -566,7 +566,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-324619-2009-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2009
     category: "Theatre World Award"
     result: "won"
@@ -820,7 +820,7 @@ Awards: 3 wins, 4 nominations.
 | 2009 | Revival (Play) | Joe Turner's Come and Gone | nominated |
 | 2009 | Scenic Design (Play) | Michael Yeargan | nominated |
 | 2009 | Sound Design (Play) | Scott Lehrer and Leon Rothenberg | nominated |
-| 2009 | Theatre World Award | Chad L. Coleman | won |
+| 2009 | Theatre World Awards | Chad L. Coleman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

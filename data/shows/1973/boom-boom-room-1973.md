@@ -383,7 +383,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-323268-1974-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -398,7 +398,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boom-boom-room-vivian-beaumont-theatre-vault-0000011278"
   - id: "playbill-323268-1974-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1974
     category: "Best American Play"
     result: "nominated"
@@ -413,7 +413,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boom-boom-room-vivian-beaumont-theatre-vault-0000011278"
   - id: "playbill-323268-1974-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1974
     category: "Theatre World Award"
     result: "won"
@@ -610,9 +610,9 @@ Awards: 2 wins, 4 nominations.
 | 1974 | Actress (Play) | Madeline Kahn | nominated |
 | 1974 | Lighting Designer | Martin Aronstein | nominated |
 | 1974 | Play | Boom Boom Room | nominated |
-| 1974 | Outstanding Performance | Madeline Kahn | won |
-| 1974 | Best American Play | David Rabe | nominated |
-| 1974 | Theatre World Award | Mary Woronov | won |
+| 1974 | Drama Desk Award | Madeline Kahn | won |
+| 1974 | New York Drama Critics' Circle | David Rabe | nominated |
+| 1974 | Theatre World Awards | Mary Woronov | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

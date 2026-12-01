@@ -352,7 +352,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
   - id: "playbill-322890-1955-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1955
     category: "Best Foreign Play"
     result: "won"
@@ -545,7 +545,7 @@ Awards: 3 wins, 0 nominations.
 | --- | --- | --- | --- |
 | 1955 | Actor (Featured Role – Play) | Francis L. Sullivan | won |
 | 1955 | Actress (Featured Role – Play) | Patricia Jessel | won |
-| 1955 | Best Foreign Play | Agatha Christie | won |
+| 1955 | New York Drama Critics' Circle | Agatha Christie | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

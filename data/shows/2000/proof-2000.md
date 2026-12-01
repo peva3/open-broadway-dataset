@@ -1022,7 +1022,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-11530-2001-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -1037,7 +1037,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
   - id: "playbill-11530-2001-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Play"
     result: "won"
@@ -1052,7 +1052,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
   - id: "playbill-11530-2001-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2001
     category: "Distinguished Production of a Play"
     result: "won"
@@ -1067,7 +1067,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
   - id: "playbill-11530-2001-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 2001
     category: "Best American Play"
     result: "won"
@@ -1082,7 +1082,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
   - id: "playbill-11530-2001-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -1097,7 +1097,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
   - id: "playbill-11530-2001-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -1112,7 +1112,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
   - id: "playbill-11530-2001-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 2001
     category: "John Gassner Award"
     result: "won"
@@ -1127,7 +1127,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
   - id: "playbill-11530-2001-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -1142,7 +1142,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
   - id: "playbill-11530-2001-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -1157,7 +1157,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
   - id: "playbill-11530-2001-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2001
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1394,16 +1394,16 @@ Awards: 11 wins, 5 nominations.
 | 2001 | Actress (Featured Role – Play) | Johanna Day | nominated |
 | 2001 | Director (Play) | Daniel Sullivan | won |
 | 2001 | Play | Proof | won |
-| 2001 | Outstanding Actress in a Play | Mary-Louise Parker | won |
-| 2001 | Outstanding Play | David Auburn | won |
-| 2001 | Distinguished Production of a Play | Proof | won |
-| 2001 | Best American Play | David Auburn | won |
-| 2001 | Outstanding New Broadway Play | Proof | won |
-| 2001 | Outstanding Actress in a Play | Mary-Louise Parker | won |
-| 2001 | John Gassner Award | David Auburn | won |
-| 2001 | Outstanding Featured Actor in a Play | Larry Bryggman | nominated |
-| 2001 | Outstanding Director of a Play | Daniel Sullivan | nominated |
-| 2001 | Pulitzer Prize for Drama | David Auburn | won |
+| 2001 | Drama Desk Award | Mary-Louise Parker | won |
+| 2001 | Drama Desk Award | David Auburn | won |
+| 2001 | Drama League | Proof | won |
+| 2001 | New York Drama Critics' Circle | David Auburn | won |
+| 2001 | Outer Critics Circle | Proof | won |
+| 2001 | Outer Critics Circle | Mary-Louise Parker | won |
+| 2001 | Outer Critics Circle | David Auburn | won |
+| 2001 | Outer Critics Circle | Larry Bryggman | nominated |
+| 2001 | Outer Critics Circle | Daniel Sullivan | nominated |
+| 2001 | Pulitzer Prize | David Auburn | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

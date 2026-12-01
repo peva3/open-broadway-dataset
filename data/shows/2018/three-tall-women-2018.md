@@ -402,7 +402,7 @@ synopsis:
   url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
 awards:
   - id: "playbill-332100-2018-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -417,7 +417,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-lighting-design-for-a-play-00"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Lighting Design for a Play"
     result: "nominated"
@@ -432,7 +432,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-costume-design-of-a-play-00"
-    award: "Outstanding Costume Design of a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Costume Design of a Play"
     result: "nominated"
@@ -447,7 +447,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -462,7 +462,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -477,7 +477,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -492,7 +492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -507,7 +507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-01"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -537,7 +537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -552,7 +552,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "won"
@@ -567,7 +567,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -582,7 +582,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-actress-in-a-play-02"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -597,7 +597,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Set Design"
     result: "nominated"
@@ -612,7 +612,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -627,7 +627,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
   - id: "playbill-332100-2018-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -822,22 +822,22 @@ Awards: 5 wins, 11 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2018 | Outstanding Actress in a Play | Laurie Metcalf | nominated |
-| 2018 | Outstanding Lighting Design for a Play | Paul Gallo | nominated |
-| 2018 | Outstanding Costume Design of a Play | Ann Roth | nominated |
-| 2018 | Outstanding Set Design for a Play | Miriam Buether | won |
-| 2018 | Outstanding Director of a Play | Joe Mantello | nominated |
-| 2018 | Outstanding Actress in a Play | Glenda Jackson | won |
-| 2018 | Outstanding Revival of a Play | Scott Rudin | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Scott Rudin | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Joe Mantello | nominated |
-| 2018 | Distinguished Performance | Laurie Metcalf | nominated |
-| 2018 | Distinguished Performance | Glenda Jackson | won |
-| 2018 | Outstanding Featured Actress in a Play | Laurie Metcalf | won |
-| 2018 | Outstanding Actress in a Play | Glenda Jackson | won |
-| 2018 | Outstanding Set Design | Miriam Buether | nominated |
-| 2018 | Outstanding Director of a Play | Joe Mantello | nominated |
-| 2018 | Outstanding Revival of a Play | Scott Rudin | nominated |
+| 2018 | Drama Desk Award | Laurie Metcalf | nominated |
+| 2018 | Drama Desk Award | Paul Gallo | nominated |
+| 2018 | Drama Desk Award | Ann Roth | nominated |
+| 2018 | Drama Desk Award | Miriam Buether | won |
+| 2018 | Drama Desk Award | Joe Mantello | nominated |
+| 2018 | Drama Desk Award | Glenda Jackson | won |
+| 2018 | Drama Desk Award | Scott Rudin | nominated |
+| 2018 | Drama League | Scott Rudin | nominated |
+| 2018 | Drama League | Joe Mantello | nominated |
+| 2018 | Drama League | Laurie Metcalf | nominated |
+| 2018 | Drama League | Glenda Jackson | won |
+| 2018 | Outer Critics Circle | Laurie Metcalf | won |
+| 2018 | Outer Critics Circle | Glenda Jackson | won |
+| 2018 | Outer Critics Circle | Miriam Buether | nominated |
+| 2018 | Outer Critics Circle | Joe Mantello | nominated |
+| 2018 | Outer Critics Circle | Scott Rudin | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

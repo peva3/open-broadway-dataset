@@ -880,7 +880,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-3869-2004-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -895,7 +895,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
   - id: "playbill-3869-2004-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -910,7 +910,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
   - id: "playbill-3869-2004-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Musical"
     result: "nominated"
@@ -925,7 +925,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
   - id: "playbill-3869-2004-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -940,7 +940,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
   - id: "playbill-3869-2004-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -955,7 +955,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
   - id: "playbill-3869-2004-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Music"
     result: "won"
@@ -970,7 +970,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
   - id: "playbill-3869-2004-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -985,7 +985,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
   - id: "playbill-3869-2004-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1000,7 +1000,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
   - id: "playbill-3869-2004-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1015,7 +1015,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
   - id: "playbill-3869-2004-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1030,7 +1030,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
   - id: "playbill-3869-2004-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2004
     category: "Theatre World Award"
     result: "won"
@@ -1323,17 +1323,17 @@ Awards: 3 wins, 14 nominations.
 | 2004 | Director (Musical) | George C. Wolfe | nominated |
 | 2004 | Musical | Caroline, or Change | nominated |
 | 2004 | Original Musical Score | Caroline, or Change | nominated |
-| 2004 | Outstanding Director of a Musical | George C. Wolfe | nominated |
-| 2004 | Outstanding Book of a Musical | Tony Kushner | nominated |
-| 2004 | Outstanding Musical | Caroline, or Change | nominated |
-| 2004 | Outstanding Actress in a Musical | Tonya Pinkins | nominated |
-| 2004 | Outstanding Featured Actress in a Musical | Anika Noni Rose | nominated |
-| 2004 | Outstanding Music | Jeanine Tesori | won |
-| 2004 | Distinguished Production of a Musical | Caroline, or Change | nominated |
-| 2004 | Outstanding New Broadway Musical | Caroline, or Change | nominated |
-| 2004 | Outstanding Director of a Musical | George C. Wolfe | nominated |
-| 2004 | Outstanding Actress in a Musical | Tonya Pinkins | nominated |
-| 2004 | Theatre World Award | Anika Noni Rose | won |
+| 2004 | Drama Desk Award | George C. Wolfe | nominated |
+| 2004 | Drama Desk Award | Tony Kushner | nominated |
+| 2004 | Drama Desk Award | Caroline, or Change | nominated |
+| 2004 | Drama Desk Award | Tonya Pinkins | nominated |
+| 2004 | Drama Desk Award | Anika Noni Rose | nominated |
+| 2004 | Drama Desk Award | Jeanine Tesori | won |
+| 2004 | Drama League | Caroline, or Change | nominated |
+| 2004 | Outer Critics Circle | Caroline, or Change | nominated |
+| 2004 | Outer Critics Circle | George C. Wolfe | nominated |
+| 2004 | Outer Critics Circle | Tonya Pinkins | nominated |
+| 2004 | Theatre World Awards | Anika Noni Rose | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -336,7 +336,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321329-1959-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1959
     category: "Theatre World Award"
     result: "won"
@@ -528,7 +528,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1959 | Theatre World Award | Roger Mollien | won |
+| 1959 | Theatre World Awards | Roger Mollien | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

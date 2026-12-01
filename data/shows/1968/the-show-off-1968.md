@@ -183,7 +183,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322096-1968-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1968
     category: "Outstanding Performance"
     result: "won"
@@ -342,7 +342,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1968 | Outstanding Performance | Helen Hayes | won |
+| 1968 | Outer Critics Circle | Helen Hayes | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

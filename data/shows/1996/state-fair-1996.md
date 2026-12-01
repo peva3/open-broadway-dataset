@@ -875,7 +875,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-7308-1996-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -890,7 +890,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/state-fair-music-box-theatre-vault-0000002579"
   - id: "playbill-7308-1996-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -905,7 +905,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/state-fair-music-box-theatre-vault-0000002579"
   - id: "playbill-7308-1996-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -920,7 +920,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/state-fair-music-box-theatre-vault-0000002579"
   - id: "playbill-7308-1996-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1996
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -935,7 +935,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/state-fair-music-box-theatre-vault-0000002579"
   - id: "playbill-7308-1996-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1244,11 +1244,11 @@ Awards: 0 wins, 7 nominations.
 | --- | --- | --- | --- |
 | 1996 | Actor (Featured Role – Musical) | Scott Wise | nominated |
 | 1996 | Original Musical Score | State Fair | nominated |
-| 1996 | Outstanding Featured Actor in a Musical | Scott Wise | nominated |
-| 1996 | Outstanding Featured Actress in a Musical | Donna McKechnie | nominated |
-| 1996 | Outstanding Featured Actor in a Musical | Ben Wright | nominated |
-| 1996 | Distinguished Production of a Musical | State Fair | nominated |
-| 1996 | Outstanding New Broadway Musical | State Fair | nominated |
+| 1996 | Drama Desk Award | Scott Wise | nominated |
+| 1996 | Drama Desk Award | Donna McKechnie | nominated |
+| 1996 | Drama Desk Award | Ben Wright | nominated |
+| 1996 | Drama League | State Fair | nominated |
+| 1996 | Outer Critics Circle | State Fair | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

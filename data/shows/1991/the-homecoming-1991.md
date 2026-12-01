@@ -228,7 +228,7 @@ synopsis:
   url: "https://playbill.com/production/the-homecoming-criterion-center-stage-right-vault-0000003840"
 awards:
   - id: "playbill-11533-1992-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1992
     category: "Theatre World Award"
     result: "won"
@@ -420,7 +420,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1992 | Theatre World Award | Lindsay Crouse | won |
+| 1992 | Theatre World Awards | Lindsay Crouse | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

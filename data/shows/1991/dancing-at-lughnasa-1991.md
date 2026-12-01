@@ -715,7 +715,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-323995-1992-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -730,7 +730,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
   - id: "playbill-323995-1992-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Director of a Play"
     result: "won"
@@ -745,7 +745,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
   - id: "playbill-323995-1992-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Set Design"
     result: "nominated"
@@ -760,7 +760,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
   - id: "playbill-323995-1992-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -775,7 +775,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
   - id: "playbill-323995-1992-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding New Play"
     result: "nominated"
@@ -790,7 +790,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
   - id: "playbill-323995-1992-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1992
     category: "Best Play"
     result: "won"
@@ -805,7 +805,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
   - id: "playbill-323995-1992-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -820,7 +820,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
   - id: "playbill-323995-1992-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Set Design"
     result: "nominated"
@@ -835,7 +835,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
   - id: "playbill-323995-1992-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -850,7 +850,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
   - id: "playbill-323995-1992-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -865,7 +865,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
   - id: "playbill-323995-1992-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Director"
     result: "won"
@@ -880,7 +880,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
   - id: "playbill-323995-1992-theatre-world-special-award-00"
-    award: "Theatre World Special Award"
+    award: "Theatre World Awards"
     year: 1992
     category: "Theatre World Special Award"
     result: "won"
@@ -1104,18 +1104,18 @@ Awards: 9 wins, 11 nominations.
 | 1992 | Director (Play) | Patrick Mason | won |
 | 1992 | Play | Dancing at Lughnasa | won |
 | 1992 | Scenic Designer | Joe Vanek | nominated |
-| 1992 | Outstanding Lighting Design | Trevor Dawson | nominated |
-| 1992 | Outstanding Director of a Play | Patrick Mason | won |
-| 1992 | Outstanding Set Design | Joe Vanek | nominated |
-| 1992 | Outstanding Ensemble Performance | Catherine Byrne | won |
-| 1992 | Outstanding New Play | Brian Friel | nominated |
-| 1992 | Best Play | Brian Friel | won |
-| 1992 | Outstanding New Broadway Play | Dancing at Lughnasa | won |
-| 1992 | Outstanding Set Design | Joe Vanek | nominated |
-| 1992 | Outstanding Costume Design | Joe Vanek | nominated |
-| 1992 | Outstanding Lighting Design | Trevor Dawson | nominated |
-| 1992 | Outstanding Director | Patrick Mason | won |
-| 1992 | Theatre World Special Award | Dancing at Lughnasa | won |
+| 1992 | Drama Desk Award | Trevor Dawson | nominated |
+| 1992 | Drama Desk Award | Patrick Mason | won |
+| 1992 | Drama Desk Award | Joe Vanek | nominated |
+| 1992 | Drama Desk Award | Catherine Byrne | won |
+| 1992 | Drama Desk Award | Brian Friel | nominated |
+| 1992 | New York Drama Critics' Circle | Brian Friel | won |
+| 1992 | Outer Critics Circle | Dancing at Lughnasa | won |
+| 1992 | Outer Critics Circle | Joe Vanek | nominated |
+| 1992 | Outer Critics Circle | Joe Vanek | nominated |
+| 1992 | Outer Critics Circle | Trevor Dawson | nominated |
+| 1992 | Outer Critics Circle | Patrick Mason | won |
+| 1992 | Theatre World Awards | Dancing at Lughnasa | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

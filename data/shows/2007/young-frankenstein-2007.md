@@ -1302,7 +1302,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1317,7 +1317,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1332,7 +1332,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1347,7 +1347,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1362,7 +1362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1377,7 +1377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1392,7 +1392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1407,7 +1407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1422,7 +1422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1437,7 +1437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1452,7 +1452,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1467,7 +1467,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1482,7 +1482,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1497,7 +1497,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1512,7 +1512,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1527,7 +1527,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1542,7 +1542,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-03"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1557,7 +1557,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1572,7 +1572,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
   - id: "playbill-7969-2008-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding New Score"
     result: "nominated"
@@ -1941,25 +1941,25 @@ Awards: 1 win, 21 nominations.
 | 2008 | Actor (Featured Role – Musical) | Christopher Fitzgerald | nominated |
 | 2008 | Actress (Featured Role – Musical) | Andrea Martin | nominated |
 | 2008 | Scenic Design (Musical) | Robin Wagner | nominated |
-| 2008 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | nominated |
-| 2008 | Outstanding Featured Actress in a Musical | Andrea Martin | nominated |
-| 2008 | Outstanding Choreography | Susan Stroman | nominated |
-| 2008 | Outstanding Costume Design | William Ivey Long | nominated |
-| 2008 | Outstanding Featured Actor in a Musical | Shuler Hensley | nominated |
-| 2008 | Outstanding Lyrics | Mel Brooks | nominated |
-| 2008 | Outstanding Orchestrations | Doug Besterman | nominated |
-| 2008 | Outstanding Set Design for a Musical | Robin Wagner | nominated |
-| 2008 | Distinguished Production of a Musical | Young Frankenstein | nominated |
-| 2008 | Outstanding Featured Actor in a Musical | Shuler Hensley | nominated |
-| 2008 | Outstanding Director of a Musical | Susan Stroman | nominated |
-| 2008 | Outstanding Choreographer | Susan Stroman | nominated |
-| 2008 | Outstanding Set Design | Robin Wagner | nominated |
-| 2008 | Outstanding Costume Design | William Ivey Long | nominated |
-| 2008 | Outstanding Lighting Design | Peter Kaczorowski | nominated |
-| 2008 | Outstanding Actor in a Musical | Roger Bart | nominated |
-| 2008 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | nominated |
-| 2008 | Outstanding New Broadway Musical | Young Frankenstein | won |
-| 2008 | Outstanding New Score | Young Frankenstein | nominated |
+| 2008 | Drama Desk Award | Christopher Fitzgerald | nominated |
+| 2008 | Drama Desk Award | Andrea Martin | nominated |
+| 2008 | Drama Desk Award | Susan Stroman | nominated |
+| 2008 | Drama Desk Award | William Ivey Long | nominated |
+| 2008 | Drama Desk Award | Shuler Hensley | nominated |
+| 2008 | Drama Desk Award | Mel Brooks | nominated |
+| 2008 | Drama Desk Award | Doug Besterman | nominated |
+| 2008 | Drama Desk Award | Robin Wagner | nominated |
+| 2008 | Drama League | Young Frankenstein | nominated |
+| 2008 | Outer Critics Circle | Shuler Hensley | nominated |
+| 2008 | Outer Critics Circle | Susan Stroman | nominated |
+| 2008 | Outer Critics Circle | Susan Stroman | nominated |
+| 2008 | Outer Critics Circle | Robin Wagner | nominated |
+| 2008 | Outer Critics Circle | William Ivey Long | nominated |
+| 2008 | Outer Critics Circle | Peter Kaczorowski | nominated |
+| 2008 | Outer Critics Circle | Roger Bart | nominated |
+| 2008 | Outer Critics Circle | Christopher Fitzgerald | nominated |
+| 2008 | Outer Critics Circle | Young Frankenstein | won |
+| 2008 | Outer Critics Circle | Young Frankenstein | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

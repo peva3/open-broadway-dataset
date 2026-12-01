@@ -593,7 +593,7 @@ synopsis:
   url: "https://playbill.com/production/abe-lincoln-in-illinois-plymouth-theatre-vault-0000009665"
 awards:
   - id: "playbill-314047-1939-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1939
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -830,7 +830,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1939 | Pulitzer Prize for Drama | Robert E. Sherwood | won |
+| 1939 | Pulitzer Prize | Robert E. Sherwood | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

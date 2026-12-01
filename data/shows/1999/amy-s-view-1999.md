@@ -375,7 +375,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-311801-1999-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -390,7 +390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
   - id: "playbill-311801-1999-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 1999
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -405,7 +405,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
   - id: "playbill-311801-1999-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1999
     category: "Special Citation"
     result: "won"
@@ -420,7 +420,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
   - id: "playbill-311801-1999-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -435,7 +435,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
   - id: "playbill-311801-1999-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -450,7 +450,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
   - id: "playbill-311801-1999-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -465,7 +465,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
   - id: "playbill-311801-1999-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -672,13 +672,13 @@ Awards: 2 wins, 7 nominations.
 | --- | --- | --- | --- |
 | 1999 | Actress (Play) | Judi Dench | won |
 | 1999 | Actress (Featured Role – Play) | Samantha Bond | nominated |
-| 1999 | Outstanding Actress in a Play | Judi Dench | nominated |
-| 1999 | Distinguished Production of a Play | Amy's View | nominated |
-| 1999 | Special Citation | David Hare | won |
-| 1999 | Outstanding New Broadway Play | Amy's View | nominated |
-| 1999 | Outstanding Actress in a Play | Judi Dench | nominated |
-| 1999 | Outstanding Featured Actress in a Play | Samantha Bond | nominated |
-| 1999 | Outstanding Featured Actor in a Play | Tate Donovan | nominated |
+| 1999 | Drama Desk Award | Judi Dench | nominated |
+| 1999 | Drama League | Amy's View | nominated |
+| 1999 | New York Drama Critics' Circle | David Hare | won |
+| 1999 | Outer Critics Circle | Amy's View | nominated |
+| 1999 | Outer Critics Circle | Judi Dench | nominated |
+| 1999 | Outer Critics Circle | Samantha Bond | nominated |
+| 1999 | Outer Critics Circle | Tate Donovan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -225,7 +225,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-323724-1980-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Set Design"
     result: "nominated"
@@ -240,7 +240,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-ought-to-be-in-pictures-eugene-oneill-theatre-vault-0000004716"
   - id: "playbill-323724-1980-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1980
     category: "Theatre World Award"
     result: "won"
@@ -424,8 +424,8 @@ Awards: 2 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1980 | Actress (Featured Role – Play) | Dinah Manoff | won |
-| 1980 | Outstanding Set Design | David Jenkins | nominated |
-| 1980 | Theatre World Award | Dinah Manoff | won |
+| 1980 | Drama Desk Award | David Jenkins | nominated |
+| 1980 | Theatre World Awards | Dinah Manoff | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

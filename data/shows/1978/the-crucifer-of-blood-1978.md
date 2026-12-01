@@ -405,7 +405,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-323377-1979-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Set Design"
     result: "won"
@@ -420,7 +420,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucifer-of-blood-helen-hayes-theatre-vault-0000004470"
   - id: "playbill-323377-1979-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Lighting Design"
     result: "won"
@@ -435,7 +435,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucifer-of-blood-helen-hayes-theatre-vault-0000004470"
   - id: "playbill-323377-1979-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1979
     category: "Outstanding Set Design"
     result: "won"
@@ -650,9 +650,9 @@ Awards: 4 wins, 3 nominations.
 | 1979 | Director (Play) | Paul Giovanni | nominated |
 | 1979 | Lighting Designer | Roger Morgan | won |
 | 1979 | Scenic Designer | John Wulp | nominated |
-| 1979 | Outstanding Set Design | John Wulp | won |
-| 1979 | Outstanding Lighting Design | Roger Morgan | won |
-| 1979 | Outstanding Set Design | John Wulp | won |
+| 1979 | Drama Desk Award | John Wulp | won |
+| 1979 | Drama Desk Award | Roger Morgan | won |
+| 1979 | Outer Critics Circle | John Wulp | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

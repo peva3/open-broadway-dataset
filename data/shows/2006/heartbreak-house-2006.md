@@ -440,7 +440,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11375-2007-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -670,7 +670,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2007 | Actress (Play) | Swoosie Kurtz | nominated |
 | 2007 | Costume Design (Play) | Jane Greenwood | nominated |
-| 2007 | Outstanding Featured Actress in a Play | Lily Rabe | nominated |
+| 2007 | Outer Critics Circle | Lily Rabe | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

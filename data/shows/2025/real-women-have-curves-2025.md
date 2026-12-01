@@ -662,7 +662,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -677,7 +677,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Choreography"
     result: "nominated"
@@ -692,7 +692,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Music"
     result: "nominated"
@@ -707,7 +707,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Music"
     result: "nominated"
@@ -722,7 +722,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -737,7 +737,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -752,7 +752,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -767,7 +767,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-production-of-a-musical-03"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -782,7 +782,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -797,7 +797,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -812,7 +812,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -827,7 +827,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -842,7 +842,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -857,7 +857,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1101,20 +1101,20 @@ Awards: 0 wins, 16 nominations.
 | --- | --- | --- | --- |
 | 2025 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Real Women Have Curves: The Musical | nominated |
 | 2025 | Best Performance by an Actress in a Featured Role in a Musical | Justina Machado | nominated |
-| 2025 | Outstanding Lead Performance in a Musical | Tatianna Córdoba | nominated |
-| 2025 | Outstanding Choreography | Sergio Trujillo | nominated |
-| 2025 | Outstanding Music | Joy Huerta | nominated |
-| 2025 | Outstanding Music | Benjamin Velez | nominated |
-| 2025 | Outstanding Production of a Musical | Lisa Loomer | nominated |
-| 2025 | Outstanding Production of a Musical | Nell Benjamin | nominated |
-| 2025 | Outstanding Production of a Musical | Joy Huerta | nominated |
-| 2025 | Outstanding Production of a Musical | Benjamin Velez | nominated |
-| 2025 | Outstanding Direction of a Musical | Sergio Trujillo | nominated |
-| 2025 | Distinguished Performance | Tatianna Córdoba | nominated |
-| 2025 | Distinguished Performance | Justina Machado | nominated |
-| 2025 | Outstanding New Broadway Musical | Real Women Have Curves | nominated |
-| 2025 | Outstanding Costume Design | Wilberth Gonzalez | nominated |
-| 2025 | Outstanding Costume Design | Paloma Young | nominated |
+| 2025 | Drama Desk Award | Tatianna Córdoba | nominated |
+| 2025 | Drama Desk Award | Sergio Trujillo | nominated |
+| 2025 | Drama Desk Award | Joy Huerta | nominated |
+| 2025 | Drama Desk Award | Benjamin Velez | nominated |
+| 2025 | Drama League | Lisa Loomer | nominated |
+| 2025 | Drama League | Nell Benjamin | nominated |
+| 2025 | Drama League | Joy Huerta | nominated |
+| 2025 | Drama League | Benjamin Velez | nominated |
+| 2025 | Drama League | Sergio Trujillo | nominated |
+| 2025 | Drama League | Tatianna Córdoba | nominated |
+| 2025 | Drama League | Justina Machado | nominated |
+| 2025 | Outer Critics Circle | Real Women Have Curves | nominated |
+| 2025 | Outer Critics Circle | Wilberth Gonzalez | nominated |
+| 2025 | Outer Critics Circle | Paloma Young | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

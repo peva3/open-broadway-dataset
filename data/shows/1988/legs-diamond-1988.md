@@ -948,7 +948,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-5558-1989-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1269,7 +1269,7 @@ Awards: 0 wins, 4 nominations.
 | 1989 | Actress (Featured Role – Musical) | Julie Wilson | nominated |
 | 1989 | Choreographer | Alan Johnson | nominated |
 | 1989 | Costume Designer | Willa Kim | nominated |
-| 1989 | Outstanding Costume Design | Willa Kim | nominated |
+| 1989 | Drama Desk Award | Willa Kim | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

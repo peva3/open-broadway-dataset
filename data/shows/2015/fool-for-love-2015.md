@@ -324,7 +324,7 @@ synopsis:
   url: "https://playbill.com/productions/fool-for-love-samuel-j-friedman-theatre-vault-0000014113"
 awards:
   - id: "playbill-331169-2016-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -530,7 +530,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2016 | Outstanding Revival of a Play | Fool For Love | nominated |
+| 2016 | Outer Critics Circle | Fool For Love | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

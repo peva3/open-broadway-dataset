@@ -196,7 +196,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323567-1976-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1976
     category: "Outstanding Performance"
     result: "won"
@@ -367,7 +367,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1976 | Outstanding Performance | Vanessa Redgrave | won |
+| 1976 | Outer Critics Circle | Vanessa Redgrave | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

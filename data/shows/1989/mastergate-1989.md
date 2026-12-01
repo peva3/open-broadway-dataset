@@ -411,7 +411,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-312408-1990-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Special Award"
     result: "won"
@@ -426,7 +426,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mastergate-criterion-center-stage-right-vault-0000003842"
   - id: "playbill-312408-1990-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1990
     category: "Theatre World Award"
     result: "won"
@@ -638,8 +638,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1990 | Special Award | Larry Gelbart | won |
-| 1990 | Theatre World Award | Daniel von Bargen | won |
+| 1990 | Outer Critics Circle | Larry Gelbart | won |
+| 1990 | Theatre World Awards | Daniel von Bargen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

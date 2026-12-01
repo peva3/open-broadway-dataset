@@ -354,7 +354,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11481-2004-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -577,7 +577,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2004 | Outstanding Lighting Design | Donald Holder | nominated |
+| 2004 | Drama Desk Award | Donald Holder | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

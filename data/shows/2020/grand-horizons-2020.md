@@ -316,7 +316,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
   - id: "playbill-333249-2020-outstanding-scenic-design-for-a-play-00"
-    award: "Outstanding Scenic Design for a Play"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Scenic Design for a Play"
     result: "won"
@@ -331,7 +331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-horizonshelen-hayes-theater-2019-2020"
   - id: "playbill-333249-2020-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -346,7 +346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grand-horizonshelen-hayes-theater-2019-2020"
   - id: "playbill-333249-2020-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -539,9 +539,9 @@ Awards: 1 win, 4 nominations.
 | --- | --- | --- | --- |
 | 2020 | Best Play | Grand Horizons | nominated |
 | 2020 | Best Performance by an Actress in a Featured Role in a Play | Jane Alexander | nominated |
-| 2020 | Outstanding Scenic Design for a Play | Clint Ramos | won |
-| 2020 | Outstanding Production of a Play | Bess Wohl | nominated |
-| 2020 | Distinguished Performance | Michael Urie | nominated |
+| 2020 | Drama Desk Award | Clint Ramos | won |
+| 2020 | Drama League | Bess Wohl | nominated |
+| 2020 | Drama League | Michael Urie | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

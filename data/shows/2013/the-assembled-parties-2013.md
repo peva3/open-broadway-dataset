@@ -467,7 +467,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330460-2013-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Play"
     result: "nominated"
@@ -482,7 +482,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
   - id: "playbill-330460-2013-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -497,7 +497,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
   - id: "playbill-330460-2013-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -512,7 +512,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
   - id: "playbill-330460-2013-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Set Design"
     result: "nominated"
@@ -527,7 +527,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
   - id: "playbill-330460-2013-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -542,7 +542,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
   - id: "playbill-330460-2013-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -759,12 +759,12 @@ Awards: 2 wins, 7 nominations.
 | 2013 | Actress (Featured Role – Play) | Judith Light | won |
 | 2013 | Play | The Assembled Parties | nominated |
 | 2013 | Scenic Design (Play) | Santo Loquasto | nominated |
-| 2013 | Outstanding Play | The Assembled Parties | nominated |
-| 2013 | Outstanding Director of a Play | Lynne Meadow | nominated |
-| 2013 | Outstanding Featured Actress in a Play | Judith Light | won |
-| 2013 | Outstanding Set Design | Santo Loquasto | nominated |
-| 2013 | Distinguished Production of a Play | The Assembled Parties | nominated |
-| 2013 | Outstanding Featured Actress in a Play | Judith Light | nominated |
+| 2013 | Drama Desk Award | The Assembled Parties | nominated |
+| 2013 | Drama Desk Award | Lynne Meadow | nominated |
+| 2013 | Drama Desk Award | Judith Light | won |
+| 2013 | Drama Desk Award | Santo Loquasto | nominated |
+| 2013 | Drama League | The Assembled Parties | nominated |
+| 2013 | Outer Critics Circle | Judith Light | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

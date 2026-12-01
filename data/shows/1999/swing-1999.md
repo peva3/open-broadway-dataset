@@ -1157,7 +1157,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-7450-2000-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1172,7 +1172,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
   - id: "playbill-7450-2000-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1187,7 +1187,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
   - id: "playbill-7450-2000-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Musical"
     result: "nominated"
@@ -1202,7 +1202,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
   - id: "playbill-7450-2000-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2000
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1217,7 +1217,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
   - id: "playbill-7450-2000-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1232,7 +1232,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
   - id: "playbill-7450-2000-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1247,7 +1247,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
   - id: "playbill-7450-2000-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2000
     category: "Theatre World Award"
     result: "won"
@@ -1262,7 +1262,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
   - id: "playbill-7450-2000-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2000
     category: "Theatre World Award"
     result: "won"
@@ -1624,14 +1624,14 @@ Awards: 2 wins, 12 nominations.
 | 2000 | Director (Musical) | Lynne Taylor-Corbett | nominated |
 | 2000 | Musical | Swing! | nominated |
 | 2000 | Orchestrations | Harold Wheeler | nominated |
-| 2000 | Outstanding Orchestrations | Harold Wheeler | nominated |
-| 2000 | Outstanding Choreography | Lynne Taylor-Corbett | nominated |
-| 2000 | Outstanding Musical | Swing! | nominated |
-| 2000 | Distinguished Production of a Musical | Swing! | nominated |
-| 2000 | Outstanding Choreography | Lynne Taylor-Corbett | nominated |
-| 2000 | Outstanding New Broadway Musical | Swing! | nominated |
-| 2000 | Theatre World Award | Ann Hampton Callaway | won |
-| 2000 | Theatre World Award | Everett Bradley | won |
+| 2000 | Drama Desk Award | Harold Wheeler | nominated |
+| 2000 | Drama Desk Award | Lynne Taylor-Corbett | nominated |
+| 2000 | Drama Desk Award | Swing! | nominated |
+| 2000 | Drama League | Swing! | nominated |
+| 2000 | Outer Critics Circle | Lynne Taylor-Corbett | nominated |
+| 2000 | Outer Critics Circle | Swing! | nominated |
+| 2000 | Theatre World Awards | Ann Hampton Callaway | won |
+| 2000 | Theatre World Awards | Everett Bradley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

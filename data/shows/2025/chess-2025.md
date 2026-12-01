@@ -986,7 +986,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-chess-2025-10-19-2026-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1001,7 +1001,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-broadway-imperial-theatre-2025"
   - id: "playbill-pb-chess-2025-10-19-2026-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -1016,7 +1016,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-broadway-imperial-theatre-2025"
   - id: "playbill-pb-chess-2025-10-19-2026-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1031,7 +1031,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-broadway-imperial-theatre-2025"
   - id: "playbill-pb-chess-2025-10-19-2026-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1046,7 +1046,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-broadway-imperial-theatre-2025"
   - id: "playbill-pb-chess-2025-10-19-2026-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -1061,7 +1061,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-broadway-imperial-theatre-2025"
   - id: "playbill-pb-chess-2025-10-19-2026-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1076,7 +1076,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-broadway-imperial-theatre-2025"
   - id: "playbill-pb-chess-2025-10-19-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -1091,7 +1091,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-broadway-imperial-theatre-2025"
   - id: "playbill-pb-chess-2025-10-19-2026-outstanding-revival-of-a-musical-02"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1106,7 +1106,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-broadway-imperial-theatre-2025"
   - id: "playbill-pb-chess-2025-10-19-2026-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1373,15 +1373,15 @@ Awards: 0 wins, 14 nominations.
 | 2026 | Best Performance by an Actress in a Featured Role in a Musical | Hannah Cruz | nominated |
 | 2026 | Best Lighting Design of a Musical | Kevin Adams | nominated |
 | 2026 | Best Orchestrations | Brian Usifer | nominated |
-| 2026 | Outstanding Choreography in a Broadway Show | Lorin Latarro | nominated |
-| 2026 | Outstanding Dancer in a Broadway Show | Sarah Meahl | nominated |
-| 2026 | Outstanding Ensemble in a Broadway Show | Chess | nominated |
-| 2026 | Outstanding Revival of a Musical | Chess | nominated |
-| 2026 | Outstanding Lead Performance in a Musical | Nicholas Christopher | nominated |
-| 2026 | Outstanding Revival of a Musical | Chess | nominated |
-| 2026 | Distinguished Performance | Nicholas Christopher | nominated |
-| 2026 | Outstanding Revival of a Musical | Chess | nominated |
-| 2026 | Outstanding Lead Performer in a Broadway Musical | Nicholas Christopher | nominated |
+| 2026 | Chita Rivera Awards | Lorin Latarro | nominated |
+| 2026 | Chita Rivera Awards | Sarah Meahl | nominated |
+| 2026 | Chita Rivera Awards | Chess | nominated |
+| 2026 | Drama Desk Award | Chess | nominated |
+| 2026 | Drama Desk Award | Nicholas Christopher | nominated |
+| 2026 | Drama League | Chess | nominated |
+| 2026 | Drama League | Nicholas Christopher | nominated |
+| 2026 | Outer Critics Circle | Chess | nominated |
+| 2026 | Outer Critics Circle | Nicholas Christopher | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -3633,7 +3633,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-4978-2003-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Musical"
     result: "won"
@@ -3648,7 +3648,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Orchestrations"
     result: "won"
@@ -3663,7 +3663,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -3678,7 +3678,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -3693,7 +3693,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Choreography"
     result: "nominated"
@@ -3708,7 +3708,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -3723,7 +3723,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -3738,7 +3738,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -3753,7 +3753,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -3768,7 +3768,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -3783,7 +3783,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -3798,7 +3798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Music"
     result: "won"
@@ -3813,7 +3813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Lyrics"
     result: "won"
@@ -3828,7 +3828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Lyrics"
     result: "won"
@@ -3843,7 +3843,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -3858,7 +3858,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Costume Design"
     result: "won"
@@ -3873,7 +3873,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama League"
     year: 2003
     category: "Outstanding Performance"
     result: "won"
@@ -3888,7 +3888,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -3903,7 +3903,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Drama League"
     year: 2003
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -3918,7 +3918,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2003
     category: "Best Musical"
     result: "won"
@@ -3933,7 +3933,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2003
     category: "Best Musical"
     result: "won"
@@ -3948,7 +3948,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2003
     category: "Best Musical"
     result: "won"
@@ -3963,7 +3963,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-best-musical-03"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2003
     category: "Best Musical"
     result: "won"
@@ -3978,7 +3978,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -3993,7 +3993,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -4008,7 +4008,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-new-broadway-musical-01"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -4023,7 +4023,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-03"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -4038,7 +4038,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-04"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -4053,7 +4053,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -4068,7 +4068,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -4083,7 +4083,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -4098,7 +4098,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Costume Design"
     result: "won"
@@ -4113,7 +4113,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -4128,7 +4128,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Set Design"
     result: "nominated"
@@ -4143,7 +4143,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Choreography"
     result: "nominated"
@@ -4158,7 +4158,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2003
     category: "Theatre World Award"
     result: "won"
@@ -4173,7 +4173,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
   - id: "playbill-4978-2003-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2003
     category: "Theatre World Award"
     result: "won"
@@ -4691,43 +4691,43 @@ Awards: 33 wins, 17 nominations.
 | 2003 | Orchestrations | Harold Wheeler | nominated |
 | 2003 | Original Musical Score | Hairspray | won |
 | 2003 | Scenic Designer | David Rockwell | nominated |
-| 2003 | Outstanding Musical | Hairspray | won |
-| 2003 | Outstanding Orchestrations | Harold Wheeler | won |
-| 2003 | Outstanding Book of a Musical | Mark O'Donnell | won |
-| 2003 | Outstanding Book of a Musical | Thomas Meehan | won |
-| 2003 | Outstanding Choreography | Jerry Mitchell | nominated |
-| 2003 | Outstanding Director of a Musical | Jack O'Brien | won |
-| 2003 | Outstanding Featured Actor in a Musical | Corey Reynolds | nominated |
-| 2003 | Outstanding Featured Actor in a Musical | Dick Latessa | won |
-| 2003 | Outstanding Actress in a Musical | Marissa Jaret Winokur | won |
-| 2003 | Outstanding Actor in a Musical | Harvey Fierstein | won |
-| 2003 | Outstanding Set Design for a Musical | David Rockwell | nominated |
-| 2003 | Outstanding Music | Marc Shaiman | won |
-| 2003 | Outstanding Lyrics | Scott Wittman | won |
-| 2003 | Outstanding Lyrics | Marc Shaiman | won |
-| 2003 | Outstanding Featured Actress in a Musical | Kerry Butler | nominated |
-| 2003 | Outstanding Costume Design | William Ivey Long | won |
-| 2003 | Outstanding Performance | Harvey Fierstein | won |
-| 2003 | Distinguished Production of a Musical | Hairspray | won |
-| 2003 | Outstanding New Broadway Musical | Hairspray | won |
-| 2003 | Best Musical | Scott Wittman | won |
-| 2003 | Best Musical | Marc Shaiman | won |
-| 2003 | Best Musical | Mark O'Donnell | won |
-| 2003 | Best Musical | Thomas Meehan | won |
-| 2003 | Outstanding Featured Actress in a Musical | Kerry Butler | nominated |
-| 2003 | Outstanding Featured Actor in a Musical | Corey Reynolds | nominated |
-| 2003 | Outstanding New Broadway Musical | Hairspray | won |
-| 2003 | Outstanding Featured Actor in a Musical | Matthew Morrison | nominated |
-| 2003 | Outstanding Featured Actor in a Musical | Dick Latessa | nominated |
-| 2003 | Outstanding Actress in a Musical | Marissa Jaret Winokur | won |
-| 2003 | Outstanding Actor in a Musical | Harvey Fierstein | nominated |
-| 2003 | Outstanding Lighting Design | Kenneth Posner | nominated |
-| 2003 | Outstanding Costume Design | William Ivey Long | won |
-| 2003 | Outstanding Director of a Musical | Jack O'Brien | won |
-| 2003 | Outstanding Set Design | David Rockwell | nominated |
-| 2003 | Outstanding Choreography | Jerry Mitchell | nominated |
-| 2003 | Theatre World Award | Marissa Jaret Winokur | won |
-| 2003 | Theatre World Award | Jackie Hoffman | won |
+| 2003 | Drama Desk Award | Hairspray | won |
+| 2003 | Drama Desk Award | Harold Wheeler | won |
+| 2003 | Drama Desk Award | Mark O'Donnell | won |
+| 2003 | Drama Desk Award | Thomas Meehan | won |
+| 2003 | Drama Desk Award | Jerry Mitchell | nominated |
+| 2003 | Drama Desk Award | Jack O'Brien | won |
+| 2003 | Drama Desk Award | Corey Reynolds | nominated |
+| 2003 | Drama Desk Award | Dick Latessa | won |
+| 2003 | Drama Desk Award | Marissa Jaret Winokur | won |
+| 2003 | Drama Desk Award | Harvey Fierstein | won |
+| 2003 | Drama Desk Award | David Rockwell | nominated |
+| 2003 | Drama Desk Award | Marc Shaiman | won |
+| 2003 | Drama Desk Award | Scott Wittman | won |
+| 2003 | Drama Desk Award | Marc Shaiman | won |
+| 2003 | Drama Desk Award | Kerry Butler | nominated |
+| 2003 | Drama Desk Award | William Ivey Long | won |
+| 2003 | Drama League | Harvey Fierstein | won |
+| 2003 | Drama League | Hairspray | won |
+| 2003 | Drama League | Hairspray | won |
+| 2003 | New York Drama Critics' Circle | Scott Wittman | won |
+| 2003 | New York Drama Critics' Circle | Marc Shaiman | won |
+| 2003 | New York Drama Critics' Circle | Mark O'Donnell | won |
+| 2003 | New York Drama Critics' Circle | Thomas Meehan | won |
+| 2003 | Outer Critics Circle | Kerry Butler | nominated |
+| 2003 | Outer Critics Circle | Corey Reynolds | nominated |
+| 2003 | Outer Critics Circle | Hairspray | won |
+| 2003 | Outer Critics Circle | Matthew Morrison | nominated |
+| 2003 | Outer Critics Circle | Dick Latessa | nominated |
+| 2003 | Outer Critics Circle | Marissa Jaret Winokur | won |
+| 2003 | Outer Critics Circle | Harvey Fierstein | nominated |
+| 2003 | Outer Critics Circle | Kenneth Posner | nominated |
+| 2003 | Outer Critics Circle | William Ivey Long | won |
+| 2003 | Outer Critics Circle | Jack O'Brien | won |
+| 2003 | Outer Critics Circle | David Rockwell | nominated |
+| 2003 | Outer Critics Circle | Jerry Mitchell | nominated |
+| 2003 | Theatre World Awards | Marissa Jaret Winokur | won |
+| 2003 | Theatre World Awards | Jackie Hoffman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

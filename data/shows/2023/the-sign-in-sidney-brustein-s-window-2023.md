@@ -424,7 +424,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-thesigninsidneybrusteinswindow-2023-04-30-2023-outstanding-featured-performance-in-a-play-00"
-    award: "Outstanding Featured Performance in a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Featured Performance in a Play"
     result: "won"
@@ -439,7 +439,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023"
   - id: "playbill-pb-thesigninsidneybrusteinswindow-2023-04-30-2023-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -454,7 +454,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023"
   - id: "playbill-pb-thesigninsidneybrusteinswindow-2023-04-30-2023-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -469,7 +469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023"
   - id: "playbill-pb-thesigninsidneybrusteinswindow-2023-04-30-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -484,7 +484,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023"
   - id: "playbill-pb-thesigninsidneybrusteinswindow-2023-04-30-2023-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -676,11 +676,11 @@ Awards: 3 wins, 4 nominations.
 | --- | --- | --- | --- |
 | 2023 | Best Revival of a Play | The Sign in Sidney Brustein's Window | nominated |
 | 2023 | Best Performance by an Actress in a Featured Role in a Play | Miriam Silverman | won |
-| 2023 | Outstanding Featured Performance in a Play | Miriam Silverman | won |
-| 2023 | Outstanding Revival of a Play | The Sign in Sidney Brustein's Window | nominated |
-| 2023 | Outstanding Direction of a Play | Anne Kauffman | won |
-| 2023 | Distinguished Performance | Rachel Brosnahan | nominated |
-| 2023 | Distinguished Performance | Oscar Isaac | nominated |
+| 2023 | Drama Desk Award | Miriam Silverman | won |
+| 2023 | Drama League | The Sign in Sidney Brustein's Window | nominated |
+| 2023 | Drama League | Anne Kauffman | won |
+| 2023 | Drama League | Rachel Brosnahan | nominated |
+| 2023 | Drama League | Oscar Isaac | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

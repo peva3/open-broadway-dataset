@@ -3046,7 +3046,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332678-2019-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -3061,7 +3061,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Choreography in a Broadway Show"
     result: "won"
@@ -3076,7 +3076,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -3091,7 +3091,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -3106,7 +3106,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-sound-design-of-a-musical-01"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -3121,7 +3121,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-costume-design-for-a-musical-00"
-    award: "Outstanding Costume Design for a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Costume Design for a Musical"
     result: "nominated"
@@ -3136,7 +3136,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -3151,7 +3151,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -3166,7 +3166,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -3181,7 +3181,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Lighting Design for a Musical"
     result: "won"
@@ -3196,7 +3196,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Choreography"
     result: "nominated"
@@ -3211,7 +3211,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -3226,7 +3226,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -3241,7 +3241,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -3256,7 +3256,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -3271,7 +3271,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Score"
     result: "won"
@@ -3286,7 +3286,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -3301,7 +3301,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -3316,7 +3316,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -3331,7 +3331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -3346,7 +3346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -3361,7 +3361,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -3376,7 +3376,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -3391,7 +3391,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -3406,7 +3406,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Lighting Design"
     result: "won"
@@ -3421,7 +3421,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -3436,7 +3436,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-sound-design-01"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -3451,7 +3451,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
   - id: "playbill-332678-2019-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -3816,34 +3816,34 @@ Awards: 21 wins, 21 nominations.
 | 2019 | Best Direction of a Musical | Rachel Chavkin | won |
 | 2019 | Best Choreography | David Neumann | nominated |
 | 2019 | Best Orchestrations | Michael Chorney and Todd Sickafoose | won |
-| 2019 | Outstanding Female Dancer in a Broadway Show | Amber Gray | nominated |
-| 2019 | Outstanding Choreography in a Broadway Show | David Neumann | won |
-| 2019 | Outstanding Ensemble in a Broadway Show | Hadestown | nominated |
-| 2019 | Outstanding Sound Design of a Musical | Nevin Steinberg | won |
-| 2019 | Outstanding Sound Design of a Musical | Jessica Paz | won |
-| 2019 | Outstanding Costume Design for a Musical | Michael Krass | nominated |
-| 2019 | Outstanding Set Design for a Musical | Rachel Hauck | nominated |
-| 2019 | Outstanding Featured Actor in a Musical | André De Shields | won |
-| 2019 | Outstanding Director of a Musical | Rachel Chavkin | won |
-| 2019 | Outstanding Lighting Design for a Musical | Bradley King | won |
-| 2019 | Outstanding Choreography | David Neumann | nominated |
-| 2019 | Distinguished Performance | Amber Gray | nominated |
-| 2019 | Distinguished Production of a Musical | Hadestown | won |
-| 2019 | Distinguished Performance | André De Shields | nominated |
-| 2019 | Outstanding Book of a Musical | Anaïs Mitchell | nominated |
-| 2019 | Outstanding New Score | Anaïs Mitchell | won |
-| 2019 | Outstanding Choreographer | David Neumann | nominated |
-| 2019 | Outstanding Orchestrations | Michael Chorney | nominated |
-| 2019 | Outstanding Orchestrations | Todd Sickafoose | nominated |
-| 2019 | Outstanding Actor in a Musical | Reeve Carney | nominated |
-| 2019 | Outstanding Featured Actor in a Musical | André De Shields | won |
-| 2019 | Outstanding New Broadway Musical | Mara Isaacs | won |
-| 2019 | Outstanding Director of a Musical | Rachel Chavkin | won |
-| 2019 | Outstanding Scenic Design | Rachel Hauck | nominated |
-| 2019 | Outstanding Lighting Design | Bradley King | won |
-| 2019 | Outstanding Sound Design | Jessica Paz | nominated |
-| 2019 | Outstanding Sound Design | Nevin Steinberg | nominated |
-| 2019 | Outstanding Featured Actress in a Musical | Amber Gray | won |
+| 2019 | Chita Rivera Awards | Amber Gray | nominated |
+| 2019 | Chita Rivera Awards | David Neumann | won |
+| 2019 | Chita Rivera Awards | Hadestown | nominated |
+| 2019 | Drama Desk Award | Nevin Steinberg | won |
+| 2019 | Drama Desk Award | Jessica Paz | won |
+| 2019 | Drama Desk Award | Michael Krass | nominated |
+| 2019 | Drama Desk Award | Rachel Hauck | nominated |
+| 2019 | Drama Desk Award | André De Shields | won |
+| 2019 | Drama Desk Award | Rachel Chavkin | won |
+| 2019 | Drama Desk Award | Bradley King | won |
+| 2019 | Drama Desk Award | David Neumann | nominated |
+| 2019 | Drama League | Amber Gray | nominated |
+| 2019 | Drama League | Hadestown | won |
+| 2019 | Drama League | André De Shields | nominated |
+| 2019 | Outer Critics Circle | Anaïs Mitchell | nominated |
+| 2019 | Outer Critics Circle | Anaïs Mitchell | won |
+| 2019 | Outer Critics Circle | David Neumann | nominated |
+| 2019 | Outer Critics Circle | Michael Chorney | nominated |
+| 2019 | Outer Critics Circle | Todd Sickafoose | nominated |
+| 2019 | Outer Critics Circle | Reeve Carney | nominated |
+| 2019 | Outer Critics Circle | André De Shields | won |
+| 2019 | Outer Critics Circle | Mara Isaacs | won |
+| 2019 | Outer Critics Circle | Rachel Chavkin | won |
+| 2019 | Outer Critics Circle | Rachel Hauck | nominated |
+| 2019 | Outer Critics Circle | Bradley King | won |
+| 2019 | Outer Critics Circle | Jessica Paz | nominated |
+| 2019 | Outer Critics Circle | Nevin Steinberg | nominated |
+| 2019 | Outer Critics Circle | Amber Gray | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -931,7 +931,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-3575-1993-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -946,7 +946,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/blood-brothers-music-box-theatre-vault-0000002581"
   - id: "playbill-3575-1993-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -961,7 +961,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/blood-brothers-music-box-theatre-vault-0000002581"
   - id: "playbill-3575-1994-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -976,7 +976,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/blood-brothers-music-box-theatre-vault-0000002581"
   - id: "playbill-3575-1993-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1993
     category: "Theatre World Award"
     result: "won"
@@ -1262,10 +1262,10 @@ Awards: 2 wins, 8 nominations.
 | 1993 | Book (Musical) | Blood Brothers | nominated |
 | 1993 | Director (Musical) | Bill Kenwright and Bob Tomson | nominated |
 | 1993 | Musical | Blood Brothers | nominated |
-| 1993 | Outstanding Featured Actor in a Musical | Mark Michael Hutchinson | won |
-| 1993 | Outstanding Actor in a Musical | Con O'Neill | nominated |
-| 1994 | Outstanding New Broadway Musical | Blood Brothers | nominated |
-| 1993 | Theatre World Award | Stephanie Lawrence | won |
+| 1993 | Drama Desk Award | Mark Michael Hutchinson | won |
+| 1993 | Drama Desk Award | Con O'Neill | nominated |
+| 1994 | Outer Critics Circle | Blood Brothers | nominated |
+| 1993 | Theatre World Awards | Stephanie Lawrence | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

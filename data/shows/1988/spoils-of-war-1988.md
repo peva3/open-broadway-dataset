@@ -294,7 +294,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-323920-1989-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -496,7 +496,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actress (Play) | Kate Nelligan | nominated |
-| 1989 | Outstanding Featured Actress in a Play | Alice Playten | nominated |
+| 1989 | Drama Desk Award | Alice Playten | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

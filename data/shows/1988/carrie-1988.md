@@ -677,7 +677,7 @@ synopsis:
   url: "https://playbill.com/production/carrie-virginia-theatre-vault-0000005242"
 awards:
   - id: "playbill-3883-1988-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1988
     category: "Theatre World Award"
     result: "won"
@@ -960,7 +960,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1988 | Theatre World Award | Linzi Hateley | won |
+| 1988 | Theatre World Awards | Linzi Hateley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -307,7 +307,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-323543-1975-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -322,7 +322,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cat-on-a-hot-tin-roof-anta-playhouse-vault-0000005262"
   - id: "playbill-323543-1975-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Set Design"
     result: "nominated"
@@ -515,8 +515,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actress (Play) | Elizabeth Ashley | nominated |
-| 1975 | Outstanding Actress in a Play | Elizabeth Ashley | nominated |
-| 1975 | Outstanding Set Design | John Conklin | nominated |
+| 1975 | Drama Desk Award | Elizabeth Ashley | nominated |
+| 1975 | Drama Desk Award | John Conklin | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -548,7 +548,7 @@ synopsis:
   url: "https://playbill.com/production/othello-broadway-ethel-barrymore-theatre-2025"
 awards:
   - id: "playbill-pb-othello-2025-03-02-2025-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -563,7 +563,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/othello-broadway-ethel-barrymore-theatre-2025"
   - id: "playbill-pb-othello-2025-03-02-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -578,7 +578,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/othello-broadway-ethel-barrymore-theatre-2025"
   - id: "playbill-pb-othello-2025-03-02-2025-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -786,9 +786,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2025 | Outstanding Revival of a Play | Othello | nominated |
-| 2025 | Distinguished Performance | Jake Gyllenhaal | nominated |
-| 2025 | Distinguished Performance | Denzel Washington | nominated |
+| 2025 | Drama League | Othello | nominated |
+| 2025 | Drama League | Jake Gyllenhaal | nominated |
+| 2025 | Drama League | Denzel Washington | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

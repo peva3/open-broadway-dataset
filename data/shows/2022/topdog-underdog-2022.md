@@ -301,7 +301,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -316,7 +316,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
   - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -331,7 +331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
   - id: "playbill-pb-topdogunderdog-2022-10-02-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -346,7 +346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
   - id: "playbill-pb-topdogunderdog-2022-10-02-2023-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -361,7 +361,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
   - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -376,7 +376,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
   - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -391,7 +391,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
   - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -406,7 +406,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
   - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -421,7 +421,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
   - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2023
     category: "Outstanding Debut Performance"
     result: "won"
@@ -601,15 +601,15 @@ Awards: 3 wins, 9 nominations.
 | 2023 | Best Revival of a Play | Suzan-Lori Parks' Topdog/ Underdog | won |
 | 2023 | Best Performance by an Actor in a Leading Role in a Play | Corey Hawkins | nominated |
 | 2023 | Best Performance by an Actor in a Leading Role in a Play | Yahya Abdul-Mateen II | nominated |
-| 2023 | Outstanding Revival of a Play | Topdog/Underdog | nominated |
-| 2023 | Outstanding Direction of a Play | Kenny Leon | nominated |
-| 2023 | Distinguished Performance | Yahya Abdul-Mateen II | nominated |
-| 2023 | Distinguished Performance | Corey Hawkins | nominated |
-| 2023 | Outstanding Revival of a Play | Topdog/Underdog | won |
-| 2023 | Outstanding Lead Performer in a Broadway Play | Corey Hawkins | nominated |
-| 2023 | Outstanding Costume Design | Dede Ayite | nominated |
-| 2023 | Outstanding Director of a Play | Kenny Leon | nominated |
-| 2023 | Outstanding Debut Performance | Yahya Abdul-Mateen II | won |
+| 2023 | Drama League | Topdog/Underdog | nominated |
+| 2023 | Drama League | Kenny Leon | nominated |
+| 2023 | Drama League | Yahya Abdul-Mateen II | nominated |
+| 2023 | Drama League | Corey Hawkins | nominated |
+| 2023 | Outer Critics Circle | Topdog/Underdog | won |
+| 2023 | Outer Critics Circle | Corey Hawkins | nominated |
+| 2023 | Outer Critics Circle | Dede Ayite | nominated |
+| 2023 | Outer Critics Circle | Kenny Leon | nominated |
+| 2023 | Theatre World Awards | Yahya Abdul-Mateen II | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

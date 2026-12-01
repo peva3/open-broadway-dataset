@@ -710,7 +710,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330606-2013-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -725,7 +725,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
   - id: "playbill-330606-2013-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -740,7 +740,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
   - id: "playbill-330606-2013-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -755,7 +755,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
   - id: "playbill-330606-2013-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -770,7 +770,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
   - id: "playbill-330606-2013-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -785,7 +785,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
   - id: "playbill-330606-2013-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -800,7 +800,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
   - id: "playbill-330606-2013-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -815,7 +815,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
   - id: "playbill-330606-2013-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -1061,14 +1061,14 @@ Awards: 3 wins, 9 nominations.
 | 2013 | Actress (Featured Role – Play) | Condola Rashad | nominated |
 | 2013 | Revival (Play) | The Trip to Bountiful | nominated |
 | 2013 | Sound Design (Play) | John Gromada | nominated |
-| 2013 | Outstanding Featured Actress in a Play | Condola Rashad | nominated |
-| 2013 | Outstanding Actress in a Play | Cicely Tyson | won |
-| 2013 | Outstanding Revival of a Play | The Trip to Bountiful | nominated |
-| 2013 | Distinguished Revival of a Play | The Trip to Bountiful | nominated |
-| 2013 | Outstanding Director of a Play | Michael Wilson | nominated |
-| 2013 | Outstanding Revival of a Play | The Trip to Bountiful | nominated |
-| 2013 | Outstanding Featured Actress in a Play | Vanessa Williams | nominated |
-| 2013 | Outstanding Actress in a Play | Cicely Tyson | won |
+| 2013 | Drama Desk Award | Condola Rashad | nominated |
+| 2013 | Drama Desk Award | Cicely Tyson | won |
+| 2013 | Drama Desk Award | The Trip to Bountiful | nominated |
+| 2013 | Drama League | The Trip to Bountiful | nominated |
+| 2013 | Outer Critics Circle | Michael Wilson | nominated |
+| 2013 | Outer Critics Circle | The Trip to Bountiful | nominated |
+| 2013 | Outer Critics Circle | Vanessa Williams | nominated |
+| 2013 | Outer Critics Circle | Cicely Tyson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

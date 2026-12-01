@@ -793,7 +793,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-5089-1998-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -808,7 +808,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
   - id: "playbill-5089-1998-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Musical"
     result: "nominated"
@@ -823,7 +823,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
   - id: "playbill-5089-1998-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -838,7 +838,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
   - id: "playbill-5089-1998-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -853,7 +853,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
   - id: "playbill-5089-1998-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -868,7 +868,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
   - id: "playbill-5089-1998-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -883,7 +883,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
   - id: "playbill-5089-1998-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -898,7 +898,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
   - id: "playbill-5089-1998-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -913,7 +913,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
   - id: "playbill-5089-1998-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1998
     category: "Theatre World Award"
     result: "won"
@@ -1227,15 +1227,15 @@ Awards: 1 win, 10 nominations.
 | --- | --- | --- | --- |
 | 1998 | Actor (Featured Role – Musical) | John McMartin | nominated |
 | 1998 | Actress (Featured Role – Musical) | Anna Kendrick | nominated |
-| 1998 | Outstanding Actress in a Musical | Melissa Errico | nominated |
-| 1998 | Outstanding Musical | High Society | nominated |
-| 1998 | Outstanding Featured Actress in a Musical | Anna Kendrick | nominated |
-| 1998 | Outstanding Featured Actor in a Musical | John McMartin | nominated |
-| 1998 | Distinguished Production of a Musical | High Society | nominated |
-| 1998 | Outstanding New Broadway Musical | High Society | nominated |
-| 1998 | Outstanding Actress in a Musical | Melissa Errico | nominated |
-| 1998 | Outstanding Featured Actor in a Musical | John McMartin | nominated |
-| 1998 | Theatre World Award | Anna Kendrick | won |
+| 1998 | Drama Desk Award | Melissa Errico | nominated |
+| 1998 | Drama Desk Award | High Society | nominated |
+| 1998 | Drama Desk Award | Anna Kendrick | nominated |
+| 1998 | Drama Desk Award | John McMartin | nominated |
+| 1998 | Drama League | High Society | nominated |
+| 1998 | Outer Critics Circle | High Society | nominated |
+| 1998 | Outer Critics Circle | Melissa Errico | nominated |
+| 1998 | Outer Critics Circle | John McMartin | nominated |
+| 1998 | Theatre World Awards | Anna Kendrick | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

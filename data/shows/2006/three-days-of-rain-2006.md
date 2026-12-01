@@ -333,7 +333,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-11429-2006-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2006
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -543,7 +543,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2006 | Lighting Design (Play) | Paul Gallo | nominated |
 | 2006 | Scenic Design (Play) | Santo Loquasto | nominated |
-| 2006 | Distinguished Revival of a Play | Three Days of Rain | nominated |
+| 2006 | Drama League | Three Days of Rain | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

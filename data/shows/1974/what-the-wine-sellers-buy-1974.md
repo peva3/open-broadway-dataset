@@ -485,7 +485,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-323272-1974-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -713,7 +713,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 1974 | Actor (Featured Role – Play) | Dick Anthony Williams | nominated |
 | 1974 | Scenic Designer | Santo Loquasto | nominated |
-| 1974 | Outstanding Performance | Dick Anthony Williams | won |
+| 1974 | Drama Desk Award | Dick Anthony Williams | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

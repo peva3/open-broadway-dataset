@@ -560,7 +560,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-332284-2018-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -575,7 +575,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-iceman-cometh-bernard-b-jacobs-theatre-2017-2018"
   - id: "playbill-332284-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -590,7 +590,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-iceman-cometh-bernard-b-jacobs-theatre-2017-2018"
   - id: "playbill-332284-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-01"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -605,7 +605,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-iceman-cometh-bernard-b-jacobs-theatre-2017-2018"
   - id: "playbill-332284-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -620,7 +620,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-iceman-cometh-bernard-b-jacobs-theatre-2017-2018"
   - id: "playbill-332284-2018-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -845,11 +845,11 @@ Awards: 0 wins, 5 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2018 | Outstanding Featured Actor in a Play | David Morse | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | George C. Wolfe | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Scott Rudin | nominated |
-| 2018 | Distinguished Performance | Denzel Washington | nominated |
-| 2018 | Outstanding Featured Actor in a Play | David Morse | nominated |
+| 2018 | Drama Desk Award | David Morse | nominated |
+| 2018 | Drama League | George C. Wolfe | nominated |
+| 2018 | Drama League | Scott Rudin | nominated |
+| 2018 | Drama League | Denzel Washington | nominated |
+| 2018 | Outer Critics Circle | David Morse | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

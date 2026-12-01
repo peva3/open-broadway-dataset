@@ -419,7 +419,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-gutenbergthemusical-2023-09-17-2024-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -434,7 +434,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gutenberg-the-musical-broadway-james-earl-jones-theatre-2023"
   - id: "playbill-pb-gutenbergthemusical-2023-09-17-2024-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -449,7 +449,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gutenberg-the-musical-broadway-james-earl-jones-theatre-2023"
   - id: "playbill-pb-gutenbergthemusical-2023-09-17-2024-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -464,7 +464,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gutenberg-the-musical-broadway-james-earl-jones-theatre-2023"
   - id: "playbill-pb-gutenbergthemusical-2023-09-17-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -479,7 +479,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gutenberg-the-musical-broadway-james-earl-jones-theatre-2023"
   - id: "playbill-pb-gutenbergthemusical-2023-09-17-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -680,11 +680,11 @@ Awards: 0 wins, 6 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Revival of a Musical | Gutenberg! The Musical! | nominated |
-| 2024 | Outstanding Revival of a Musical | Gutenberg! The Musical! | nominated |
-| 2024 | Outstanding Revival of a Musical | Gutenberg! The Musical! | nominated |
-| 2024 | Outstanding Direction of a Musical | Alex Timbers | nominated |
-| 2024 | Distinguished Performance | Josh Gad | nominated |
-| 2024 | Distinguished Performance | Andrew Rannells | nominated |
+| 2024 | Drama Desk Award | Gutenberg! The Musical! | nominated |
+| 2024 | Drama League | Gutenberg! The Musical! | nominated |
+| 2024 | Drama League | Alex Timbers | nominated |
+| 2024 | Drama League | Josh Gad | nominated |
+| 2024 | Drama League | Andrew Rannells | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

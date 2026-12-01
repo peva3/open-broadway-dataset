@@ -388,7 +388,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
   - id: "playbill-6342-1965-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1965
     category: "Outstanding Musical"
     result: "won"
@@ -403,7 +403,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oh-what-a-lovely-war-broadhurst-theatre-vault-0000002060"
   - id: "playbill-6342-1965-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1965
     category: "Theatre World Award"
     result: "won"
@@ -603,8 +603,8 @@ Awards: 3 wins, 3 nominations.
 | 1965 | Actress (Featured Role – Musical) | Barbara Windsor | nominated |
 | 1965 | Director (Musical) | Joan Littlewood | nominated |
 | 1965 | Musical | Oh, What a Lovely War | nominated |
-| 1965 | Outstanding Musical | Oh What a Lovely War | won |
-| 1965 | Theatre World Award | Victor Spinetti | won |
+| 1965 | Outer Critics Circle | Oh What a Lovely War | won |
+| 1965 | Theatre World Awards | Victor Spinetti | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

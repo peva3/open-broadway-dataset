@@ -357,7 +357,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-323549-1975-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -372,7 +372,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-misanthrope-st-james-theatre-vault-0000004194"
   - id: "playbill-323549-1975-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -577,8 +577,8 @@ Awards: 0 wins, 5 nominations.
 | 1975 | Actress (Play) | Diana Rigg | nominated |
 | 1975 | Costume Designer | Tanya Moiseiwitsch | nominated |
 | 1975 | Scenic Designer | Tanya Moiseiwitsch | nominated |
-| 1975 | Outstanding Actor in a Play | Alec McCowen | nominated |
-| 1975 | Outstanding Actress in a Play | Diana Rigg | nominated |
+| 1975 | Drama Desk Award | Alec McCowen | nominated |
+| 1975 | Drama Desk Award | Diana Rigg | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

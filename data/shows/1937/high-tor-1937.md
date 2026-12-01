@@ -246,7 +246,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-315990-1937-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1937
     category: "Best American Play"
     result: "won"
@@ -419,7 +419,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1937 | Best American Play | Maxwell Anderson | won |
+| 1937 | New York Drama Critics' Circle | Maxwell Anderson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

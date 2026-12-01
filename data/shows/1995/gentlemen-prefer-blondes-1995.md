@@ -502,7 +502,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-4747-1995-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -737,7 +737,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1995 | Outstanding Revival of a Musical | Gentlemen Prefer Blondes | nominated |
+| 1995 | Outer Critics Circle | Gentlemen Prefer Blondes | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

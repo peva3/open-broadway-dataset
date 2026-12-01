@@ -435,7 +435,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-311779-1992-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding New Play"
     result: "nominated"
@@ -450,7 +450,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-small-family-business-music-box-theatre-vault-0000002582"
   - id: "playbill-311779-1992-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -681,8 +681,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Scenic Designer | John Lee Beatty | nominated |
-| 1992 | Outstanding New Play | A Small Family Business | nominated |
-| 1992 | Outstanding Actor in a Play | Brian Murray | nominated |
+| 1992 | Drama Desk Award | A Small Family Business | nominated |
+| 1992 | Drama Desk Award | Brian Murray | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

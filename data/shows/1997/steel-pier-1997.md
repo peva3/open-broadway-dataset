@@ -1178,7 +1178,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-7309-1997-outstanding-new-musical-00"
-    award: "Outstanding New Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding New Musical"
     result: "nominated"
@@ -1193,7 +1193,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1208,7 +1208,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1223,7 +1223,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1238,7 +1238,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1253,7 +1253,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1268,7 +1268,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1283,7 +1283,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1298,7 +1298,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Music"
     result: "nominated"
@@ -1313,7 +1313,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-set-design-for-a-musical-01"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1328,7 +1328,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1343,7 +1343,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1358,7 +1358,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1373,7 +1373,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1388,7 +1388,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1403,7 +1403,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1418,7 +1418,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1433,7 +1433,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1448,7 +1448,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1463,7 +1463,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1478,7 +1478,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1493,7 +1493,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1997
     category: "Theatre World Award"
     result: "won"
@@ -1508,7 +1508,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
   - id: "playbill-7309-1997-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1997
     category: "Theatre World Award"
     result: "won"
@@ -1865,29 +1865,29 @@ Awards: 3 wins, 31 nominations.
 | 1997 | Orchestrations | Michael Gibson | nominated |
 | 1997 | Original Musical Score | Steel Pier | nominated |
 | 1997 | Scenic Designer | Tony Walton | nominated |
-| 1997 | Outstanding New Musical | Steel Pier | nominated |
-| 1997 | Outstanding Featured Actress in a Musical | Debra Monk | nominated |
-| 1997 | Outstanding Director of a Musical | Scott Ellis | nominated |
-| 1997 | Outstanding Choreography | Susan Stroman | nominated |
-| 1997 | Outstanding Actress in a Musical | Karen Ziemba | nominated |
-| 1997 | Outstanding Actor in a Musical | Daniel McDonald | nominated |
-| 1997 | Outstanding Orchestrations | Michael Gibson | nominated |
-| 1997 | Outstanding Set Design for a Musical | Tony Walton | nominated |
-| 1997 | Outstanding Music | John Kander | nominated |
-| 1997 | Outstanding Set Design for a Musical | Wendall K. Harrington | nominated |
-| 1997 | Distinguished Production of a Musical | Steel Pier | nominated |
-| 1997 | Outstanding Actress in a Musical | Karen Ziemba | nominated |
-| 1997 | Outstanding Lighting Design | Peter Kaczorowski | won |
-| 1997 | Outstanding Featured Actress in a Musical | Debra Monk | nominated |
-| 1997 | Outstanding Director of a Musical | Scott Ellis | nominated |
-| 1997 | Outstanding Costume Design | Peter Kaczorowski | nominated |
-| 1997 | Outstanding Costume Design | Peter Kaczorowski | nominated |
-| 1997 | Outstanding Choreography | Susan Stroman | nominated |
-| 1997 | Outstanding Set Design | Tony Walton | nominated |
-| 1997 | Outstanding New Broadway Musical | Steel Pier | nominated |
-| 1997 | Outstanding Actor in a Musical | Gregory Harrison | nominated |
-| 1997 | Theatre World Award | Daniel McDonald | won |
-| 1997 | Theatre World Award | Kristin Chenoweth | won |
+| 1997 | Drama Desk Award | Steel Pier | nominated |
+| 1997 | Drama Desk Award | Debra Monk | nominated |
+| 1997 | Drama Desk Award | Scott Ellis | nominated |
+| 1997 | Drama Desk Award | Susan Stroman | nominated |
+| 1997 | Drama Desk Award | Karen Ziemba | nominated |
+| 1997 | Drama Desk Award | Daniel McDonald | nominated |
+| 1997 | Drama Desk Award | Michael Gibson | nominated |
+| 1997 | Drama Desk Award | Tony Walton | nominated |
+| 1997 | Drama Desk Award | John Kander | nominated |
+| 1997 | Drama Desk Award | Wendall K. Harrington | nominated |
+| 1997 | Drama League | Steel Pier | nominated |
+| 1997 | Outer Critics Circle | Karen Ziemba | nominated |
+| 1997 | Outer Critics Circle | Peter Kaczorowski | won |
+| 1997 | Outer Critics Circle | Debra Monk | nominated |
+| 1997 | Outer Critics Circle | Scott Ellis | nominated |
+| 1997 | Outer Critics Circle | Peter Kaczorowski | nominated |
+| 1997 | Outer Critics Circle | Peter Kaczorowski | nominated |
+| 1997 | Outer Critics Circle | Susan Stroman | nominated |
+| 1997 | Outer Critics Circle | Tony Walton | nominated |
+| 1997 | Outer Critics Circle | Steel Pier | nominated |
+| 1997 | Outer Critics Circle | Gregory Harrison | nominated |
+| 1997 | Theatre World Awards | Daniel McDonald | won |
+| 1997 | Theatre World Awards | Kristin Chenoweth | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

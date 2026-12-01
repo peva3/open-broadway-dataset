@@ -1259,7 +1259,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
   - id: "playbill-3795-1961-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1961
     category: "Outstanding Set Design"
     result: "won"
@@ -1274,7 +1274,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/camelot-majestic-theatre-vault-0000007848"
   - id: "playbill-3795-1961-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1961
     category: "Theatre World Award"
     result: "won"
@@ -1635,8 +1635,8 @@ Awards: 6 wins, 1 nomination.
 | 1961 | Conductor and Musical Director | Franz Allers | won |
 | 1961 | Costume Design (Musical) | Adrian and Tony Duquette | won |
 | 1961 | Scenic Design (Musical) | Oliver Smith | won |
-| 1961 | Outstanding Set Design | Oliver Smith | won |
-| 1961 | Theatre World Award | Robert Goulet | won |
+| 1961 | Outer Critics Circle | Oliver Smith | won |
+| 1961 | Theatre World Awards | Robert Goulet | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

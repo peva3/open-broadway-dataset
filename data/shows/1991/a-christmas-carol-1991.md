@@ -110,7 +110,7 @@ synopsis:
   url: "https://playbill.com/production/a-christmas-carol-eugene-oneill-theatre-vault-0000004701"
 awards:
   - id: "playbill-311777-1992-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Solo Performance"
     result: "won"
@@ -268,7 +268,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1992 | Outstanding Solo Performance | Patrick Stewart | won |
+| 1992 | Drama Desk Award | Patrick Stewart | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

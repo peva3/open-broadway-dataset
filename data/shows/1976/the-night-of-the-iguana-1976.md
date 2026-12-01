@@ -268,7 +268,7 @@ synopsis:
   url: "https://playbill.com/production/the-night-of-the-iguana-circle-in-the-square-theatre-vault-0000013059"
 awards:
   - id: "playbill-323579-1977-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -283,7 +283,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-night-of-the-iguana-circle-in-the-square-theatre-vault-0000013059"
   - id: "playbill-323579-1977-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -467,8 +467,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1977 | Outstanding Actress in a Play | Dorothy McGuire | nominated |
-| 1977 | Outstanding Actor in a Play | Richard Chamberlain | nominated |
+| 1977 | Drama Desk Award | Dorothy McGuire | nominated |
+| 1977 | Drama Desk Award | Richard Chamberlain | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

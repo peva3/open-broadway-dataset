@@ -500,7 +500,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-11494-2003-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -740,7 +740,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actor (Play) | Paul Newman | nominated |
-| 2003 | Outstanding Revival of a Play | Our Town | nominated |
+| 2003 | Outer Critics Circle | Our Town | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

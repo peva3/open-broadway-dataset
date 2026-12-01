@@ -1946,7 +1946,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-3223-2001-special-award-00"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2001
     category: "Special Award"
     result: "won"
@@ -1961,7 +1961,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
   - id: "playbill-3223-1999-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1976,7 +1976,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
   - id: "playbill-3223-1999-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1991,7 +1991,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
   - id: "playbill-3223-1999-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -2006,7 +2006,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
   - id: "playbill-3223-1999-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1999
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -2021,7 +2021,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
   - id: "playbill-3223-1999-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -2036,7 +2036,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
   - id: "playbill-3223-1999-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -2051,7 +2051,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
   - id: "playbill-3223-1999-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2066,7 +2066,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
   - id: "playbill-3223-2001-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2001
     category: "Theatre World Award"
     result: "won"
@@ -2482,15 +2482,15 @@ Awards: 7 wins, 5 nominations.
 | 1999 | Actor (Musical) | Tom Wopat | nominated |
 | 1999 | Actress (Musical) | Bernadette Peters | won |
 | 1999 | Revival (Musical) | Annie Get Your Gun. | won |
-| 2001 | Special Award | Reba McEntire | won |
-| 1999 | Outstanding Actress in a Musical | Bernadette Peters | won |
-| 1999 | Outstanding Actor in a Musical | Tom Wopat | nominated |
-| 1999 | Outstanding Revival of a Musical | Annie Get Your Gun | nominated |
-| 1999 | Distinguished Production of a Revival | Annie Get Your Gun | nominated |
-| 1999 | Outstanding Actress in a Musical | Bernadette Peters | won |
-| 1999 | Outstanding Revival of a Musical | Annie Get Your Gun | won |
-| 1999 | Outstanding Actor in a Musical | Tom Wopat | nominated |
-| 2001 | Theatre World Award | Reba McEntire | won |
+| 2001 | Drama Desk Award | Reba McEntire | won |
+| 1999 | Drama Desk Award | Bernadette Peters | won |
+| 1999 | Drama Desk Award | Tom Wopat | nominated |
+| 1999 | Drama Desk Award | Annie Get Your Gun | nominated |
+| 1999 | Drama League | Annie Get Your Gun | nominated |
+| 1999 | Outer Critics Circle | Bernadette Peters | won |
+| 1999 | Outer Critics Circle | Annie Get Your Gun | won |
+| 1999 | Outer Critics Circle | Tom Wopat | nominated |
+| 2001 | Theatre World Awards | Reba McEntire | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

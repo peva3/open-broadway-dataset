@@ -807,7 +807,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
   - id: "playbill-2706-1967-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1967
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1089,7 +1089,7 @@ Awards: 1 win, 6 nominations.
 | 1968 | Director (Musical) | Jules Dassin | nominated |
 | 1968 | Musical | Illya, Darling | nominated |
 | 1968 | Original Musical Score | Manos Hadjidakis and Joe Darion | nominated |
-| 1967 | Outstanding Debut Performance | Melina Mercouri | won |
+| 1967 | Outer Critics Circle | Melina Mercouri | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1522,7 +1522,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-3878-1994-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1537,7 +1537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-outstanding-supporting-actress-in-a-musical-00"
-    award: "Outstanding Supporting Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Supporting Actress in a Musical"
     result: "won"
@@ -1552,7 +1552,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1567,7 +1567,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Choreography"
     result: "won"
@@ -1582,7 +1582,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Choreography"
     result: "won"
@@ -1597,7 +1597,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1612,7 +1612,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1627,7 +1627,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1642,7 +1642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1657,7 +1657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Set Design"
     result: "won"
@@ -1672,7 +1672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Costume Design"
     result: "won"
@@ -1687,7 +1687,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1702,7 +1702,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1994
     category: "Theatre World Award"
     result: "won"
@@ -1717,7 +1717,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243"
   - id: "playbill-3878-1994-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1994
     category: "Theatre World Award"
     result: "won"
@@ -2100,20 +2100,20 @@ Awards: 15 wins, 4 nominations.
 | 1994 | Director (Musical) | Nicholas Hytner | won |
 | 1994 | Revival (Musical) | Carousel | won |
 | 1994 | Scenic Designer | Bob Crowley | won |
-| 1994 | Outstanding Set Design | Bob Crowley | nominated |
-| 1994 | Outstanding Supporting Actress in a Musical | Audra McDonald | won |
-| 1994 | Outstanding Actor in a Musical | Michael Hayden | nominated |
-| 1994 | Outstanding Choreography | Jane Elliott | won |
-| 1994 | Outstanding Choreography | Sir Kenneth MacMillan | won |
-| 1994 | Outstanding Lighting Design | Paul Pyant | nominated |
-| 1994 | Outstanding Revival of a Musical | Carousel | nominated |
-| 1994 | Outstanding Director of a Musical | Nicholas Hytner | won |
-| 1994 | Outstanding Actress in a Musical | Audra McDonald | won |
-| 1994 | Outstanding Set Design | Carousel | won |
-| 1994 | Outstanding Costume Design | Carousel | won |
-| 1994 | Outstanding Lighting Design | Carousel | won |
-| 1994 | Theatre World Award | Michael Hayden | won |
-| 1994 | Theatre World Award | Audra McDonald | won |
+| 1994 | Drama Desk Award | Bob Crowley | nominated |
+| 1994 | Drama Desk Award | Audra McDonald | won |
+| 1994 | Drama Desk Award | Michael Hayden | nominated |
+| 1994 | Drama Desk Award | Jane Elliott | won |
+| 1994 | Drama Desk Award | Sir Kenneth MacMillan | won |
+| 1994 | Drama Desk Award | Paul Pyant | nominated |
+| 1994 | Drama Desk Award | Carousel | nominated |
+| 1994 | Drama Desk Award | Nicholas Hytner | won |
+| 1994 | Outer Critics Circle | Audra McDonald | won |
+| 1994 | Outer Critics Circle | Carousel | won |
+| 1994 | Outer Critics Circle | Carousel | won |
+| 1994 | Outer Critics Circle | Carousel | won |
+| 1994 | Theatre World Awards | Michael Hayden | won |
+| 1994 | Theatre World Awards | Audra McDonald | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

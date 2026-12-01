@@ -269,7 +269,7 @@ synopsis:
   url: "https://playbill.com/production/the-blue-room-cort-theatre-vault-0000003480"
 awards:
   - id: "playbill-311878-1999-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1999
     category: "Special Citation"
     result: "won"
@@ -284,7 +284,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-blue-room-cort-theatre-vault-0000003480"
   - id: "playbill-311878-1999-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1999
     category: "Theatre World Award"
     result: "won"
@@ -471,8 +471,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1999 | Special Citation | David Hare | won |
-| 1999 | Theatre World Award | Nicole Kidman | won |
+| 1999 | New York Drama Critics' Circle | David Hare | won |
+| 1999 | Theatre World Awards | Nicole Kidman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

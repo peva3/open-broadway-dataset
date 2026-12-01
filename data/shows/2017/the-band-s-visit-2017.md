@@ -1185,7 +1185,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-332202-2018-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1200,7 +1200,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
   - id: "playbill-332202-2018-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -1215,7 +1215,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
   - id: "playbill-332202-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "won"
@@ -1230,7 +1230,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
   - id: "playbill-332202-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "won"
@@ -1245,7 +1245,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
   - id: "playbill-332202-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "won"
@@ -1260,7 +1260,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
   - id: "playbill-332202-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-03"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "won"
@@ -1275,7 +1275,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
   - id: "playbill-332202-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1290,7 +1290,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
   - id: "playbill-332202-2018-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1579,14 +1579,14 @@ Awards: 15 wins, 4 nominations.
 | 2018 | Original Musical Score | The Band's Visit | won |
 | 2018 | Scenic Design (Musical) | Scott Pask | nominated |
 | 2018 | Sound Design (Musical) | Kai Harada | won |
-| 2018 | Outstanding Female Dancer in a Broadway Show | Katrina Lenk | nominated |
-| 2018 | Outstanding Sound Design of a Musical | Kai Harada | won |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | David Yazbek | won |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Orin Wolf | won |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | David Cromer | won |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Itamar Moses | won |
-| 2018 | Distinguished Performance | Katrina Lenk | nominated |
-| 2018 | Distinguished Performance | Tony Shalhoub | nominated |
+| 2018 | Chita Rivera Awards | Katrina Lenk | nominated |
+| 2018 | Drama Desk Award | Kai Harada | won |
+| 2018 | Drama League | David Yazbek | won |
+| 2018 | Drama League | Orin Wolf | won |
+| 2018 | Drama League | David Cromer | won |
+| 2018 | Drama League | Itamar Moses | won |
+| 2018 | Drama League | Katrina Lenk | nominated |
+| 2018 | Drama League | Tony Shalhoub | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -965,7 +965,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-2943-1988-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Music"
     result: "nominated"
@@ -980,7 +980,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sarafina-cort-theatre-vault-0000003489"
   - id: "playbill-2943-1988-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Music"
     result: "nominated"
@@ -1254,8 +1254,8 @@ Awards: 0 wins, 7 nominations.
 | 1988 | Director (Musical) | Mbongeni Ngema | nominated |
 | 1988 | Musical | Sarafina! | nominated |
 | 1988 | Original Musical Score | Sarafina! | nominated |
-| 1988 | Outstanding Music | Mbongeni Ngema | nominated |
-| 1988 | Outstanding Music | Hugh Masekela | nominated |
+| 1988 | Drama Desk Award | Mbongeni Ngema | nominated |
+| 1988 | Drama Desk Award | Hugh Masekela | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

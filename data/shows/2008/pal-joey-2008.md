@@ -776,7 +776,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-311649-2009-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -791,7 +791,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pal-joey-studio-54-vault-0000004917"
   - id: "playbill-311649-2009-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -806,7 +806,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pal-joey-studio-54-vault-0000004917"
   - id: "playbill-311649-2009-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -821,7 +821,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pal-joey-studio-54-vault-0000004917"
   - id: "playbill-311649-2009-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -836,7 +836,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pal-joey-studio-54-vault-0000004917"
   - id: "playbill-311649-2009-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -851,7 +851,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pal-joey-studio-54-vault-0000004917"
   - id: "playbill-311649-2009-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1136,12 +1136,12 @@ Awards: 0 wins, 10 nominations.
 | 2009 | Actress (Featured Role – Musical) | Martha Plimpton | nominated |
 | 2009 | Revival (Musical) | Pal Joey | nominated |
 | 2009 | Scenic Design (Musical) | Scott Pask | nominated |
-| 2009 | Outstanding Featured Actress in a Musical | Martha Plimpton | nominated |
-| 2009 | Outstanding Actress in a Musical | Stockard Channing | nominated |
-| 2009 | Outstanding Revival of a Musical | Pal Joey | nominated |
-| 2009 | Distinguished Revival of a Musical | Pal Joey | nominated |
-| 2009 | Outstanding Revival of a Musical | Pal Joey | nominated |
-| 2009 | Outstanding Featured Actress in a Musical | Martha Plimpton | nominated |
+| 2009 | Drama Desk Award | Martha Plimpton | nominated |
+| 2009 | Drama Desk Award | Stockard Channing | nominated |
+| 2009 | Drama Desk Award | Pal Joey | nominated |
+| 2009 | Drama League | Pal Joey | nominated |
+| 2009 | Outer Critics Circle | Pal Joey | nominated |
+| 2009 | Outer Critics Circle | Martha Plimpton | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

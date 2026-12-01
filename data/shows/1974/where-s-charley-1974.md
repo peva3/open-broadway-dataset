@@ -458,7 +458,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-7817-1975-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -473,7 +473,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wheres-charley-circle-in-the-square-theatre-vault-0000003298"
   - id: "playbill-7817-1975-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -488,7 +488,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wheres-charley-circle-in-the-square-theatre-vault-0000003298"
   - id: "playbill-7817-1975-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -503,7 +503,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wheres-charley-circle-in-the-square-theatre-vault-0000003298"
   - id: "playbill-7817-1975-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Choreography"
     result: "nominated"
@@ -518,7 +518,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wheres-charley-circle-in-the-square-theatre-vault-0000003298"
   - id: "playbill-7817-1975-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1975
     category: "Theatre World Award"
     result: "won"
@@ -738,11 +738,11 @@ Awards: 1 win, 9 nominations.
 | 1975 | Actress (Featured Role – Musical) | Taina Elg | nominated |
 | 1975 | Choreographer | Margo Sappington | nominated |
 | 1975 | Costume Designer | Arthur Boccia | nominated |
-| 1975 | Outstanding Featured Actor in a Musical | Jerry Lanning | nominated |
-| 1975 | Outstanding Actress in a Musical | Marcia McClain | nominated |
-| 1975 | Outstanding Actor in a Musical | Raúl Juliá | nominated |
-| 1975 | Outstanding Choreography | Margo Sappington | nominated |
-| 1975 | Theatre World Award | Marcia McClain | won |
+| 1975 | Drama Desk Award | Jerry Lanning | nominated |
+| 1975 | Drama Desk Award | Marcia McClain | nominated |
+| 1975 | Drama Desk Award | Raúl Juliá | nominated |
+| 1975 | Drama Desk Award | Margo Sappington | nominated |
+| 1975 | Theatre World Awards | Marcia McClain | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

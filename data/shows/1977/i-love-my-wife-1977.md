@@ -507,7 +507,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-5182-1977-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
   - id: "playbill-5182-1977-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -537,7 +537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
   - id: "playbill-5182-1977-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Musical"
     result: "nominated"
@@ -552,7 +552,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
   - id: "playbill-5182-1977-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -567,7 +567,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
   - id: "playbill-5182-1977-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Music"
     result: "won"
@@ -582,7 +582,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
   - id: "playbill-5182-1977-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -597,7 +597,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
   - id: "playbill-5182-1977-outstanding-featured-actor-in-a-musical-03"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -612,7 +612,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
   - id: "playbill-5182-1977-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -627,7 +627,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
   - id: "playbill-5182-1977-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1977
     category: "Best Musical"
     result: "nominated"
@@ -642,7 +642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
   - id: "playbill-5182-1977-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1977
     category: "Best Musical"
     result: "nominated"
@@ -657,7 +657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
   - id: "playbill-5182-1977-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1977
     category: "Theatre World Award"
     result: "won"
@@ -896,17 +896,17 @@ Awards: 9 wins, 8 nominations.
 | 1977 | Director (Musical) | Gene Saks | won |
 | 1977 | Musical | I Love My Wife | nominated |
 | 1977 | Original Musical Score | I Love My Wife | nominated |
-| 1977 | Outstanding Featured Actor in a Musical | Joseph Saulter | won |
-| 1977 | Outstanding Featured Actor in a Musical | Kenneth Bichel | won |
-| 1977 | Outstanding Musical | I Love My Wife | nominated |
-| 1977 | Outstanding Director of a Musical | Gene Saks | nominated |
-| 1977 | Outstanding Music | Cy Coleman | won |
-| 1977 | Outstanding Featured Actor in a Musical | John Miller | won |
-| 1977 | Outstanding Featured Actor in a Musical | Michael Mark | won |
-| 1977 | Outstanding Actor in a Musical | Lenny Baker | won |
-| 1977 | Best Musical | Cy Coleman | nominated |
-| 1977 | Best Musical | Michael Stewart | nominated |
-| 1977 | Theatre World Award | Joanna Gleason | won |
+| 1977 | Drama Desk Award | Joseph Saulter | won |
+| 1977 | Drama Desk Award | Kenneth Bichel | won |
+| 1977 | Drama Desk Award | I Love My Wife | nominated |
+| 1977 | Drama Desk Award | Gene Saks | nominated |
+| 1977 | Drama Desk Award | Cy Coleman | won |
+| 1977 | Drama Desk Award | John Miller | won |
+| 1977 | Drama Desk Award | Michael Mark | won |
+| 1977 | Drama Desk Award | Lenny Baker | won |
+| 1977 | New York Drama Critics' Circle | Cy Coleman | nominated |
+| 1977 | New York Drama Critics' Circle | Michael Stewart | nominated |
+| 1977 | Theatre World Awards | Joanna Gleason | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

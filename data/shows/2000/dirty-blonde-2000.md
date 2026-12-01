@@ -610,7 +610,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-4246-2000-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -625,7 +625,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707"
   - id: "playbill-4246-2000-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -640,7 +640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707"
   - id: "playbill-4246-2000-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -655,7 +655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707"
   - id: "playbill-4246-2000-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Play"
     result: "nominated"
@@ -670,7 +670,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707"
   - id: "playbill-4246-2000-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2000
     category: "Theatre World Award"
     result: "won"
@@ -910,11 +910,11 @@ Awards: 1 win, 9 nominations.
 | 2000 | Actor (Featured Role – Play) | Bob Stillman | nominated |
 | 2000 | Director (Play) | James Lapine | nominated |
 | 2000 | Play | Dirty Blonde | nominated |
-| 2000 | Outstanding Lighting Design | David Lander | nominated |
-| 2000 | Outstanding Actor in a Play | Kevin Chamberlin | nominated |
-| 2000 | Outstanding Actress in a Play | Claudia Shear | nominated |
-| 2000 | Outstanding Play | Claudia Shear | nominated |
-| 2000 | Theatre World Award | Claudia Shear | won |
+| 2000 | Drama Desk Award | David Lander | nominated |
+| 2000 | Drama Desk Award | Kevin Chamberlin | nominated |
+| 2000 | Drama Desk Award | Claudia Shear | nominated |
+| 2000 | Drama Desk Award | Claudia Shear | nominated |
+| 2000 | Theatre World Awards | Claudia Shear | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

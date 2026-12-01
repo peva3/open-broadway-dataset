@@ -1438,7 +1438,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331011-2016-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1453,7 +1453,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1468,7 +1468,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1483,7 +1483,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Choreographer in a Broadway Show"
     result: "won"
@@ -1498,7 +1498,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1513,7 +1513,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-01"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1528,7 +1528,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-02"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1543,7 +1543,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-03"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1558,7 +1558,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-04"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1573,7 +1573,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-05"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1588,7 +1588,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-06"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1603,7 +1603,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-07"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1618,7 +1618,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-08"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1633,7 +1633,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-09"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1648,7 +1648,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-10"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1663,7 +1663,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-11"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1678,7 +1678,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-12"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1693,7 +1693,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-13"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1708,7 +1708,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-14"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1723,7 +1723,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-15"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1738,7 +1738,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-16"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1753,7 +1753,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-17"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1768,7 +1768,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1783,7 +1783,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1798,7 +1798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1813,7 +1813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Choreographer"
     result: "won"
@@ -1828,7 +1828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1843,7 +1843,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1858,7 +1858,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1873,7 +1873,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1888,7 +1888,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
   - id: "playbill-331011-2016-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2016
     category: "Theatre World Award"
     result: "won"
@@ -2226,37 +2226,37 @@ Awards: 3 wins, 29 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Choreographer | Sergio Trujillo | nominated |
-| 2016 | Outstanding Female Dancer in a Broadway Show | Ana Villafañe | nominated |
-| 2016 | Outstanding Male Dancer in a Broadway Show | Carlos E. Gonzalez | nominated |
-| 2016 | Outstanding Male Dancer in a Broadway Show | Luis Salgado | nominated |
-| 2016 | Outstanding Choreographer in a Broadway Show | Sergio Trujillo | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Luis Salgado | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Lee Zarrett | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Tanairi Sade Vazquez | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Nina Lafarga | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Omar Lopez-Cepero | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Marielys Molina | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Marcos Santana | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Doreen Montalvo | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Eliseo Román | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Jennifer Sánchez | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Liz Ramos | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Eric Ulloa | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Brett Sturgis | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Genny Lis Padilla | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Carlos E. Gonzalez | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Linedy Genao | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Henry Gainza | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | David Baida | nominated |
-| 2016 | Distinguished Production of a Musical | On Your Feet! | nominated |
-| 2016 | Outstanding Actress in a Musical | Ana Villafañe | nominated |
-| 2016 | Outstanding Costume Design | Emilio Sosa | nominated |
-| 2016 | Outstanding Choreographer | Sergio Trujillo | won |
-| 2016 | Outstanding Featured Actress in a Musical | Andréa Burns | nominated |
-| 2016 | Outstanding New Broadway Musical | On Your Feet! | nominated |
-| 2016 | Outstanding Lighting Design | Kenneth Posner | nominated |
-| 2016 | Outstanding Book of a Musical | On Your Feet! | nominated |
-| 2016 | Theatre World Award | Ana Villafañe | won |
+| 2016 | Astaire Awards | Ana Villafañe | nominated |
+| 2016 | Astaire Awards | Carlos E. Gonzalez | nominated |
+| 2016 | Astaire Awards | Luis Salgado | nominated |
+| 2016 | Astaire Awards | Sergio Trujillo | won |
+| 2016 | Astaire Awards | Luis Salgado | nominated |
+| 2016 | Astaire Awards | Lee Zarrett | nominated |
+| 2016 | Astaire Awards | Tanairi Sade Vazquez | nominated |
+| 2016 | Astaire Awards | Nina Lafarga | nominated |
+| 2016 | Astaire Awards | Omar Lopez-Cepero | nominated |
+| 2016 | Astaire Awards | Marielys Molina | nominated |
+| 2016 | Astaire Awards | Marcos Santana | nominated |
+| 2016 | Astaire Awards | Doreen Montalvo | nominated |
+| 2016 | Astaire Awards | Eliseo Román | nominated |
+| 2016 | Astaire Awards | Jennifer Sánchez | nominated |
+| 2016 | Astaire Awards | Liz Ramos | nominated |
+| 2016 | Astaire Awards | Eric Ulloa | nominated |
+| 2016 | Astaire Awards | Brett Sturgis | nominated |
+| 2016 | Astaire Awards | Genny Lis Padilla | nominated |
+| 2016 | Astaire Awards | Carlos E. Gonzalez | nominated |
+| 2016 | Astaire Awards | Linedy Genao | nominated |
+| 2016 | Astaire Awards | Henry Gainza | nominated |
+| 2016 | Astaire Awards | David Baida | nominated |
+| 2016 | Drama League | On Your Feet! | nominated |
+| 2016 | Outer Critics Circle | Ana Villafañe | nominated |
+| 2016 | Outer Critics Circle | Emilio Sosa | nominated |
+| 2016 | Outer Critics Circle | Sergio Trujillo | won |
+| 2016 | Outer Critics Circle | Andréa Burns | nominated |
+| 2016 | Outer Critics Circle | On Your Feet! | nominated |
+| 2016 | Outer Critics Circle | Kenneth Posner | nominated |
+| 2016 | Outer Critics Circle | On Your Feet! | nominated |
+| 2016 | Theatre World Awards | Ana Villafañe | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -835,7 +835,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-smash-2025-03-16-2025-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -850,7 +850,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
   - id: "playbill-pb-smash-2025-03-16-2025-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Dancer in a Broadway Show"
     result: "won"
@@ -865,7 +865,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
   - id: "playbill-pb-smash-2025-03-16-2025-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -880,7 +880,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
   - id: "playbill-pb-smash-2025-03-16-2025-outstanding-featured-performance-in-a-musical-00"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Featured Performance in a Musical"
     result: "won"
@@ -895,7 +895,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
   - id: "playbill-pb-smash-2025-03-16-2025-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -910,7 +910,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
   - id: "playbill-pb-smash-2025-03-16-2025-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -925,7 +925,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
   - id: "playbill-pb-smash-2025-03-16-2025-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -940,7 +940,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
   - id: "playbill-pb-smash-2025-03-16-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -955,7 +955,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
   - id: "playbill-pb-smash-2025-03-16-2025-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -1216,15 +1216,15 @@ Awards: 2 wins, 9 nominations.
 | --- | --- | --- | --- |
 | 2025 | Best Performance by an Actor in a Featured Role in a Musical | Brooks Ashmanskas | nominated |
 | 2025 | Best Choreography | Joshua Bergasse | nominated |
-| 2025 | Outstanding Choreography in a Broadway Show | Joshua Bergasse | nominated |
-| 2025 | Outstanding Dancer in a Broadway Show | Robyn Hurder | won |
-| 2025 | Outstanding Ensemble in a Broadway Show | Smash | nominated |
-| 2025 | Outstanding Featured Performance in a Musical | Brooks Ashmanskas | won |
-| 2025 | Outstanding Production of a Musical | Bob Martin | nominated |
-| 2025 | Outstanding Production of a Musical | Rick Elice | nominated |
-| 2025 | Outstanding Direction of a Musical | Susan Stroman | nominated |
-| 2025 | Distinguished Performance | Brooks Ashmanskas | nominated |
-| 2025 | Distinguished Performance | Robyn Hurder | nominated |
+| 2025 | Chita Rivera Awards | Joshua Bergasse | nominated |
+| 2025 | Chita Rivera Awards | Robyn Hurder | won |
+| 2025 | Chita Rivera Awards | Smash | nominated |
+| 2025 | Drama Desk Award | Brooks Ashmanskas | won |
+| 2025 | Drama League | Bob Martin | nominated |
+| 2025 | Drama League | Rick Elice | nominated |
+| 2025 | Drama League | Susan Stroman | nominated |
+| 2025 | Drama League | Brooks Ashmanskas | nominated |
+| 2025 | Drama League | Robyn Hurder | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

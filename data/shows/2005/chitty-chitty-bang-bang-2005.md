@@ -1311,7 +1311,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-3980-2005-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1326,7 +1326,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1341,7 +1341,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1356,7 +1356,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1371,7 +1371,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Set Design"
     result: "won"
@@ -1386,7 +1386,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1401,7 +1401,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1416,7 +1416,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1431,7 +1431,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1446,7 +1446,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1461,7 +1461,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1476,7 +1476,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1491,7 +1491,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1506,7 +1506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
   - id: "playbill-3980-2005-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1880,20 +1880,20 @@ Awards: 2 wins, 17 nominations.
 | 2005 | Actress (Featured Role – Musical) | Jan Maxwell | nominated |
 | 2005 | Lighting Design (Musical) | Mark Henderson | nominated |
 | 2005 | Scenic Design (Musical) | Anthony Ward | nominated |
-| 2005 | Outstanding Set Design for a Musical | Anthony Ward | nominated |
-| 2005 | Outstanding Featured Actress in a Musical | Jan Maxwell | won |
-| 2005 | Outstanding Lighting Design | Mark Henderson | nominated |
-| 2005 | Outstanding Costume Design | Anthony Ward | nominated |
-| 2005 | Outstanding Set Design | Anthony Ward | won |
-| 2005 | Outstanding New Broadway Musical | Chitty Chitty Bang Bang | nominated |
-| 2005 | Outstanding Actor in a Musical | Raúl Esparza | nominated |
-| 2005 | Outstanding Actress in a Musical | Erin Dilly | nominated |
-| 2005 | Outstanding Featured Actor in a Musical | Marc Kudisch | nominated |
-| 2005 | Outstanding Featured Actress in a Musical | Jan Maxwell | nominated |
-| 2005 | Outstanding Director of a Musical | Adrian Noble | nominated |
-| 2005 | Outstanding Choreography | Gillian Lynne | nominated |
-| 2005 | Outstanding Costume Design | Anthony Ward | nominated |
-| 2005 | Outstanding Lighting Design | Mark Henderson | nominated |
+| 2005 | Drama Desk Award | Anthony Ward | nominated |
+| 2005 | Drama Desk Award | Jan Maxwell | won |
+| 2005 | Drama Desk Award | Mark Henderson | nominated |
+| 2005 | Drama Desk Award | Anthony Ward | nominated |
+| 2005 | Outer Critics Circle | Anthony Ward | won |
+| 2005 | Outer Critics Circle | Chitty Chitty Bang Bang | nominated |
+| 2005 | Outer Critics Circle | Raúl Esparza | nominated |
+| 2005 | Outer Critics Circle | Erin Dilly | nominated |
+| 2005 | Outer Critics Circle | Marc Kudisch | nominated |
+| 2005 | Outer Critics Circle | Jan Maxwell | nominated |
+| 2005 | Outer Critics Circle | Adrian Noble | nominated |
+| 2005 | Outer Critics Circle | Gillian Lynne | nominated |
+| 2005 | Outer Critics Circle | Anthony Ward | nominated |
+| 2005 | Outer Critics Circle | Mark Henderson | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

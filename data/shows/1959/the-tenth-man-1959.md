@@ -329,7 +329,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
   - id: "playbill-322998-1960-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1960
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -530,7 +530,7 @@ Awards: 1 win, 3 nominations.
 | 1960 | Director (Play) | Tyrone Guthrie | nominated |
 | 1960 | Play | The Tenth Man | nominated |
 | 1960 | Scenic Design (Play) | David Hays | nominated |
-| 1960 | Outstanding Actress in a Play | Risa Schwartz | won |
+| 1960 | Outer Critics Circle | Risa Schwartz | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

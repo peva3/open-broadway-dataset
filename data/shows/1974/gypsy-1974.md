@@ -612,7 +612,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-4945-1975-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -627,7 +627,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-winter-garden-theatre-vault-0000011542"
   - id: "playbill-4945-1975-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -642,7 +642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-winter-garden-theatre-vault-0000011542"
   - id: "playbill-4945-1975-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -657,7 +657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-winter-garden-theatre-vault-0000011542"
   - id: "playbill-4945-1975-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1975
     category: "Theatre World Award"
     result: "won"
@@ -672,7 +672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-winter-garden-theatre-vault-0000011542"
   - id: "playbill-4945-1975-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1975
     category: "Theatre World Award"
     result: "won"
@@ -929,11 +929,11 @@ Awards: 5 wins, 3 nominations.
 | 1975 | Actress (Musical) | Angela Lansbury | won |
 | 1975 | Actress (Featured Role – Musical) | Zan Charisse | nominated |
 | 1975 | Director (Musical) | Arthur Laurents | nominated |
-| 1975 | Outstanding Featured Actress in a Musical | Bonnie Langford | nominated |
-| 1975 | Outstanding Actress in a Musical | Angela Lansbury | won |
-| 1975 | Outstanding Director of a Musical | Arthur Laurents | won |
-| 1975 | Theatre World Award | John Sheridan | won |
-| 1975 | Theatre World Award | Zan Charisse | won |
+| 1975 | Drama Desk Award | Bonnie Langford | nominated |
+| 1975 | Drama Desk Award | Angela Lansbury | won |
+| 1975 | Drama Desk Award | Arthur Laurents | won |
+| 1975 | Theatre World Awards | John Sheridan | won |
+| 1975 | Theatre World Awards | Zan Charisse | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

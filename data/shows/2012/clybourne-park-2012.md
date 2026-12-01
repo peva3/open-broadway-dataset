@@ -496,7 +496,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-330235-2012-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -511,7 +511,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clybourne-park-walter-kerr-theatre-vault-0000013871"
   - id: "playbill-330235-2011-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2011
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -526,7 +526,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clybourne-park-walter-kerr-theatre-vault-0000013871"
   - id: "playbill-330235-2012-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2012
     category: "Theatre World Award"
     result: "won"
@@ -734,9 +734,9 @@ Awards: 3 wins, 4 nominations.
 | 2012 | Director (Play) | Pam MacKinnon | nominated |
 | 2012 | Play | Clybourne Park | won |
 | 2012 | Scenic Design (Play) | Daniel Ostling | nominated |
-| 2012 | Distinguished Production of a Play | Clybourne Park | nominated |
-| 2011 | Pulitzer Prize for Drama | Bruce Norris | won |
-| 2012 | Theatre World Award | Crystal Dickinson | won |
+| 2012 | Drama League | Clybourne Park | nominated |
+| 2011 | Pulitzer Prize | Bruce Norris | won |
+| 2012 | Theatre World Awards | Crystal Dickinson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

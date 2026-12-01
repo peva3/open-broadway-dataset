@@ -1104,7 +1104,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-329975-2012-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1119,7 +1119,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1134,7 +1134,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1149,7 +1149,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1164,7 +1164,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Costume Design"
     result: "won"
@@ -1179,7 +1179,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1194,7 +1194,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1209,7 +1209,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1224,7 +1224,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1239,7 +1239,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1254,7 +1254,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1269,7 +1269,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1284,7 +1284,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Revival of a Musical"
     result: "won"
@@ -1299,7 +1299,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1314,7 +1314,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-actress-in-a-musical-02"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1329,7 +1329,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1344,7 +1344,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1359,7 +1359,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
   - id: "playbill-329975-2012-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1673,24 +1673,24 @@ Awards: 7 wins, 19 nominations.
 | 2012 | Lighting Design (Musical) | Natasha Katz | nominated |
 | 2012 | Revival (Musical) | Follies | nominated |
 | 2012 | Sound Design (Musical) | Kai Harada | nominated |
-| 2012 | Outstanding Male Dancer in a Broadway Show | Danny Burstein | nominated |
-| 2012 | Outstanding Female Dancer in a Broadway Show | Jan Maxwell | nominated |
-| 2012 | Outstanding Choreography | Warren Carlyle | nominated |
-| 2012 | Outstanding Set Design | Derek McLane | nominated |
-| 2012 | Outstanding Costume Design | Gregg Barnes | won |
-| 2012 | Outstanding Sound Design of a Musical | Kai Harada | nominated |
-| 2012 | Outstanding Actress in a Musical | Bernadette Peters | nominated |
-| 2012 | Outstanding Featured Actress in a Musical | Elaine Paige | nominated |
-| 2012 | Outstanding Director of a Musical | Eric Schaeffer | nominated |
-| 2012 | Outstanding Revival of a Musical | Follies | won |
-| 2012 | Outstanding Actor in a Musical | Danny Burstein | won |
-| 2012 | Outstanding Actress in a Musical | Jan Maxwell | nominated |
-| 2012 | Distinguished Revival of a Musical | Follies | won |
-| 2012 | Outstanding Revival of a Musical | Follies | won |
-| 2012 | Outstanding Actress in a Musical | Jan Maxwell | nominated |
-| 2012 | Outstanding Featured Actress in a Musical | Jayne Houdyshell | nominated |
-| 2012 | Outstanding Costume Design | Gregg Barnes | nominated |
-| 2012 | Outstanding Actor in a Musical | Danny Burstein | won |
+| 2012 | Astaire Awards | Danny Burstein | nominated |
+| 2012 | Astaire Awards | Jan Maxwell | nominated |
+| 2012 | Drama Desk Award | Warren Carlyle | nominated |
+| 2012 | Drama Desk Award | Derek McLane | nominated |
+| 2012 | Drama Desk Award | Gregg Barnes | won |
+| 2012 | Drama Desk Award | Kai Harada | nominated |
+| 2012 | Drama Desk Award | Bernadette Peters | nominated |
+| 2012 | Drama Desk Award | Elaine Paige | nominated |
+| 2012 | Drama Desk Award | Eric Schaeffer | nominated |
+| 2012 | Drama Desk Award | Follies | won |
+| 2012 | Drama Desk Award | Danny Burstein | won |
+| 2012 | Drama Desk Award | Jan Maxwell | nominated |
+| 2012 | Drama League | Follies | won |
+| 2012 | Outer Critics Circle | Follies | won |
+| 2012 | Outer Critics Circle | Jan Maxwell | nominated |
+| 2012 | Outer Critics Circle | Jayne Houdyshell | nominated |
+| 2012 | Outer Critics Circle | Gregg Barnes | nominated |
+| 2012 | Outer Critics Circle | Danny Burstein | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -588,7 +588,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-333320-2022-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -603,7 +603,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
   - id: "playbill-333320-2022-outstanding-scenic-design-for-a-musical-00"
-    award: "Outstanding Scenic Design for a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Scenic Design for a Musical"
     result: "won"
@@ -618,7 +618,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
   - id: "playbill-333320-2022-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Lighting Design for a Musical"
     result: "won"
@@ -633,7 +633,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
   - id: "playbill-333320-2022-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Projection Design"
     result: "won"
@@ -648,7 +648,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
   - id: "playbill-333320-2022-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -663,7 +663,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
   - id: "playbill-333320-2022-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -678,7 +678,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
   - id: "playbill-333320-2022-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -693,7 +693,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
   - id: "playbill-333320-2022-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -708,7 +708,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
   - id: "playbill-333320-2022-outstanding-projection-and-video-design-01"
-    award: "Outstanding Projection and Video Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -977,15 +977,15 @@ Awards: 3 wins, 10 nominations.
 | 2022 | Best Performance by an Actress in a Leading Role in a Musical | Carmen Cusack | nominated |
 | 2022 | Best Scenic Design of a Musical | Beowulf Boritt and 59 Productions | nominated |
 | 2022 | Best Lighting Design of a Musical | Bradley King | nominated |
-| 2022 | Outstanding Male Dancer in a Broadway Show | Tony Yazbeck | nominated |
-| 2022 | Outstanding Scenic Design for a Musical | Beowulf Boritt | won |
-| 2022 | Outstanding Lighting Design for a Musical | Bradley King | won |
-| 2022 | Outstanding Projection Design | 59 Studio | won |
-| 2022 | Outstanding Actress in a Musical | Carmen Cusack | nominated |
-| 2022 | Outstanding Scenic Design | Beowulf Boritt | nominated |
-| 2022 | Outstanding Lighting Design | Bradley King | nominated |
-| 2022 | Outstanding Projection and Video Design | 59 Studio | nominated |
-| 2022 | Outstanding Projection and Video Design | Benjamin Pearcy | nominated |
+| 2022 | Chita Rivera Awards | Tony Yazbeck | nominated |
+| 2022 | Drama Desk Award | Beowulf Boritt | won |
+| 2022 | Drama Desk Award | Bradley King | won |
+| 2022 | Drama Desk Award | 59 Studio | won |
+| 2022 | Outer Critics Circle | Carmen Cusack | nominated |
+| 2022 | Outer Critics Circle | Beowulf Boritt | nominated |
+| 2022 | Outer Critics Circle | Bradley King | nominated |
+| 2022 | Outer Critics Circle | 59 Studio | nominated |
+| 2022 | Outer Critics Circle | Benjamin Pearcy | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

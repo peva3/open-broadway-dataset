@@ -450,7 +450,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330222-2013-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -664,7 +664,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2013 | Actress (Featured Role – Play) | Judith Ivey | nominated |
 | 2013 | Costume Design (Play) | Albert Wolsky | nominated |
-| 2013 | Outstanding Featured Actress in a Play | Judith Ivey | nominated |
+| 2013 | Outer Critics Circle | Judith Ivey | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

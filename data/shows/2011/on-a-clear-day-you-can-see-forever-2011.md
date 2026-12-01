@@ -759,7 +759,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-329808-2012-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -774,7 +774,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-a-clear-day-you-can-see-forever-st-james-theatre-vault-0000013746"
   - id: "playbill-329808-2012-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2012
     category: "Theatre World Award"
     result: "won"
@@ -1052,8 +1052,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actress (Featured Role – Musical) | Jessie Mueller | nominated |
-| 2012 | Outstanding Featured Actress in a Musical | Jessie Mueller | nominated |
-| 2012 | Theatre World Award | Jessie Mueller | won |
+| 2012 | Drama Desk Award | Jessie Mueller | nominated |
+| 2012 | Theatre World Awards | Jessie Mueller | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

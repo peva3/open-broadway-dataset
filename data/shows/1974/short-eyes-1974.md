@@ -316,7 +316,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-323278-1974-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Set Design"
     result: "won"
@@ -331,7 +331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/short-eyes-vivian-beaumont-theatre-vault-0000011274"
   - id: "playbill-323278-1974-outstanding-new-playwright-00"
-    award: "Outstanding New Playwright"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding New Playwright"
     result: "won"
@@ -346,7 +346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/short-eyes-vivian-beaumont-theatre-vault-0000011274"
   - id: "playbill-323278-1974-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Director"
     result: "won"
@@ -361,7 +361,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/short-eyes-vivian-beaumont-theatre-vault-0000011274"
   - id: "playbill-323278-1974-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1974
     category: "Best American Play"
     result: "won"
@@ -558,10 +558,10 @@ Awards: 4 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Play | Short Eyes | nominated |
-| 1974 | Outstanding Set Design | David Mitchell | won |
-| 1974 | Outstanding New Playwright | Miguel Pinero | won |
-| 1974 | Outstanding Director | Marvin Felix Camillo | won |
-| 1974 | Best American Play | Miguel Pinero | won |
+| 1974 | Drama Desk Award | David Mitchell | won |
+| 1974 | Drama Desk Award | Miguel Pinero | won |
+| 1974 | Drama Desk Award | Marvin Felix Camillo | won |
+| 1974 | New York Drama Critics' Circle | Miguel Pinero | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

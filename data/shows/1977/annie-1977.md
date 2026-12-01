@@ -1194,7 +1194,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-3205-1977-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Costume Design"
     result: "won"
@@ -1209,7 +1209,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1224,7 +1224,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Lyrics"
     result: "won"
@@ -1239,7 +1239,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Music"
     result: "nominated"
@@ -1254,7 +1254,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1269,7 +1269,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1284,7 +1284,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Choreography"
     result: "won"
@@ -1299,7 +1299,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1314,7 +1314,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Musical"
     result: "won"
@@ -1329,7 +1329,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1977
     category: "Best Musical"
     result: "won"
@@ -1344,7 +1344,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1977
     category: "Best Musical"
     result: "won"
@@ -1359,7 +1359,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1977
     category: "Best Musical"
     result: "won"
@@ -1374,7 +1374,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1389,7 +1389,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Outstanding Set Design"
     result: "won"
@@ -1404,7 +1404,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Special Award"
     result: "won"
@@ -1419,7 +1419,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1434,7 +1434,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
   - id: "playbill-3205-1977-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1977
     category: "Theatre World Award"
     result: "won"
@@ -1784,23 +1784,23 @@ Awards: 22 wins, 5 nominations.
 | 1977 | Musical | Annie | won |
 | 1977 | Original Musical Score | Annie | won |
 | 1977 | Scenic Designer | David Mitchell | won |
-| 1977 | Outstanding Costume Design | Theoni V. Aldredge | won |
-| 1977 | Outstanding Featured Actress in a Musical | Dorothy Loudon | won |
-| 1977 | Outstanding Lyrics | Martin Charnin | won |
-| 1977 | Outstanding Music | Charles Strouse | nominated |
-| 1977 | Outstanding Actor in a Musical | Reid Shelton | nominated |
-| 1977 | Outstanding Director of a Musical | Martin Charnin | won |
-| 1977 | Outstanding Choreography | Peter Gennaro | won |
-| 1977 | Outstanding Book of a Musical | Thomas Meehan | won |
-| 1977 | Outstanding Musical | Annie | won |
-| 1977 | Best Musical | Martin Charnin | won |
-| 1977 | Best Musical | Charles Strouse | won |
-| 1977 | Best Musical | Thomas Meehan | won |
-| 1977 | Outstanding New Broadway Musical | Annie | won |
-| 1977 | Outstanding Set Design | David Mitchell | won |
-| 1977 | Special Award | Annie | won |
-| 1977 | Outstanding Debut Performance | Andrea McArdle | won |
-| 1977 | Theatre World Award | Andrea McArdle | won |
+| 1977 | Drama Desk Award | Theoni V. Aldredge | won |
+| 1977 | Drama Desk Award | Dorothy Loudon | won |
+| 1977 | Drama Desk Award | Martin Charnin | won |
+| 1977 | Drama Desk Award | Charles Strouse | nominated |
+| 1977 | Drama Desk Award | Reid Shelton | nominated |
+| 1977 | Drama Desk Award | Martin Charnin | won |
+| 1977 | Drama Desk Award | Peter Gennaro | won |
+| 1977 | Drama Desk Award | Thomas Meehan | won |
+| 1977 | Drama Desk Award | Annie | won |
+| 1977 | New York Drama Critics' Circle | Martin Charnin | won |
+| 1977 | New York Drama Critics' Circle | Charles Strouse | won |
+| 1977 | New York Drama Critics' Circle | Thomas Meehan | won |
+| 1977 | Outer Critics Circle | Annie | won |
+| 1977 | Outer Critics Circle | David Mitchell | won |
+| 1977 | Outer Critics Circle | Annie | won |
+| 1977 | Outer Critics Circle | Andrea McArdle | won |
+| 1977 | Theatre World Awards | Andrea McArdle | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

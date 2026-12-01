@@ -955,7 +955,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-4586-1971-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Choreography"
     result: "won"
@@ -970,7 +970,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
   - id: "playbill-4586-1971-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Set Design"
     result: "won"
@@ -985,7 +985,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
   - id: "playbill-4586-1971-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Lyrics"
     result: "won"
@@ -1000,7 +1000,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
   - id: "playbill-4586-1971-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Director"
     result: "won"
@@ -1015,7 +1015,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
   - id: "playbill-4586-1971-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Costume Design"
     result: "won"
@@ -1030,7 +1030,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
   - id: "playbill-4586-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -1045,7 +1045,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
   - id: "playbill-4586-1971-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Music"
     result: "won"
@@ -1060,7 +1060,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
   - id: "playbill-4586-1971-outstanding-director-01"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Director"
     result: "won"
@@ -1075,7 +1075,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
   - id: "playbill-4586-1971-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1971
     category: "Best Musical"
     result: "won"
@@ -1090,7 +1090,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
   - id: "playbill-4586-1971-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1971
     category: "Best Musical"
     result: "won"
@@ -1105,7 +1105,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
   - id: "playbill-4586-1971-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1971
     category: "Outstanding Musical"
     result: "won"
@@ -1420,17 +1420,17 @@ Awards: 18 wins, 4 nominations.
 | 1972 | Musical | Follies | nominated |
 | 1972 | Original Musical Score | Follies | won |
 | 1972 | Scenic Designer | Boris Aronson | won |
-| 1971 | Outstanding Choreography | Michael Bennett | won |
-| 1971 | Outstanding Set Design | Boris Aronson | won |
-| 1971 | Outstanding Lyrics | Stephen Sondheim | won |
-| 1971 | Outstanding Director | Harold Prince | won |
-| 1971 | Outstanding Costume Design | Florence Klotz | won |
-| 1971 | Outstanding Performance | Alexis Smith | won |
-| 1971 | Outstanding Music | Stephen Sondheim | won |
-| 1971 | Outstanding Director | Michael Bennett | won |
-| 1971 | Best Musical | James Goldman | won |
-| 1971 | Best Musical | Stephen Sondheim | won |
-| 1971 | Outstanding Musical | Follies | won |
+| 1971 | Drama Desk Award | Michael Bennett | won |
+| 1971 | Drama Desk Award | Boris Aronson | won |
+| 1971 | Drama Desk Award | Stephen Sondheim | won |
+| 1971 | Drama Desk Award | Harold Prince | won |
+| 1971 | Drama Desk Award | Florence Klotz | won |
+| 1971 | Drama Desk Award | Alexis Smith | won |
+| 1971 | Drama Desk Award | Stephen Sondheim | won |
+| 1971 | Drama Desk Award | Michael Bennett | won |
+| 1971 | New York Drama Critics' Circle | James Goldman | won |
+| 1971 | New York Drama Critics' Circle | Stephen Sondheim | won |
+| 1971 | Outer Critics Circle | Follies | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

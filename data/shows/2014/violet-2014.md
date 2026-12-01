@@ -659,7 +659,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330818-2014-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -674,7 +674,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
   - id: "playbill-330818-2014-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -689,7 +689,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
   - id: "playbill-330818-2014-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -704,7 +704,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
   - id: "playbill-330818-2014-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -719,7 +719,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
   - id: "playbill-330818-2014-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -734,7 +734,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
   - id: "playbill-330818-2014-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -749,7 +749,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
   - id: "playbill-330818-2014-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -764,7 +764,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
   - id: "playbill-330818-2014-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2014
     category: "Theatre World Award"
     result: "won"
@@ -1035,14 +1035,14 @@ Awards: 1 win, 11 nominations.
 | 2014 | Actor (Featured Role – Musical) | Joshua Henry | nominated |
 | 2014 | Director (Musical) | Leigh Silverman | nominated |
 | 2014 | Revival (Musical) | Violet | nominated |
-| 2014 | Outstanding Featured Actor in a Musical | Joshua Henry | nominated |
-| 2014 | Outstanding Actress in a Musical | Sutton Foster | nominated |
-| 2014 | Outstanding Revival of a Musical | Violet | nominated |
-| 2014 | Distinguished Revival of a Musical | Violet | nominated |
-| 2014 | Outstanding Revival of a Musical | Violet | nominated |
-| 2014 | Outstanding Featured Actor in a Musical | Joshua Henry | nominated |
-| 2014 | Outstanding Actress in a Musical | Sutton Foster | nominated |
-| 2014 | Theatre World Award | Emerson Steele | won |
+| 2014 | Drama Desk Award | Joshua Henry | nominated |
+| 2014 | Drama Desk Award | Sutton Foster | nominated |
+| 2014 | Drama Desk Award | Violet | nominated |
+| 2014 | Drama League | Violet | nominated |
+| 2014 | Outer Critics Circle | Violet | nominated |
+| 2014 | Outer Critics Circle | Joshua Henry | nominated |
+| 2014 | Outer Critics Circle | Sutton Foster | nominated |
+| 2014 | Theatre World Awards | Emerson Steele | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

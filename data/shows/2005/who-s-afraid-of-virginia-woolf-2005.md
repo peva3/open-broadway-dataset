@@ -398,7 +398,7 @@ synopsis:
   url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-longacre-theatre-vault-0000006852"
 awards:
   - id: "playbill-11452-2005-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -413,7 +413,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-longacre-theatre-vault-0000006852"
   - id: "playbill-11452-2005-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -428,7 +428,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-longacre-theatre-vault-0000006852"
   - id: "playbill-11452-2005-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -443,7 +443,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-longacre-theatre-vault-0000006852"
   - id: "playbill-11452-2005-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2005
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -458,7 +458,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-longacre-theatre-vault-0000006852"
   - id: "playbill-11452-2005-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -473,7 +473,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-longacre-theatre-vault-0000006852"
   - id: "playbill-11452-2005-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -488,7 +488,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-longacre-theatre-vault-0000006852"
   - id: "playbill-11452-2005-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -503,7 +503,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-longacre-theatre-vault-0000006852"
   - id: "playbill-11452-2005-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -715,14 +715,14 @@ Awards: 0 wins, 8 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2005 | Outstanding Revival of a Play | Who's Afraid of Virginia Woolf? | nominated |
-| 2005 | Outstanding Actress in a Play | Kathleen Turner | nominated |
-| 2005 | Outstanding Actor in a Play | Bill Irwin | nominated |
-| 2005 | Distinguished Revival of a Play | Who's Afraid of Virginia Woolf? | nominated |
-| 2005 | Outstanding Director of a Play | Anthony Page | nominated |
-| 2005 | Outstanding Featured Actor in a Play | David Harbour | nominated |
-| 2005 | Outstanding Actress in a Play | Kathleen Turner | nominated |
-| 2005 | Outstanding Revival of a Play | Who's Afraid of Virginia Woolf? | nominated |
+| 2005 | Drama Desk Award | Who's Afraid of Virginia Woolf? | nominated |
+| 2005 | Drama Desk Award | Kathleen Turner | nominated |
+| 2005 | Drama Desk Award | Bill Irwin | nominated |
+| 2005 | Drama League | Who's Afraid of Virginia Woolf? | nominated |
+| 2005 | Outer Critics Circle | Anthony Page | nominated |
+| 2005 | Outer Critics Circle | David Harbour | nominated |
+| 2005 | Outer Critics Circle | Kathleen Turner | nominated |
+| 2005 | Outer Critics Circle | Who's Afraid of Virginia Woolf? | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

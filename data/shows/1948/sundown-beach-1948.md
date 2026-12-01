@@ -292,7 +292,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321042-1949-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1949
     category: "Theatre World Award"
     result: "won"
@@ -465,7 +465,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1949 | Theatre World Award | Julie Harris | won |
+| 1949 | Theatre World Awards | Julie Harris | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

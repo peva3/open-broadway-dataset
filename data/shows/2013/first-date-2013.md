@@ -595,7 +595,7 @@ synopsis:
   url: "https://playbill.com/production/first-date-longacre-theatre-vault-0000014004"
 awards:
   - id: "playbill-330666-2014-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2014
     category: "Theatre World Award"
     result: "won"
@@ -854,7 +854,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2014 | Theatre World Award | Zachary Levi | won |
+| 2014 | Theatre World Awards | Zachary Levi | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

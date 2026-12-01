@@ -168,7 +168,7 @@ synopsis:
   url: "https://playbill.com/production/fool-moon-richard-rodgers-theatre-vault-0000003080"
 awards:
   - id: "playbill-2980-1993-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1993
     category: "Unique Theatrical Experience"
     result: "won"
@@ -183,7 +183,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fool-moon-richard-rodgers-theatre-vault-0000003080"
   - id: "playbill-2980-1993-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Special Award"
     result: "won"
@@ -198,7 +198,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fool-moon-richard-rodgers-theatre-vault-0000003080"
   - id: "playbill-2980-1993-special-award-01"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Special Award"
     result: "won"
@@ -383,9 +383,9 @@ Awards: 3 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1993 | Unique Theatrical Experience | Fool Moon | won |
-| 1993 | Special Award | Bill Irwin | won |
-| 1993 | Special Award | David Shiner | won |
+| 1993 | Drama Desk Award | Fool Moon | won |
+| 1993 | Outer Critics Circle | Bill Irwin | won |
+| 1993 | Outer Critics Circle | David Shiner | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

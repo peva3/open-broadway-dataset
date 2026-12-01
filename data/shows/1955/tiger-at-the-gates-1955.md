@@ -417,7 +417,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
   - id: "playbill-322908-1956-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1956
     category: "Best Foreign Play"
     result: "won"
@@ -432,7 +432,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tiger-at-the-gates-plymouth-theatre-vault-0000009619"
   - id: "playbill-322908-1956-best-foreign-play-01"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1956
     category: "Best Foreign Play"
     result: "won"
@@ -447,7 +447,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tiger-at-the-gates-plymouth-theatre-vault-0000009619"
   - id: "playbill-322908-1956-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1956
     category: "Theatre World Award"
     result: "won"
@@ -649,9 +649,9 @@ Awards: 3 wins, 4 nominations.
 | 1956 | Actress (Featured Role – Play) | Diane Cilento | nominated |
 | 1956 | Director [Play or Musical] | Harold Clurman | nominated |
 | 1956 | Play | Tiger at the Gates | nominated |
-| 1956 | Best Foreign Play | Jean Giraudoux | won |
-| 1956 | Best Foreign Play | Christopher Fry | won |
-| 1956 | Theatre World Award | Diane Cilento | won |
+| 1956 | New York Drama Critics' Circle | Jean Giraudoux | won |
+| 1956 | New York Drama Critics' Circle | Christopher Fry | won |
+| 1956 | Theatre World Awards | Diane Cilento | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

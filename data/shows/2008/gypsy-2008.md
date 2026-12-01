@@ -1359,7 +1359,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11385-2009-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1374,7 +1374,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
   - id: "playbill-11385-2009-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1389,7 +1389,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
   - id: "playbill-11385-2008-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1404,7 +1404,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
   - id: "playbill-11385-2008-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1419,7 +1419,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
   - id: "playbill-11385-2008-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama League"
     year: 2008
     category: "Outstanding Performance"
     result: "won"
@@ -1434,7 +1434,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
   - id: "playbill-11385-2008-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1449,7 +1449,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
   - id: "playbill-11385-2008-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1464,7 +1464,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
   - id: "playbill-11385-2008-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1479,7 +1479,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
   - id: "playbill-11385-2008-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1494,7 +1494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
   - id: "playbill-11385-2008-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1509,7 +1509,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
   - id: "playbill-11385-2008-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1524,7 +1524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
   - id: "playbill-11385-2008-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1890,18 +1890,18 @@ Awards: 9 wins, 10 nominations.
 | 2008 | Director (Musical) | Arthur Laurents | nominated |
 | 2008 | Revival (Musical) | Gypsy | nominated |
 | 2008 | Sound Design (Musical) | Dan Moses Schreier | nominated |
-| 2009 | Outstanding Actress in a Musical | Patti LuPone | won |
-| 2009 | Outstanding Revival of a Musical | Gypsy | nominated |
-| 2008 | Outstanding Featured Actor in a Musical | Boyd Gaines | won |
-| 2008 | Outstanding Featured Actress in a Musical | Laura Benanti | won |
-| 2008 | Outstanding Performance | Patti LuPone | won |
-| 2008 | Distinguished Revival of a Musical | Gypsy | nominated |
-| 2008 | Outstanding Featured Actress in a Musical | Laura Benanti | won |
-| 2008 | Outstanding Revival of a Musical | Gypsy | nominated |
-| 2008 | Outstanding Director of a Musical | Arthur Laurents | nominated |
-| 2008 | Outstanding Actor in a Musical | Boyd Gaines | nominated |
-| 2008 | Outstanding Actress in a Musical | Patti LuPone | won |
-| 2008 | Outstanding Featured Actor in a Musical | Tony Yazbeck | nominated |
+| 2009 | Drama Desk Award | Patti LuPone | won |
+| 2009 | Drama Desk Award | Gypsy | nominated |
+| 2008 | Drama Desk Award | Boyd Gaines | won |
+| 2008 | Drama Desk Award | Laura Benanti | won |
+| 2008 | Drama League | Patti LuPone | won |
+| 2008 | Drama League | Gypsy | nominated |
+| 2008 | Outer Critics Circle | Laura Benanti | won |
+| 2008 | Outer Critics Circle | Gypsy | nominated |
+| 2008 | Outer Critics Circle | Arthur Laurents | nominated |
+| 2008 | Outer Critics Circle | Boyd Gaines | nominated |
+| 2008 | Outer Critics Circle | Patti LuPone | won |
+| 2008 | Outer Critics Circle | Tony Yazbeck | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

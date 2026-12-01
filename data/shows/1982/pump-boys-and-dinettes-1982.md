@@ -269,7 +269,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-2893-1982-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -284,7 +284,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pump-boys-and-dinettes-princess-theatre-vault-0000013390"
   - id: "playbill-2893-1982-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Music"
     result: "nominated"
@@ -299,7 +299,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pump-boys-and-dinettes-princess-theatre-vault-0000013390"
   - id: "playbill-2893-1982-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -314,7 +314,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pump-boys-and-dinettes-princess-theatre-vault-0000013390"
   - id: "playbill-2893-1982-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Musical"
     result: "nominated"
@@ -500,10 +500,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1982 | Musical | Pump Boys and Dinettes | nominated |
-| 1982 | Outstanding Lyrics | Pump Boys and Dinettes | nominated |
-| 1982 | Outstanding Music | Pump Boys and Dinettes | nominated |
-| 1982 | Outstanding Featured Actor in a Musical | Mark Hardwick | nominated |
-| 1982 | Outstanding Musical | Pump Boys and Dinettes | nominated |
+| 1982 | Drama Desk Award | Pump Boys and Dinettes | nominated |
+| 1982 | Drama Desk Award | Pump Boys and Dinettes | nominated |
+| 1982 | Drama Desk Award | Mark Hardwick | nominated |
+| 1982 | Drama Desk Award | Pump Boys and Dinettes | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -650,7 +650,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-3826-1974-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Choreography"
     result: "won"
@@ -665,7 +665,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
   - id: "playbill-3826-1974-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Costume Design"
     result: "won"
@@ -680,7 +680,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
   - id: "playbill-3826-1974-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Director"
     result: "won"
@@ -695,7 +695,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
   - id: "playbill-3826-1974-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Set Design"
     result: "won"
@@ -710,7 +710,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
   - id: "playbill-3826-1974-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Set Design"
     result: "won"
@@ -725,7 +725,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
   - id: "playbill-3826-1974-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -740,7 +740,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
   - id: "playbill-3826-1974-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1974
     category: "Best Musical"
     result: "won"
@@ -755,7 +755,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
   - id: "playbill-3826-1974-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1974
     category: "Best Musical"
     result: "won"
@@ -770,7 +770,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
   - id: "playbill-3826-1974-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1974
     category: "Best Musical"
     result: "won"
@@ -785,7 +785,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
   - id: "playbill-3826-1974-best-musical-03"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1974
     category: "Best Musical"
     result: "won"
@@ -800,7 +800,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
   - id: "playbill-3826-1974-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1974
     category: "Outstanding Musical"
     result: "won"
@@ -815,7 +815,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
   - id: "playbill-3826-1974-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1974
     category: "Theatre World Award"
     result: "won"
@@ -830,7 +830,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
   - id: "playbill-3826-1974-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1974
     category: "Theatre World Award"
     result: "won"
@@ -1081,19 +1081,19 @@ Awards: 17 wins, 4 nominations.
 | 1974 | Costume Designer | Franne Lee | won |
 | 1974 | Director (Musical) | Harold Prince | won |
 | 1974 | Scenic Designer | Franne and Eugene Lee | won |
-| 1974 | Outstanding Choreography | Patricia Birch | won |
-| 1974 | Outstanding Costume Design | Franne Lee | won |
-| 1974 | Outstanding Director | Harold Prince | won |
-| 1974 | Outstanding Set Design | Franne Lee | won |
-| 1974 | Outstanding Set Design | Eugene Lee | won |
-| 1974 | Outstanding Book of a Musical | Hugh Wheeler | won |
-| 1974 | Best Musical | Leonard Bernstein | won |
-| 1974 | Best Musical | John La Touche | won |
-| 1974 | Best Musical | Richard Wilbur | won |
-| 1974 | Best Musical | Hugh Wheeler | won |
-| 1974 | Outstanding Musical | Candide | won |
-| 1974 | Theatre World Award | Mark Baker | won |
-| 1974 | Theatre World Award | Maureen Brennan | won |
+| 1974 | Drama Desk Award | Patricia Birch | won |
+| 1974 | Drama Desk Award | Franne Lee | won |
+| 1974 | Drama Desk Award | Harold Prince | won |
+| 1974 | Drama Desk Award | Franne Lee | won |
+| 1974 | Drama Desk Award | Eugene Lee | won |
+| 1974 | Drama Desk Award | Hugh Wheeler | won |
+| 1974 | New York Drama Critics' Circle | Leonard Bernstein | won |
+| 1974 | New York Drama Critics' Circle | John La Touche | won |
+| 1974 | New York Drama Critics' Circle | Richard Wilbur | won |
+| 1974 | New York Drama Critics' Circle | Hugh Wheeler | won |
+| 1974 | Outer Critics Circle | Candide | won |
+| 1974 | Theatre World Awards | Mark Baker | won |
+| 1974 | Theatre World Awards | Maureen Brennan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

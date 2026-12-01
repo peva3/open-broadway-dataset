@@ -281,7 +281,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-323928-1989-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -296,7 +296,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eastern-standard-john-golden-theatre-vault-0000008392"
   - id: "playbill-323928-1989-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1989
     category: "Outstanding Debut Performance"
     result: "won"
@@ -311,7 +311,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eastern-standard-john-golden-theatre-vault-0000008392"
   - id: "playbill-323928-1989-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1989
     category: "Theatre World Award"
     result: "won"
@@ -326,7 +326,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eastern-standard-john-golden-theatre-vault-0000008392"
   - id: "playbill-323928-1989-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1989
     category: "Theatre World Award"
     result: "won"
@@ -521,10 +521,10 @@ Awards: 4 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actor (Featured Role – Play) | Peter Frechette | nominated |
-| 1989 | Outstanding Featured Actor in a Play | Peter Frechette | won |
-| 1989 | Outstanding Debut Performance | Peter Frechette | won |
-| 1989 | Theatre World Award | Dylan Baker | won |
-| 1989 | Theatre World Award | Peter Frechette | won |
+| 1989 | Drama Desk Award | Peter Frechette | won |
+| 1989 | Outer Critics Circle | Peter Frechette | won |
+| 1989 | Theatre World Awards | Dylan Baker | won |
+| 1989 | Theatre World Awards | Peter Frechette | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

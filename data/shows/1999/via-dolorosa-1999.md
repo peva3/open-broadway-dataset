@@ -247,7 +247,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311874-1999-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Solo Performance"
     result: "won"
@@ -262,7 +262,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/via-dolorosa-booth-theatre-vault-0000001669"
   - id: "playbill-311874-1999-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1999
     category: "Special Citation"
     result: "won"
@@ -277,7 +277,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/via-dolorosa-booth-theatre-vault-0000001669"
   - id: "playbill-311874-1999-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Solo Performance"
     result: "won"
@@ -457,9 +457,9 @@ Awards: 3 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1999 | Outstanding Solo Performance | David Hare | won |
-| 1999 | Special Citation | David Hare | won |
-| 1999 | Outstanding Solo Performance | David Hare | won |
+| 1999 | Drama Desk Award | David Hare | won |
+| 1999 | New York Drama Critics' Circle | David Hare | won |
+| 1999 | Outer Critics Circle | David Hare | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

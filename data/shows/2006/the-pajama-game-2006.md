@@ -882,7 +882,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-6502-2006-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -897,7 +897,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Choreography"
     result: "won"
@@ -912,7 +912,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -927,7 +927,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -942,7 +942,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -957,7 +957,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -972,7 +972,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -987,7 +987,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1002,7 +1002,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2006
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1017,7 +1017,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1032,7 +1032,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1047,7 +1047,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1062,7 +1062,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1077,7 +1077,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1092,7 +1092,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1107,7 +1107,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Choreography"
     result: "won"
@@ -1122,7 +1122,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1137,7 +1137,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377"
   - id: "playbill-6502-2006-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2006
     category: "Theatre World Award"
     result: "won"
@@ -1442,24 +1442,24 @@ Awards: 5 wins, 22 nominations.
 | 2006 | Orchestrations | Dick Lieb and Danny Troob | nominated |
 | 2006 | Revival (Musical) | The Pajama Game | won |
 | 2006 | Scenic Design (Musical) | Derek McLane | nominated |
-| 2006 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
-| 2006 | Outstanding Choreography | Kathleen Marshall | won |
-| 2006 | Outstanding Revival of a Musical | The Pajama Game | nominated |
-| 2006 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
-| 2006 | Outstanding Actor in a Musical | Harry Connick, Jr. | nominated |
-| 2006 | Outstanding Orchestrations | Danny Troob | nominated |
-| 2006 | Outstanding Orchestrations | Dick Lieb | nominated |
-| 2006 | Outstanding Sound Design | Brian Ronan | nominated |
-| 2006 | Distinguished Revival of a Musical | The Pajama Game | nominated |
-| 2006 | Outstanding Costume Design | Martin Pakledinaz | nominated |
-| 2006 | Outstanding Actor in a Musical | Harry Connick, Jr. | nominated |
-| 2006 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
-| 2006 | Outstanding Featured Actor in a Musical | Peter Benson | nominated |
-| 2006 | Outstanding Featured Actress in a Musical | Megan Lawrence | nominated |
-| 2006 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
-| 2006 | Outstanding Choreography | Kathleen Marshall | won |
-| 2006 | Outstanding Revival of a Musical | The Pajama Game | nominated |
-| 2006 | Theatre World Award | Harry Connick, Jr. | won |
+| 2006 | Drama Desk Award | Kathleen Marshall | nominated |
+| 2006 | Drama Desk Award | Kathleen Marshall | won |
+| 2006 | Drama Desk Award | The Pajama Game | nominated |
+| 2006 | Drama Desk Award | Kelli O'Hara | nominated |
+| 2006 | Drama Desk Award | Harry Connick, Jr. | nominated |
+| 2006 | Drama Desk Award | Danny Troob | nominated |
+| 2006 | Drama Desk Award | Dick Lieb | nominated |
+| 2006 | Drama Desk Award | Brian Ronan | nominated |
+| 2006 | Drama League | The Pajama Game | nominated |
+| 2006 | Outer Critics Circle | Martin Pakledinaz | nominated |
+| 2006 | Outer Critics Circle | Harry Connick, Jr. | nominated |
+| 2006 | Outer Critics Circle | Kelli O'Hara | nominated |
+| 2006 | Outer Critics Circle | Peter Benson | nominated |
+| 2006 | Outer Critics Circle | Megan Lawrence | nominated |
+| 2006 | Outer Critics Circle | Kathleen Marshall | nominated |
+| 2006 | Outer Critics Circle | Kathleen Marshall | won |
+| 2006 | Outer Critics Circle | The Pajama Game | nominated |
+| 2006 | Theatre World Awards | Harry Connick, Jr. | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

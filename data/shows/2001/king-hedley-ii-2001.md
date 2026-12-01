@@ -435,7 +435,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-311851-2001-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -450,7 +450,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
   - id: "playbill-311851-2001-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -465,7 +465,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
   - id: "playbill-311851-2001-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -480,7 +480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
   - id: "playbill-311851-2001-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -495,7 +495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
   - id: "playbill-311851-2001-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -510,7 +510,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
   - id: "playbill-311851-2001-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -525,7 +525,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
   - id: "playbill-311851-2001-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -745,13 +745,13 @@ Awards: 4 wins, 9 nominations.
 | 2001 | Actress (Featured Role – Play) | Viola Davis | won |
 | 2001 | Director (Play) | Marion McClinton | nominated |
 | 2001 | Play | King Hedley II | nominated |
-| 2001 | Outstanding Set Design for a Play | David Gallo | nominated |
-| 2001 | Outstanding Featured Actress in a Play | Viola Davis | won |
-| 2001 | Outstanding Featured Actor in a Play | Charles Brown | won |
-| 2001 | Outstanding Actor in a Play | Brian Stokes Mitchell | nominated |
-| 2001 | Outstanding Actress in a Play | Leslie Uggams | nominated |
-| 2001 | Outstanding Actress in a Play | Viola Davis | won |
-| 2001 | Outstanding Actor in a Play | Brian Stokes Mitchell | nominated |
+| 2001 | Drama Desk Award | David Gallo | nominated |
+| 2001 | Drama Desk Award | Viola Davis | won |
+| 2001 | Drama Desk Award | Charles Brown | won |
+| 2001 | Drama Desk Award | Brian Stokes Mitchell | nominated |
+| 2001 | Outer Critics Circle | Leslie Uggams | nominated |
+| 2001 | Outer Critics Circle | Viola Davis | won |
+| 2001 | Outer Critics Circle | Brian Stokes Mitchell | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

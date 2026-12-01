@@ -351,7 +351,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-330126-2012-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -366,7 +366,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dont-dress-for-dinner-american-airlines-theatre-vault-0000013856"
   - id: "playbill-330126-2012-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -577,8 +577,8 @@ Awards: 1 win, 3 nominations.
 | --- | --- | --- | --- |
 | 2012 | Actress (Featured Role – Play) | Spencer Kayden | nominated |
 | 2012 | Costume Design (Play) | William Ivey Long | nominated |
-| 2012 | Outstanding Featured Actress in a Play | Spencer Kayden | won |
-| 2012 | Outstanding Costume Design | William Ivey Long | nominated |
+| 2012 | Outer Critics Circle | Spencer Kayden | won |
+| 2012 | Outer Critics Circle | William Ivey Long | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -486,7 +486,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330822-2014-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -501,7 +501,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/casa-valentina-samuel-j-friedman-theatre-vault-0000014040"
   - id: "playbill-330822-2014-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -516,7 +516,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/casa-valentina-samuel-j-friedman-theatre-vault-0000014040"
   - id: "playbill-330822-2014-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -531,7 +531,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/casa-valentina-samuel-j-friedman-theatre-vault-0000014040"
   - id: "playbill-330822-2014-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -766,10 +766,10 @@ Awards: 2 wins, 6 nominations.
 | 2014 | Actress (Featured Role – Play) | Mare Winningham | nominated |
 | 2014 | Costume Design (Play) | Rita Ryack | nominated |
 | 2014 | Play | Casa Valentina | nominated |
-| 2014 | Outstanding Featured Actor in a Play | Reed Birney | won |
-| 2014 | Distinguished Production of a Play | Casa Valentina | nominated |
-| 2014 | Outstanding New Broadway Play | Casa Valentina | nominated |
-| 2014 | Outstanding Featured Actress in a Play | Mare Winningham | won |
+| 2014 | Drama Desk Award | Reed Birney | won |
+| 2014 | Drama League | Casa Valentina | nominated |
+| 2014 | Outer Critics Circle | Casa Valentina | nominated |
+| 2014 | Outer Critics Circle | Mare Winningham | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

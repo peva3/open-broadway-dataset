@@ -728,7 +728,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-3382-1980-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Music"
     result: "nominated"
@@ -743,7 +743,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
   - id: "playbill-3382-1980-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Set Design"
     result: "nominated"
@@ -758,7 +758,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
   - id: "playbill-3382-1980-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Choreography"
     result: "nominated"
@@ -773,7 +773,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
   - id: "playbill-3382-1980-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Musical"
     result: "nominated"
@@ -788,7 +788,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
   - id: "playbill-3382-1980-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -803,7 +803,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
   - id: "playbill-3382-1980-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -818,7 +818,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
   - id: "playbill-3382-1980-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -833,7 +833,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
   - id: "playbill-3382-1980-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1980
     category: "Theatre World Award"
     result: "won"
@@ -1102,14 +1102,14 @@ Awards: 6 wins, 12 nominations.
 | 1980 | Musical | Barnum | nominated |
 | 1980 | Original Musical Score | Barnum | nominated |
 | 1980 | Scenic Designer | David Mitchell | won |
-| 1980 | Outstanding Music | Cy Coleman | nominated |
-| 1980 | Outstanding Set Design | David Mitchell | nominated |
-| 1980 | Outstanding Choreography | Joe Layton | nominated |
-| 1980 | Outstanding Musical | Barnum | nominated |
-| 1980 | Outstanding Actor in a Musical | Jim Dale | won |
-| 1980 | Outstanding Director of a Musical | Joe Layton | nominated |
-| 1980 | Outstanding New Broadway Musical | Barnum | won |
-| 1980 | Theatre World Award | Marianne Tatum | won |
+| 1980 | Drama Desk Award | Cy Coleman | nominated |
+| 1980 | Drama Desk Award | David Mitchell | nominated |
+| 1980 | Drama Desk Award | Joe Layton | nominated |
+| 1980 | Drama Desk Award | Barnum | nominated |
+| 1980 | Drama Desk Award | Jim Dale | won |
+| 1980 | Drama Desk Award | Joe Layton | nominated |
+| 1980 | Outer Critics Circle | Barnum | won |
+| 1980 | Theatre World Awards | Marianne Tatum | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

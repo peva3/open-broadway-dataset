@@ -537,7 +537,7 @@ synopsis:
   url: "https://playbill.com/production/amelie-a-new-musicalwalter-kerr-theatre-2016-2017"
 awards:
   - id: "playbill-331551-2017-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Musical"
     result: "nominated"
@@ -820,7 +820,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2017 | Outstanding Musical | Amélie, A New Musical | nominated |
+| 2017 | Drama League | Amélie, A New Musical | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -454,7 +454,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330362-2013-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Director of a Play"
     result: "won"
@@ -469,7 +469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
   - id: "playbill-330362-2013-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -484,7 +484,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
   - id: "playbill-330362-2013-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -499,7 +499,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
   - id: "playbill-330362-2013-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -514,7 +514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
   - id: "playbill-330362-2013-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Revival of a Play"
     result: "won"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
   - id: "playbill-330362-2013-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
   - id: "playbill-330362-2013-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
   - id: "playbill-330362-2013-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
   - id: "playbill-330362-2013-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -589,7 +589,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
   - id: "playbill-330362-2013-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2013
     category: "Theatre World Award"
     result: "won"
@@ -791,16 +791,16 @@ Awards: 9 wins, 6 nominations.
 | 2013 | Actress (Featured Role – Play) | Carrie Coon | nominated |
 | 2013 | Director (Play) | Pam MacKinnon | won |
 | 2013 | Revival (Play) | Who's Afraid of Virginia Woolf? | won |
-| 2013 | Outstanding Director of a Play | Pam MacKinnon | won |
-| 2013 | Outstanding Actress in a Play | Amy Morton | nominated |
-| 2013 | Outstanding Actor in a Play | Tracy Letts | won |
-| 2013 | Outstanding Revival of a Play | Who's Afraid of Virginia Woolf? | won |
-| 2013 | Distinguished Revival of a Play | Who's Afraid of Virginia Woolf? | won |
-| 2013 | Outstanding Director of a Play | Pam MacKinnon | nominated |
-| 2013 | Outstanding Revival of a Play | Who's Afraid of Virginia Woolf? | won |
-| 2013 | Outstanding Actress in a Play | Amy Morton | nominated |
-| 2013 | Outstanding Actor in a Play | Tracy Letts | nominated |
-| 2013 | Theatre World Award | Carrie Coon | won |
+| 2013 | Drama Desk Award | Pam MacKinnon | won |
+| 2013 | Drama Desk Award | Amy Morton | nominated |
+| 2013 | Drama Desk Award | Tracy Letts | won |
+| 2013 | Drama Desk Award | Who's Afraid of Virginia Woolf? | won |
+| 2013 | Drama League | Who's Afraid of Virginia Woolf? | won |
+| 2013 | Outer Critics Circle | Pam MacKinnon | nominated |
+| 2013 | Outer Critics Circle | Who's Afraid of Virginia Woolf? | won |
+| 2013 | Outer Critics Circle | Amy Morton | nominated |
+| 2013 | Outer Critics Circle | Tracy Letts | nominated |
+| 2013 | Theatre World Awards | Carrie Coon | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

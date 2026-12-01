@@ -409,7 +409,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Projection and Video Design"
     result: "won"
@@ -424,7 +424,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
   - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 2025
     category: "Unique Theatrical Experience"
     result: "won"
@@ -439,7 +439,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
   - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -454,7 +454,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
   - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -469,7 +469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
   - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-lead-performance-in-a-play-00"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Play"
     result: "won"
@@ -484,7 +484,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
   - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -499,7 +499,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
   - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -514,7 +514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
   - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-direction-of-a-play-01"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
   - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-video-projections-00"
-    award: "Outstanding Video/Projections"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Video/Projections"
     result: "won"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
   - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Solo Performance"
     result: "won"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
   - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2025
     category: "Outstanding Debut Performance"
     result: "won"
@@ -756,17 +756,17 @@ Awards: 8 wins, 9 nominations.
 | 2025 | Best Lighting Design of a Play | Nick Schlieper | nominated |
 | 2025 | Best Sound Design of a Play | Clemence Williams | nominated |
 | 2025 | Best Direction of a Play | Kip Williams | nominated |
-| 2025 | Outstanding Projection and Video Design | David Bergman | won |
-| 2025 | Unique Theatrical Experience | The Picture of Dorian Gray | won |
-| 2025 | Outstanding Sound Design of a Play | Clemence Williams | nominated |
-| 2025 | Outstanding Direction of a Play | Kip Williams | nominated |
-| 2025 | Outstanding Lead Performance in a Play | Sarah Snook | won |
-| 2025 | Outstanding Production of a Play | Kip Williams | nominated |
-| 2025 | Distinguished Performance | Sarah Snook | nominated |
-| 2025 | Outstanding Direction of a Play | Kip Williams | nominated |
-| 2025 | Outstanding Video/Projections | David Bergman | won |
-| 2025 | Outstanding Solo Performance | Sarah Snook | won |
-| 2025 | Outstanding Debut Performance | Sarah Snook | won |
+| 2025 | Drama Desk Award | David Bergman | won |
+| 2025 | Drama Desk Award | The Picture of Dorian Gray | won |
+| 2025 | Drama Desk Award | Clemence Williams | nominated |
+| 2025 | Drama Desk Award | Kip Williams | nominated |
+| 2025 | Drama Desk Award | Sarah Snook | won |
+| 2025 | Drama League | Kip Williams | nominated |
+| 2025 | Drama League | Sarah Snook | nominated |
+| 2025 | Drama League | Kip Williams | nominated |
+| 2025 | Outer Critics Circle | David Bergman | won |
+| 2025 | Outer Critics Circle | Sarah Snook | won |
+| 2025 | Theatre World Awards | Sarah Snook | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

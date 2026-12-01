@@ -1064,7 +1064,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-7072-2001-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Music"
     result: "nominated"
@@ -1079,7 +1079,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seussical-richard-rodgers-theatre-vault-0000003070"
   - id: "playbill-7072-2001-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1094,7 +1094,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seussical-richard-rodgers-theatre-vault-0000003070"
   - id: "playbill-7072-2001-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1109,7 +1109,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seussical-richard-rodgers-theatre-vault-0000003070"
   - id: "playbill-7072-2001-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2001
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1449,10 +1449,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actor (Musical) | Kevin Chamberlin | nominated |
-| 2001 | Outstanding Music | Stephen Flaherty | nominated |
-| 2001 | Outstanding Featured Actress in a Musical | Janine LaManna | nominated |
-| 2001 | Outstanding Actor in a Musical | Kevin Chamberlin | nominated |
-| 2001 | Distinguished Production of a Musical | Seussical | nominated |
+| 2001 | Drama Desk Award | Stephen Flaherty | nominated |
+| 2001 | Drama Desk Award | Janine LaManna | nominated |
+| 2001 | Drama Desk Award | Kevin Chamberlin | nominated |
+| 2001 | Drama League | Seussical | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -465,7 +465,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-311861-2000-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -480,7 +480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-ethel-barrymore-theatre-vault-0000004298"
   - id: "playbill-311861-2000-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -495,7 +495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-ethel-barrymore-theatre-vault-0000004298"
   - id: "playbill-311861-2000-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2000
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -510,7 +510,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-ethel-barrymore-theatre-vault-0000004298"
   - id: "playbill-311861-2000-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -525,7 +525,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-ethel-barrymore-theatre-vault-0000004298"
   - id: "playbill-311861-2000-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -540,7 +540,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-ethel-barrymore-theatre-vault-0000004298"
   - id: "playbill-311861-2000-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -555,7 +555,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-ethel-barrymore-theatre-vault-0000004298"
   - id: "playbill-311861-2000-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -570,7 +570,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-ethel-barrymore-theatre-vault-0000004298"
   - id: "playbill-311861-2000-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2000
     category: "Theatre World Award"
     result: "won"
@@ -585,7 +585,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-real-thing-ethel-barrymore-theatre-vault-0000004298"
   - id: "playbill-311861-2000-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2000
     category: "Theatre World Award"
     result: "won"
@@ -813,15 +813,15 @@ Awards: 7 wins, 7 nominations.
 | 2000 | Actress (Featured Role – Play) | Sarah Woodward | nominated |
 | 2000 | Director (Play) | David Leveaux | nominated |
 | 2000 | Revival (Play) | The Real Thing | won |
-| 2000 | Outstanding Actor in a Play | Stephen Dillane | won |
-| 2000 | Outstanding Revival of a Play | The Real Thing | won |
-| 2000 | Distinguished Production of a Revival | The Real Thing | nominated |
-| 2000 | Outstanding Featured Actress in a Play | Jennifer Ehle | nominated |
-| 2000 | Outstanding Director of a Play | David Leveaux | nominated |
-| 2000 | Outstanding Actor in a Play | Stephen Dillane | nominated |
-| 2000 | Outstanding Revival of a Play | The Real Thing | nominated |
-| 2000 | Theatre World Award | Jennifer Ehle | won |
-| 2000 | Theatre World Award | Stephen Dillane | won |
+| 2000 | Drama Desk Award | Stephen Dillane | won |
+| 2000 | Drama Desk Award | The Real Thing | won |
+| 2000 | Drama League | The Real Thing | nominated |
+| 2000 | Outer Critics Circle | Jennifer Ehle | nominated |
+| 2000 | Outer Critics Circle | David Leveaux | nominated |
+| 2000 | Outer Critics Circle | Stephen Dillane | nominated |
+| 2000 | Outer Critics Circle | The Real Thing | nominated |
+| 2000 | Theatre World Awards | Jennifer Ehle | won |
+| 2000 | Theatre World Awards | Stephen Dillane | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

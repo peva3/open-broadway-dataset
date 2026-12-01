@@ -385,7 +385,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-329648-2010-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -400,7 +400,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-behanding-in-spokane-gerald-schoenfeld-theatre-vault-0000009536"
   - id: "playbill-329648-2010-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -415,7 +415,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-behanding-in-spokane-gerald-schoenfeld-theatre-vault-0000009536"
   - id: "playbill-329648-2010-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -635,9 +635,9 @@ Awards: 0 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actor (Play) | Christopher Walken | nominated |
-| 2010 | Outstanding Actor in a Play | Christopher Walken | nominated |
-| 2010 | Distinguished Production of a Play | A Behanding in Spokane | nominated |
-| 2010 | Outstanding Actor in a Play | Christopher Walken | nominated |
+| 2010 | Drama Desk Award | Christopher Walken | nominated |
+| 2010 | Drama League | A Behanding in Spokane | nominated |
+| 2010 | Outer Critics Circle | Christopher Walken | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

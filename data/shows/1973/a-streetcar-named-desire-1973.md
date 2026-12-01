@@ -415,7 +415,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11544-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -430,7 +430,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-streetcar-named-desire-vivian-beaumont-theatre-vault-0000011279"
   - id: "playbill-11544-1973-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1973
     category: "Theatre World Award"
     result: "won"
@@ -648,8 +648,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1973 | Outstanding Performance | Rosemary Harris | won |
-| 1973 | Theatre World Award | James Farentino | won |
+| 1973 | Drama Desk Award | Rosemary Harris | won |
+| 1973 | Theatre World Awards | James Farentino | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

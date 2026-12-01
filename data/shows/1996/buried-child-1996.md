@@ -416,7 +416,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-324057-1996-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -431,7 +431,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/buried-child-brooks-atkinson-theatre-vault-0000008003"
   - id: "playbill-324057-1996-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1996
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -643,8 +643,8 @@ Awards: 0 wins, 7 nominations.
 | 1996 | Costume Designer | Allison Reeds | nominated |
 | 1996 | Director (Play) | Gary Sinise | nominated |
 | 1996 | Play | Buried Child | nominated |
-| 1996 | Outstanding Featured Actor in a Play | James Gammon | nominated |
-| 1996 | Distinguished Production of a Revival | Buried Child | nominated |
+| 1996 | Drama Desk Award | James Gammon | nominated |
+| 1996 | Drama League | Buried Child | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

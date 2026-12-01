@@ -231,7 +231,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
   - id: "playbill-321509-1965-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1965
     category: "Theatre World Award"
     result: "won"
@@ -393,7 +393,7 @@ Awards: 1 win, 3 nominations.
 | 1965 | Actor (Featured Role – Play) | Clarence Williams, III | nominated |
 | 1965 | Actress (Featured Role – Play) | Carolan Daniels | nominated |
 | 1965 | Producer (Play) | Hume Cronyn, Allen Hogdon Inc., Stevens Productions Inc., and Bonfils-Seawell Enterprises | nominated |
-| 1965 | Theatre World Award | Clarence Williams III | won |
+| 1965 | Theatre World Awards | Clarence Williams III | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

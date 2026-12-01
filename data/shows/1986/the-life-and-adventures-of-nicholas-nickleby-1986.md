@@ -725,7 +725,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-323670-1987-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -740,7 +740,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-and-adventures-of-nicholas-nickleby-broadhurst-theatre-vault-0000002013"
   - id: "playbill-323670-1987-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -1012,8 +1012,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Revival | The Life and Adventures of Nicholas Nickleby | nominated |
-| 1987 | Outstanding Featured Actor in a Play | Tony Jay | nominated |
-| 1987 | Outstanding Featured Actress in a Play | Jane Carr | nominated |
+| 1987 | Drama Desk Award | Tony Jay | nominated |
+| 1987 | Drama Desk Award | Jane Carr | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -2203,7 +2203,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -2218,7 +2218,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -2233,7 +2233,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Musical"
     result: "nominated"
@@ -2248,7 +2248,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -2263,7 +2263,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -2278,7 +2278,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -2293,7 +2293,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -2308,7 +2308,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2323,7 +2323,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -2338,7 +2338,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -2353,7 +2353,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -2368,7 +2368,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -2383,7 +2383,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -2398,7 +2398,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
   - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -2728,20 +2728,20 @@ Awards: 0 wins, 23 nominations.
 | 2023 | Best Sound Design of a Musical | Gareth Owen | nominated |
 | 2023 | Best Choreography | Jennifer Weber | nominated |
 | 2023 | Best Orchestrations | Bill Sherman & Dominic Fallacaro | nominated |
-| 2023 | Outstanding Ensemble in a Broadway Show | & Juliet | nominated |
-| 2023 | Outstanding Choreography in a Broadway Show | Jennifer Weber | nominated |
-| 2023 | Outstanding Musical | & Juliet | nominated |
-| 2023 | Outstanding Book of a Musical | David West Read | nominated |
-| 2023 | Outstanding Production of a Musical | David West Read | nominated |
-| 2023 | Distinguished Performance | Betsy Wolfe | nominated |
-| 2023 | Distinguished Performance | Lorna Courtney | nominated |
-| 2023 | Outstanding Choreography | Jennifer Weber | nominated |
-| 2023 | Outstanding Orchestrations | Dominic Fallacaro | nominated |
-| 2023 | Outstanding Orchestrations | Bill Sherman | nominated |
-| 2023 | Outstanding Costume Design | Paloma Young | nominated |
-| 2023 | Outstanding Book of a Musical | David West Read | nominated |
-| 2023 | Outstanding Featured Performer in a Broadway Musical | Betsy Wolfe | nominated |
-| 2023 | Outstanding New Broadway Musical | & Juliet | nominated |
+| 2023 | Chita Rivera Awards | & Juliet | nominated |
+| 2023 | Chita Rivera Awards | Jennifer Weber | nominated |
+| 2023 | Drama Desk Award | & Juliet | nominated |
+| 2023 | Drama Desk Award | David West Read | nominated |
+| 2023 | Drama League | David West Read | nominated |
+| 2023 | Drama League | Betsy Wolfe | nominated |
+| 2023 | Drama League | Lorna Courtney | nominated |
+| 2023 | Outer Critics Circle | Jennifer Weber | nominated |
+| 2023 | Outer Critics Circle | Dominic Fallacaro | nominated |
+| 2023 | Outer Critics Circle | Bill Sherman | nominated |
+| 2023 | Outer Critics Circle | Paloma Young | nominated |
+| 2023 | Outer Critics Circle | David West Read | nominated |
+| 2023 | Outer Critics Circle | Betsy Wolfe | nominated |
+| 2023 | Outer Critics Circle | & Juliet | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

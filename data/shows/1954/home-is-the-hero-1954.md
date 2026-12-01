@@ -157,7 +157,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321216-1955-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1955
     category: "Theatre World Award"
     result: "won"
@@ -302,7 +302,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1955 | Theatre World Award | Loretta Leversee | won |
+| 1955 | Theatre World Awards | Loretta Leversee | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -332,7 +332,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1952/category/any/show/any/"
   - id: "playbill-322818-1952-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1952
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -531,7 +531,7 @@ Awards: 3 wins, 0 nominations.
 | --- | --- | --- | --- |
 | 1952 | Actor (Play) | José Ferrer | won |
 | 1952 | Director [Play or Musical] | José Ferrer | won |
-| 1952 | Pulitzer Prize for Drama | Joseph Kramm | won |
+| 1952 | Pulitzer Prize | Joseph Kramm | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

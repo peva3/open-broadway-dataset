@@ -315,7 +315,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323748-1977-outstanding-new-play-american-00"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -330,7 +330,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gemini-little-theatre-vault-0000006735"
   - id: "playbill-323748-1977-outstanding-new-play-american-01"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -530,8 +530,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1977 | Outstanding New Play (American) | The Circle Repertory Company | nominated |
-| 1977 | Outstanding New Play (American) | Albert Innaurato | nominated |
+| 1977 | Drama Desk Award | The Circle Repertory Company | nominated |
+| 1977 | Drama Desk Award | Albert Innaurato | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

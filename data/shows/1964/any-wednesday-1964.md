@@ -271,7 +271,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
   - id: "playbill-323103-1966-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1966
     category: "Theatre World Award"
     result: "won"
@@ -464,7 +464,7 @@ Awards: 2 wins, 1 nomination.
 | --- | --- | --- | --- |
 | 1964 | Actress (Play) | Sandy Dennis | won |
 | 1964 | Actress (Featured Role – Play) | Rosemary Murphy | nominated |
-| 1966 | Theatre World Award | Sandy Smith | won |
+| 1966 | Theatre World Awards | Sandy Smith | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

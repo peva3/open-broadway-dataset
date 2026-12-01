@@ -257,7 +257,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-323375-1979-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -436,7 +436,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actor (Play) | Jack Lemmon | nominated |
-| 1979 | Outstanding Actor in a Play | Jack Lemmon | nominated |
+| 1979 | Drama Desk Award | Jack Lemmon | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

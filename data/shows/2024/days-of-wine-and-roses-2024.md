@@ -465,7 +465,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-lead-performer-in-a-musical-00"
-    award: "Outstanding Lead Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lead Performer in a Musical"
     result: "won"
@@ -480,7 +480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
   - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-lead-performer-in-a-musical-01"
-    award: "Outstanding Lead Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lead Performer in a Musical"
     result: "won"
@@ -495,7 +495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
   - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -510,7 +510,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
   - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -525,7 +525,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
   - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -540,7 +540,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
   - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-lead-performer-in-a-broadway-musical-01"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "won"
@@ -555,7 +555,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
   - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-score-00"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Score"
     result: "nominated"
@@ -570,7 +570,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
   - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -585,7 +585,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
   - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -600,7 +600,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
   - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -821,16 +821,16 @@ Awards: 3 wins, 10 nominations.
 | 2024 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Days of Wine and Roses | nominated |
 | 2024 | Best Performance by an Actor in a Leading Role in a Musical | Brian d'Arcy James | nominated |
 | 2024 | Best Performance by an Actress in a Leading Role in a Musical | Kelli O'Hara | nominated |
-| 2024 | Outstanding Lead Performer in a Musical | Brian d'Arcy James | won |
-| 2024 | Outstanding Lead Performer in a Musical | Kelli O'Hara | won |
-| 2024 | Distinguished Performance | Kelli O'Hara | nominated |
-| 2024 | Outstanding New Broadway Musical | Days Of Wine And Roses | nominated |
-| 2024 | Outstanding Lead Performer in a Broadway Musical | Brian d'Arcy James | nominated |
-| 2024 | Outstanding Lead Performer in a Broadway Musical | Kelli O'Hara | won |
-| 2024 | Outstanding Score | Adam Guettel | nominated |
-| 2024 | Outstanding Orchestrations | Adam Guettel | nominated |
-| 2024 | Outstanding Orchestrations | Jamie Lawrence | nominated |
-| 2024 | Outstanding Direction of a Musical | Michael Greif | nominated |
+| 2024 | Drama Desk Award | Brian d'Arcy James | won |
+| 2024 | Drama Desk Award | Kelli O'Hara | won |
+| 2024 | Drama League | Kelli O'Hara | nominated |
+| 2024 | Outer Critics Circle | Days Of Wine And Roses | nominated |
+| 2024 | Outer Critics Circle | Brian d'Arcy James | nominated |
+| 2024 | Outer Critics Circle | Kelli O'Hara | won |
+| 2024 | Outer Critics Circle | Adam Guettel | nominated |
+| 2024 | Outer Critics Circle | Adam Guettel | nominated |
+| 2024 | Outer Critics Circle | Jamie Lawrence | nominated |
+| 2024 | Outer Critics Circle | Michael Greif | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

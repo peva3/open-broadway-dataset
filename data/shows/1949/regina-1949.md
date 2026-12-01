@@ -468,7 +468,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
   - id: "playbill-6853-1950-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1950
     category: "Theatre World Award"
     result: "won"
@@ -676,7 +676,7 @@ Awards: 3 wins, 0 nominations.
 | --- | --- | --- | --- |
 | 1950 | Conductor and Musical Director | Maurice Abravanel | won |
 | 1950 | Costume Designer | Aline Bernstein | won |
-| 1950 | Theatre World Award | Priscilla Gillette | won |
+| 1950 | Theatre World Awards | Priscilla Gillette | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

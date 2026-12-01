@@ -345,7 +345,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-324454-1997-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -360,7 +360,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-gin-game-lyceum-theatre-vault-0000007099"
   - id: "playbill-324454-1997-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -375,7 +375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-gin-game-lyceum-theatre-vault-0000007099"
   - id: "playbill-324454-1997-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -390,7 +390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-gin-game-lyceum-theatre-vault-0000007099"
   - id: "playbill-324454-1997-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -587,10 +587,10 @@ Awards: 0 wins, 7 nominations.
 | 1997 | Actress (Play) | Julie Harris | nominated |
 | 1997 | Director (Play) | Charles Nelson Reilly | nominated |
 | 1997 | Revival (Play) | The Gin Game | nominated |
-| 1997 | Outstanding Set Design for a Play | James Noone | nominated |
-| 1997 | Outstanding Revival of a Play | The Gin Game | nominated |
-| 1997 | Distinguished Production of a Revival | The Gin Game | nominated |
-| 1997 | Outstanding Revival of a Play | The Gin Game | nominated |
+| 1997 | Drama Desk Award | James Noone | nominated |
+| 1997 | Drama Desk Award | The Gin Game | nominated |
+| 1997 | Drama League | The Gin Game | nominated |
+| 1997 | Outer Critics Circle | The Gin Game | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

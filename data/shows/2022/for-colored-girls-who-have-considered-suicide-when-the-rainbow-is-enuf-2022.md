@@ -526,7 +526,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -541,7 +541,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
   - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "won"
@@ -556,7 +556,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
   - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -571,7 +571,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
   - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -586,7 +586,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
   - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -601,7 +601,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
   - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -616,7 +616,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
   - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -631,7 +631,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
   - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -646,7 +646,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
   - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Choreography"
     result: "nominated"
@@ -661,7 +661,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
   - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -676,7 +676,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
   - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -906,17 +906,17 @@ Awards: 2 wins, 16 nominations.
 | 2022 | Best Sound Design of a Play | Justin Ellington | nominated |
 | 2022 | Best Direction of a Play | Camille A. Brown | nominated |
 | 2022 | Best Choreography | Camille A. Brown | nominated |
-| 2022 | Outstanding Ensemble in a Broadway Show | for colored girls who have considered suicide/when the rainbow is enuf | won |
-| 2022 | Outstanding Female Dancer in a Broadway Show | Tendayi Kuumba | won |
-| 2022 | Outstanding Choreography in a Broadway Show | Camille A. Brown | nominated |
-| 2022 | Outstanding Featured Actress in a Play | Kenita R. Miller | nominated |
-| 2022 | Outstanding Revival of a Play | for colored girls who have considered suicide/when the rainbow is enuf | nominated |
-| 2022 | Outstanding Direction of a Play | Camille A. Brown | nominated |
-| 2022 | Outstanding Revival of a Play | for colored girls who have considered suicide/when the rainbow is enuf | nominated |
-| 2022 | Distinguished Performance | Kenita R. Miller | nominated |
-| 2022 | Outstanding Choreography | Camille A. Brown | nominated |
-| 2022 | Outstanding Director of a Play | Camille A. Brown | nominated |
-| 2022 | Outstanding Revival of a Broadway or Off-Broadway Play | for colored girls who have considered suicide/when the rainbow is enuf | nominated |
+| 2022 | Chita Rivera Awards | for colored girls who have considered suicide/when the rainbow is enuf | won |
+| 2022 | Chita Rivera Awards | Tendayi Kuumba | won |
+| 2022 | Chita Rivera Awards | Camille A. Brown | nominated |
+| 2022 | Drama Desk Award | Kenita R. Miller | nominated |
+| 2022 | Drama Desk Award | for colored girls who have considered suicide/when the rainbow is enuf | nominated |
+| 2022 | Drama League | Camille A. Brown | nominated |
+| 2022 | Drama League | for colored girls who have considered suicide/when the rainbow is enuf | nominated |
+| 2022 | Drama League | Kenita R. Miller | nominated |
+| 2022 | Outer Critics Circle | Camille A. Brown | nominated |
+| 2022 | Outer Critics Circle | Camille A. Brown | nominated |
+| 2022 | Outer Critics Circle | for colored girls who have considered suicide/when the rainbow is enuf | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

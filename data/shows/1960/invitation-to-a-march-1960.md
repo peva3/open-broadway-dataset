@@ -282,7 +282,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
   - id: "playbill-323027-1961-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1961
     category: "Theatre World Award"
     result: "won"
@@ -460,7 +460,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1961 | Actress (Featured Role – Play) | Eileen Heckart | nominated |
-| 1961 | Theatre World Award | James MacArthur | won |
+| 1961 | Theatre World Awards | James MacArthur | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -326,7 +326,7 @@ synopsis:
   url: "https://playbill.com/production/the-rise-and-fall-of-little-voice-neil-simon-theatre-vault-0000000856"
 awards:
   - id: "playbill-324020-1994-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Debut Performance"
     result: "won"
@@ -534,7 +534,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1994 | Outstanding Debut Performance | Hynden Walch | won |
+| 1994 | Outer Critics Circle | Hynden Walch | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

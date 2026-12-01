@@ -535,7 +535,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-11484-2004-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -550,7 +550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jumpers-brooks-atkinson-theatre-vault-0000007989"
   - id: "playbill-11484-2004-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -565,7 +565,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jumpers-brooks-atkinson-theatre-vault-0000007989"
   - id: "playbill-11484-2004-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Set Design"
     result: "nominated"
@@ -580,7 +580,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jumpers-brooks-atkinson-theatre-vault-0000007989"
   - id: "playbill-11484-2004-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -828,10 +828,10 @@ Awards: 0 wins, 8 nominations.
 | 2004 | Actress (Featured Role – Play) | Essie Davis | nominated |
 | 2004 | Director (Play) | David Leveaux | nominated |
 | 2004 | Revival (Play) | Jumpers | nominated |
-| 2004 | Distinguished Revival of a Play | Jumpers | nominated |
-| 2004 | Outstanding Actor in a Play | Simon Russell Beale | nominated |
-| 2004 | Outstanding Set Design | Vicki Mortimer | nominated |
-| 2004 | Outstanding Revival of a Play | Jumpers | nominated |
+| 2004 | Drama League | Jumpers | nominated |
+| 2004 | Outer Critics Circle | Simon Russell Beale | nominated |
+| 2004 | Outer Critics Circle | Vicki Mortimer | nominated |
+| 2004 | Outer Critics Circle | Jumpers | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

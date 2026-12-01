@@ -800,7 +800,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-311570-1981-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -815,7 +815,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
   - id: "playbill-311570-1981-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -830,7 +830,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
   - id: "playbill-311570-1981-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -845,7 +845,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
   - id: "playbill-311570-1981-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Set Design"
     result: "nominated"
@@ -860,7 +860,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
   - id: "playbill-311570-1981-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -875,7 +875,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
   - id: "playbill-311570-1981-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Director of a Play"
     result: "won"
@@ -890,7 +890,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
   - id: "playbill-311570-1981-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding New Play"
     result: "won"
@@ -905,7 +905,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
   - id: "playbill-311570-1981-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -920,7 +920,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
   - id: "playbill-311570-1981-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1981
     category: "Best Play"
     result: "nominated"
@@ -935,7 +935,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
   - id: "playbill-311570-1981-outstanding-actor-in-a-play-02"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1981
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -950,7 +950,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
   - id: "playbill-311570-1981-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1981
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -1231,17 +1231,17 @@ Awards: 10 wins, 8 nominations.
 | 1981 | Lighting Designer | John Bury | won |
 | 1981 | Play | Amadeus | won |
 | 1981 | Scenic Designer | John Bury | won |
-| 1981 | Outstanding Featured Actor in a Play | Nicholas Kepros | nominated |
-| 1981 | Outstanding Costume Design | John Bury | nominated |
-| 1981 | Outstanding Lighting Design | John Bury | nominated |
-| 1981 | Outstanding Set Design | John Bury | nominated |
-| 1981 | Outstanding Actor in a Play | Ian McKellen | won |
-| 1981 | Outstanding Director of a Play | Peter Hall | won |
-| 1981 | Outstanding New Play | Amadeus | won |
-| 1981 | Outstanding Actor in a Play | Tim Curry | nominated |
-| 1981 | Best Play | Peter Shaffer | nominated |
-| 1981 | Outstanding Actor in a Play | Ian McKellen | won |
-| 1981 | Outstanding New Broadway Play | Amadeus | won |
+| 1981 | Drama Desk Award | Nicholas Kepros | nominated |
+| 1981 | Drama Desk Award | John Bury | nominated |
+| 1981 | Drama Desk Award | John Bury | nominated |
+| 1981 | Drama Desk Award | John Bury | nominated |
+| 1981 | Drama Desk Award | Ian McKellen | won |
+| 1981 | Drama Desk Award | Peter Hall | won |
+| 1981 | Drama Desk Award | Amadeus | won |
+| 1981 | Drama Desk Award | Tim Curry | nominated |
+| 1981 | New York Drama Critics' Circle | Peter Shaffer | nominated |
+| 1981 | Outer Critics Circle | Ian McKellen | won |
+| 1981 | Outer Critics Circle | Amadeus | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

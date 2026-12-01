@@ -699,7 +699,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-3957-1976-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -714,7 +714,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-46th-street-theatre-vault-0000003096"
   - id: "playbill-3957-1976-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Lighting Design"
     result: "won"
@@ -980,8 +980,8 @@ Awards: 1 win, 12 nominations.
 | 1976 | Musical | Chicago | nominated |
 | 1976 | Original Musical Score | Chicago | nominated |
 | 1976 | Scenic Designer | Tony Walton | nominated |
-| 1976 | Outstanding Actor in a Musical | Jerry Orbach | nominated |
-| 1976 | Outstanding Lighting Design | Jules Fisher | won |
+| 1976 | Drama Desk Award | Jerry Orbach | nominated |
+| 1976 | Drama Desk Award | Jules Fisher | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -201,7 +201,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322839-1953-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -360,7 +360,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1953 | Theatre World Award | Geraldine Page | won |
+| 1953 | Theatre World Awards | Geraldine Page | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

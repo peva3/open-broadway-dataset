@@ -3611,7 +3611,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-10390-2007-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -3626,7 +3626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Musical"
     result: "nominated"
@@ -3641,7 +3641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Choreography"
     result: "nominated"
@@ -3656,7 +3656,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Choreography"
     result: "nominated"
@@ -3671,7 +3671,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -3686,7 +3686,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -3701,7 +3701,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -3716,7 +3716,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -3731,7 +3731,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -3746,7 +3746,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -3761,7 +3761,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -3776,7 +3776,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-choreography-02"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Choreography"
     result: "nominated"
@@ -3791,7 +3791,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-choreography-03"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Choreography"
     result: "nominated"
@@ -3806,7 +3806,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Set Design"
     result: "nominated"
@@ -3821,7 +3821,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -3836,7 +3836,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -3851,7 +3851,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -3866,7 +3866,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -3881,7 +3881,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -3896,7 +3896,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -3911,7 +3911,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding New Score"
     result: "nominated"
@@ -3926,7 +3926,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
   - id: "playbill-10390-2007-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2007
     category: "Theatre World Award"
     result: "won"
@@ -4459,28 +4459,28 @@ Awards: 4 wins, 25 nominations.
 | 2007 | Lighting Design (Musical) | Howard Harrison | nominated |
 | 2007 | Musical | Mary Poppins | nominated |
 | 2007 | Scenic Design (Musical) | Bob Crowley | won |
-| 2007 | Outstanding Set Design for a Musical | Bob Crowley | won |
-| 2007 | Outstanding Musical | Mary Poppins | nominated |
-| 2007 | Outstanding Choreography | Matthew Bourne | nominated |
-| 2007 | Outstanding Choreography | Stephen Mear | nominated |
-| 2007 | Outstanding Actress in a Musical | Ashley Brown | nominated |
-| 2007 | Outstanding Book of a Musical | Julian Fellowes | nominated |
-| 2007 | Outstanding Featured Actor in a Musical | Gavin Lee | won |
-| 2007 | Distinguished Production of a Musical | Mary Poppins | nominated |
-| 2007 | Outstanding Featured Actress in a Musical | Rebecca Luker | nominated |
-| 2007 | Outstanding Director of a Musical | Matthew Bourne | nominated |
-| 2007 | Outstanding Director of a Musical | Richard Eyre | nominated |
-| 2007 | Outstanding Choreography | Matthew Bourne | nominated |
-| 2007 | Outstanding Choreography | Stephen Mear | nominated |
-| 2007 | Outstanding Set Design | Bob Crowley | nominated |
-| 2007 | Outstanding Costume Design | Bob Crowley | nominated |
-| 2007 | Outstanding Lighting Design | Howard Harrison | nominated |
-| 2007 | Outstanding Actor in a Musical | Gavin Lee | nominated |
-| 2007 | Outstanding Actress in a Musical | Ashley Brown | nominated |
-| 2007 | Outstanding Featured Actor in a Musical | Daniel Jenkins | nominated |
-| 2007 | Outstanding New Broadway Musical | Mary Poppins | nominated |
-| 2007 | Outstanding New Score | Mary Poppins | nominated |
-| 2007 | Theatre World Award | Gavin Lee | won |
+| 2007 | Drama Desk Award | Bob Crowley | won |
+| 2007 | Drama Desk Award | Mary Poppins | nominated |
+| 2007 | Drama Desk Award | Matthew Bourne | nominated |
+| 2007 | Drama Desk Award | Stephen Mear | nominated |
+| 2007 | Drama Desk Award | Ashley Brown | nominated |
+| 2007 | Drama Desk Award | Julian Fellowes | nominated |
+| 2007 | Drama Desk Award | Gavin Lee | won |
+| 2007 | Drama League | Mary Poppins | nominated |
+| 2007 | Outer Critics Circle | Rebecca Luker | nominated |
+| 2007 | Outer Critics Circle | Matthew Bourne | nominated |
+| 2007 | Outer Critics Circle | Richard Eyre | nominated |
+| 2007 | Outer Critics Circle | Matthew Bourne | nominated |
+| 2007 | Outer Critics Circle | Stephen Mear | nominated |
+| 2007 | Outer Critics Circle | Bob Crowley | nominated |
+| 2007 | Outer Critics Circle | Bob Crowley | nominated |
+| 2007 | Outer Critics Circle | Howard Harrison | nominated |
+| 2007 | Outer Critics Circle | Gavin Lee | nominated |
+| 2007 | Outer Critics Circle | Ashley Brown | nominated |
+| 2007 | Outer Critics Circle | Daniel Jenkins | nominated |
+| 2007 | Outer Critics Circle | Mary Poppins | nominated |
+| 2007 | Outer Critics Circle | Mary Poppins | nominated |
+| 2007 | Theatre World Awards | Gavin Lee | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

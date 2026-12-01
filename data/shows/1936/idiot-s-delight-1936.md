@@ -340,7 +340,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-314075-1936-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1936
     category: "Best American Play"
     result: "nominated"
@@ -355,7 +355,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/idiots-delight-shubert-theatre-vault-0000010550"
   - id: "playbill-314075-1936-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1936
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -546,8 +546,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1936 | Best American Play | Robert E. Sherwood | nominated |
-| 1936 | Pulitzer Prize for Drama | Robert E. Sherwood | won |
+| 1936 | New York Drama Critics' Circle | Robert E. Sherwood | nominated |
+| 1936 | Pulitzer Prize | Robert E. Sherwood | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -389,7 +389,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-323915-1988-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding New Play"
     result: "nominated"
@@ -404,7 +404,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
   - id: "playbill-323915-1988-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -419,7 +419,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
   - id: "playbill-323915-1988-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -434,7 +434,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
   - id: "playbill-323915-1988-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -449,7 +449,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
   - id: "playbill-323915-1988-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Set Design"
     result: "nominated"
@@ -464,7 +464,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
   - id: "playbill-323915-1988-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -479,7 +479,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
   - id: "playbill-323915-1988-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -494,7 +494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
   - id: "playbill-323915-1988-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1988
     category: "Best Play"
     result: "won"
@@ -694,14 +694,14 @@ Awards: 2 wins, 12 nominations.
 | 1988 | Actress (Featured Role – Play) | Kimberly Scott | nominated |
 | 1988 | Director (Play) | Lloyd Richards | nominated |
 | 1988 | Play | Joe Turner's Come and Gone | nominated |
-| 1988 | Outstanding New Play | Joe Turner's Come and Gone | nominated |
-| 1988 | Outstanding Director of a Play | Lloyd Richards | nominated |
-| 1988 | Outstanding Featured Actress in a Play | Kimberleigh Aarn | nominated |
-| 1988 | Outstanding Featured Actress in a Play | Kimberly Scott | nominated |
-| 1988 | Outstanding Set Design | Scott Bradley | nominated |
-| 1988 | Outstanding Actor in a Play | Delroy Lindo | nominated |
-| 1988 | Outstanding Featured Actor in a Play | Ed Hall | nominated |
-| 1988 | Best Play | August Wilson | won |
+| 1988 | Drama Desk Award | Joe Turner's Come and Gone | nominated |
+| 1988 | Drama Desk Award | Lloyd Richards | nominated |
+| 1988 | Drama Desk Award | Kimberleigh Aarn | nominated |
+| 1988 | Drama Desk Award | Kimberly Scott | nominated |
+| 1988 | Drama Desk Award | Scott Bradley | nominated |
+| 1988 | Drama Desk Award | Delroy Lindo | nominated |
+| 1988 | Drama Desk Award | Ed Hall | nominated |
+| 1988 | New York Drama Critics' Circle | August Wilson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

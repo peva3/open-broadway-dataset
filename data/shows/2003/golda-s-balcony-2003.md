@@ -617,7 +617,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-11472-2003-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Solo Performance"
     result: "won"
@@ -632,7 +632,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/goldas-balcony-helen-hayes-theatre-vault-0000006702"
   - id: "playbill-11472-2003-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -647,7 +647,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/goldas-balcony-helen-hayes-theatre-vault-0000006702"
   - id: "playbill-11472-2003-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -662,7 +662,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/goldas-balcony-helen-hayes-theatre-vault-0000006702"
   - id: "playbill-11472-2003-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -884,10 +884,10 @@ Awards: 1 win, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actress (Play) | Tovah Feldshuh | nominated |
-| 2003 | Outstanding Solo Performance | Tovah Feldshuh | won |
-| 2003 | Outstanding Sound Design | Mark Bennett | nominated |
-| 2003 | Distinguished Production of a Play | Golda's Balcony | nominated |
-| 2003 | Outstanding Solo Performance | Tovah Feldshuh | nominated |
+| 2003 | Drama Desk Award | Tovah Feldshuh | won |
+| 2003 | Drama Desk Award | Mark Bennett | nominated |
+| 2003 | Drama League | Golda's Balcony | nominated |
+| 2003 | Outer Critics Circle | Tovah Feldshuh | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

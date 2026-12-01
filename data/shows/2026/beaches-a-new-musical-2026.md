@@ -514,7 +514,7 @@ synopsis:
   url: "https://playbill.com/production/beaches-a-new-musical-broadway-majestic-theatre-2026"
 awards:
   - id: "playbill-pb-beachesanewmusical-2026-03-29-2026-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beaches-a-new-musical-broadway-majestic-theatre-2026"
   - id: "playbill-pb-beachesanewmusical-2026-03-29-2026-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beaches-a-new-musical-broadway-majestic-theatre-2026"
   - id: "playbill-pb-beachesanewmusical-2026-03-29-2026-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beaches-a-new-musical-broadway-majestic-theatre-2026"
   - id: "playbill-pb-beachesanewmusical-2026-03-29-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beaches-a-new-musical-broadway-majestic-theatre-2026"
   - id: "playbill-pb-beachesanewmusical-2026-03-29-2026-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -820,11 +820,11 @@ Awards: 0 wins, 5 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2026 | Outstanding Production of a Musical | Iris Rainer Dart | nominated |
-| 2026 | Outstanding Production of a Musical | Mike Stoller | nominated |
-| 2026 | Outstanding Production of a Musical | Thom Thomas | nominated |
-| 2026 | Distinguished Performance | Jessica Vosk | nominated |
-| 2026 | Outstanding Lead Performer in a Broadway Musical | Jessica Vosk | nominated |
+| 2026 | Drama League | Iris Rainer Dart | nominated |
+| 2026 | Drama League | Mike Stoller | nominated |
+| 2026 | Drama League | Thom Thomas | nominated |
+| 2026 | Drama League | Jessica Vosk | nominated |
+| 2026 | Outer Critics Circle | Jessica Vosk | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

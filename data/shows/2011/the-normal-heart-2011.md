@@ -460,7 +460,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329956-2011-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -475,7 +475,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
   - id: "playbill-329956-2011-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Director of a Play"
     result: "won"
@@ -490,7 +490,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
   - id: "playbill-329956-2011-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Director of a Play"
     result: "won"
@@ -505,7 +505,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
   - id: "playbill-329956-2011-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -520,7 +520,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
   - id: "playbill-329956-2011-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Revival of a Play"
     result: "won"
@@ -535,7 +535,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
   - id: "playbill-329956-2011-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2011
     category: "Special Citation"
     result: "won"
@@ -550,7 +550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
   - id: "playbill-329956-2011-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -565,7 +565,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
   - id: "playbill-329956-2011-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -580,7 +580,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
   - id: "playbill-329956-2011-special-achievement-award-00"
-    award: "Special Achievement Award"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Special Achievement Award"
     result: "won"
@@ -595,7 +595,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
   - id: "playbill-329956-2011-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2011
     category: "Theatre World Award"
     result: "won"
@@ -610,7 +610,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
   - id: "playbill-329956-2011-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2011
     category: "Theatre World Award"
     result: "won"
@@ -836,17 +836,17 @@ Awards: 13 wins, 3 nominations.
 | 2011 | Actress (Featured Role – Play) | Ellen Barkin | won |
 | 2011 | Director (Play) | Joel Grey & George C. Wolfe | nominated |
 | 2011 | Revival (Play) | The Normal Heart | won |
-| 2011 | Outstanding Ensemble Performance | The Normal Heart | won |
-| 2011 | Outstanding Director of a Play | George C. Wolfe | won |
-| 2011 | Outstanding Director of a Play | Joel Grey | won |
-| 2011 | Outstanding Revival of a Play | The Normal Heart | won |
-| 2011 | Distinguished Revival of a Play | The Normal Heart | won |
-| 2011 | Special Citation | The Normal Heart | won |
-| 2011 | Outstanding Actor in a Play | Joe Mantello | nominated |
-| 2011 | Outstanding Revival of a Play | The Normal Heart | won |
-| 2011 | Special Achievement Award | Ellen Barkin | won |
-| 2011 | Theatre World Award | Jim Parsons | won |
-| 2011 | Theatre World Award | Ellen Barkin | won |
+| 2011 | Drama Desk Award | The Normal Heart | won |
+| 2011 | Drama Desk Award | George C. Wolfe | won |
+| 2011 | Drama Desk Award | Joel Grey | won |
+| 2011 | Drama Desk Award | The Normal Heart | won |
+| 2011 | Drama League | The Normal Heart | won |
+| 2011 | New York Drama Critics' Circle | The Normal Heart | won |
+| 2011 | Outer Critics Circle | Joe Mantello | nominated |
+| 2011 | Outer Critics Circle | The Normal Heart | won |
+| 2011 | Outer Critics Circle | Ellen Barkin | won |
+| 2011 | Theatre World Awards | Jim Parsons | won |
+| 2011 | Theatre World Awards | Ellen Barkin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

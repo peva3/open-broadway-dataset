@@ -442,7 +442,7 @@ synopsis:
   url: "https://playbill.com/production/romeo-and-juliet-broadhurst-theatre-vault-0000002087"
 awards:
   - id: "playbill-323470-1951-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1951
     category: "Theatre World Award"
     result: "won"
@@ -651,7 +651,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1951 | Theatre World Award | William Smithers | won |
+| 1951 | Theatre World Awards | William Smithers | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

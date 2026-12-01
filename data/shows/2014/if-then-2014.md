@@ -931,7 +931,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330657-2014-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -946,7 +946,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/if-then-richard-rodgers-theatre-vault-0000014003"
   - id: "playbill-330657-2014-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -961,7 +961,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/if-then-richard-rodgers-theatre-vault-0000014003"
   - id: "playbill-330657-2014-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Score"
     result: "nominated"
@@ -976,7 +976,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/if-then-richard-rodgers-theatre-vault-0000014003"
   - id: "playbill-330657-2014-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Score"
     result: "nominated"
@@ -1259,10 +1259,10 @@ Awards: 0 wins, 6 nominations.
 | --- | --- | --- | --- |
 | 2014 | Actress (Musical) | Idina Menzel | nominated |
 | 2014 | Original Musical Score | If/Then | nominated |
-| 2014 | Outstanding Orchestrations | Michael Starobin | nominated |
-| 2014 | Outstanding Actress in a Musical | Idina Menzel | nominated |
-| 2014 | Outstanding New Score | Tom Kitt | nominated |
-| 2014 | Outstanding New Score | Brian Yorkey | nominated |
+| 2014 | Drama Desk Award | Michael Starobin | nominated |
+| 2014 | Drama Desk Award | Idina Menzel | nominated |
+| 2014 | Outer Critics Circle | Tom Kitt | nominated |
+| 2014 | Outer Critics Circle | Brian Yorkey | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -194,7 +194,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-329868-2011-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -366,7 +366,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2011 | Outstanding Solo Performance | Colin Quinn | nominated |
+| 2011 | Drama Desk Award | Colin Quinn | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

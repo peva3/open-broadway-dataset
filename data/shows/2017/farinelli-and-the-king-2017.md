@@ -544,7 +544,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-332063-2018-outstanding-costume-design-of-a-play-00"
-    award: "Outstanding Costume Design of a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Costume Design of a Play"
     result: "won"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
   - id: "playbill-332063-2018-outstanding-lighting-design-for-a-play-00"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Lighting Design for a Play"
     result: "nominated"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
   - id: "playbill-332063-2018-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -589,7 +589,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
   - id: "playbill-332063-2018-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -604,7 +604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
   - id: "playbill-332063-2018-outstanding-new-broadway-play-01"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -619,7 +619,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
   - id: "playbill-332063-2018-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -634,7 +634,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
   - id: "playbill-332063-2018-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -865,13 +865,13 @@ Awards: 1 win, 11 nominations.
 | 2018 | Lighting Design (Play) | Paul Russell | nominated |
 | 2018 | Play | Farinelli and the King | nominated |
 | 2018 | Scenic Design (Play) | Jonathan Fensom | nominated |
-| 2018 | Outstanding Costume Design of a Play | Jonathan Fensom | won |
-| 2018 | Outstanding Lighting Design for a Play | Paul Russell | nominated |
-| 2018 | Outstanding Wig and Hair Design | Campbell Young Associates | nominated |
-| 2018 | Outstanding New Broadway Play | Claire van Kampen | nominated |
-| 2018 | Outstanding New Broadway Play | Sonia Friedman Productions | nominated |
-| 2018 | Outstanding Lighting Design | Paul Russell | nominated |
-| 2018 | Outstanding Orchestrations | Claire van Kampen | nominated |
+| 2018 | Drama Desk Award | Jonathan Fensom | won |
+| 2018 | Drama Desk Award | Paul Russell | nominated |
+| 2018 | Drama Desk Award | Campbell Young Associates | nominated |
+| 2018 | Outer Critics Circle | Claire van Kampen | nominated |
+| 2018 | Outer Critics Circle | Sonia Friedman Productions | nominated |
+| 2018 | Outer Critics Circle | Paul Russell | nominated |
+| 2018 | Outer Critics Circle | Claire van Kampen | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -371,7 +371,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
   - id: "playbill-11534-1967-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1967
     category: "Best Play"
     result: "won"
@@ -576,7 +576,7 @@ Awards: 5 wins, 2 nominations.
 | 1967 | Director (Play) | Peter Hall | won |
 | 1967 | Play | The Homecoming | won |
 | 1967 | Scenic Designer | John Bury | nominated |
-| 1967 | Best Play | Harold Pinter | won |
+| 1967 | New York Drama Critics' Circle | Harold Pinter | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

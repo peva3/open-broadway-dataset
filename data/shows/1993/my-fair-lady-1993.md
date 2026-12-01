@@ -778,7 +778,7 @@ synopsis:
   url: "https://playbill.com/production/my-fair-lady-virginia-theatre-vault-0000005237"
 awards:
   - id: "playbill-6145-1994-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -793,7 +793,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-lady-virginia-theatre-vault-0000005237"
   - id: "playbill-6145-1994-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -808,7 +808,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-lady-virginia-theatre-vault-0000005237"
   - id: "playbill-6145-1994-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1090,9 +1090,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1994 | Outstanding Costume Design | Patricia Zipprodt | nominated |
-| 1994 | Outstanding Actress in a Musical | Melissa Errico | nominated |
-| 1994 | Outstanding Revival of a Musical | My Fair Lady | nominated |
+| 1994 | Drama Desk Award | Patricia Zipprodt | nominated |
+| 1994 | Drama Desk Award | Melissa Errico | nominated |
+| 1994 | Drama Desk Award | My Fair Lady | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

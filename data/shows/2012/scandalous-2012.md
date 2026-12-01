@@ -667,7 +667,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330424-2013-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -941,7 +941,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actress (Musical) | Carolee Carmello | nominated |
-| 2013 | Outstanding Actress in a Musical | Carolee Carmello | nominated |
+| 2013 | Drama Desk Award | Carolee Carmello | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

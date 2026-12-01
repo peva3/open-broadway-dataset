@@ -553,7 +553,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-329663-2010-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -568,7 +568,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
   - id: "playbill-329663-2010-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -583,7 +583,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
   - id: "playbill-329663-2010-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -598,7 +598,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
   - id: "playbill-329663-2010-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Music in a Play"
     result: "won"
@@ -613,7 +613,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
   - id: "playbill-329663-2010-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -628,7 +628,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
   - id: "playbill-329663-2010-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -643,7 +643,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
   - id: "playbill-329663-2010-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -658,7 +658,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
   - id: "playbill-329663-2010-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -673,7 +673,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
   - id: "playbill-329663-2010-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -688,7 +688,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
   - id: "playbill-329663-2010-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2010
     category: "Theatre World Award"
     result: "won"
@@ -926,16 +926,16 @@ Awards: 10 wins, 10 nominations.
 | 2010 | Revival (Play) | Fences | won |
 | 2010 | Scenic Design (Play) | Santo Loquasto | nominated |
 | 2010 | Sound Design (Play) | Acme Sound Partners | nominated |
-| 2010 | Outstanding Revival of a Play | Fences | won |
-| 2010 | Outstanding Featured Actor in a Play | Chris Chalk | nominated |
-| 2010 | Outstanding Featured Actress in a Play | Viola Davis | won |
-| 2010 | Outstanding Music in a Play | Branford Marsalis | won |
-| 2010 | Distinguished Revival of a Play | Fences | nominated |
-| 2010 | Outstanding Revival of a Play | Fences | won |
-| 2010 | Outstanding Actress in a Play | Viola Davis | won |
-| 2010 | Outstanding Director of a Play | Kenny Leon | nominated |
-| 2010 | Outstanding Actor in a Play | Denzel Washington | won |
-| 2010 | Theatre World Award | Chris Chalk | won |
+| 2010 | Drama Desk Award | Fences | won |
+| 2010 | Drama Desk Award | Chris Chalk | nominated |
+| 2010 | Drama Desk Award | Viola Davis | won |
+| 2010 | Drama Desk Award | Branford Marsalis | won |
+| 2010 | Drama League | Fences | nominated |
+| 2010 | Outer Critics Circle | Fences | won |
+| 2010 | Outer Critics Circle | Viola Davis | won |
+| 2010 | Outer Critics Circle | Kenny Leon | nominated |
+| 2010 | Outer Critics Circle | Denzel Washington | won |
+| 2010 | Theatre World Awards | Chris Chalk | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

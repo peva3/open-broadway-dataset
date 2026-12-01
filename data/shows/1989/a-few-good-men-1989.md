@@ -760,7 +760,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-311585-1990-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Debut Performance"
     result: "won"
@@ -775,7 +775,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-few-good-men-music-box-theatre-vault-0000002585"
   - id: "playbill-311585-1990-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 1990
     category: "John Gassner Award"
     result: "won"
@@ -790,7 +790,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-few-good-men-music-box-theatre-vault-0000002585"
   - id: "playbill-311585-1990-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -805,7 +805,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-few-good-men-music-box-theatre-vault-0000002585"
   - id: "playbill-311585-1990-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1990
     category: "Theatre World Award"
     result: "won"
@@ -1041,10 +1041,10 @@ Awards: 3 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Actor (Play) | Tom Hulce | nominated |
-| 1990 | Outstanding Debut Performance | Megan Gallagher | won |
-| 1990 | John Gassner Award | Aaron Sorkin | won |
-| 1990 | Outstanding New Broadway Play | A Few Good Men | nominated |
-| 1990 | Theatre World Award | Megan Gallagher | won |
+| 1990 | Outer Critics Circle | Megan Gallagher | won |
+| 1990 | Outer Critics Circle | Aaron Sorkin | won |
+| 1990 | Outer Critics Circle | A Few Good Men | nominated |
+| 1990 | Theatre World Awards | Megan Gallagher | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

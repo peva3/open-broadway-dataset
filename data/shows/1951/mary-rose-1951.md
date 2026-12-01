@@ -155,7 +155,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322012-1951-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1951
     category: "Theatre World Award"
     result: "won"
@@ -309,7 +309,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1951 | Theatre World Award | James Daly | won |
+| 1951 | Theatre World Awards | James Daly | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

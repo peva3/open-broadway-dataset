@@ -699,7 +699,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-11503-2003-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -714,7 +714,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -729,7 +729,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Play"
     result: "won"
@@ -744,7 +744,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -759,7 +759,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -774,7 +774,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -789,7 +789,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -804,7 +804,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -819,7 +819,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Drama League"
     year: 2003
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -834,7 +834,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Play"
     result: "won"
@@ -849,7 +849,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2003
     category: "Best Play"
     result: "won"
@@ -864,7 +864,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Director of a Play"
     result: "won"
@@ -879,7 +879,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -894,7 +894,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-outstanding-featured-actor-in-a-play-02"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -909,7 +909,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-outstanding-new-broadway-play-01"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -924,7 +924,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040"
   - id: "playbill-11503-2003-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2003
     category: "Theatre World Award"
     result: "won"
@@ -1164,22 +1164,22 @@ Awards: 11 wins, 9 nominations.
 | 2003 | Actor (Featured Role – Play) | Daniel Sunjata | nominated |
 | 2003 | Director (Play) | Joe Mantello | won |
 | 2003 | Play | Take Me Out | won |
-| 2003 | Outstanding Featured Actor in a Play | Denis O'Hare | nominated |
-| 2003 | Outstanding Director of a Play | Joe Mantello | nominated |
-| 2003 | Outstanding Play | Richard Greenberg | won |
-| 2003 | Outstanding Actor in a Play | Daniel Sunjata | nominated |
-| 2003 | Outstanding Featured Actor in a Play | Frederick Weller | nominated |
-| 2003 | Outstanding Lighting Design | Kevin Adams | nominated |
-| 2003 | Outstanding Set Design for a Play | Scott Pask | nominated |
-| 2003 | Outstanding Sound Design | Janet Kalas | nominated |
-| 2003 | Outstanding New Broadway Play | Take Me Out | won |
-| 2003 | Distinguished Production of a Play | Take Me Out | won |
-| 2003 | Best Play | Richard Greenberg | won |
-| 2003 | Outstanding Director of a Play | Joe Mantello | won |
-| 2003 | Outstanding Actor in a Play | Daniel Sunjata | nominated |
-| 2003 | Outstanding Featured Actor in a Play | Denis O'Hare | won |
-| 2003 | Outstanding New Broadway Play | Take Me Out | won |
-| 2003 | Theatre World Award | Daniel Sunjata | won |
+| 2003 | Drama Desk Award | Denis O'Hare | nominated |
+| 2003 | Drama Desk Award | Joe Mantello | nominated |
+| 2003 | Drama Desk Award | Richard Greenberg | won |
+| 2003 | Drama Desk Award | Daniel Sunjata | nominated |
+| 2003 | Drama Desk Award | Frederick Weller | nominated |
+| 2003 | Drama Desk Award | Kevin Adams | nominated |
+| 2003 | Drama Desk Award | Scott Pask | nominated |
+| 2003 | Drama Desk Award | Janet Kalas | nominated |
+| 2003 | Drama League | Take Me Out | won |
+| 2003 | Drama League | Take Me Out | won |
+| 2003 | New York Drama Critics' Circle | Richard Greenberg | won |
+| 2003 | Outer Critics Circle | Joe Mantello | won |
+| 2003 | Outer Critics Circle | Daniel Sunjata | nominated |
+| 2003 | Outer Critics Circle | Denis O'Hare | won |
+| 2003 | Outer Critics Circle | Take Me Out | won |
+| 2003 | Theatre World Awards | Daniel Sunjata | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

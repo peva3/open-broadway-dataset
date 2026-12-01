@@ -793,7 +793,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-9655-2006-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -808,7 +808,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Orchestrations"
     result: "won"
@@ -823,7 +823,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -838,7 +838,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -853,7 +853,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -868,7 +868,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -883,7 +883,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -898,7 +898,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Lighting Design"
     result: "won"
@@ -913,7 +913,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -928,7 +928,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2004-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -943,7 +943,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2006
     category: "Distinguished Revival of a Musical"
     result: "won"
@@ -958,7 +958,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2006
     category: "Special Citation"
     result: "won"
@@ -973,7 +973,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-special-citation-01"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2006
     category: "Special Citation"
     result: "won"
@@ -988,7 +988,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1003,7 +1003,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1018,7 +1018,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1033,7 +1033,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1048,7 +1048,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
   - id: "playbill-9655-2006-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1308,24 +1308,24 @@ Awards: 11 wins, 12 nominations.
 | 2006 | Director (Musical) | John Doyle | won |
 | 2006 | Orchestrations | Sarah Travis | won |
 | 2006 | Revival (Musical) | Sweeney Todd | nominated |
-| 2006 | Outstanding Sound Design | Dan Moses Schreier | nominated |
-| 2006 | Outstanding Orchestrations | Sarah Travis | won |
-| 2006 | Outstanding Director of a Musical | John Doyle | won |
-| 2006 | Outstanding Revival of a Musical | Sweeney Todd | won |
-| 2006 | Outstanding Actress in a Musical | Patti LuPone | nominated |
-| 2006 | Outstanding Actor in a Musical | Michael Cerveris | nominated |
-| 2006 | Outstanding Featured Actor in a Musical | Alexander Gemignani | nominated |
-| 2006 | Outstanding Lighting Design | Richard G. Jones | won |
-| 2006 | Outstanding Set Design for a Musical | John Doyle | nominated |
-| 2004 | Outstanding Actress in a Musical | Elaine Paige | nominated |
-| 2006 | Distinguished Revival of a Musical | Sweeney Todd | won |
-| 2006 | Special Citation | Sarah Travis | won |
-| 2006 | Special Citation | John Doyle | won |
-| 2006 | Outstanding Director of a Musical | John Doyle | won |
-| 2006 | Outstanding Actor in a Musical | Michael Cerveris | nominated |
-| 2006 | Outstanding Actress in a Musical | Patti LuPone | nominated |
-| 2006 | Outstanding Lighting Design | Richard G. Jones | nominated |
-| 2006 | Outstanding Revival of a Musical | Sweeney Todd | won |
+| 2006 | Drama Desk Award | Dan Moses Schreier | nominated |
+| 2006 | Drama Desk Award | Sarah Travis | won |
+| 2006 | Drama Desk Award | John Doyle | won |
+| 2006 | Drama Desk Award | Sweeney Todd | won |
+| 2006 | Drama Desk Award | Patti LuPone | nominated |
+| 2006 | Drama Desk Award | Michael Cerveris | nominated |
+| 2006 | Drama Desk Award | Alexander Gemignani | nominated |
+| 2006 | Drama Desk Award | Richard G. Jones | won |
+| 2006 | Drama Desk Award | John Doyle | nominated |
+| 2004 | Drama Desk Award | Elaine Paige | nominated |
+| 2006 | Drama League | Sweeney Todd | won |
+| 2006 | New York Drama Critics' Circle | Sarah Travis | won |
+| 2006 | New York Drama Critics' Circle | John Doyle | won |
+| 2006 | Outer Critics Circle | John Doyle | won |
+| 2006 | Outer Critics Circle | Michael Cerveris | nominated |
+| 2006 | Outer Critics Circle | Patti LuPone | nominated |
+| 2006 | Outer Critics Circle | Richard G. Jones | nominated |
+| 2006 | Outer Critics Circle | Sweeney Todd | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

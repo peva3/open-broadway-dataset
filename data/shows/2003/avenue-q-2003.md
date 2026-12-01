@@ -2479,7 +2479,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-3321-2003-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Music"
     result: "nominated"
@@ -2494,7 +2494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
   - id: "playbill-3321-2003-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Music"
     result: "nominated"
@@ -2509,7 +2509,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
   - id: "playbill-3321-2003-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -2524,7 +2524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
   - id: "playbill-3321-2003-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -2539,7 +2539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
   - id: "playbill-3321-2003-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Musical"
     result: "nominated"
@@ -2554,7 +2554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
   - id: "playbill-3321-2003-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -2569,7 +2569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
   - id: "playbill-3321-2003-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2584,7 +2584,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
   - id: "playbill-3321-2003-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -2599,7 +2599,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
   - id: "playbill-3321-2004-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Special Award"
     result: "nominated"
@@ -2614,7 +2614,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
   - id: "playbill-3321-2004-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2004
     category: "Theatre World Award"
     result: "won"
@@ -2629,7 +2629,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
   - id: "playbill-3321-2004-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2004
     category: "Theatre World Award"
     result: "won"
@@ -2952,17 +2952,17 @@ Awards: 5 wins, 12 nominations.
 | 2004 | Director (Musical) | Jason Moore | nominated |
 | 2004 | Musical | Avenue Q | won |
 | 2004 | Original Musical Score | Avenue Q | won |
-| 2003 | Outstanding Music | Jeff Marx | nominated |
-| 2003 | Outstanding Music | Robert Lopez | nominated |
-| 2003 | Outstanding Lyrics | Jeff Marx | nominated |
-| 2003 | Outstanding Lyrics | Robert Lopez | nominated |
-| 2003 | Outstanding Musical | Avenue Q | nominated |
-| 2003 | Outstanding Book of a Musical | Jeff Whitty | nominated |
-| 2003 | Outstanding Actress in a Musical | Stephanie D'Abruzzo | nominated |
-| 2003 | Distinguished Production of a Musical | Avenue Q | nominated |
-| 2004 | Special Award | Avenue Q | nominated |
-| 2004 | Theatre World Award | John Tartaglia | won |
-| 2004 | Theatre World Award | Stephanie D'Abruzzo | won |
+| 2003 | Drama Desk Award | Jeff Marx | nominated |
+| 2003 | Drama Desk Award | Robert Lopez | nominated |
+| 2003 | Drama Desk Award | Jeff Marx | nominated |
+| 2003 | Drama Desk Award | Robert Lopez | nominated |
+| 2003 | Drama Desk Award | Avenue Q | nominated |
+| 2003 | Drama Desk Award | Jeff Whitty | nominated |
+| 2003 | Drama Desk Award | Stephanie D'Abruzzo | nominated |
+| 2003 | Drama League | Avenue Q | nominated |
+| 2004 | Outer Critics Circle | Avenue Q | nominated |
+| 2004 | Theatre World Awards | John Tartaglia | won |
+| 2004 | Theatre World Awards | Stephanie D'Abruzzo | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

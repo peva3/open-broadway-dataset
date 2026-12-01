@@ -627,7 +627,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11489-2004-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -642,7 +642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sly-fox-ethel-barrymore-theatre-vault-0000004295"
   - id: "playbill-11489-2004-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -891,8 +891,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2004 | Outstanding Revival of a Play | Sly Fox | nominated |
-| 2004 | Outstanding Featured Actor in a Play | René Auberjonois | nominated |
+| 2004 | Outer Critics Circle | Sly Fox | nominated |
+| 2004 | Outer Critics Circle | René Auberjonois | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

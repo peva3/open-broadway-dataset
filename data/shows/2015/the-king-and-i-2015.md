@@ -1859,7 +1859,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331004-2015-best-female-dancer-00"
-    award: "Best Female Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Female Dancer"
     result: "nominated"
@@ -1874,7 +1874,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073"
   - id: "playbill-331004-2015-best-choreographer-00"
-    award: "Best Choreographer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Choreographer"
     result: "nominated"
@@ -1889,7 +1889,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073"
   - id: "playbill-331004-2015-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1904,7 +1904,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073"
   - id: "playbill-331004-2015-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1919,7 +1919,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073"
   - id: "playbill-331004-2015-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Revival of a Musical"
     result: "won"
@@ -1934,7 +1934,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073"
   - id: "playbill-331004-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1949,7 +1949,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073"
   - id: "playbill-331004-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1964,7 +1964,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073"
   - id: "playbill-331004-2015-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1979,7 +1979,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073"
   - id: "playbill-331004-2015-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Costume Design"
     result: "won"
@@ -1994,7 +1994,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073"
   - id: "playbill-331004-2015-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2009,7 +2009,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073"
   - id: "playbill-331004-2015-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -2024,7 +2024,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073"
   - id: "playbill-331004-2015-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -2447,18 +2447,18 @@ Awards: 9 wins, 12 nominations.
 | 2015 | Lighting Design (Musical) | Donald Holder | nominated |
 | 2015 | Revival (Musical) | The King and I | won |
 | 2015 | Scenic Design (Musical) | Michael Yeargan | nominated |
-| 2015 | Best Female Dancer | XiaoChuan Xie | nominated |
-| 2015 | Best Choreographer | Christopher Gattelli | nominated |
-| 2015 | Outstanding Sound Design of a Musical | Scott Lehrer | nominated |
-| 2015 | Outstanding Revival of a Musical | The King and I | won |
-| 2015 | Distinguished Revival of a Musical | The King and I | won |
-| 2015 | Distinguished Performance | Ruthie Ann Miles | nominated |
-| 2015 | Distinguished Performance | Kelli O'Hara | nominated |
-| 2015 | Outstanding Set Design | Michael Yeargan | nominated |
-| 2015 | Outstanding Costume Design | Catherine Zuber | won |
-| 2015 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
-| 2015 | Outstanding Featured Actress in a Musical | Ruthie Ann Miles | won |
-| 2015 | Outstanding Revival of a Musical | The King and I | won |
+| 2015 | Astaire Awards | XiaoChuan Xie | nominated |
+| 2015 | Astaire Awards | Christopher Gattelli | nominated |
+| 2015 | Drama Desk Award | Scott Lehrer | nominated |
+| 2015 | Drama Desk Award | The King and I | won |
+| 2015 | Drama League | The King and I | won |
+| 2015 | Drama League | Ruthie Ann Miles | nominated |
+| 2015 | Drama League | Kelli O'Hara | nominated |
+| 2015 | Outer Critics Circle | Michael Yeargan | nominated |
+| 2015 | Outer Critics Circle | Catherine Zuber | won |
+| 2015 | Outer Critics Circle | Kelli O'Hara | nominated |
+| 2015 | Outer Critics Circle | Ruthie Ann Miles | won |
+| 2015 | Outer Critics Circle | The King and I | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -891,7 +891,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-5880-2000-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1199,7 +1199,7 @@ Awards: 0 wins, 6 nominations.
 | 2000 | Lighting Designer | Jules Fisher & Peggy Eisenhauer | nominated |
 | 2000 | Orchestrations | Jonathan Tunick | nominated |
 | 2000 | Original Musical Score | Marie Christine | nominated |
-| 2000 | Outstanding Actress in a Musical | Audra McDonald | nominated |
+| 2000 | Drama Desk Award | Audra McDonald | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

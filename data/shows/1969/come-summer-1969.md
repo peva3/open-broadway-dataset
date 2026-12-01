@@ -562,7 +562,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-4081-1969-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1969
     category: "Theatre World Award"
     result: "won"
@@ -788,7 +788,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1969 | Theatre World Award | David Cryer | won |
+| 1969 | Theatre World Awards | David Cryer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

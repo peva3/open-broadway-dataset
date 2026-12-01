@@ -407,7 +407,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
   - id: "playbill-321290-1957-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1957
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-first-gentleman-belasco-theatre-vault-0000010821"
   - id: "playbill-321290-1957-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1957
     category: "Theatre World Award"
     result: "won"
@@ -437,7 +437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-first-gentleman-belasco-theatre-vault-0000010821"
   - id: "playbill-321290-1957-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1957
     category: "Theatre World Award"
     result: "won"
@@ -637,9 +637,9 @@ Awards: 4 wins, 1 nomination.
 | --- | --- | --- | --- |
 | 1958 | Costume Designer | Motley | won |
 | 1958 | Costume Designer | Motley | nominated |
-| 1957 | Outstanding Actress in a Play | Inga Swenson | won |
-| 1957 | Theatre World Award | Inga Swenson | won |
-| 1957 | Theatre World Award | Peter Donat | won |
+| 1957 | Outer Critics Circle | Inga Swenson | won |
+| 1957 | Theatre World Awards | Inga Swenson | won |
+| 1957 | Theatre World Awards | Peter Donat | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -605,7 +605,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-2942-1988-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -838,7 +838,7 @@ Awards: 0 wins, 6 nominations.
 | 1988 | Book (Musical) | Romance/Romance | nominated |
 | 1988 | Musical | Romance/Romance | nominated |
 | 1988 | Original Musical Score | Romance/Romance | nominated |
-| 1988 | Outstanding Lyrics | Barry Harman | nominated |
+| 1988 | Drama Desk Award | Barry Harman | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

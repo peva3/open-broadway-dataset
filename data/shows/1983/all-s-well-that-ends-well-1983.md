@@ -605,7 +605,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-311808-1983-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Director of a Play"
     result: "won"
@@ -620,7 +620,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/alls-well-that-ends-well-martin-beck-theatre-vault-0000008223"
   - id: "playbill-311808-1983-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -635,7 +635,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/alls-well-that-ends-well-martin-beck-theatre-vault-0000008223"
   - id: "playbill-311808-1983-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Revival"
     result: "nominated"
@@ -650,7 +650,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/alls-well-that-ends-well-martin-beck-theatre-vault-0000008223"
   - id: "playbill-311808-1983-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Set Design"
     result: "nominated"
@@ -892,10 +892,10 @@ Awards: 1 win, 10 nominations.
 | 1983 | Lighting Designer | Robert Bryan | nominated |
 | 1983 | Revival | All's Well That Ends Well | nominated |
 | 1983 | Scenic Designer | John Gunter | nominated |
-| 1983 | Outstanding Director of a Play | Trevor Nunn | won |
-| 1983 | Outstanding Featured Actor in a Play | Stephen Moore | nominated |
-| 1983 | Outstanding Revival | All's Well That Ends Well | nominated |
-| 1983 | Outstanding Set Design | John Gunter | nominated |
+| 1983 | Drama Desk Award | Trevor Nunn | won |
+| 1983 | Drama Desk Award | Stephen Moore | nominated |
+| 1983 | Drama Desk Award | All's Well That Ends Well | nominated |
+| 1983 | Drama Desk Award | John Gunter | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

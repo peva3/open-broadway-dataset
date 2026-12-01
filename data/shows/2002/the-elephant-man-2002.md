@@ -439,7 +439,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-311837-2002-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -454,7 +454,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-royale-theatre-vault-0000010184"
   - id: "playbill-311837-2002-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -469,7 +469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-royale-theatre-vault-0000010184"
   - id: "playbill-311837-2002-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -707,9 +707,9 @@ Awards: 0 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 2002 | Actor (Play) | Billy Crudup | nominated |
 | 2002 | Actress (Featured Role – Play) | Kate Burton | nominated |
-| 2002 | Outstanding Costume Design | Santo Loquasto | nominated |
-| 2002 | Outstanding Revival of a Play | The Elephant Man | nominated |
-| 2002 | Outstanding Lighting Design | James F. Ingalls | nominated |
+| 2002 | Outer Critics Circle | Santo Loquasto | nominated |
+| 2002 | Outer Critics Circle | The Elephant Man | nominated |
+| 2002 | Outer Critics Circle | James F. Ingalls | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -815,7 +815,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-2768-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -830,7 +830,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seesaw-uris-theatre-vault-0000011092"
   - id: "playbill-2768-1973-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1973
     category: "Best Musical"
     result: "nominated"
@@ -845,7 +845,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seesaw-uris-theatre-vault-0000011092"
   - id: "playbill-2768-1973-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1973
     category: "Best Musical"
     result: "nominated"
@@ -860,7 +860,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seesaw-uris-theatre-vault-0000011092"
   - id: "playbill-2768-1973-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1973
     category: "Best Musical"
     result: "nominated"
@@ -875,7 +875,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seesaw-uris-theatre-vault-0000011092"
   - id: "playbill-2768-1973-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1973
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1167,11 +1167,11 @@ Awards: 4 wins, 8 nominations.
 | 1974 | Director (Musical) | Michael Bennett | nominated |
 | 1974 | Musical | Seesaw | nominated |
 | 1974 | Original Musical Score | Seesaw | nominated |
-| 1973 | Outstanding Performance | Michele Lee | won |
-| 1973 | Best Musical | Michael Bennett | nominated |
-| 1973 | Best Musical | Cy Coleman | nominated |
-| 1973 | Best Musical | Dorothy Fields | nominated |
-| 1973 | Outstanding Actress in a Musical | Michele Lee | won |
+| 1973 | Drama Desk Award | Michele Lee | won |
+| 1973 | New York Drama Critics' Circle | Michael Bennett | nominated |
+| 1973 | New York Drama Critics' Circle | Cy Coleman | nominated |
+| 1973 | New York Drama Critics' Circle | Dorothy Fields | nominated |
+| 1973 | Outer Critics Circle | Michele Lee | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -606,7 +606,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-330859-2015-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -621,7 +621,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000014065"
   - id: "playbill-330859-2015-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000014065"
   - id: "playbill-330859-2015-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000014065"
   - id: "playbill-330859-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000014065"
   - id: "playbill-330859-2015-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -681,7 +681,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000014065"
   - id: "playbill-330859-2015-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -696,7 +696,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000014065"
   - id: "playbill-330859-2015-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -711,7 +711,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000014065"
   - id: "playbill-330859-2015-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -726,7 +726,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000014065"
   - id: "playbill-330859-2015-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -959,15 +959,15 @@ Awards: 1 win, 12 nominations.
 | 2015 | Actor (Featured Role – Play) | Alessandro Nivola | nominated |
 | 2015 | Actress (Featured Role – Play) | Patricia Clarkson | nominated |
 | 2015 | Revival (Play) | The Elephant Man | nominated |
-| 2015 | Outstanding Actor in a Play | Bradley Cooper | nominated |
-| 2015 | Outstanding Revival of a Play | The Elephant Man | won |
-| 2015 | Distinguished Revival of a Play | The Elephant Man | nominated |
-| 2015 | Distinguished Performance | Bradley Cooper | nominated |
-| 2015 | Outstanding Director of a Play | Scott Ellis | nominated |
-| 2015 | Outstanding Revival of a Play | The Elephant Man | nominated |
-| 2015 | Outstanding Featured Actress in a Play | Patricia Clarkson | nominated |
-| 2015 | Outstanding Featured Actor in a Play | Alessandro Nivola | nominated |
-| 2015 | Outstanding Actor in a Play | Bradley Cooper | nominated |
+| 2015 | Drama Desk Award | Bradley Cooper | nominated |
+| 2015 | Drama Desk Award | The Elephant Man | won |
+| 2015 | Drama League | The Elephant Man | nominated |
+| 2015 | Drama League | Bradley Cooper | nominated |
+| 2015 | Outer Critics Circle | Scott Ellis | nominated |
+| 2015 | Outer Critics Circle | The Elephant Man | nominated |
+| 2015 | Outer Critics Circle | Patricia Clarkson | nominated |
+| 2015 | Outer Critics Circle | Alessandro Nivola | nominated |
+| 2015 | Outer Critics Circle | Bradley Cooper | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

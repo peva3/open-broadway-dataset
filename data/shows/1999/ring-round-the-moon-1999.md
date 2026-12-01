@@ -524,7 +524,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-311870-1999-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -539,7 +539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ring-round-the-moon-belasco-theatre-vault-0000010761"
   - id: "playbill-311870-1999-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -554,7 +554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ring-round-the-moon-belasco-theatre-vault-0000010761"
   - id: "playbill-311870-1999-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -569,7 +569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ring-round-the-moon-belasco-theatre-vault-0000010761"
   - id: "playbill-311870-1999-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1999
     category: "Theatre World Award"
     result: "won"
@@ -817,10 +817,10 @@ Awards: 1 win, 5 nominations.
 | --- | --- | --- | --- |
 | 1999 | Actress (Play) | Marian Seldes | nominated |
 | 1999 | Costume Designer | John David Ridge | nominated |
-| 1999 | Outstanding Featured Actress in a Play | Marian Seldes | nominated |
-| 1999 | Outstanding Costume Design | John David Ridge | nominated |
-| 1999 | Outstanding Actor in a Play | Toby Stephens | nominated |
-| 1999 | Theatre World Award | Toby Stephens | won |
+| 1999 | Drama Desk Award | Marian Seldes | nominated |
+| 1999 | Drama Desk Award | John David Ridge | nominated |
+| 1999 | Drama Desk Award | Toby Stephens | nominated |
+| 1999 | Theatre World Awards | Toby Stephens | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

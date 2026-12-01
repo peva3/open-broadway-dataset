@@ -1073,7 +1073,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-2944-1989-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Musical"
     result: "nominated"
@@ -1088,7 +1088,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/black-and-blue-minskoff-theatre-vault-0000002338"
   - id: "playbill-2944-1989-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1103,7 +1103,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/black-and-blue-minskoff-theatre-vault-0000002338"
   - id: "playbill-2944-1989-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1118,7 +1118,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/black-and-blue-minskoff-theatre-vault-0000002338"
   - id: "playbill-2944-1989-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1989
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1412,10 +1412,10 @@ Awards: 4 wins, 10 nominations.
 | 1989 | Lighting Designer | Neil Peter Jampolis and Jane Reisman | nominated |
 | 1989 | Musical | Black and Blue | nominated |
 | 1989 | Scenic Designer | Claudio Segovio and Hector Orezzoli | nominated |
-| 1989 | Outstanding Musical | Black and Blue | nominated |
-| 1989 | Outstanding Lighting Design | Neil Peter Jampolis | nominated |
-| 1989 | Outstanding Lighting Design | Jane Reisman | nominated |
-| 1989 | Outstanding Actress in a Musical | Ruth Brown | won |
+| 1989 | Drama Desk Award | Black and Blue | nominated |
+| 1989 | Drama Desk Award | Neil Peter Jampolis | nominated |
+| 1989 | Drama Desk Award | Jane Reisman | nominated |
+| 1989 | Outer Critics Circle | Ruth Brown | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

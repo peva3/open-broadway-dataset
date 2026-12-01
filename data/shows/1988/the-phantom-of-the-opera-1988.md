@@ -12146,7 +12146,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-6624-1988-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -12161,7 +12161,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Lighting Design"
     result: "won"
@@ -12176,7 +12176,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Orchestrations"
     result: "won"
@@ -12191,7 +12191,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Orchestrations"
     result: "won"
@@ -12206,7 +12206,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Music"
     result: "won"
@@ -12221,7 +12221,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Set Design"
     result: "won"
@@ -12236,7 +12236,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Costume Design"
     result: "won"
@@ -12251,7 +12251,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -12266,7 +12266,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Choreography"
     result: "nominated"
@@ -12281,7 +12281,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Musical"
     result: "nominated"
@@ -12296,7 +12296,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -12311,7 +12311,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -12326,7 +12326,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1988
     category: "Best Musical"
     result: "nominated"
@@ -12341,7 +12341,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1988
     category: "Best Musical"
     result: "nominated"
@@ -12356,7 +12356,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1988
     category: "Best Musical"
     result: "nominated"
@@ -12371,7 +12371,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1988
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -12386,7 +12386,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1988
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -12401,7 +12401,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1988
     category: "Outstanding Lighting Design"
     result: "won"
@@ -12416,7 +12416,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
   - id: "playbill-6624-1988-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1988
     category: "Outstanding Set Design"
     result: "won"
@@ -13189,25 +13189,25 @@ Awards: 19 wins, 10 nominations.
 | 1988 | Musical | The Phantom of the Opera | won |
 | 1988 | Original Musical Score | The Phantom of the Opera | nominated |
 | 1988 | Scenic Designer | Maria Björnson | won |
-| 1988 | Outstanding Actor in a Musical | Michael Crawford | won |
-| 1988 | Outstanding Lighting Design | Andrew Bridge | won |
-| 1988 | Outstanding Orchestrations | Andrew Lloyd Webber | won |
-| 1988 | Outstanding Orchestrations | David Cullen | won |
-| 1988 | Outstanding Music | Andrew Lloyd Webber | won |
-| 1988 | Outstanding Set Design | Maria Björnson | won |
-| 1988 | Outstanding Costume Design | Maria Björnson | won |
-| 1988 | Outstanding Actress in a Musical | Sarah Brightman | nominated |
-| 1988 | Outstanding Choreography | Gillian Lynne | nominated |
-| 1988 | Outstanding Musical | The Phantom of the Opera | nominated |
-| 1988 | Outstanding Featured Actress in a Musical | Judy Kaye | nominated |
-| 1988 | Outstanding Director of a Musical | Harold Prince | won |
-| 1988 | Best Musical | Andrew Lloyd Webber | nominated |
-| 1988 | Best Musical | Charles Hart | nominated |
-| 1988 | Best Musical | Richard Stilgoe | nominated |
-| 1988 | Outstanding Actor in a Musical | Michael Crawford | won |
-| 1988 | Outstanding New Broadway Musical | The Phantom of the Opera | won |
-| 1988 | Outstanding Lighting Design | Andrew Bridge | won |
-| 1988 | Outstanding Set Design | The Phantom of the Opera | won |
+| 1988 | Drama Desk Award | Michael Crawford | won |
+| 1988 | Drama Desk Award | Andrew Bridge | won |
+| 1988 | Drama Desk Award | Andrew Lloyd Webber | won |
+| 1988 | Drama Desk Award | David Cullen | won |
+| 1988 | Drama Desk Award | Andrew Lloyd Webber | won |
+| 1988 | Drama Desk Award | Maria Björnson | won |
+| 1988 | Drama Desk Award | Maria Björnson | won |
+| 1988 | Drama Desk Award | Sarah Brightman | nominated |
+| 1988 | Drama Desk Award | Gillian Lynne | nominated |
+| 1988 | Drama Desk Award | The Phantom of the Opera | nominated |
+| 1988 | Drama Desk Award | Judy Kaye | nominated |
+| 1988 | Drama Desk Award | Harold Prince | won |
+| 1988 | New York Drama Critics' Circle | Andrew Lloyd Webber | nominated |
+| 1988 | New York Drama Critics' Circle | Charles Hart | nominated |
+| 1988 | New York Drama Critics' Circle | Richard Stilgoe | nominated |
+| 1988 | Outer Critics Circle | Michael Crawford | won |
+| 1988 | Outer Critics Circle | The Phantom of the Opera | won |
+| 1988 | Outer Critics Circle | Andrew Bridge | won |
+| 1988 | Outer Critics Circle | The Phantom of the Opera | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

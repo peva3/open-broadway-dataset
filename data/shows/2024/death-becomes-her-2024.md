@@ -1210,7 +1210,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1225,7 +1225,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1240,7 +1240,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Musical"
     result: "nominated"
@@ -1255,7 +1255,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -1270,7 +1270,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1285,7 +1285,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -1300,7 +1300,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-wig-and-hair-00"
-    award: "Outstanding Wig and Hair"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Wig and Hair"
     result: "won"
@@ -1315,7 +1315,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1330,7 +1330,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1345,7 +1345,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1360,7 +1360,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -1375,7 +1375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -1390,7 +1390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1405,7 +1405,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1420,7 +1420,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1435,7 +1435,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1450,7 +1450,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -1465,7 +1465,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1480,7 +1480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1495,7 +1495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1510,7 +1510,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-score-00"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Score"
     result: "nominated"
@@ -1525,7 +1525,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-score-01"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Score"
     result: "nominated"
@@ -1540,7 +1540,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1555,7 +1555,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -1570,7 +1570,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1585,7 +1585,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
   - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1865,32 +1865,32 @@ Awards: 2 wins, 34 nominations.
 | 2025 | Best Lighting Design of a Musical | Justin Townsend | nominated |
 | 2025 | Best Direction of a Musical | Christopher Gattelli | nominated |
 | 2025 | Best Choreography | Christopher Gattelli | nominated |
-| 2025 | Outstanding Ensemble in a Broadway Show | Death Becomes Her | nominated |
-| 2025 | Outstanding Choreography in a Broadway Show | Christopher Gattelli | nominated |
-| 2025 | Outstanding Musical | Death Becomes Her | nominated |
-| 2025 | Outstanding Lead Performance in a Musical | Jennifer Simard | nominated |
-| 2025 | Outstanding Book of a Musical | Marco Pennette | nominated |
-| 2025 | Outstanding Costume Design of a Musical | Paul Tazewell | nominated |
-| 2025 | Outstanding Wig and Hair | Charles G. LaPointe | won |
-| 2025 | Outstanding Production of a Musical | Marco Pennette | nominated |
-| 2025 | Outstanding Production of a Musical | Julia Mattison | nominated |
-| 2025 | Outstanding Production of a Musical | Noel Carey | nominated |
-| 2025 | Distinguished Performance | Jennifer Simard | nominated |
-| 2025 | Distinguished Performance | Megan Hilty | nominated |
-| 2025 | Outstanding Direction of a Musical | Christopher Gattelli | nominated |
-| 2025 | Outstanding Sound Design | Peter Hylenski | nominated |
-| 2025 | Outstanding Lighting Design | Justin Townsend | nominated |
-| 2025 | Outstanding Costume Design | Paul Tazewell | nominated |
-| 2025 | Outstanding Scenic Design | Derek McLane | nominated |
-| 2025 | Outstanding Choreography | Christopher Gattelli | nominated |
-| 2025 | Outstanding Direction of a Musical | Christopher Gattelli | nominated |
-| 2025 | Outstanding Orchestrations | Doug Besterman | nominated |
-| 2025 | Outstanding Score | Julia Mattison | nominated |
-| 2025 | Outstanding Score | Noel Carey | nominated |
-| 2025 | Outstanding Book of a Musical | Marco Pennette | nominated |
-| 2025 | Outstanding Featured Performer in a Broadway Musical | Christopher Sieber | nominated |
-| 2025 | Outstanding Lead Performer in a Broadway Musical | Jennifer Simard | nominated |
-| 2025 | Outstanding New Broadway Musical | Death Becomes Her | nominated |
+| 2025 | Chita Rivera Awards | Death Becomes Her | nominated |
+| 2025 | Chita Rivera Awards | Christopher Gattelli | nominated |
+| 2025 | Drama Desk Award | Death Becomes Her | nominated |
+| 2025 | Drama Desk Award | Jennifer Simard | nominated |
+| 2025 | Drama Desk Award | Marco Pennette | nominated |
+| 2025 | Drama Desk Award | Paul Tazewell | nominated |
+| 2025 | Drama Desk Award | Charles G. LaPointe | won |
+| 2025 | Drama League | Marco Pennette | nominated |
+| 2025 | Drama League | Julia Mattison | nominated |
+| 2025 | Drama League | Noel Carey | nominated |
+| 2025 | Drama League | Jennifer Simard | nominated |
+| 2025 | Drama League | Megan Hilty | nominated |
+| 2025 | Drama League | Christopher Gattelli | nominated |
+| 2025 | Outer Critics Circle | Peter Hylenski | nominated |
+| 2025 | Outer Critics Circle | Justin Townsend | nominated |
+| 2025 | Outer Critics Circle | Paul Tazewell | nominated |
+| 2025 | Outer Critics Circle | Derek McLane | nominated |
+| 2025 | Outer Critics Circle | Christopher Gattelli | nominated |
+| 2025 | Outer Critics Circle | Christopher Gattelli | nominated |
+| 2025 | Outer Critics Circle | Doug Besterman | nominated |
+| 2025 | Outer Critics Circle | Julia Mattison | nominated |
+| 2025 | Outer Critics Circle | Noel Carey | nominated |
+| 2025 | Outer Critics Circle | Marco Pennette | nominated |
+| 2025 | Outer Critics Circle | Christopher Sieber | nominated |
+| 2025 | Outer Critics Circle | Jennifer Simard | nominated |
+| 2025 | Outer Critics Circle | Death Becomes Her | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

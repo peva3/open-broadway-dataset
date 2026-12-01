@@ -719,7 +719,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-4618-1998-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -734,7 +734,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000010046"
   - id: "playbill-4618-1998-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -749,7 +749,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000010046"
   - id: "playbill-4618-1998-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Musical"
     result: "nominated"
@@ -764,7 +764,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000010046"
   - id: "playbill-4618-1998-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Choreography"
     result: "nominated"
@@ -988,10 +988,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Choreographer | Forever Tango Dancers | nominated |
-| 1998 | Outstanding Costume Design | Miro Affonso | nominated |
-| 1998 | Outstanding Orchestrations | Lisandro Adrover | nominated |
-| 1998 | Outstanding Musical | Forever Tango | nominated |
-| 1998 | Outstanding Choreography | Forever Tango | nominated |
+| 1998 | Drama Desk Award | Miro Affonso | nominated |
+| 1998 | Drama Desk Award | Lisandro Adrover | nominated |
+| 1998 | Drama Desk Award | Forever Tango | nominated |
+| 1998 | Outer Critics Circle | Forever Tango | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

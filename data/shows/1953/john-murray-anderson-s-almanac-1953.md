@@ -835,7 +835,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
   - id: "playbill-5338-1954-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1954
     category: "Theatre World Award"
     result: "won"
@@ -850,7 +850,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/john-murray-andersons-almanac-imperial-theatre-vault-0000006060"
   - id: "playbill-5338-1954-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1954
     category: "Theatre World Award"
     result: "won"
@@ -1147,8 +1147,8 @@ Awards: 3 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1954 | Actor (Featured Role – Musical) | Harry Belafonte | won |
-| 1954 | Theatre World Award | Harry Belafonte | won |
-| 1954 | Theatre World Award | Orson Bean | won |
+| 1954 | Theatre World Awards | Harry Belafonte | won |
+| 1954 | Theatre World Awards | Orson Bean | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

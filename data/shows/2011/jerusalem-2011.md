@@ -643,7 +643,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329902-2011-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -658,7 +658,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jerusalem-music-box-theatre-vault-0000013724"
   - id: "playbill-329902-2011-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -673,7 +673,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jerusalem-music-box-theatre-vault-0000013724"
   - id: "playbill-329902-2011-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 2011
     category: "Best Foreign Play"
     result: "won"
@@ -688,7 +688,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jerusalem-music-box-theatre-vault-0000013724"
   - id: "playbill-329902-2011-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -935,10 +935,10 @@ Awards: 3 wins, 7 nominations.
 | 2011 | Play | Jerusalem | nominated |
 | 2011 | Scenic Design (Play) | Ultz | nominated |
 | 2011 | Sound Design (Play) | Ian Dickinson for Autograph | nominated |
-| 2011 | Outstanding Actor in a Play | Mark Rylance | nominated |
-| 2011 | Distinguished Production of a Play | Jerusalem | nominated |
-| 2011 | Best Foreign Play | Jez Butterworth | won |
-| 2011 | Outstanding Actor in a Play | Mark Rylance | won |
+| 2011 | Drama Desk Award | Mark Rylance | nominated |
+| 2011 | Drama League | Jerusalem | nominated |
+| 2011 | New York Drama Critics' Circle | Jez Butterworth | won |
+| 2011 | Outer Critics Circle | Mark Rylance | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -750,7 +750,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
   - id: "playbill-5033-1953-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -1032,7 +1032,7 @@ Awards: 3 wins, 0 nominations.
 | --- | --- | --- | --- |
 | 1953 | Actor (Musical) | Thomas Mitchell | won |
 | 1953 | Costume Designer | Miles White | won |
-| 1953 | Theatre World Award | Sheree North | won |
+| 1953 | Theatre World Awards | Sheree North | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

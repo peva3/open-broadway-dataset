@@ -121,7 +121,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-324330-1984-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Solo Performance"
     result: "won"
@@ -268,7 +268,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actor (Play) | Ian McKellen | nominated |
-| 1984 | Outstanding Solo Performance | Ian McKellen | won |
+| 1984 | Drama Desk Award | Ian McKellen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

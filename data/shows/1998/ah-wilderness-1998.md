@@ -459,7 +459,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-311587-1998-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -474,7 +474,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ah-wilderness-vivian-beaumont-theatre-vault-0000011235"
   - id: "playbill-311587-1998-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -489,7 +489,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ah-wilderness-vivian-beaumont-theatre-vault-0000011235"
   - id: "playbill-311587-1998-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -504,7 +504,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ah-wilderness-vivian-beaumont-theatre-vault-0000011235"
   - id: "playbill-311587-1998-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1998
     category: "Theatre World Award"
     result: "won"
@@ -738,10 +738,10 @@ Awards: 1 win, 5 nominations.
 | --- | --- | --- | --- |
 | 1998 | Actor (Featured Role – Play) | Sam Trammell | nominated |
 | 1998 | Revival (Play) | Ah, Wilderness! | nominated |
-| 1998 | Distinguished Production of a Revival | Ah, Wilderness! | nominated |
-| 1998 | Outstanding Actor in a Play | Sam Trammell | nominated |
-| 1998 | Outstanding Revival of a Play | Ah, Wilderness! | nominated |
-| 1998 | Theatre World Award | Sam Trammell | won |
+| 1998 | Drama League | Ah, Wilderness! | nominated |
+| 1998 | Outer Critics Circle | Sam Trammell | nominated |
+| 1998 | Outer Critics Circle | Ah, Wilderness! | nominated |
+| 1998 | Theatre World Awards | Sam Trammell | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -434,7 +434,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
   - id: "playbill-323879-1986-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -449,7 +449,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
   - id: "playbill-323879-1986-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Music in a Play"
     result: "won"
@@ -464,7 +464,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
   - id: "playbill-323879-1986-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1986
     category: "Unique Theatrical Experience"
     result: "won"
@@ -479,7 +479,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
   - id: "playbill-323879-1986-unique-theatrical-experience-01"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1986
     category: "Unique Theatrical Experience"
     result: "won"
@@ -494,7 +494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
   - id: "playbill-323879-1986-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1986
     category: "Special Citation"
     result: "won"
@@ -509,7 +509,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
   - id: "playbill-323879-1986-special-citation-01"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1986
     category: "Special Citation"
     result: "won"
@@ -524,7 +524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
   - id: "playbill-323879-1986-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1986
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -712,13 +712,13 @@ Awards: 8 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1986 | Actress (Play) | Lily Tomlin | won |
-| 1986 | Outstanding Actress in a Play | Lily Tomlin | won |
-| 1986 | Outstanding Music in a Play | Otts Munderloh | won |
-| 1986 | Unique Theatrical Experience | Lily Tomlin | won |
-| 1986 | Unique Theatrical Experience | Jane Wagner | won |
-| 1986 | Special Citation | Lily Tomlin | won |
-| 1986 | Special Citation | Jane Wagner | won |
-| 1986 | Outstanding Actress in a Play | Lily Tomlin | won |
+| 1986 | Drama Desk Award | Lily Tomlin | won |
+| 1986 | Drama Desk Award | Otts Munderloh | won |
+| 1986 | Drama Desk Award | Lily Tomlin | won |
+| 1986 | Drama Desk Award | Jane Wagner | won |
+| 1986 | New York Drama Critics' Circle | Lily Tomlin | won |
+| 1986 | New York Drama Critics' Circle | Jane Wagner | won |
+| 1986 | Outer Critics Circle | Lily Tomlin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

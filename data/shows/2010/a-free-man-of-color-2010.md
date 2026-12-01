@@ -791,7 +791,7 @@ synopsis:
   url: "https://playbill.com/production/a-free-man-of-color-vivian-beaumont-theatre-vault-0000011211"
 awards:
   - id: "playbill-329670-2011-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1078,7 +1078,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2011 | Outstanding Costume Design | Ann Hould-Ward | nominated |
+| 2011 | Drama Desk Award | Ann Hould-Ward | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

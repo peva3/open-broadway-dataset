@@ -315,7 +315,7 @@ synopsis:
   url: "https://playbill.com/production/whodunnit-biltmore-theatre-vault-0000001531"
 awards:
   - id: "playbill-323804-1983-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Set Design"
     result: "nominated"
@@ -516,7 +516,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1983 | Outstanding Set Design | Andrew Jackness | nominated |
+| 1983 | Drama Desk Award | Andrew Jackness | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

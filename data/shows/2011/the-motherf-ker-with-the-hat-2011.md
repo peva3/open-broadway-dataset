@@ -442,7 +442,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329874-2011-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -457,7 +457,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Play"
     result: "nominated"
@@ -472,7 +472,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -487,7 +487,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -502,7 +502,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -517,7 +517,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -532,7 +532,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -547,7 +547,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -562,7 +562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Set Design"
     result: "nominated"
@@ -577,7 +577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -592,7 +592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-the-lunt-fontanne-award-for-ensemble-excellence-00"
-    award: "The Lunt-Fontanne Award for Ensemble Excellence"
+    award: "Theatre World Awards"
     year: 2011
     category: "The Lunt-Fontanne Award for Ensemble Excellence"
     result: "won"
@@ -607,7 +607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-the-lunt-fontanne-award-for-ensemble-excellence-01"
-    award: "The Lunt-Fontanne Award for Ensemble Excellence"
+    award: "Theatre World Awards"
     year: 2011
     category: "The Lunt-Fontanne Award for Ensemble Excellence"
     result: "won"
@@ -622,7 +622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-the-lunt-fontanne-award-for-ensemble-excellence-02"
-    award: "The Lunt-Fontanne Award for Ensemble Excellence"
+    award: "Theatre World Awards"
     year: 2011
     category: "The Lunt-Fontanne Award for Ensemble Excellence"
     result: "won"
@@ -637,7 +637,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
   - id: "playbill-329874-2011-the-lunt-fontanne-award-for-ensemble-excellence-03"
-    award: "The Lunt-Fontanne Award for Ensemble Excellence"
+    award: "Theatre World Awards"
     year: 2011
     category: "The Lunt-Fontanne Award for Ensemble Excellence"
     result: "won"
@@ -834,20 +834,20 @@ Awards: 6 wins, 14 nominations.
 | 2011 | Director (Play) | Anna D. Shapiro | nominated |
 | 2011 | Play | The Motherf**ker with the Hat | nominated |
 | 2011 | Scenic Design (Play) | Todd Rosenthal | nominated |
-| 2011 | Outstanding Actor in a Play | Bobby Cannavale | won |
-| 2011 | Outstanding Play | Stephen Adly Guirgis | nominated |
-| 2011 | Outstanding Featured Actor in a Play | Yul Vázquez | nominated |
-| 2011 | Distinguished Production of a Play | The Motherf**ker With the Hat | nominated |
-| 2011 | Outstanding New Broadway Play | The Motherf**ker With the Hat | nominated |
-| 2011 | Outstanding Featured Actor in a Play | Y&ugrave;l Vazquez | nominated |
-| 2011 | Outstanding Featured Actress in a Play | Elizabeth Rodriguez | won |
-| 2011 | Outstanding Director of a Play | Anna D. Shapiro | nominated |
-| 2011 | Outstanding Set Design | Todd Rosenthal | nominated |
-| 2011 | Outstanding Actor in a Play | Bobby Cannavale | nominated |
-| 2011 | The Lunt-Fontanne Award for Ensemble Excellence | Bobby Cannavale | won |
-| 2011 | The Lunt-Fontanne Award for Ensemble Excellence | Elizabeth Rodriguez | won |
-| 2011 | The Lunt-Fontanne Award for Ensemble Excellence | Annabella Sciorra | won |
-| 2011 | The Lunt-Fontanne Award for Ensemble Excellence | Y&ugrave;l Vazquez | won |
+| 2011 | Drama Desk Award | Bobby Cannavale | won |
+| 2011 | Drama Desk Award | Stephen Adly Guirgis | nominated |
+| 2011 | Drama Desk Award | Yul Vázquez | nominated |
+| 2011 | Drama League | The Motherf**ker With the Hat | nominated |
+| 2011 | Outer Critics Circle | The Motherf**ker With the Hat | nominated |
+| 2011 | Outer Critics Circle | Y&ugrave;l Vazquez | nominated |
+| 2011 | Outer Critics Circle | Elizabeth Rodriguez | won |
+| 2011 | Outer Critics Circle | Anna D. Shapiro | nominated |
+| 2011 | Outer Critics Circle | Todd Rosenthal | nominated |
+| 2011 | Outer Critics Circle | Bobby Cannavale | nominated |
+| 2011 | Theatre World Awards | Bobby Cannavale | won |
+| 2011 | Theatre World Awards | Elizabeth Rodriguez | won |
+| 2011 | Theatre World Awards | Annabella Sciorra | won |
+| 2011 | Theatre World Awards | Y&ugrave;l Vazquez | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

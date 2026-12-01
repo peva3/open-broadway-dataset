@@ -324,7 +324,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-311554-1975-outstanding-new-play-american-00"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -339,7 +339,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ritz-longacre-theatre-vault-0000006895"
   - id: "playbill-311554-1975-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -525,8 +525,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actress (Featured Role – Play) | Rita Moreno | won |
-| 1975 | Outstanding New Play (American) | Terrence McNally | nominated |
-| 1975 | Outstanding Actress in a Play | Rita Moreno | nominated |
+| 1975 | Drama Desk Award | Terrence McNally | nominated |
+| 1975 | Drama Desk Award | Rita Moreno | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -417,7 +417,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-323986-1992-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Sound Design"
     result: "won"
@@ -432,7 +432,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/four-baboons-adoring-the-sun-vivian-beaumont-theatre-vault-0000011248"
   - id: "playbill-323986-1992-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -447,7 +447,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/four-baboons-adoring-the-sun-vivian-beaumont-theatre-vault-0000011248"
   - id: "playbill-323986-1992-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -462,7 +462,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/four-baboons-adoring-the-sun-vivian-beaumont-theatre-vault-0000011248"
   - id: "playbill-323986-1992-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Set Design"
     result: "nominated"
@@ -671,10 +671,10 @@ Awards: 1 win, 7 nominations.
 | 1992 | Director (Play) | Peter Hall | nominated |
 | 1992 | Lighting Designer | Richard Pilbrow | nominated |
 | 1992 | Play | Four Baboons Adoring the Sun | nominated |
-| 1992 | Outstanding Sound Design | Paul Arditti | won |
-| 1992 | Outstanding Lighting Design | Richard Pilbrow | nominated |
-| 1992 | Outstanding Costume Design | Willa Kim | nominated |
-| 1992 | Outstanding Set Design | Tony Walton | nominated |
+| 1992 | Drama Desk Award | Paul Arditti | won |
+| 1992 | Outer Critics Circle | Richard Pilbrow | nominated |
+| 1992 | Outer Critics Circle | Willa Kim | nominated |
+| 1992 | Outer Critics Circle | Tony Walton | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -341,7 +341,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
   - id: "playbill-11362-1955-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1955
     category: "Best American Play"
     result: "won"
@@ -356,7 +356,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cat-on-a-hot-tin-roof-morosco-theatre-vault-0000002435"
   - id: "playbill-11362-1955-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1955
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -555,8 +555,8 @@ Awards: 2 wins, 4 nominations.
 | 1956 | Director [Play or Musical] | Elia Kazan | nominated |
 | 1956 | Play | Cat on a Hot Tin Roof | nominated |
 | 1956 | Scenic Designer | Jo Mielziner | nominated |
-| 1955 | Best American Play | Tennessee Williams | won |
-| 1955 | Pulitzer Prize for Drama | Tennessee Williams | won |
+| 1955 | New York Drama Critics' Circle | Tennessee Williams | won |
+| 1955 | Pulitzer Prize | Tennessee Williams | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

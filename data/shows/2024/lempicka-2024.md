@@ -663,7 +663,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-333434-2024-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -678,7 +678,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lempicka-broadway-longacre-theatre-2024"
   - id: "playbill-333434-2024-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -693,7 +693,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lempicka-broadway-longacre-theatre-2024"
   - id: "playbill-333434-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -708,7 +708,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lempicka-broadway-longacre-theatre-2024"
   - id: "playbill-333434-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -973,10 +973,10 @@ Awards: 0 wins, 7 nominations.
 | 2024 | Best Performance by an Actress in a Leading Role in a Musical | Eden Espinosa | nominated |
 | 2024 | Best Performance by an Actress in a Featured Role in a Musical | Amber Iman | nominated |
 | 2024 | Best Scenic Design of a Musical | Riccardo Hernández and Peter Nigrini | nominated |
-| 2024 | Outstanding Production of a Musical | Carson Kreitzer | nominated |
-| 2024 | Outstanding Production of a Musical | Matt Gould | nominated |
-| 2024 | Distinguished Performance | Eden Espinosa | nominated |
-| 2024 | Distinguished Performance | Amber Iman | nominated |
+| 2024 | Drama League | Carson Kreitzer | nominated |
+| 2024 | Drama League | Matt Gould | nominated |
+| 2024 | Drama League | Eden Espinosa | nominated |
+| 2024 | Drama League | Amber Iman | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

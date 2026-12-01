@@ -305,7 +305,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-311856-2001-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -497,7 +497,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Revival (Play) | The Search for Signs of Intelligent Life in the Universe | nominated |
-| 2001 | Outstanding Revival of a Play | The Search for Signs of Intelligent Life in the Universe | nominated |
+| 2001 | Drama Desk Award | The Search for Signs of Intelligent Life in the Universe | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

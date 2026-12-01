@@ -652,7 +652,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332846-2019-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Musical"
     result: "nominated"
@@ -667,7 +667,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -682,7 +682,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -697,7 +697,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Music"
     result: "nominated"
@@ -712,7 +712,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -727,7 +727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -742,7 +742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-costume-design-for-a-musical-00"
-    award: "Outstanding Costume Design for a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Costume Design for a Musical"
     result: "nominated"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -772,7 +772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -787,7 +787,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -802,7 +802,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -817,7 +817,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Score"
     result: "nominated"
@@ -832,7 +832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-projection-design-01"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -847,7 +847,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
   - id: "playbill-332846-2019-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1104,20 +1104,20 @@ Awards: 0 wins, 15 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Be More Chill | nominated |
-| 2019 | Outstanding Musical | Gerald Goehring | nominated |
-| 2019 | Outstanding Featured Actor in a Musical | George Salazar | nominated |
-| 2019 | Outstanding Featured Actress in a Musical | Stephanie Hsu | nominated |
-| 2019 | Outstanding Music | Joe Iconis | nominated |
-| 2019 | Outstanding Lyrics | Joe Iconis | nominated |
-| 2019 | Outstanding Orchestrations | Charlie Rosen | nominated |
-| 2019 | Outstanding Costume Design for a Musical | Bobby Frederick Tilley II | nominated |
-| 2019 | Outstanding Projection Design | Alex Basco Koch | nominated |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Joe Iconis | nominated |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Joe Tracz | nominated |
-| 2019 | Outstanding New Broadway Musical | Gerald Goehring | nominated |
-| 2019 | Outstanding New Score | Joe Iconis | nominated |
-| 2019 | Outstanding Projection Design | Alex Basco Koch | nominated |
-| 2019 | Outstanding Featured Actor in a Musical | George Salazar | nominated |
+| 2019 | Drama Desk Award | Gerald Goehring | nominated |
+| 2019 | Drama Desk Award | George Salazar | nominated |
+| 2019 | Drama Desk Award | Stephanie Hsu | nominated |
+| 2019 | Drama Desk Award | Joe Iconis | nominated |
+| 2019 | Drama Desk Award | Joe Iconis | nominated |
+| 2019 | Drama Desk Award | Charlie Rosen | nominated |
+| 2019 | Drama Desk Award | Bobby Frederick Tilley II | nominated |
+| 2019 | Drama Desk Award | Alex Basco Koch | nominated |
+| 2019 | Drama League | Joe Iconis | nominated |
+| 2019 | Drama League | Joe Tracz | nominated |
+| 2019 | Outer Critics Circle | Gerald Goehring | nominated |
+| 2019 | Outer Critics Circle | Joe Iconis | nominated |
+| 2019 | Outer Critics Circle | Alex Basco Koch | nominated |
+| 2019 | Outer Critics Circle | George Salazar | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

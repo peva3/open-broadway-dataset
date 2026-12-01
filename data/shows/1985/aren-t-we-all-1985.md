@@ -366,7 +366,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311766-1985-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -381,7 +381,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/arent-we-all-brooks-atkinson-theatre-vault-0000008018"
   - id: "playbill-311766-1985-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Revival"
     result: "nominated"
@@ -597,8 +597,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1985 | Outstanding Actress in a Play | Lynn Redgrave | nominated |
-| 1985 | Outstanding Revival | Aren't We All? | nominated |
+| 1985 | Drama Desk Award | Lynn Redgrave | nominated |
+| 1985 | Drama Desk Award | Aren't We All? | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

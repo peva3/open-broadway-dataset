@@ -400,7 +400,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-311692-1994-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -415,7 +415,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/medea-longacre-theatre-vault-0000006865"
   - id: "playbill-311692-1994-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Sound Design"
     result: "won"
@@ -430,7 +430,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/medea-longacre-theatre-vault-0000006865"
   - id: "playbill-311692-1994-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Music in a Play"
     result: "nominated"
@@ -445,7 +445,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/medea-longacre-theatre-vault-0000006865"
   - id: "playbill-311692-1994-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Set Design"
     result: "nominated"
@@ -460,7 +460,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/medea-longacre-theatre-vault-0000006865"
   - id: "playbill-311692-1994-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -475,7 +475,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/medea-longacre-theatre-vault-0000006865"
   - id: "playbill-311692-1994-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -689,12 +689,12 @@ Awards: 2 wins, 7 nominations.
 | 1994 | Actress (Play) | Diana Rigg | won |
 | 1994 | Revival (Play) | Medea | nominated |
 | 1994 | Scenic Designer | Peter J. Davidson | nominated |
-| 1994 | Outstanding Actress in a Play | Diana Rigg | nominated |
-| 1994 | Outstanding Sound Design | John Leonard | won |
-| 1994 | Outstanding Music in a Play | Jonathan Dove | nominated |
-| 1994 | Outstanding Set Design | Peter J. Davison | nominated |
-| 1994 | Outstanding Director of a Play | Jonathan Kent | nominated |
-| 1994 | Outstanding Revival of a Play | Medea | nominated |
+| 1994 | Drama Desk Award | Diana Rigg | nominated |
+| 1994 | Drama Desk Award | John Leonard | won |
+| 1994 | Drama Desk Award | Jonathan Dove | nominated |
+| 1994 | Drama Desk Award | Peter J. Davison | nominated |
+| 1994 | Drama Desk Award | Jonathan Kent | nominated |
+| 1994 | Drama Desk Award | Medea | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

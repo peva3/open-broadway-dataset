@@ -245,7 +245,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323538-1974-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Costume Design"
     result: "won"
@@ -415,7 +415,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1974 | Outstanding Costume Design | Carrie F. Robbins | won |
+| 1974 | Drama Desk Award | Carrie F. Robbins | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

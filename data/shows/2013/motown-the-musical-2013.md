@@ -1542,7 +1542,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330400-2013-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "won"
@@ -1557,7 +1557,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
   - id: "playbill-330400-2013-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Choreographer in a Broadway Show"
     result: "won"
@@ -1572,7 +1572,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
   - id: "playbill-330400-2013-outstanding-choreographer-in-a-broadway-show-01"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Choreographer in a Broadway Show"
     result: "won"
@@ -1587,7 +1587,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
   - id: "playbill-330400-2013-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1602,7 +1602,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
   - id: "playbill-330400-2013-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1617,7 +1617,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
   - id: "playbill-330400-2013-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1632,7 +1632,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
   - id: "playbill-330400-2013-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2013
     category: "Theatre World Award"
     result: "won"
@@ -2041,13 +2041,13 @@ Awards: 4 wins, 7 nominations.
 | 2013 | Actor (Featured Role – Musical) | Charl Brown | nominated |
 | 2013 | Orchestrations | Ethan Popp & Bryan Crook | nominated |
 | 2013 | Sound Design (Musical) | Peter Hylenski | nominated |
-| 2013 | Outstanding Male Dancer in a Broadway Show | Eric LaJuan Summers | won |
-| 2013 | Outstanding Choreographer in a Broadway Show | Warren Adams | won |
-| 2013 | Outstanding Choreographer in a Broadway Show | Patricia Wilcox | won |
-| 2013 | Distinguished Production of a Musical | Motown The Musical | nominated |
-| 2013 | Outstanding Featured Actor in a Musical | Raymond Luke Jr. | nominated |
-| 2013 | Outstanding Actress in a Musical | Valisia LeKae | nominated |
-| 2013 | Theatre World Award | Valisia LeKae | won |
+| 2013 | Astaire Awards | Eric LaJuan Summers | won |
+| 2013 | Astaire Awards | Warren Adams | won |
+| 2013 | Astaire Awards | Patricia Wilcox | won |
+| 2013 | Drama League | Motown The Musical | nominated |
+| 2013 | Outer Critics Circle | Raymond Luke Jr. | nominated |
+| 2013 | Outer Critics Circle | Valisia LeKae | nominated |
+| 2013 | Theatre World Awards | Valisia LeKae | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

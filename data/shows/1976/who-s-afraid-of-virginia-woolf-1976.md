@@ -232,7 +232,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-323569-1976-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -247,7 +247,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-music-box-theatre-vault-0000002601"
   - id: "playbill-323569-1976-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Revival"
     result: "nominated"
@@ -262,7 +262,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-music-box-theatre-vault-0000002601"
   - id: "playbill-323569-1976-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -277,7 +277,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-music-box-theatre-vault-0000002601"
   - id: "playbill-323569-1976-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1976
     category: "Theatre World Award"
     result: "won"
@@ -460,10 +460,10 @@ Awards: 1 win, 5 nominations.
 | --- | --- | --- | --- |
 | 1977 | Actor (Play) | Ben Gazzara | nominated |
 | 1977 | Actress (Play) | Colleen Dewhurst | nominated |
-| 1976 | Outstanding Actor in a Play | Ben Gazzara | nominated |
-| 1976 | Outstanding Revival | Who's Afraid of Virginia Woolf? | nominated |
-| 1976 | Outstanding Director of a Play | Edward Albee | nominated |
-| 1976 | Theatre World Award | Richard Kelton | won |
+| 1976 | Drama Desk Award | Ben Gazzara | nominated |
+| 1976 | Drama Desk Award | Who's Afraid of Virginia Woolf? | nominated |
+| 1976 | Drama Desk Award | Edward Albee | nominated |
+| 1976 | Theatre World Awards | Richard Kelton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

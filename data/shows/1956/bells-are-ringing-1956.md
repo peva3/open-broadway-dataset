@@ -1007,7 +1007,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
   - id: "playbill-3465-1957-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1957
     category: "Theatre World Award"
     result: "won"
@@ -1324,7 +1324,7 @@ Awards: 3 wins, 2 nominations.
 | 1957 | Actor (Featured Role – Musical) | Sydney Chaplin | won |
 | 1957 | Choreographer | Jerome Robbins and Bob Fosse | nominated |
 | 1957 | Musical | Bells Are Ringing | nominated |
-| 1957 | Theatre World Award | Sydney Chaplin | won |
+| 1957 | Theatre World Awards | Sydney Chaplin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

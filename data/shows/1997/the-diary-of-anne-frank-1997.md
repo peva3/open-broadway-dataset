@@ -551,7 +551,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-11532-1998-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -566,7 +566,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
   - id: "playbill-11532-1998-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -581,7 +581,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
   - id: "playbill-11532-1998-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -596,7 +596,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
   - id: "playbill-11532-1998-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -611,7 +611,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
   - id: "playbill-11532-1998-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -626,7 +626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
   - id: "playbill-11532-1998-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -863,12 +863,12 @@ Awards: 0 wins, 8 nominations.
 | --- | --- | --- | --- |
 | 1998 | Actress (Featured Role – Play) | Linda Lavin | nominated |
 | 1998 | Revival (Play) | The Diary of Anne Frank | nominated |
-| 1998 | Outstanding Featured Actor in a Play | Harris Yulin | nominated |
-| 1998 | Outstanding Featured Actress in a Play | Linda Lavin | nominated |
-| 1998 | Distinguished Production of a Revival | The Diary of Anne Frank | nominated |
-| 1998 | Outstanding Featured Actor in a Play | Harris Yulin | nominated |
-| 1998 | Outstanding Revival of a Play | The Diary of Anne Frank | nominated |
-| 1998 | Outstanding Featured Actress in a Play | Linda Lavin | nominated |
+| 1998 | Drama Desk Award | Harris Yulin | nominated |
+| 1998 | Drama Desk Award | Linda Lavin | nominated |
+| 1998 | Drama League | The Diary of Anne Frank | nominated |
+| 1998 | Outer Critics Circle | Harris Yulin | nominated |
+| 1998 | Outer Critics Circle | The Diary of Anne Frank | nominated |
+| 1998 | Outer Critics Circle | Linda Lavin | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

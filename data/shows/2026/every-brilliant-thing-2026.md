@@ -392,7 +392,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-everybrilliantthing-2026-02-22-2026-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/every-brilliant-thing-broadway-hudson-theatre-2026"
   - id: "playbill-pb-everybrilliantthing-2026-02-22-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/every-brilliant-thing-broadway-hudson-theatre-2026"
   - id: "playbill-pb-everybrilliantthing-2026-02-22-2026-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Solo Performance"
     result: "won"
@@ -602,9 +602,9 @@ Awards: 1 win, 4 nominations.
 | --- | --- | --- | --- |
 | 2026 | Best Revival of a Play | Every Brilliant Thing | nominated |
 | 2026 | Best Performance by an Actor in a Leading Role in a Play | Daniel Radcliffe | nominated |
-| 2026 | Outstanding Revival of a Play | Every Brilliant Thing | nominated |
-| 2026 | Distinguished Performance | Daniel Radcliffe | nominated |
-| 2026 | Outstanding Solo Performance | Daniel Radcliffe | won |
+| 2026 | Drama League | Every Brilliant Thing | nominated |
+| 2026 | Drama League | Daniel Radcliffe | nominated |
+| 2026 | Outer Critics Circle | Daniel Radcliffe | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -235,7 +235,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-321787-1975-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Set Design"
     result: "nominated"
@@ -250,7 +250,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dance-with-mebroadway-century-theatre-1975"
   - id: "playbill-321787-1975-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -409,8 +409,8 @@ Awards: 0 wins, 5 nominations.
 | 1975 | Actor (Featured Role – Musical) | John Bottoms | nominated |
 | 1975 | Choreographer | Joel Zwick | nominated |
 | 1975 | Scenic Designer | Scott Johnson | nominated |
-| 1975 | Outstanding Set Design | Scott Johnson | nominated |
-| 1975 | Outstanding Director of a Musical | Joel Zwick | nominated |
+| 1975 | Drama Desk Award | Scott Johnson | nominated |
+| 1975 | Drama Desk Award | Joel Zwick | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

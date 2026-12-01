@@ -548,7 +548,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
   - id: "playbill-311790-1995-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Play"
     result: "nominated"
@@ -563,7 +563,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241"
   - id: "playbill-311790-1995-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Set Design"
     result: "nominated"
@@ -578,7 +578,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241"
   - id: "playbill-311790-1995-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1995
     category: "Best Play"
     result: "won"
@@ -593,7 +593,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241"
   - id: "playbill-311790-1995-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Debut Performance"
     result: "won"
@@ -608,7 +608,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241"
   - id: "playbill-311790-1995-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -623,7 +623,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241"
   - id: "playbill-311790-1995-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1995
     category: "Theatre World Award"
     result: "won"
@@ -855,12 +855,12 @@ Awards: 3 wins, 6 nominations.
 | 1995 | Lighting Designer | Paul Pyant | nominated |
 | 1995 | Play | Arcadia | nominated |
 | 1995 | Scenic Designer | Mark Thompson | nominated |
-| 1995 | Outstanding Play | Tom Stoppard | nominated |
-| 1995 | Outstanding Set Design | Mark Thompson | nominated |
-| 1995 | Best Play | Tom Stoppard | won |
-| 1995 | Outstanding Debut Performance | Billy Crudup | won |
-| 1995 | Outstanding New Broadway Play | Arcadia | nominated |
-| 1995 | Theatre World Award | Billy Crudup | won |
+| 1995 | Drama Desk Award | Tom Stoppard | nominated |
+| 1995 | Drama Desk Award | Mark Thompson | nominated |
+| 1995 | New York Drama Critics' Circle | Tom Stoppard | won |
+| 1995 | Outer Critics Circle | Billy Crudup | won |
+| 1995 | Outer Critics Circle | Arcadia | nominated |
+| 1995 | Theatre World Awards | Billy Crudup | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

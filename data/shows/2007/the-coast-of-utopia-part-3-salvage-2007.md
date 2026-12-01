@@ -953,7 +953,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11404-2007-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Drama League"
     year: 2007
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -1251,7 +1251,7 @@ Awards: 8 wins, 3 nominations.
 | 2007 | Lighting Design (Play) | Brian MacDevitt, Kenneth Posner, and Natasha Katz | won |
 | 2007 | Play | The Coast of Utopia | won |
 | 2007 | Scenic Design (Play) | Bob Crowley & Scott Pask | won |
-| 2007 | Outstanding New Broadway Play | The Coast of Utopia (Part 3: Salvage) | won |
+| 2007 | Drama League | The Coast of Utopia (Part 3: Salvage) | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

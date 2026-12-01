@@ -2473,7 +2473,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330273-2013-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -2488,7 +2488,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -2503,7 +2503,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Set Design"
     result: "won"
@@ -2518,7 +2518,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -2533,7 +2533,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Musical"
     result: "won"
@@ -2548,7 +2548,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -2563,7 +2563,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2578,7 +2578,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2593,7 +2593,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Lyrics"
     result: "won"
@@ -2608,7 +2608,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -2623,7 +2623,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2013
     category: "Best Musical"
     result: "won"
@@ -2638,7 +2638,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Set Design"
     result: "won"
@@ -2653,7 +2653,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2668,7 +2668,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -2683,7 +2683,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -2698,7 +2698,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -2713,7 +2713,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
   - id: "playbill-330273-2013-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2013
     category: "Theatre World Award"
     result: "won"
@@ -3191,23 +3191,23 @@ Awards: 13 wins, 16 nominations.
 | 2013 | Orchestrations | Chris Nightingale | nominated |
 | 2013 | Original Musical Score | Matilda The Musical | nominated |
 | 2013 | Scenic Design (Musical) | Rob Howell | won |
-| 2013 | Outstanding Choreographer in a Broadway Show | Peter Darling | nominated |
-| 2013 | Outstanding Female Dancer in a Broadway Show | Lesli Margherita | nominated |
-| 2013 | Outstanding Set Design | Rob Howell | won |
-| 2013 | Outstanding Book of a Musical | Dennis Kelly | won |
-| 2013 | Outstanding Musical | Matilda The Musical | won |
-| 2013 | Outstanding Featured Actor in a Musical | Bertie Carvel | won |
-| 2013 | Outstanding Director of a Musical | Matthew Warchus | nominated |
-| 2013 | Outstanding Choreography | Peter Darling | nominated |
-| 2013 | Outstanding Lyrics | Tim Minchin | won |
-| 2013 | Distinguished Production of a Musical | Matilda The Musical | nominated |
-| 2013 | Best Musical | Matilda The Musical | won |
-| 2013 | Outstanding Set Design | Rob Howell | won |
-| 2013 | Outstanding Actor in a Musical | Bertie Carvel | nominated |
-| 2013 | Outstanding New Broadway Musical | Matilda The Musical | nominated |
-| 2013 | Outstanding Book of a Musical | Dennis Kelly | won |
-| 2013 | Outstanding Choreographer | Peter Darling | nominated |
-| 2013 | Theatre World Award | Bertie Carvel | won |
+| 2013 | Astaire Awards | Peter Darling | nominated |
+| 2013 | Astaire Awards | Lesli Margherita | nominated |
+| 2013 | Drama Desk Award | Rob Howell | won |
+| 2013 | Drama Desk Award | Dennis Kelly | won |
+| 2013 | Drama Desk Award | Matilda The Musical | won |
+| 2013 | Drama Desk Award | Bertie Carvel | won |
+| 2013 | Drama Desk Award | Matthew Warchus | nominated |
+| 2013 | Drama Desk Award | Peter Darling | nominated |
+| 2013 | Drama Desk Award | Tim Minchin | won |
+| 2013 | Drama League | Matilda The Musical | nominated |
+| 2013 | New York Drama Critics' Circle | Matilda The Musical | won |
+| 2013 | Outer Critics Circle | Rob Howell | won |
+| 2013 | Outer Critics Circle | Bertie Carvel | nominated |
+| 2013 | Outer Critics Circle | Matilda The Musical | nominated |
+| 2013 | Outer Critics Circle | Dennis Kelly | won |
+| 2013 | Outer Critics Circle | Peter Darling | nominated |
+| 2013 | Theatre World Awards | Bertie Carvel | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -252,7 +252,7 @@ synopsis:
   url: "https://playbill.com/productions/wishful-drinking-studio-54-vault-0000004915"
 awards:
   - id: "playbill-324656-2010-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -267,7 +267,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wishful-drinking-studio-54-vault-0000004915"
   - id: "playbill-324656-2010-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Solo Performance"
     result: "won"
@@ -461,8 +461,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2010 | Outstanding Solo Performance | Carrie Fisher | nominated |
-| 2010 | Outstanding Solo Performance | Carrie Fisher | won |
+| 2010 | Drama Desk Award | Carrie Fisher | nominated |
+| 2010 | Outer Critics Circle | Carrie Fisher | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

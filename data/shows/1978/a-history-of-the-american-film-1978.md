@@ -292,7 +292,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
   - id: "playbill-2828-1978-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -307,7 +307,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-history-of-the-american-film-anta-playhouse-vault-0000005258"
   - id: "playbill-2828-1978-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -488,8 +488,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Book (Musical) | A History of the American Film | nominated |
-| 1978 | Outstanding Featured Actress in a Musical | Swoosie Kurtz | won |
-| 1978 | Outstanding Actor in a Musical | Gary Bayer | nominated |
+| 1978 | Drama Desk Award | Swoosie Kurtz | won |
+| 1978 | Drama Desk Award | Gary Bayer | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -902,7 +902,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-7141-1983-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -917,7 +917,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/show-boat-uris-theatre-vault-0000011051"
   - id: "playbill-7141-1983-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1211,8 +1211,8 @@ Awards: 1 win, 4 nominations.
 | 1983 | Actress (Musical) | Lonette McKee | nominated |
 | 1983 | Actress (Featured Role – Musical) | Karla Burns | nominated |
 | 1983 | Director (Musical) | Michael Kahn | nominated |
-| 1983 | Outstanding Featured Actress in a Musical | Karla Burns | won |
-| 1983 | Outstanding Featured Actor in a Musical | Bruce A. Hubbard | nominated |
+| 1983 | Drama Desk Award | Karla Burns | won |
+| 1983 | Drama Desk Award | Bruce A. Hubbard | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

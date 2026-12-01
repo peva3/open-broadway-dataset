@@ -425,7 +425,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-329989-2012-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -440,7 +440,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seminar-john-golden-theatre-vault-0000013759"
   - id: "playbill-329989-2012-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -455,7 +455,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seminar-john-golden-theatre-vault-0000013759"
   - id: "playbill-329989-2012-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2012
     category: "Theatre World Award"
     result: "won"
@@ -649,9 +649,9 @@ Awards: 1 win, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2012 | Distinguished Production of a Play | Seminar | nominated |
-| 2012 | Outstanding New Broadway Play | Seminar | nominated |
-| 2012 | Theatre World Award | Hettienne Park | won |
+| 2012 | Drama League | Seminar | nominated |
+| 2012 | Outer Critics Circle | Seminar | nominated |
+| 2012 | Theatre World Awards | Hettienne Park | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

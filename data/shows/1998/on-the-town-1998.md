@@ -967,7 +967,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-6385-1998-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -982,7 +982,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-george-gershwin-theatre-vault-0000011027"
   - id: "playbill-6385-1998-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -997,7 +997,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-george-gershwin-theatre-vault-0000011027"
   - id: "playbill-6385-1998-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1998
     category: "Theatre World Award"
     result: "won"
@@ -1326,9 +1326,9 @@ Awards: 1 win, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actress (Featured Role – Musical) | Mary Testa | nominated |
-| 1998 | Outstanding Featured Actress in a Musical | Lea DeLaria | nominated |
-| 1998 | Outstanding Revival of a Musical | On the Town | nominated |
-| 1998 | Theatre World Award | Lea DeLaria | won |
+| 1998 | Drama Desk Award | Lea DeLaria | nominated |
+| 1998 | Outer Critics Circle | On the Town | nominated |
+| 1998 | Theatre World Awards | Lea DeLaria | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

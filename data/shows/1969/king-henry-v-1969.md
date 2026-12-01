@@ -543,7 +543,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322108-1970-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1970
     category: "Theatre World Award"
     result: "won"
@@ -752,7 +752,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1970 | Theatre World Award | Len Cariou | won |
+| 1970 | Theatre World Awards | Len Cariou | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

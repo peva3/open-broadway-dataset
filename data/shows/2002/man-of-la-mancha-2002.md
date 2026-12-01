@@ -985,7 +985,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-5864-2003-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1000,7 +1000,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/man-of-la-mancha-broadway-al-hirschfeld-theatre-2002"
   - id: "playbill-5864-2003-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1015,7 +1015,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/man-of-la-mancha-broadway-al-hirschfeld-theatre-2002"
   - id: "playbill-5864-2003-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -1030,7 +1030,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/man-of-la-mancha-broadway-al-hirschfeld-theatre-2002"
   - id: "playbill-5864-2003-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1045,7 +1045,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/man-of-la-mancha-broadway-al-hirschfeld-theatre-2002"
   - id: "playbill-5864-2003-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1060,7 +1060,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/man-of-la-mancha-broadway-al-hirschfeld-theatre-2002"
   - id: "playbill-5864-2003-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1075,7 +1075,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/man-of-la-mancha-broadway-al-hirschfeld-theatre-2002"
   - id: "playbill-5864-2003-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1402,13 +1402,13 @@ Awards: 0 wins, 10 nominations.
 | 2003 | Actor (Musical) | Brian Stokes Mitchell | nominated |
 | 2003 | Actress (Musical) | Mary Elizabeth Mastrantonio | nominated |
 | 2003 | Revival (Musical) | Man of La Mancha | nominated |
-| 2003 | Outstanding Revival of a Musical | Man of La Mancha | nominated |
-| 2003 | Outstanding Actor in a Musical | Brian Stokes Mitchell | nominated |
-| 2003 | Distinguished Production of a Revival | Man of La Mancha | nominated |
-| 2003 | Outstanding Revival of a Musical | Man of La Mancha | nominated |
-| 2003 | Outstanding Actress in a Musical | Mary Elizabeth Mastrantonio | nominated |
-| 2003 | Outstanding Actor in a Musical | Brian Stokes Mitchell | nominated |
-| 2003 | Outstanding Lighting Design | Paul Gallo | nominated |
+| 2003 | Drama Desk Award | Man of La Mancha | nominated |
+| 2003 | Drama Desk Award | Brian Stokes Mitchell | nominated |
+| 2003 | Drama League | Man of La Mancha | nominated |
+| 2003 | Outer Critics Circle | Man of La Mancha | nominated |
+| 2003 | Outer Critics Circle | Mary Elizabeth Mastrantonio | nominated |
+| 2003 | Outer Critics Circle | Brian Stokes Mitchell | nominated |
+| 2003 | Outer Critics Circle | Paul Gallo | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -643,7 +643,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
   - id: "playbill-333302-2020-outstanding-adaptation-00"
-    award: "Outstanding Adaptation"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Adaptation"
     result: "won"
@@ -881,7 +881,7 @@ Awards: 6 wins, 0 nominations.
 | 2020 | Best Costume Design of a Play | Rob Howell | won |
 | 2020 | Best Lighting Design of a Play | Hugh Vanstone | won |
 | 2020 | Best Sound Design of a Play | Simon Baker | won |
-| 2020 | Outstanding Adaptation | Jack Thorne | won |
+| 2020 | Drama Desk Award | Jack Thorne | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

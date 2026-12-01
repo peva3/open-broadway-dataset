@@ -181,7 +181,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323368-1978-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -352,7 +352,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1978 | Outstanding Featured Actress in a Play | Carol Kane | nominated |
+| 1978 | Drama Desk Award | Carol Kane | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

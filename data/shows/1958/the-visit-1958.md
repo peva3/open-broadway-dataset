@@ -419,7 +419,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
   - id: "playbill-322963-1959-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1959
     category: "Best Foreign Play"
     result: "won"
@@ -434,7 +434,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lunt-fontanne-theatre-vault-0000005086"
   - id: "playbill-322963-1959-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1959
     category: "Outstanding Play"
     result: "won"
@@ -641,8 +641,8 @@ Awards: 2 wins, 4 nominations.
 | 1959 | Actress (Play) | Lynn Fontanne | nominated |
 | 1959 | Director [Play or Musical] | Peter Brook | nominated |
 | 1959 | Scenic Designer | Teo Otto | nominated |
-| 1959 | Best Foreign Play | Friedrich Duerrenmatt | won |
-| 1959 | Outstanding Play | The Visit | won |
+| 1959 | New York Drama Critics' Circle | Friedrich Duerrenmatt | won |
+| 1959 | Outer Critics Circle | The Visit | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -228,7 +228,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-321695-1972-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Director"
     result: "won"
@@ -243,7 +243,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/old-times-billy-rose-theatre-vault-0000002740"
   - id: "playbill-321695-1972-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -258,7 +258,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/old-times-billy-rose-theatre-vault-0000002740"
   - id: "playbill-321695-1972-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1972
     category: "Special Citation"
     result: "won"
@@ -273,7 +273,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/old-times-billy-rose-theatre-vault-0000002740"
   - id: "playbill-321695-1972-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1972
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -441,10 +441,10 @@ Awards: 4 wins, 5 nominations.
 | 1972 | Lighting Designer | John Bury | nominated |
 | 1972 | Play | Old Times | nominated |
 | 1972 | Scenic Designer | John Bury | nominated |
-| 1972 | Outstanding Director | Peter Hall | won |
-| 1972 | Outstanding Performance | Rosemary Harris | won |
-| 1972 | Special Citation | Harold Pinter | won |
-| 1972 | Outstanding Actress in a Play | Rosemary Harris | won |
+| 1972 | Drama Desk Award | Peter Hall | won |
+| 1972 | Drama Desk Award | Rosemary Harris | won |
+| 1972 | New York Drama Critics' Circle | Harold Pinter | won |
+| 1972 | Outer Critics Circle | Rosemary Harris | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

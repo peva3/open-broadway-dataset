@@ -543,7 +543,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-323243-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -558,7 +558,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lenny-brooks-atkinson-theatre-vault-0000008040"
   - id: "playbill-323243-1971-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Set Design"
     result: "won"
@@ -573,7 +573,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lenny-brooks-atkinson-theatre-vault-0000008040"
   - id: "playbill-323243-1971-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Director"
     result: "won"
@@ -810,9 +810,9 @@ Awards: 4 wins, 1 nomination.
 | --- | --- | --- | --- |
 | 1972 | Actor (Play) | Cliff Gorman | won |
 | 1972 | Actor (Featured Role – Play) | Joe Silver | nominated |
-| 1971 | Outstanding Performance | Cliff Gorman | won |
-| 1971 | Outstanding Set Design | Robin Wagner | won |
-| 1971 | Outstanding Director | Tom O'Horgan | won |
+| 1971 | Drama Desk Award | Cliff Gorman | won |
+| 1971 | Drama Desk Award | Robin Wagner | won |
+| 1971 | Drama Desk Award | Tom O'Horgan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

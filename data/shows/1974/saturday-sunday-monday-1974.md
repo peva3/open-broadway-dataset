@@ -241,7 +241,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321776-1975-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Set Design"
     result: "nominated"
@@ -256,7 +256,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/saturday-sunday-monday-martin-beck-theatre-vault-0000008236"
   - id: "playbill-321776-1975-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1975
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -271,7 +271,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/saturday-sunday-monday-martin-beck-theatre-vault-0000008236"
   - id: "playbill-321776-1975-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -435,9 +435,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Outstanding Set Design | Franco Zeffirelli | nominated |
-| 1975 | Unique Theatrical Experience | Saturday, Sunday, Monday | nominated |
-| 1975 | Outstanding Lighting Design | Roger Morgan | nominated |
+| 1975 | Drama Desk Award | Franco Zeffirelli | nominated |
+| 1975 | Drama Desk Award | Saturday, Sunday, Monday | nominated |
+| 1975 | Drama Desk Award | Roger Morgan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

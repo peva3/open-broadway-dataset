@@ -503,7 +503,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323866-1986-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding New Play"
     result: "nominated"
@@ -518,7 +518,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/execution-of-justice-virginia-theatre-vault-0000005245"
   - id: "playbill-323866-1986-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Music in a Play"
     result: "nominated"
@@ -533,7 +533,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/execution-of-justice-virginia-theatre-vault-0000005245"
   - id: "playbill-323866-1986-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Lighting Design"
     result: "won"
@@ -548,7 +548,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/execution-of-justice-virginia-theatre-vault-0000005245"
   - id: "playbill-323866-1986-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Set Design"
     result: "nominated"
@@ -788,10 +788,10 @@ Awards: 1 win, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1986 | Outstanding New Play | Execution of Justice | nominated |
-| 1986 | Outstanding Music in a Play | Thomas Morse | nominated |
-| 1986 | Outstanding Lighting Design | Pat Collins | won |
-| 1986 | Outstanding Set Design | Ming Cho Lee | nominated |
+| 1986 | Drama Desk Award | Execution of Justice | nominated |
+| 1986 | Drama Desk Award | Thomas Morse | nominated |
+| 1986 | Drama Desk Award | Pat Collins | won |
+| 1986 | Drama Desk Award | Ming Cho Lee | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

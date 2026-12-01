@@ -471,7 +471,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-greyhouse-2023-04-30-2024-outstanding-scenic-design-of-a-play-00"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Scenic Design of a Play"
     result: "nominated"
@@ -486,7 +486,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grey-house-broadway-lyceum-theatre-2023"
   - id: "playbill-pb-greyhouse-2023-04-30-2024-outstanding-lighting-design-of-a-play-00"
-    award: "Outstanding Lighting Design of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lighting Design of a Play"
     result: "nominated"
@@ -501,7 +501,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grey-house-broadway-lyceum-theatre-2023"
   - id: "playbill-pb-greyhouse-2023-04-30-2024-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -516,7 +516,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grey-house-broadway-lyceum-theatre-2023"
   - id: "playbill-pb-greyhouse-2023-04-30-2024-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -719,10 +719,10 @@ Awards: 0 wins, 6 nominations.
 | --- | --- | --- | --- |
 | 2024 | Best Lighting Design of a Play | Natasha Katz | nominated |
 | 2024 | Best Sound Design of a Play | Tom Gibbons | nominated |
-| 2024 | Outstanding Scenic Design of a Play | Scott Pask | nominated |
-| 2024 | Outstanding Lighting Design of a Play | Natasha Katz | nominated |
-| 2024 | Outstanding Sound Design of a Play | Tom Gibbons | nominated |
-| 2024 | Outstanding Sound Design | Tom Gibbons | nominated |
+| 2024 | Drama Desk Award | Scott Pask | nominated |
+| 2024 | Drama Desk Award | Natasha Katz | nominated |
+| 2024 | Drama Desk Award | Tom Gibbons | nominated |
+| 2024 | Outer Critics Circle | Tom Gibbons | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

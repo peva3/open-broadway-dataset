@@ -347,7 +347,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
   - id: "playbill-11546-1948-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1948
     category: "Best American Play"
     result: "won"
@@ -362,7 +362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-streetcar-named-desire-ethel-barrymore-theatre-vault-0000013164"
   - id: "playbill-11546-1948-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1948
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -564,8 +564,8 @@ Awards: 3 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1948 | Actress (Play) | Jessica Tandy | won |
-| 1948 | Best American Play | Tennessee Williams | won |
-| 1948 | Pulitzer Prize for Drama | Tennessee Williams | won |
+| 1948 | New York Drama Critics' Circle | Tennessee Williams | won |
+| 1948 | Pulitzer Prize | Tennessee Williams | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

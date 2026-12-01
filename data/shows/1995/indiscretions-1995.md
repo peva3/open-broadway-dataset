@@ -576,7 +576,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
   - id: "playbill-312511-1995-outstanding-revival-reinterpretation-00"
-    award: "Outstanding Revival - Reinterpretation"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Revival - Reinterpretation"
     result: "nominated"
@@ -591,7 +591,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indiscretions-ethel-barrymore-theatre-vault-0000004304"
   - id: "playbill-312511-1995-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Set Design"
     result: "nominated"
@@ -606,7 +606,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indiscretions-ethel-barrymore-theatre-vault-0000004304"
   - id: "playbill-312511-1995-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Lighting Design"
     result: "won"
@@ -621,7 +621,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indiscretions-ethel-barrymore-theatre-vault-0000004304"
   - id: "playbill-312511-1995-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indiscretions-ethel-barrymore-theatre-vault-0000004304"
   - id: "playbill-312511-1995-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indiscretions-ethel-barrymore-theatre-vault-0000004304"
   - id: "playbill-312511-1995-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indiscretions-ethel-barrymore-theatre-vault-0000004304"
   - id: "playbill-312511-1995-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1995
     category: "Theatre World Award"
     result: "won"
@@ -876,13 +876,13 @@ Awards: 2 wins, 14 nominations.
 | 1995 | Lighting Designer | Mark Henderson | nominated |
 | 1995 | Play | Indiscretions | nominated |
 | 1995 | Scenic Designer | Stephen Brimson Lewis | nominated |
-| 1995 | Outstanding Revival - Reinterpretation | Indiscretions | nominated |
-| 1995 | Outstanding Set Design | Stephen Brimson Lewis | nominated |
-| 1995 | Outstanding Lighting Design | Mark Henderson | won |
-| 1995 | Outstanding Costume Design | Stephen Brimson Lewis | nominated |
-| 1995 | Outstanding Director of a Play | Sean Mathias | nominated |
-| 1995 | Outstanding Actor in a Play | Roger Rees | nominated |
-| 1995 | Theatre World Award | Jude Law | won |
+| 1995 | Drama Desk Award | Indiscretions | nominated |
+| 1995 | Drama Desk Award | Stephen Brimson Lewis | nominated |
+| 1995 | Drama Desk Award | Mark Henderson | won |
+| 1995 | Drama Desk Award | Stephen Brimson Lewis | nominated |
+| 1995 | Drama Desk Award | Sean Mathias | nominated |
+| 1995 | Drama Desk Award | Roger Rees | nominated |
+| 1995 | Theatre World Awards | Jude Law | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

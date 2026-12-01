@@ -664,7 +664,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
   - id: "playbill-323209-1970-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -679,7 +679,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indians-brooks-atkinson-theatre-vault-0000008045"
   - id: "playbill-323209-1970-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1970
     category: "Best American Play"
     result: "nominated"
@@ -928,8 +928,8 @@ Awards: 1 win, 4 nominations.
 | 1970 | Actor (Play) | Stacy Keach | nominated |
 | 1970 | Lighting Designer | Thomas Skelton | nominated |
 | 1970 | Play | Indians | nominated |
-| 1970 | Outstanding Performance | Stacy Keach | won |
-| 1970 | Best American Play | Arthur Kopit | nominated |
+| 1970 | Drama Desk Award | Stacy Keach | won |
+| 1970 | New York Drama Critics' Circle | Arthur Kopit | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

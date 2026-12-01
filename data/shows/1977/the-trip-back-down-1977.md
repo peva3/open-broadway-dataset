@@ -341,7 +341,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323341-1977-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -531,7 +531,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1977 | Outstanding Featured Actor in a Play | Anthony Call | nominated |
+| 1977 | Drama Desk Award | Anthony Call | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

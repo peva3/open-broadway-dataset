@@ -1318,7 +1318,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-330869-2015-best-female-dancer-00"
-    award: "Best Female Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Female Dancer"
     result: "nominated"
@@ -1333,7 +1333,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-best-male-dancer-00"
-    award: "Best Male Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Male Dancer"
     result: "nominated"
@@ -1348,7 +1348,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-best-male-dancer-01"
-    award: "Best Male Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Male Dancer"
     result: "won"
@@ -1363,7 +1363,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-best-male-dancer-02"
-    award: "Best Male Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Male Dancer"
     result: "nominated"
@@ -1378,7 +1378,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-best-choreographer-00"
-    award: "Best Choreographer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Choreographer"
     result: "won"
@@ -1393,7 +1393,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1408,7 +1408,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1423,7 +1423,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1438,7 +1438,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1453,7 +1453,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1468,7 +1468,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1483,7 +1483,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1498,7 +1498,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1513,7 +1513,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
   - id: "playbill-330869-2015-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2015
     category: "Theatre World Award"
     result: "won"
@@ -1833,20 +1833,20 @@ Awards: 3 wins, 15 nominations.
 | 2015 | Choreographer | Joshua Bergasse | nominated |
 | 2015 | Director (Musical) | John Rando | nominated |
 | 2015 | Revival (Musical) | On the Town | nominated |
-| 2015 | Best Female Dancer | Megan Fairchild | nominated |
-| 2015 | Best Male Dancer | Clyde Alves | nominated |
-| 2015 | Best Male Dancer | Tony Yazbeck | won |
-| 2015 | Best Male Dancer | Jay Armstrong Johnson | nominated |
-| 2015 | Best Choreographer | Joshua Bergasse | won |
-| 2015 | Outstanding Choreography | Joshua Bergasse | nominated |
-| 2015 | Outstanding Revival of a Musical | On the Town | nominated |
-| 2015 | Distinguished Revival of a Musical | On the Town | nominated |
-| 2015 | Distinguished Performance | Tony Yazbeck | nominated |
-| 2015 | Outstanding Actor in a Musical | Tony Yazbeck | nominated |
-| 2015 | Outstanding Featured Actress in a Musical | Megan Fairchild | nominated |
-| 2015 | Outstanding Revival of a Musical | On the Town | nominated |
-| 2015 | Outstanding Choreographer | Joshua Bergasse | nominated |
-| 2015 | Theatre World Award | Megan Fairchild | won |
+| 2015 | Astaire Awards | Megan Fairchild | nominated |
+| 2015 | Astaire Awards | Clyde Alves | nominated |
+| 2015 | Astaire Awards | Tony Yazbeck | won |
+| 2015 | Astaire Awards | Jay Armstrong Johnson | nominated |
+| 2015 | Astaire Awards | Joshua Bergasse | won |
+| 2015 | Drama Desk Award | Joshua Bergasse | nominated |
+| 2015 | Drama Desk Award | On the Town | nominated |
+| 2015 | Drama League | On the Town | nominated |
+| 2015 | Drama League | Tony Yazbeck | nominated |
+| 2015 | Outer Critics Circle | Tony Yazbeck | nominated |
+| 2015 | Outer Critics Circle | Megan Fairchild | nominated |
+| 2015 | Outer Critics Circle | On the Town | nominated |
+| 2015 | Outer Critics Circle | Joshua Bergasse | nominated |
+| 2015 | Theatre World Awards | Megan Fairchild | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

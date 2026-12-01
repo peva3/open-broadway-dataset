@@ -292,7 +292,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
   - id: "playbill-321319-1958-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1958
     category: "Outstanding Set Design"
     result: "won"
@@ -468,7 +468,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1959 | Stage Technician | Thomas Fitzgerald | nominated |
-| 1958 | Outstanding Set Design | Rouben Ter-Arutunian | won |
+| 1958 | Outer Critics Circle | Rouben Ter-Arutunian | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

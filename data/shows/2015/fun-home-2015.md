@@ -1039,7 +1039,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331104-2014-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1054,7 +1054,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1069,7 +1069,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1084,7 +1084,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Musical"
     result: "nominated"
@@ -1099,7 +1099,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Music"
     result: "nominated"
@@ -1114,7 +1114,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1129,7 +1129,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1144,7 +1144,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1159,7 +1159,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2015-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1174,7 +1174,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1189,7 +1189,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1204,7 +1204,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2014
     category: "Best Musical"
     result: "won"
@@ -1219,7 +1219,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2014
     category: "Best Musical"
     result: "won"
@@ -1234,7 +1234,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1249,7 +1249,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1264,7 +1264,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-featured-actress-in-a-musical-02"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1279,7 +1279,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-new-off-broadway-musical-00"
-    award: "Outstanding New Off-Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Off-Broadway Musical"
     result: "won"
@@ -1294,7 +1294,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1309,7 +1309,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1324,7 +1324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Score"
     result: "nominated"
@@ -1339,7 +1339,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2014-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Score"
     result: "nominated"
@@ -1354,7 +1354,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2015-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2015
     category: "Theatre World Award"
     result: "won"
@@ -1369,7 +1369,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
   - id: "playbill-331104-2015-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2015
     category: "Theatre World Award"
     result: "won"
@@ -1633,29 +1633,29 @@ Awards: 10 wins, 25 nominations.
 | 2015 | Orchestrations | John Clancy | nominated |
 | 2015 | Original Musical Score | Fun Home | won |
 | 2015 | Scenic Design (Musical) | David Zinn | nominated |
-| 2014 | Outstanding Lyrics | Lisa Kron | nominated |
-| 2014 | Outstanding Featured Actress in a Musical | Sydney Lucas | nominated |
-| 2014 | Outstanding Director of a Musical | Sam Gold | nominated |
-| 2014 | Outstanding Musical | Fun Home | nominated |
-| 2014 | Outstanding Music | Jeanine Tesori | nominated |
-| 2014 | Outstanding Book of a Musical | Lisa Kron | nominated |
-| 2014 | Outstanding Sound Design of a Musical | Kai Harada | nominated |
-| 2014 | Outstanding Orchestrations | John Clancy | nominated |
-| 2015 | Distinguished Production of a Musical | Fun Home | nominated |
-| 2015 | Distinguished Performance | Judy Kuhn | nominated |
-| 2015 | Distinguished Performance | Michael Cerveris | nominated |
-| 2014 | Best Musical | Jeanine Tesori | won |
-| 2014 | Best Musical | Lisa Kron | won |
-| 2014 | Outstanding Featured Actress in a Musical | Judy Kuhn | nominated |
-| 2014 | Outstanding Director of a Musical | Sam Gold | nominated |
-| 2014 | Outstanding Featured Actress in a Musical | Sydney Lucas | nominated |
-| 2014 | Outstanding New Off-Broadway Musical | Fun Home | won |
-| 2014 | Outstanding Book of a Musical | Lisa Kron | nominated |
-| 2014 | Outstanding Actor in a Musical | Michael Cerveris | nominated |
-| 2014 | Outstanding New Score | Jeanine Tesori | nominated |
-| 2014 | Outstanding New Score | Lisa Kron | nominated |
-| 2015 | Theatre World Award | Emily Skeggs | won |
-| 2015 | Theatre World Award | Sydney Lucas | won |
+| 2014 | Drama Desk Award | Lisa Kron | nominated |
+| 2014 | Drama Desk Award | Sydney Lucas | nominated |
+| 2014 | Drama Desk Award | Sam Gold | nominated |
+| 2014 | Drama Desk Award | Fun Home | nominated |
+| 2014 | Drama Desk Award | Jeanine Tesori | nominated |
+| 2014 | Drama Desk Award | Lisa Kron | nominated |
+| 2014 | Drama Desk Award | Kai Harada | nominated |
+| 2014 | Drama Desk Award | John Clancy | nominated |
+| 2015 | Drama League | Fun Home | nominated |
+| 2015 | Drama League | Judy Kuhn | nominated |
+| 2015 | Drama League | Michael Cerveris | nominated |
+| 2014 | New York Drama Critics' Circle | Jeanine Tesori | won |
+| 2014 | New York Drama Critics' Circle | Lisa Kron | won |
+| 2014 | Outer Critics Circle | Judy Kuhn | nominated |
+| 2014 | Outer Critics Circle | Sam Gold | nominated |
+| 2014 | Outer Critics Circle | Sydney Lucas | nominated |
+| 2014 | Outer Critics Circle | Fun Home | won |
+| 2014 | Outer Critics Circle | Lisa Kron | nominated |
+| 2014 | Outer Critics Circle | Michael Cerveris | nominated |
+| 2014 | Outer Critics Circle | Jeanine Tesori | nominated |
+| 2014 | Outer Critics Circle | Lisa Kron | nominated |
+| 2015 | Theatre World Awards | Emily Skeggs | won |
+| 2015 | Theatre World Awards | Sydney Lucas | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -983,7 +983,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -998,7 +998,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1013,7 +1013,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1028,7 +1028,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-lighting-design-of-a-musical-00"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lighting Design of a Musical"
     result: "nominated"
@@ -1043,7 +1043,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -1058,7 +1058,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Scenic Design of a Musical"
     result: "won"
@@ -1073,7 +1073,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1088,7 +1088,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1103,7 +1103,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1118,7 +1118,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -1133,7 +1133,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1148,7 +1148,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -1163,7 +1163,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -1178,7 +1178,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1193,7 +1193,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1208,7 +1208,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1223,7 +1223,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-production-of-a-musical-03"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1238,7 +1238,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-production-of-a-musical-04"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1253,7 +1253,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1268,7 +1268,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1283,7 +1283,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1298,7 +1298,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -1313,7 +1313,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-projection-and-video-design-01"
-    award: "Outstanding Projection and Video Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -1328,7 +1328,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-orchestrations-02"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1343,7 +1343,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-orchestrations-03"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1358,7 +1358,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1373,7 +1373,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Choreography"
     result: "won"
@@ -1388,7 +1388,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Scenic Design"
     result: "won"
@@ -1403,7 +1403,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1418,7 +1418,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1433,7 +1433,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-lead-performer-in-a-broadway-musical-01"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1448,7 +1448,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Score"
     result: "nominated"
@@ -1463,7 +1463,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Score"
     result: "nominated"
@@ -1478,7 +1478,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
   - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-new-score-02"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Score"
     result: "nominated"
@@ -1763,40 +1763,40 @@ Awards: 5 wins, 38 nominations.
 | 2023 | Best Sound Design of a Musical | Kai Harada | nominated |
 | 2023 | Best Choreography | Susan Stroman | nominated |
 | 2023 | Best Orchestrations | Daryl Waters & Sam Davis | nominated |
-| 2023 | Outstanding Dancer in a Broadway Show | Clyde Alves | nominated |
-| 2023 | Outstanding Choreography in a Broadway Show | Susan Stroman | nominated |
-| 2023 | Outstanding Ensemble in a Broadway Show | New York, New York | won |
-| 2023 | Outstanding Lighting Design of a Musical | Ken Billington | nominated |
-| 2023 | Outstanding Costume Design of a Musical | Donna Zakowska | nominated |
-| 2023 | Outstanding Scenic Design of a Musical | Beowulf Boritt | won |
-| 2023 | Outstanding Orchestrations | Daryl Waters | nominated |
-| 2023 | Outstanding Orchestrations | Sam Davis | nominated |
-| 2023 | Outstanding Choreography | Susan Stroman | nominated |
-| 2023 | Outstanding Lead Performance in a Musical | Anna Uzele | nominated |
-| 2023 | Outstanding Direction of a Musical | Susan Stroman | nominated |
-| 2023 | Distinguished Performance | Colton Ryan | nominated |
-| 2023 | Distinguished Performance | Anna Uzele | nominated |
-| 2023 | Outstanding Production of a Musical | John Kander | nominated |
-| 2023 | Outstanding Production of a Musical | Fred Ebb | nominated |
-| 2023 | Outstanding Production of a Musical | Lin-Manuel Miranda | nominated |
-| 2023 | Outstanding Production of a Musical | David Thompson | nominated |
-| 2023 | Outstanding Production of a Musical | Sharon Washington | nominated |
-| 2023 | Outstanding Costume Design | Donna Zakowska | nominated |
-| 2023 | Outstanding Lighting Design | Ken Billington | nominated |
-| 2023 | Outstanding Sound Design | Kai Harada | nominated |
-| 2023 | Outstanding Projection and Video Design | Christopher Ash | nominated |
-| 2023 | Outstanding Projection and Video Design | Beowulf Boritt | nominated |
-| 2023 | Outstanding Orchestrations | Sam Davis | nominated |
-| 2023 | Outstanding Orchestrations | Daryl Waters | nominated |
-| 2023 | Outstanding Director of a Musical | Susan Stroman | nominated |
-| 2023 | Outstanding Choreography | Susan Stroman | won |
-| 2023 | Outstanding Scenic Design | Beowulf Boritt | won |
-| 2023 | Outstanding New Broadway Musical | New York, New York | nominated |
-| 2023 | Outstanding Lead Performer in a Broadway Musical | Colton Ryan | nominated |
-| 2023 | Outstanding Lead Performer in a Broadway Musical | Anna Uzele | nominated |
-| 2023 | Outstanding New Score | John Kander | nominated |
-| 2023 | Outstanding New Score | Fred Ebb | nominated |
-| 2023 | Outstanding New Score | Lin-Manuel Miranda | nominated |
+| 2023 | Chita Rivera Awards | Clyde Alves | nominated |
+| 2023 | Chita Rivera Awards | Susan Stroman | nominated |
+| 2023 | Chita Rivera Awards | New York, New York | won |
+| 2023 | Drama Desk Award | Ken Billington | nominated |
+| 2023 | Drama Desk Award | Donna Zakowska | nominated |
+| 2023 | Drama Desk Award | Beowulf Boritt | won |
+| 2023 | Drama Desk Award | Daryl Waters | nominated |
+| 2023 | Drama Desk Award | Sam Davis | nominated |
+| 2023 | Drama Desk Award | Susan Stroman | nominated |
+| 2023 | Drama Desk Award | Anna Uzele | nominated |
+| 2023 | Drama League | Susan Stroman | nominated |
+| 2023 | Drama League | Colton Ryan | nominated |
+| 2023 | Drama League | Anna Uzele | nominated |
+| 2023 | Drama League | John Kander | nominated |
+| 2023 | Drama League | Fred Ebb | nominated |
+| 2023 | Drama League | Lin-Manuel Miranda | nominated |
+| 2023 | Drama League | David Thompson | nominated |
+| 2023 | Drama League | Sharon Washington | nominated |
+| 2023 | Outer Critics Circle | Donna Zakowska | nominated |
+| 2023 | Outer Critics Circle | Ken Billington | nominated |
+| 2023 | Outer Critics Circle | Kai Harada | nominated |
+| 2023 | Outer Critics Circle | Christopher Ash | nominated |
+| 2023 | Outer Critics Circle | Beowulf Boritt | nominated |
+| 2023 | Outer Critics Circle | Sam Davis | nominated |
+| 2023 | Outer Critics Circle | Daryl Waters | nominated |
+| 2023 | Outer Critics Circle | Susan Stroman | nominated |
+| 2023 | Outer Critics Circle | Susan Stroman | won |
+| 2023 | Outer Critics Circle | Beowulf Boritt | won |
+| 2023 | Outer Critics Circle | New York, New York | nominated |
+| 2023 | Outer Critics Circle | Colton Ryan | nominated |
+| 2023 | Outer Critics Circle | Anna Uzele | nominated |
+| 2023 | Outer Critics Circle | John Kander | nominated |
+| 2023 | Outer Critics Circle | Fred Ebb | nominated |
+| 2023 | Outer Critics Circle | Lin-Manuel Miranda | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

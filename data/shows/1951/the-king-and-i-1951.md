@@ -1309,7 +1309,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1952/category/any/show/any/"
   - id: "playbill-5426-1951-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1951
     category: "Best Musical"
     result: "nominated"
@@ -1324,7 +1324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-st-james-theatre-vault-0000004210"
   - id: "playbill-5426-1951-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1951
     category: "Best Musical"
     result: "nominated"
@@ -1697,8 +1697,8 @@ Awards: 5 wins, 2 nominations.
 | 1952 | Costume Designer | Irene Sharaff | won |
 | 1952 | Musical | The King and I | won |
 | 1952 | Scenic Designer | Jo Mielziner | won |
-| 1951 | Best Musical | Richard Rodgers | nominated |
-| 1951 | Best Musical | Oscar Hammerstein II | nominated |
+| 1951 | New York Drama Critics' Circle | Richard Rodgers | nominated |
+| 1951 | New York Drama Critics' Circle | Oscar Hammerstein II | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

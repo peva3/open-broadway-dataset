@@ -762,7 +762,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-10987-2007-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -777,7 +777,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/110-in-the-shade-studio-54-vault-0000004920"
   - id: "playbill-10987-2007-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -792,7 +792,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/110-in-the-shade-studio-54-vault-0000004920"
   - id: "playbill-10987-2007-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -807,7 +807,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/110-in-the-shade-studio-54-vault-0000004920"
   - id: "playbill-10987-2007-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -822,7 +822,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/110-in-the-shade-studio-54-vault-0000004920"
   - id: "playbill-10987-2007-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -837,7 +837,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/110-in-the-shade-studio-54-vault-0000004920"
   - id: "playbill-10987-2007-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1143,12 +1143,12 @@ Awards: 1 win, 10 nominations.
 | 2007 | Lighting Design (Musical) | Christopher Akerlind | nominated |
 | 2007 | Orchestrations | Jonathan Tunick | nominated |
 | 2007 | Revival (Musical) | 110 in the Shade | nominated |
-| 2007 | Outstanding Actress in a Musical | Audra McDonald | won |
-| 2007 | Outstanding Revival of a Musical | 110 in the Shade | nominated |
-| 2007 | Distinguished Revival of a Musical | 110 in the Shade | nominated |
-| 2007 | Outstanding Featured Actor in a Musical | Bobby Steggert | nominated |
-| 2007 | Outstanding Actress in a Musical | Audra McDonald | nominated |
-| 2007 | Outstanding Revival of a Musical | 110 in the Shade | nominated |
+| 2007 | Drama Desk Award | Audra McDonald | won |
+| 2007 | Drama Desk Award | 110 in the Shade | nominated |
+| 2007 | Drama League | 110 in the Shade | nominated |
+| 2007 | Outer Critics Circle | Bobby Steggert | nominated |
+| 2007 | Outer Critics Circle | Audra McDonald | nominated |
+| 2007 | Outer Critics Circle | 110 in the Shade | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

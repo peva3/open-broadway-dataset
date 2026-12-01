@@ -524,7 +524,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
   - id: "playbill-5559-1949-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1949
     category: "Theatre World Award"
     result: "won"
@@ -539,7 +539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-an-ear-national-theatre-vault-0000002806"
   - id: "playbill-5559-1949-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1949
     category: "Theatre World Award"
     result: "won"
@@ -554,7 +554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-an-ear-national-theatre-vault-0000002806"
   - id: "playbill-5559-1949-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1949
     category: "Theatre World Award"
     result: "won"
@@ -787,9 +787,9 @@ Awards: 4 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1949 | Choreographer | Gower Champion | won |
-| 1949 | Theatre World Award | Bob Scheerer | won |
-| 1949 | Theatre World Award | Gene Nelson | won |
-| 1949 | Theatre World Award | Carol Channing | won |
+| 1949 | Theatre World Awards | Bob Scheerer | won |
+| 1949 | Theatre World Awards | Gene Nelson | won |
+| 1949 | Theatre World Awards | Carol Channing | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

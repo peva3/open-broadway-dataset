@@ -712,7 +712,7 @@ synopsis:
   url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
 awards:
   - id: "playbill-331139-2015-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -727,7 +727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -742,7 +742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -772,7 +772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -787,7 +787,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -802,7 +802,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -817,7 +817,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -832,7 +832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -847,7 +847,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -862,7 +862,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -877,7 +877,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -892,7 +892,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -907,7 +907,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -922,7 +922,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -937,7 +937,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
   - id: "playbill-331139-2015-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -1182,22 +1182,22 @@ Awards: 0 wins, 16 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2015 | Outstanding Lighting Design | Paule Constable | nominated |
-| 2015 | Outstanding Lighting Design | David Plater | nominated |
-| 2015 | Outstanding Featured Actress in a Play | Lydia Leonard | nominated |
-| 2015 | Outstanding Director of a Play | Jeremy Herrin | nominated |
-| 2015 | Outstanding Costume Design | Christopher Oram | nominated |
-| 2015 | Outstanding Actor in a Play | Ben Miles | nominated |
-| 2015 | Distinguished Performance | Ben Miles | nominated |
-| 2015 | Distinguished Performance | Nathaniel Parker | nominated |
-| 2015 | Distinguished Production of a Play | Wolf Hall: Parts 1 & 2 | nominated |
-| 2015 | Outstanding New Broadway Play | Wolf Hall: Parts 1 & 2 | nominated |
-| 2015 | Outstanding Costume Design | Christopher Oram | nominated |
-| 2015 | Outstanding Actor in a Play | Ben Miles | nominated |
-| 2015 | Outstanding Featured Actor in a Play | Paul Jesson | nominated |
-| 2015 | Outstanding Featured Actor in a Play | Nathaniel Parker | nominated |
-| 2015 | Outstanding Featured Actress in a Play | Lydia Leonard | nominated |
-| 2015 | Outstanding Director of a Play | Jeremy Herrin | nominated |
+| 2015 | Drama Desk Award | Paule Constable | nominated |
+| 2015 | Drama Desk Award | David Plater | nominated |
+| 2015 | Drama Desk Award | Lydia Leonard | nominated |
+| 2015 | Drama Desk Award | Jeremy Herrin | nominated |
+| 2015 | Drama Desk Award | Christopher Oram | nominated |
+| 2015 | Drama Desk Award | Ben Miles | nominated |
+| 2015 | Drama League | Ben Miles | nominated |
+| 2015 | Drama League | Nathaniel Parker | nominated |
+| 2015 | Drama League | Wolf Hall: Parts 1 & 2 | nominated |
+| 2015 | Outer Critics Circle | Wolf Hall: Parts 1 & 2 | nominated |
+| 2015 | Outer Critics Circle | Christopher Oram | nominated |
+| 2015 | Outer Critics Circle | Ben Miles | nominated |
+| 2015 | Outer Critics Circle | Paul Jesson | nominated |
+| 2015 | Outer Critics Circle | Nathaniel Parker | nominated |
+| 2015 | Outer Critics Circle | Lydia Leonard | nominated |
+| 2015 | Outer Critics Circle | Jeremy Herrin | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

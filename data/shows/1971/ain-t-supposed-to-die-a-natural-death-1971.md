@@ -391,7 +391,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-3090-1972-most-promising-director-00"
-    award: "Most Promising Director"
+    award: "Drama Desk Award"
     year: 1972
     category: "Most Promising Director"
     result: "won"
@@ -406,7 +406,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-supposed-to-die-a-natural-death-ethel-barrymore-theatre-vault-0000004340"
   - id: "playbill-3090-1972-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Set Design"
     result: "won"
@@ -421,7 +421,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-supposed-to-die-a-natural-death-ethel-barrymore-theatre-vault-0000004340"
   - id: "playbill-3090-1972-most-promising-book-00"
-    award: "Most Promising Book"
+    award: "Drama Desk Award"
     year: 1972
     category: "Most Promising Book"
     result: "won"
@@ -436,7 +436,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-supposed-to-die-a-natural-death-ethel-barrymore-theatre-vault-0000004340"
   - id: "playbill-3090-1972-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1972
     category: "Theatre World Award"
     result: "won"
@@ -633,10 +633,10 @@ Awards: 4 wins, 7 nominations.
 | 1972 | Musical | Ain't Supposed to Die a Natural Death | nominated |
 | 1972 | Original Musical Score | Ain't Supposed to Die a Natural Death | nominated |
 | 1972 | Scenic Designer | Kert Lundell | nominated |
-| 1972 | Most Promising Director | Gilbert Moses | won |
-| 1972 | Outstanding Set Design | Kert F. Lundell | won |
-| 1972 | Most Promising Book | Melvin Van Peebles | won |
-| 1972 | Theatre World Award | Beatrice Winde | won |
+| 1972 | Drama Desk Award | Gilbert Moses | won |
+| 1972 | Drama Desk Award | Kert F. Lundell | won |
+| 1972 | Drama Desk Award | Melvin Van Peebles | won |
+| 1972 | Theatre World Awards | Beatrice Winde | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

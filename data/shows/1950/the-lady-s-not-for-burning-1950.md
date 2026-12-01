@@ -201,7 +201,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-312405-1951-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1951
     category: "Best Foreign Play"
     result: "won"
@@ -216,7 +216,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ladys-not-for-burning-royale-theatre-vault-0000010264"
   - id: "playbill-312405-1951-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1951
     category: "Theatre World Award"
     result: "won"
@@ -388,8 +388,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1951 | Best Foreign Play | Christopher Fry | won |
-| 1951 | Theatre World Award | Richard Burton | won |
+| 1951 | New York Drama Critics' Circle | Christopher Fry | won |
+| 1951 | Theatre World Awards | Richard Burton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

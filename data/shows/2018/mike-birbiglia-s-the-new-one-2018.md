@@ -244,7 +244,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-332880-2019-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Solo Performance"
     result: "won"
@@ -259,7 +259,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mike-birbiglias-the-new-onecort-theatre-2018-2019"
   - id: "playbill-332880-2019-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Solo Performance"
     result: "won"
@@ -436,8 +436,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2019 | Outstanding Solo Performance | Mike Birbiglia | won |
-| 2019 | Outstanding Solo Performance | Mike Birbiglia | won |
+| 2019 | Drama Desk Award | Mike Birbiglia | won |
+| 2019 | Outer Critics Circle | Mike Birbiglia | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

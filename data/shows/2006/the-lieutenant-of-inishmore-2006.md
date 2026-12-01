@@ -498,7 +498,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-11427-2006-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Play"
     result: "nominated"
@@ -513,7 +513,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lieutenant-of-inishmore-lyceum-theatre-vault-0000007085"
   - id: "playbill-11427-2006-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -528,7 +528,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lieutenant-of-inishmore-lyceum-theatre-vault-0000007085"
   - id: "playbill-11427-2006-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2006
     category: "Theatre World Award"
     result: "won"
@@ -760,9 +760,9 @@ Awards: 1 win, 7 nominations.
 | 2006 | Actress (Featured Role – Play) | Alison Pill | nominated |
 | 2006 | Director (Play) | Wilson Milam | nominated |
 | 2006 | Play | The Lieutenant of Inishmore | nominated |
-| 2006 | Outstanding Play | Martin McDonagh | nominated |
-| 2006 | Outstanding New Broadway Play | The Lieutenant of Inishmore | nominated |
-| 2006 | Theatre World Award | David Wilmot | won |
+| 2006 | Drama Desk Award | Martin McDonagh | nominated |
+| 2006 | Outer Critics Circle | The Lieutenant of Inishmore | nominated |
+| 2006 | Theatre World Awards | David Wilmot | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

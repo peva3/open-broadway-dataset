@@ -354,7 +354,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
   - id: "playbill-321476-1964-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1964
     category: "Theatre World Award"
     result: "won"
@@ -546,7 +546,7 @@ Awards: 2 wins, 1 nomination.
 | --- | --- | --- | --- |
 | 1964 | Actor (Play) | Jason Robards, Jr. | nominated |
 | 1964 | Actress (Featured Role – Play) | Barbara Loden | won |
-| 1964 | Theatre World Award | Barbara Loden | won |
+| 1964 | Theatre World Awards | Barbara Loden | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

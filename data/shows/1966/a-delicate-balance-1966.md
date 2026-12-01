@@ -251,7 +251,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
   - id: "playbill-323155-1967-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1967
     category: "Best Play"
     result: "nominated"
@@ -266,7 +266,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-delicate-balance-martin-beck-theatre-vault-0000008242"
   - id: "playbill-323155-1967-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1967
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -447,8 +447,8 @@ Awards: 2 wins, 5 nominations.
 | 1967 | Actress (Featured Role – Play) | Marian Seldes | won |
 | 1967 | Director (Play) | Alan Schneider | nominated |
 | 1967 | Play | A Delicate Balance | nominated |
-| 1967 | Best Play | Edward Albee | nominated |
-| 1967 | Pulitzer Prize for Drama | Edward Albee | won |
+| 1967 | New York Drama Critics' Circle | Edward Albee | nominated |
+| 1967 | Pulitzer Prize | Edward Albee | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

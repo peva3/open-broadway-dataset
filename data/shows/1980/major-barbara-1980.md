@@ -295,7 +295,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-323608-1980-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -484,7 +484,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1980 | Revival | Major Barbara | nominated |
-| 1980 | Outstanding Actor in a Play | Philip Bosco | nominated |
+| 1980 | Drama Desk Award | Philip Bosco | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

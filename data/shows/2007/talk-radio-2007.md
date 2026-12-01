@@ -541,7 +541,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11374-2007-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -556,7 +556,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
   - id: "playbill-11374-2007-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -571,7 +571,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
   - id: "playbill-11374-2007-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -586,7 +586,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
   - id: "playbill-11374-2007-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -601,7 +601,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
   - id: "playbill-11374-2007-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -616,7 +616,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
   - id: "playbill-11374-2007-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -853,12 +853,12 @@ Awards: 0 wins, 8 nominations.
 | --- | --- | --- | --- |
 | 2007 | Actor (Play) | Liev Schreiber | nominated |
 | 2007 | Revival (Play) | Talk Radio | nominated |
-| 2007 | Outstanding Sound Design | Richard Woodbury | nominated |
-| 2007 | Outstanding Actor in a Play | Liev Schreiber | nominated |
-| 2007 | Outstanding Revival of a Play | Talk Radio | nominated |
-| 2007 | Distinguished Revival of a Play | Talk Radio | nominated |
-| 2007 | Outstanding Revival of a Play | Talk Radio | nominated |
-| 2007 | Outstanding Actor in a Play | Liev Schreiber | nominated |
+| 2007 | Drama Desk Award | Richard Woodbury | nominated |
+| 2007 | Drama Desk Award | Liev Schreiber | nominated |
+| 2007 | Drama Desk Award | Talk Radio | nominated |
+| 2007 | Drama League | Talk Radio | nominated |
+| 2007 | Outer Critics Circle | Talk Radio | nominated |
+| 2007 | Outer Critics Circle | Liev Schreiber | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

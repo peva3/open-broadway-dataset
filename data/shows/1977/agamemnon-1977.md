@@ -423,7 +423,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323588-1977-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Special Award"
     result: "won"
@@ -640,7 +640,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1977 | Special Award | Elizabeth Swados | won |
+| 1977 | Outer Critics Circle | Elizabeth Swados | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

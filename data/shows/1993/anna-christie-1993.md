@@ -362,7 +362,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-311781-1993-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
   - id: "playbill-311781-1993-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -392,7 +392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
   - id: "playbill-311781-1993-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Debut Performance"
     result: "won"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
   - id: "playbill-311781-1993-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
   - id: "playbill-311781-1993-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1993
     category: "Theatre World Award"
     result: "won"
@@ -437,7 +437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
   - id: "playbill-311781-1993-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1993
     category: "Theatre World Award"
     result: "won"
@@ -645,12 +645,12 @@ Awards: 6 wins, 5 nominations.
 | 1993 | Actress (Featured Role – Play) | Anne Meara | nominated |
 | 1993 | Director (Play) | David Leveaux | nominated |
 | 1993 | Revival | Anna Christie | won |
-| 1993 | Outstanding Revival of a Play | Anna Christie | won |
-| 1993 | Outstanding Actress in a Play | Natasha Richardson | nominated |
-| 1993 | Outstanding Debut Performance | Natasha Richardson | won |
-| 1993 | Outstanding Revival of a Play | Anna Christie | won |
-| 1993 | Theatre World Award | Liam Neeson | won |
-| 1993 | Theatre World Award | Natasha Richardson | won |
+| 1993 | Drama Desk Award | Anna Christie | won |
+| 1993 | Drama Desk Award | Natasha Richardson | nominated |
+| 1993 | Outer Critics Circle | Natasha Richardson | won |
+| 1993 | Outer Critics Circle | Anna Christie | won |
+| 1993 | Theatre World Awards | Liam Neeson | won |
+| 1993 | Theatre World Awards | Natasha Richardson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -940,7 +940,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -955,7 +955,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -970,7 +970,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-01"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -985,7 +985,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-02"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
     result: "won"
@@ -1000,7 +1000,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-03"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
     result: "won"
@@ -1015,7 +1015,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Choreography in a Broadway Show"
     result: "won"
@@ -1030,7 +1030,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Choreography"
     result: "won"
@@ -1045,7 +1045,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-featured-performance-in-a-musical-00"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Featured Performance in a Musical"
     result: "nominated"
@@ -1060,7 +1060,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-featured-performance-in-a-musical-01"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Featured Performance in a Musical"
     result: "nominated"
@@ -1075,7 +1075,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Musical"
     result: "won"
@@ -1090,7 +1090,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1105,7 +1105,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -1120,7 +1120,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Costume Design"
     result: "won"
@@ -1135,7 +1135,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -1150,7 +1150,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1165,7 +1165,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1180,7 +1180,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Choreography"
     result: "won"
@@ -1195,7 +1195,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1210,7 +1210,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -1225,7 +1225,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1240,7 +1240,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
   - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1507,27 +1507,27 @@ Awards: 16 wins, 17 nominations.
 | 2026 | Best Direction of a Musical | Christopher Gattelli | nominated |
 | 2026 | Best Choreography | Christopher Gattelli | nominated |
 | 2026 | Best Orchestrations | Doug Besterman and Mike Morris | won |
-| 2026 | Outstanding Dancer in a Broadway Show | Zachary Downer | nominated |
-| 2026 | Outstanding Ensemble in a Broadway Show | Schmigadoon! | won |
-| 2026 | Outstanding Dancer in a Broadway Show | Lyrica Woodruff | nominated |
-| 2026 | Outstanding Dancer in a Broadway Show | Isabelle McCalla | won |
-| 2026 | Outstanding Dancer in a Broadway Show | Max Clayton | won |
-| 2026 | Outstanding Choreography in a Broadway Show | Christopher Gattelli | won |
-| 2026 | Outstanding Choreography | Christopher Gattelli | won |
-| 2026 | Outstanding Featured Performance in a Musical | McKenzie Kurtz | nominated |
-| 2026 | Outstanding Featured Performance in a Musical | Max Clayton | nominated |
-| 2026 | Outstanding Musical | Schmigadoon! | won |
-| 2026 | Outstanding Production of a Musical | Cinco Paul | nominated |
-| 2026 | Distinguished Performance | Sara Chase | nominated |
-| 2026 | Outstanding Costume Design | Linda Cho | won |
-| 2026 | Outstanding Scenic Design | Scott Pask | nominated |
-| 2026 | Outstanding Orchestrations | Doug Besterman | won |
-| 2026 | Outstanding Orchestrations | Mike Morris | won |
-| 2026 | Outstanding Choreography | Christopher Gattelli | won |
-| 2026 | Outstanding Book of a Musical | Cinco Paul | won |
-| 2026 | Outstanding Featured Performer in a Broadway Musical | Max Clayton | nominated |
-| 2026 | Outstanding Lead Performer in a Broadway Musical | Sara Chase | nominated |
-| 2026 | Outstanding New Broadway Musical | Schmigadoon! | won |
+| 2026 | Chita Rivera Awards | Zachary Downer | nominated |
+| 2026 | Chita Rivera Awards | Schmigadoon! | won |
+| 2026 | Chita Rivera Awards | Lyrica Woodruff | nominated |
+| 2026 | Chita Rivera Awards | Isabelle McCalla | won |
+| 2026 | Chita Rivera Awards | Max Clayton | won |
+| 2026 | Chita Rivera Awards | Christopher Gattelli | won |
+| 2026 | Drama Desk Award | Christopher Gattelli | won |
+| 2026 | Drama Desk Award | McKenzie Kurtz | nominated |
+| 2026 | Drama Desk Award | Max Clayton | nominated |
+| 2026 | Drama Desk Award | Schmigadoon! | won |
+| 2026 | Drama League | Cinco Paul | nominated |
+| 2026 | Drama League | Sara Chase | nominated |
+| 2026 | Outer Critics Circle | Linda Cho | won |
+| 2026 | Outer Critics Circle | Scott Pask | nominated |
+| 2026 | Outer Critics Circle | Doug Besterman | won |
+| 2026 | Outer Critics Circle | Mike Morris | won |
+| 2026 | Outer Critics Circle | Christopher Gattelli | won |
+| 2026 | Outer Critics Circle | Cinco Paul | won |
+| 2026 | Outer Critics Circle | Max Clayton | nominated |
+| 2026 | Outer Critics Circle | Sara Chase | nominated |
+| 2026 | Outer Critics Circle | Schmigadoon! | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

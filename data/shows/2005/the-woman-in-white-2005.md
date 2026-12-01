@@ -834,7 +834,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-7904-2006-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -849,7 +849,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-woman-in-white-marquis-theatre-vault-0000008181"
   - id: "playbill-7904-2006-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -864,7 +864,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-woman-in-white-marquis-theatre-vault-0000008181"
   - id: "playbill-7904-2006-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -879,7 +879,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-woman-in-white-marquis-theatre-vault-0000008181"
   - id: "playbill-7904-2006-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Set Design"
     result: "nominated"
@@ -894,7 +894,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-woman-in-white-marquis-theatre-vault-0000008181"
   - id: "playbill-7904-2006-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -909,7 +909,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-woman-in-white-marquis-theatre-vault-0000008181"
   - id: "playbill-7904-2006-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2006
     category: "Theatre World Award"
     result: "won"
@@ -1232,12 +1232,12 @@ Awards: 1 win, 6 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Original Musical Score | The Woman in White | nominated |
-| 2006 | Outstanding New Broadway Musical | The Woman in White | nominated |
-| 2006 | Outstanding Lighting Design | Paul Pyant | nominated |
-| 2006 | Outstanding Costume Design | William Dudley | nominated |
-| 2006 | Outstanding Set Design | William Dudley | nominated |
-| 2006 | Outstanding Featured Actor in a Musical | Michael Ball | nominated |
-| 2006 | Theatre World Award | Maria Friedman | won |
+| 2006 | Outer Critics Circle | The Woman in White | nominated |
+| 2006 | Outer Critics Circle | Paul Pyant | nominated |
+| 2006 | Outer Critics Circle | William Dudley | nominated |
+| 2006 | Outer Critics Circle | William Dudley | nominated |
+| 2006 | Outer Critics Circle | Michael Ball | nominated |
+| 2006 | Theatre World Awards | Maria Friedman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

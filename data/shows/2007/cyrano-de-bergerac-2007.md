@@ -726,7 +726,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11363-2008-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -741,7 +741,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cyrano-de-bergerac-richard-rodgers-theatre-vault-0000003065"
   - id: "playbill-11363-2008-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -756,7 +756,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cyrano-de-bergerac-richard-rodgers-theatre-vault-0000003065"
   - id: "playbill-11363-2008-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -1037,9 +1037,9 @@ Awards: 1 win, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Costume Design (Play) | Gregory Gale | nominated |
-| 2008 | Outstanding Actor in a Play | Kevin Kline | nominated |
-| 2008 | Outstanding Actor in a Play | Kevin Kline | won |
-| 2008 | Outstanding Revival of a Play | Cyrano de Bergerac | nominated |
+| 2008 | Drama Desk Award | Kevin Kline | nominated |
+| 2008 | Outer Critics Circle | Kevin Kline | won |
+| 2008 | Outer Critics Circle | Cyrano de Bergerac | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -454,7 +454,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-324609-2009-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -469,7 +469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
   - id: "playbill-324609-2009-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -484,7 +484,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
   - id: "playbill-324609-2009-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -499,7 +499,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
   - id: "playbill-324609-2009-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -514,7 +514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
   - id: "playbill-324609-2009-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
   - id: "playbill-324609-2009-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama League"
     year: 2009
     category: "Outstanding Performance"
     result: "won"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
   - id: "playbill-324609-2009-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
   - id: "playbill-324609-2009-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
   - id: "playbill-324609-2009-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2009
     category: "Theatre World Award"
     result: "won"
@@ -785,15 +785,15 @@ Awards: 5 wins, 8 nominations.
 | 2009 | Costume Design (Play) | Dale Ferguson | nominated |
 | 2009 | Scenic Design (Play) | Dale Ferguson | nominated |
 | 2009 | Sound Design (Play) | Russell Goldsmith | nominated |
-| 2009 | Outstanding Featured Actress in a Play | Andrea Martin | nominated |
-| 2009 | Outstanding Set Design for a Play | Dale Ferguson | nominated |
-| 2009 | Outstanding Actor in a Play | Geoffrey Rush | won |
-| 2009 | Outstanding Revival of a Play | Exit the King | nominated |
-| 2009 | Distinguished Revival of a Play | Exit the King | nominated |
-| 2009 | Outstanding Performance | Geoffrey Rush | won |
-| 2009 | Outstanding Actor in a Play | Geoffrey Rush | won |
-| 2009 | Outstanding Featured Actress in a Play | Andrea Martin | nominated |
-| 2009 | Theatre World Award | Geoffrey Rush | won |
+| 2009 | Drama Desk Award | Andrea Martin | nominated |
+| 2009 | Drama Desk Award | Dale Ferguson | nominated |
+| 2009 | Drama Desk Award | Geoffrey Rush | won |
+| 2009 | Drama Desk Award | Exit the King | nominated |
+| 2009 | Drama League | Exit the King | nominated |
+| 2009 | Drama League | Geoffrey Rush | won |
+| 2009 | Outer Critics Circle | Geoffrey Rush | won |
+| 2009 | Outer Critics Circle | Andrea Martin | nominated |
+| 2009 | Theatre World Awards | Geoffrey Rush | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

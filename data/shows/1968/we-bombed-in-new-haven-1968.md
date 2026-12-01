@@ -337,7 +337,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323193-1969-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -352,7 +352,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/we-bombed-in-new-haven-ambassador-theatre-vault-0000001010"
   - id: "playbill-323193-1969-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1969
     category: "Theatre World Award"
     result: "won"
@@ -556,8 +556,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1969 | Outstanding Performance | Ron Leibman | won |
-| 1969 | Theatre World Award | Ron Leibman | won |
+| 1969 | Drama Desk Award | Ron Leibman | won |
+| 1969 | Theatre World Awards | Ron Leibman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

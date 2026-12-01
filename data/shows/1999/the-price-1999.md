@@ -328,7 +328,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-311866-2000-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -343,7 +343,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-price-royale-theatre-vault-0000010188"
   - id: "playbill-311866-2000-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -358,7 +358,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-price-royale-theatre-vault-0000010188"
   - id: "playbill-311866-2000-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -373,7 +373,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-price-royale-theatre-vault-0000010188"
   - id: "playbill-311866-2000-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -576,10 +576,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Revival (Play) | The Price | nominated |
-| 2000 | Outstanding Featured Actor in a Play | Harris Yulin | nominated |
-| 2000 | Outstanding Revival of a Play | Arthur Miller | nominated |
-| 2000 | Outstanding Featured Actress in a Play | Lizbeth MacKay | nominated |
-| 2000 | Outstanding Featured Actor in a Play | Bob Dishy | nominated |
+| 2000 | Drama Desk Award | Harris Yulin | nominated |
+| 2000 | Drama Desk Award | Arthur Miller | nominated |
+| 2000 | Outer Critics Circle | Lizbeth MacKay | nominated |
+| 2000 | Outer Critics Circle | Bob Dishy | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

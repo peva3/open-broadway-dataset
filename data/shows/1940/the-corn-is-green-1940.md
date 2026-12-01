@@ -364,7 +364,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322611-1941-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1941
     category: "Best Foreign Play"
     result: "won"
@@ -556,7 +556,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1941 | Best Foreign Play | Emlyn Williams | won |
+| 1941 | New York Drama Critics' Circle | Emlyn Williams | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

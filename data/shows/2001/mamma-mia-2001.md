@@ -5665,7 +5665,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-5851-2002-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -5680,7 +5680,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
   - id: "playbill-5851-2002-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -5695,7 +5695,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
   - id: "playbill-5851-2002-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -5710,7 +5710,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
   - id: "playbill-5851-2002-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -5725,7 +5725,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
   - id: "playbill-5851-2002-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -5740,7 +5740,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
   - id: "playbill-5851-2002-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -5755,7 +5755,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
   - id: "playbill-5851-2002-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2002
     category: "Theatre World Award"
     result: "won"
@@ -6297,13 +6297,13 @@ Awards: 1 win, 11 nominations.
 | 2002 | Book (Musical) | Catherine Johnson | nominated |
 | 2002 | Musical | Mamma Mia! | nominated |
 | 2002 | Orchestrations | Benny Andersson, Björn Ulvaeus & Martin Koch | nominated |
-| 2002 | Outstanding Featured Actress in a Musical | Karen Mason | nominated |
-| 2002 | Outstanding Featured Actress in a Musical | Judy Kaye | nominated |
-| 2002 | Outstanding Actress in a Musical | Louise Pitre | nominated |
-| 2002 | Distinguished Production of a Musical | Mamma Mia! | nominated |
-| 2002 | Outstanding New Broadway Musical | Mamma Mia! | nominated |
-| 2002 | Outstanding Actress in a Musical | Louise Pitre | nominated |
-| 2002 | Theatre World Award | Louise Pitre | won |
+| 2002 | Drama Desk Award | Karen Mason | nominated |
+| 2002 | Drama Desk Award | Judy Kaye | nominated |
+| 2002 | Drama Desk Award | Louise Pitre | nominated |
+| 2002 | Drama League | Mamma Mia! | nominated |
+| 2002 | Outer Critics Circle | Mamma Mia! | nominated |
+| 2002 | Outer Critics Circle | Louise Pitre | nominated |
+| 2002 | Theatre World Awards | Louise Pitre | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

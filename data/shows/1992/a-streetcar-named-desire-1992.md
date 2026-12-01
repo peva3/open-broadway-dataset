@@ -450,7 +450,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-11541-1992-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Debut Performance"
     result: "nominated"
@@ -465,7 +465,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-streetcar-named-desire-ethel-barrymore-theatre-vault-0000004306"
   - id: "playbill-11541-1992-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -480,7 +480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-streetcar-named-desire-ethel-barrymore-theatre-vault-0000004306"
   - id: "playbill-11541-1992-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -495,7 +495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-streetcar-named-desire-ethel-barrymore-theatre-vault-0000004306"
   - id: "playbill-11541-1992-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1992
     category: "Theatre World Award"
     result: "won"
@@ -706,10 +706,10 @@ Awards: 1 win, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actor (Play) | Alec Baldwin | nominated |
-| 1992 | Outstanding Debut Performance | Amy Madigan | nominated |
-| 1992 | Outstanding Actress in a Play | Jessica Lange | nominated |
-| 1992 | Outstanding Revival of a Play | A Streetcar Named Desire | nominated |
-| 1992 | Theatre World Award | Jessica Lange | won |
+| 1992 | Outer Critics Circle | Amy Madigan | nominated |
+| 1992 | Outer Critics Circle | Jessica Lange | nominated |
+| 1992 | Outer Critics Circle | A Streetcar Named Desire | nominated |
+| 1992 | Theatre World Awards | Jessica Lange | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

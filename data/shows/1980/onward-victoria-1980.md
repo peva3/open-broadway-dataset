@@ -478,7 +478,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-6429-1981-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Costume Design"
     result: "won"
@@ -717,7 +717,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1981 | Outstanding Costume Design | Theoni V. Aldredge | won |
+| 1981 | Drama Desk Award | Theoni V. Aldredge | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

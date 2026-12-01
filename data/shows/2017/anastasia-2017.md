@@ -1526,7 +1526,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331572-2017-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1541,7 +1541,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1556,7 +1556,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Projection Design"
     result: "won"
@@ -1571,7 +1571,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -1586,7 +1586,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1601,7 +1601,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1616,7 +1616,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Music"
     result: "nominated"
@@ -1631,7 +1631,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1646,7 +1646,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1661,7 +1661,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Musical"
     result: "nominated"
@@ -1676,7 +1676,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-musical-01"
-    award: "Outstanding Musical"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Musical"
     result: "nominated"
@@ -1691,7 +1691,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -1706,7 +1706,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1721,7 +1721,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1736,7 +1736,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-featured-actress-in-a-musical-02"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1751,7 +1751,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1766,7 +1766,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1781,7 +1781,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1796,7 +1796,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-projection-design-01"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Projection Design"
     result: "won"
@@ -1811,7 +1811,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1826,7 +1826,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1841,7 +1841,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1856,7 +1856,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1871,7 +1871,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Score"
     result: "nominated"
@@ -1886,7 +1886,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Score"
     result: "nominated"
@@ -1901,7 +1901,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1916,7 +1916,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
   - id: "playbill-331572-2017-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2017
     category: "Outstanding Debut Performance"
     result: "won"
@@ -2265,33 +2265,33 @@ Awards: 3 wins, 26 nominations.
 | --- | --- | --- | --- |
 | 2017 | Actress (Featured Role – Musical) | Mary Beth Peil | nominated |
 | 2017 | Costume Design (Musical) | Linda Cho | nominated |
-| 2017 | Outstanding Male Dancer in a Broadway Show | John Bolton | nominated |
-| 2017 | Outstanding Sound Design of a Musical | Peter Hylenski | nominated |
-| 2017 | Outstanding Projection Design | Aaron Rhyne | won |
-| 2017 | Outstanding Costume Design of a Musical | Linda Cho | nominated |
-| 2017 | Outstanding Orchestrations | Doug Besterman | nominated |
-| 2017 | Outstanding Book of a Musical | Terrence McNally | nominated |
-| 2017 | Outstanding Music | Stephen Flaherty | nominated |
-| 2017 | Outstanding Featured Actress in a Musical | Mary Beth Peil | nominated |
-| 2017 | Outstanding Actress in a Musical | Christy Altomare | nominated |
-| 2017 | Outstanding Musical | Stage Entertainment | nominated |
-| 2017 | Outstanding Musical | Anastasia | nominated |
-| 2017 | Distinguished Performance | Caroline O'Connor | nominated |
-| 2017 | Outstanding New Broadway Musical | Anastasia | nominated |
-| 2017 | Outstanding Featured Actress in a Musical | Mary Beth Peil | nominated |
-| 2017 | Outstanding Featured Actress in a Musical | Caroline O'Connor | nominated |
-| 2017 | Outstanding Featured Actor in a Musical | John Bolton | nominated |
-| 2017 | Outstanding Actress in a Musical | Christy Altomare | nominated |
-| 2017 | Outstanding Orchestrations | Doug Besterman | nominated |
-| 2017 | Outstanding Projection Design | Aaron Rhyne | won |
-| 2017 | Outstanding Lighting Design | Donald Holder | nominated |
-| 2017 | Outstanding Costume Design | Linda Cho | nominated |
-| 2017 | Outstanding Set Design | Alexander Dodge | nominated |
-| 2017 | Outstanding Director of a Musical | Darko Tresnjak | nominated |
-| 2017 | Outstanding New Score | Lynn Ahrens | nominated |
-| 2017 | Outstanding New Score | Stephen Flaherty | nominated |
-| 2017 | Outstanding Book of a Musical | Terrence McNally | nominated |
-| 2017 | Outstanding Debut Performance | Christy Altomare | won |
+| 2017 | Chita Rivera Awards | John Bolton | nominated |
+| 2017 | Drama Desk Award | Peter Hylenski | nominated |
+| 2017 | Drama Desk Award | Aaron Rhyne | won |
+| 2017 | Drama Desk Award | Linda Cho | nominated |
+| 2017 | Drama Desk Award | Doug Besterman | nominated |
+| 2017 | Drama Desk Award | Terrence McNally | nominated |
+| 2017 | Drama Desk Award | Stephen Flaherty | nominated |
+| 2017 | Drama Desk Award | Mary Beth Peil | nominated |
+| 2017 | Drama Desk Award | Christy Altomare | nominated |
+| 2017 | Drama Desk Award | Stage Entertainment | nominated |
+| 2017 | Drama League | Anastasia | nominated |
+| 2017 | Drama League | Caroline O'Connor | nominated |
+| 2017 | Outer Critics Circle | Anastasia | nominated |
+| 2017 | Outer Critics Circle | Mary Beth Peil | nominated |
+| 2017 | Outer Critics Circle | Caroline O'Connor | nominated |
+| 2017 | Outer Critics Circle | John Bolton | nominated |
+| 2017 | Outer Critics Circle | Christy Altomare | nominated |
+| 2017 | Outer Critics Circle | Doug Besterman | nominated |
+| 2017 | Outer Critics Circle | Aaron Rhyne | won |
+| 2017 | Outer Critics Circle | Donald Holder | nominated |
+| 2017 | Outer Critics Circle | Linda Cho | nominated |
+| 2017 | Outer Critics Circle | Alexander Dodge | nominated |
+| 2017 | Outer Critics Circle | Darko Tresnjak | nominated |
+| 2017 | Outer Critics Circle | Lynn Ahrens | nominated |
+| 2017 | Outer Critics Circle | Stephen Flaherty | nominated |
+| 2017 | Outer Critics Circle | Terrence McNally | nominated |
+| 2017 | Theatre World Awards | Christy Altomare | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

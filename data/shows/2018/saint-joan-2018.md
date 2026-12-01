@@ -523,7 +523,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-332341-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -538,7 +538,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/saint-joan-samuel-j-friedman-theatre-2017-2018"
   - id: "playbill-332341-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-01"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -553,7 +553,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/saint-joan-samuel-j-friedman-theatre-2017-2018"
   - id: "playbill-332341-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -794,9 +794,9 @@ Awards: 0 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actress (Play) | Condola Rashad | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Daniel Sullivan | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Manhattan Theatre Club | nominated |
-| 2018 | Distinguished Performance | Condola Rashad | nominated |
+| 2018 | Drama League | Daniel Sullivan | nominated |
+| 2018 | Drama League | Manhattan Theatre Club | nominated |
+| 2018 | Drama League | Condola Rashad | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1298,7 +1298,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
   - id: "playbill-332888-2022-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1313,7 +1313,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
   - id: "playbill-332888-2020-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Wig and Hair Design"
     result: "won"
@@ -1328,7 +1328,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
   - id: "playbill-332888-2020-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -1343,7 +1343,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
   - id: "playbill-332888-2020-outstanding-costume-design-for-a-musical-00"
-    award: "Outstanding Costume Design for a Musical"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Costume Design for a Musical"
     result: "nominated"
@@ -1358,7 +1358,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
   - id: "playbill-332888-2020-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1373,7 +1373,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
   - id: "playbill-332888-2020-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -1388,7 +1388,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
   - id: "playbill-332888-2020-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1403,7 +1403,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
   - id: "playbill-332888-2020-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1418,7 +1418,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
   - id: "playbill-332888-2020-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1755,15 +1755,15 @@ Awards: 3 wins, 18 nominations.
 | 2020 | Best Direction of a Musical | Phyllida Lloyd | nominated |
 | 2020 | Best Choreography | Anthony Van Laast | nominated |
 | 2020 | Best Orchestrations | Ethan Popp | nominated |
-| 2022 | Outstanding Female Dancer in a Broadway Show | Adrienne Warren | nominated |
-| 2020 | Outstanding Wig and Hair Design | Campbell Young Associates | won |
-| 2020 | Outstanding Lighting Design for a Musical | Bruno Poet | nominated |
-| 2020 | Outstanding Costume Design for a Musical | Mark Thompson | nominated |
-| 2020 | Outstanding Actress in a Musical | Adrienne Warren | won |
-| 2020 | Distinguished Performance | Adrienne Warren | nominated |
-| 2020 | Outstanding Production of a Musical | Katori Hall | nominated |
-| 2020 | Outstanding Production of a Musical | Frank Ketelaar | nominated |
-| 2020 | Outstanding Production of a Musical | Kees Prins | nominated |
+| 2022 | Chita Rivera Awards | Adrienne Warren | nominated |
+| 2020 | Drama Desk Award | Campbell Young Associates | won |
+| 2020 | Drama Desk Award | Bruno Poet | nominated |
+| 2020 | Drama Desk Award | Mark Thompson | nominated |
+| 2020 | Drama Desk Award | Adrienne Warren | won |
+| 2020 | Drama League | Adrienne Warren | nominated |
+| 2020 | Drama League | Katori Hall | nominated |
+| 2020 | Drama League | Frank Ketelaar | nominated |
+| 2020 | Drama League | Kees Prins | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

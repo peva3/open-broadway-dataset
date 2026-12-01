@@ -485,7 +485,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-311581-2000-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -500,7 +500,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
   - id: "playbill-311581-2000-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -515,7 +515,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
   - id: "playbill-311581-2000-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -530,7 +530,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
   - id: "playbill-311581-2000-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -545,7 +545,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
   - id: "playbill-311581-2000-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -560,7 +560,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
   - id: "playbill-311581-2000-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2000
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -575,7 +575,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
   - id: "playbill-311581-2000-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -590,7 +590,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
   - id: "playbill-311581-2000-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -605,7 +605,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
   - id: "playbill-311581-2000-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -846,15 +846,15 @@ Awards: 1 win, 10 nominations.
 | --- | --- | --- | --- |
 | 2000 | Actress (Featured Role – Play) | Amy Ryan | nominated |
 | 2000 | Scenic Designer | Tony Walton | nominated |
-| 2000 | Outstanding Set Design for a Play | Tony Walton | nominated |
-| 2000 | Outstanding Featured Actor in a Play | Brian Murray | nominated |
-| 2000 | Outstanding Director of a Play | Michael Mayer | nominated |
-| 2000 | Outstanding Actor in a Play | Derek Jacobi | nominated |
-| 2000 | Outstanding Revival of a Play | Anton Chekhov | nominated |
-| 2000 | Distinguished Production of a Revival | Uncle Vanya | nominated |
-| 2000 | Outstanding Actress in a Play | Laura Linney | nominated |
-| 2000 | Outstanding Actor in a Play | Derek Jacobi | won |
-| 2000 | Outstanding Revival of a Play | Uncle Vanya | nominated |
+| 2000 | Drama Desk Award | Tony Walton | nominated |
+| 2000 | Drama Desk Award | Brian Murray | nominated |
+| 2000 | Drama Desk Award | Michael Mayer | nominated |
+| 2000 | Drama Desk Award | Derek Jacobi | nominated |
+| 2000 | Drama Desk Award | Anton Chekhov | nominated |
+| 2000 | Drama League | Uncle Vanya | nominated |
+| 2000 | Outer Critics Circle | Laura Linney | nominated |
+| 2000 | Outer Critics Circle | Derek Jacobi | won |
+| 2000 | Outer Critics Circle | Uncle Vanya | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -2301,7 +2301,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-324622-2012-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2316,7 +2316,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spider-man-turn-off-the-dark-foxwoods-theatre-vault-0000013708"
   - id: "playbill-324622-2012-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2331,7 +2331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spider-man-turn-off-the-dark-foxwoods-theatre-vault-0000013708"
   - id: "playbill-324622-2012-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2346,7 +2346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spider-man-turn-off-the-dark-foxwoods-theatre-vault-0000013708"
   - id: "playbill-324622-2012-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Costume Design"
     result: "won"
@@ -2361,7 +2361,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spider-man-turn-off-the-dark-foxwoods-theatre-vault-0000013708"
   - id: "playbill-324622-2012-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Set Design"
     result: "won"
@@ -2376,7 +2376,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spider-man-turn-off-the-dark-foxwoods-theatre-vault-0000013708"
   - id: "playbill-324622-2012-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -2831,12 +2831,12 @@ Awards: 2 wins, 6 nominations.
 | --- | --- | --- | --- |
 | 2012 | Costume Design (Musical) | Eiko Ishioka | nominated |
 | 2012 | Scenic Design (Musical) | George Tsypin | nominated |
-| 2012 | Outstanding Featured Actor in a Musical | Patrick Page | nominated |
-| 2012 | Outstanding Featured Actor in a Musical | Patrick Page | nominated |
-| 2012 | Outstanding Lighting Design | Donald Holder | nominated |
-| 2012 | Outstanding Costume Design | Eiko Ishioka | won |
-| 2012 | Outstanding Set Design | George Tsypin | won |
-| 2012 | Outstanding New Broadway Musical | Spider-Man Turn Off the Dark | nominated |
+| 2012 | Drama Desk Award | Patrick Page | nominated |
+| 2012 | Outer Critics Circle | Patrick Page | nominated |
+| 2012 | Outer Critics Circle | Donald Holder | nominated |
+| 2012 | Outer Critics Circle | Eiko Ishioka | won |
+| 2012 | Outer Critics Circle | George Tsypin | won |
+| 2012 | Outer Critics Circle | Spider-Man Turn Off the Dark | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

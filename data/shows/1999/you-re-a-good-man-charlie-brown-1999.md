@@ -531,7 +531,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-7962-1999-most-promising-female-performer-00"
-    award: "Most Promising Female Performer"
+    award: "Clarence Derwent Award"
     year: 1999
     category: "Most Promising Female Performer"
     result: "won"
@@ -546,7 +546,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
   - id: "playbill-7962-1999-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -561,7 +561,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
   - id: "playbill-7962-1999-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -576,7 +576,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
   - id: "playbill-7962-1999-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -591,7 +591,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
   - id: "playbill-7962-1999-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -606,7 +606,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
   - id: "playbill-7962-1999-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -621,7 +621,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
   - id: "playbill-7962-1999-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
   - id: "playbill-7962-1999-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
   - id: "playbill-7962-1999-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
   - id: "playbill-7962-1999-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -918,16 +918,16 @@ Awards: 8 wins, 6 nominations.
 | 1999 | Actress (Featured Role – Musical) | Kristin Chenoweth | won |
 | 1999 | Director (Musical) | Michael Mayer | nominated |
 | 1999 | Revival (Musical) | You're a Good Man, Charlie Brown. | nominated |
-| 1999 | Most Promising Female Performer | Kristin Chenoweth | won |
-| 1999 | Outstanding Set Design for a Musical | David Gallo | nominated |
-| 1999 | Outstanding Revival of a Musical | You're a Good Man, Charlie Brown | won |
-| 1999 | Outstanding Director of a Musical | Michael Mayer | nominated |
-| 1999 | Outstanding Featured Actress in a Musical | Kristin Chenoweth | won |
-| 1999 | Outstanding Featured Actor in a Musical | Roger Bart | won |
-| 1999 | Outstanding Director of a Musical | Michael Mayer | nominated |
-| 1999 | Outstanding Revival of a Musical | You're a Good Man, Charlie Brown | won |
-| 1999 | Outstanding Featured Actress in a Musical | Kristin Chenoweth | won |
-| 1999 | Outstanding Featured Actor in a Musical | Roger Bart | nominated |
+| 1999 | Clarence Derwent Award | Kristin Chenoweth | won |
+| 1999 | Drama Desk Award | David Gallo | nominated |
+| 1999 | Drama Desk Award | You're a Good Man, Charlie Brown | won |
+| 1999 | Drama Desk Award | Michael Mayer | nominated |
+| 1999 | Drama Desk Award | Kristin Chenoweth | won |
+| 1999 | Drama Desk Award | Roger Bart | won |
+| 1999 | Outer Critics Circle | Michael Mayer | nominated |
+| 1999 | Outer Critics Circle | You're a Good Man, Charlie Brown | won |
+| 1999 | Outer Critics Circle | Kristin Chenoweth | won |
+| 1999 | Outer Critics Circle | Roger Bart | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -331,7 +331,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-english-2025-01-05-2025-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -346,7 +346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/english-broadway-todd-haimes-theatre-2025"
   - id: "playbill-pb-english-2025-01-05-2025-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -361,7 +361,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/english-broadway-todd-haimes-theatre-2025"
   - id: "playbill-pb-english-2025-01-05-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -376,7 +376,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/english-broadway-todd-haimes-theatre-2025"
   - id: "playbill-pb-english-2025-01-05-2025-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -391,7 +391,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/english-broadway-todd-haimes-theatre-2025"
   - id: "playbill-pb-english-2025-01-05-2025-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2025
     category: "Outstanding Debut Performance"
     result: "won"
@@ -586,11 +586,11 @@ Awards: 1 win, 9 nominations.
 | 2025 | Best Performance by an Actress in a Featured Role in a Play | Marjan Neshat | nominated |
 | 2025 | Best Scenic Design of a Play | Marsha Ginsberg | nominated |
 | 2025 | Best Direction of a Play | Knud Adams | nominated |
-| 2025 | Outstanding Production of a Play | Sanaz Toossi | nominated |
-| 2025 | Outstanding Direction of a Play | Knud Adams | nominated |
-| 2025 | Distinguished Performance | Tala Ashe | nominated |
-| 2025 | Distinguished Performance | Marjan Neshat | nominated |
-| 2025 | Outstanding Debut Performance | Marjan Neshat | won |
+| 2025 | Drama League | Sanaz Toossi | nominated |
+| 2025 | Drama League | Knud Adams | nominated |
+| 2025 | Drama League | Tala Ashe | nominated |
+| 2025 | Drama League | Marjan Neshat | nominated |
+| 2025 | Theatre World Awards | Marjan Neshat | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

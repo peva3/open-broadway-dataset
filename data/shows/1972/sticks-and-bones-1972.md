@@ -325,7 +325,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-323248-1972-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Set Design"
     result: "won"
@@ -340,7 +340,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sticks-and-bones-john-golden-theatre-vault-0000008422"
   - id: "playbill-323248-1972-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Director"
     result: "won"
@@ -355,7 +355,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sticks-and-bones-john-golden-theatre-vault-0000008422"
   - id: "playbill-323248-1972-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Set Design"
     result: "won"
@@ -370,7 +370,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sticks-and-bones-john-golden-theatre-vault-0000008422"
   - id: "playbill-323248-1972-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -385,7 +385,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sticks-and-bones-john-golden-theatre-vault-0000008422"
   - id: "playbill-323248-1972-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1972
     category: "Special Citation"
     result: "won"
@@ -400,7 +400,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sticks-and-bones-john-golden-theatre-vault-0000008422"
   - id: "playbill-323248-1972-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1972
     category: "Outstanding Play"
     result: "won"
@@ -596,12 +596,12 @@ Awards: 8 wins, 2 nominations.
 | 1972 | Actress (Featured Role – Play) | Elizabeth Wilson | won |
 | 1972 | Director (Play) | Jeff Bleckner | nominated |
 | 1972 | Play | Sticks and Bones | won |
-| 1972 | Outstanding Set Design | Santo Loquasto | won |
-| 1972 | Outstanding Director | Jeff Bleckner | won |
-| 1972 | Outstanding Set Design | Santo Loquasto | won |
-| 1972 | Outstanding Performance | Tom Aldredge | won |
-| 1972 | Special Citation | David Rabe | won |
-| 1972 | Outstanding Play | Sticks and Bones | won |
+| 1972 | Drama Desk Award | Santo Loquasto | won |
+| 1972 | Drama Desk Award | Jeff Bleckner | won |
+| 1972 | Drama Desk Award | Santo Loquasto | won |
+| 1972 | Drama Desk Award | Tom Aldredge | won |
+| 1972 | New York Drama Critics' Circle | David Rabe | won |
+| 1972 | Outer Critics Circle | Sticks and Bones | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

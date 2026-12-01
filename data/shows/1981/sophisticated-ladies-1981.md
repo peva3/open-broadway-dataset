@@ -699,7 +699,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-7262-1981-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -714,7 +714,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sophisticated-ladies-lunt-fontanne-theatre-vault-0000005041"
   - id: "playbill-7262-1981-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1981
     category: "Outstanding Choreography"
     result: "won"
@@ -729,7 +729,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sophisticated-ladies-lunt-fontanne-theatre-vault-0000005041"
   - id: "playbill-7262-1981-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1981
     category: "Outstanding Choreography"
     result: "won"
@@ -744,7 +744,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sophisticated-ladies-lunt-fontanne-theatre-vault-0000005041"
   - id: "playbill-7262-1981-outstanding-choreography-02"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1981
     category: "Outstanding Choreography"
     result: "won"
@@ -759,7 +759,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sophisticated-ladies-lunt-fontanne-theatre-vault-0000005041"
   - id: "playbill-7262-1981-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1981
     category: "Theatre World Award"
     result: "won"
@@ -1045,11 +1045,11 @@ Awards: 6 wins, 7 nominations.
 | 1981 | Director (Musical) | Michael Smuin | nominated |
 | 1981 | Lighting Designer | Jennifer Tipton | nominated |
 | 1981 | Musical | Sophisticated Ladies | nominated |
-| 1981 | Outstanding Featured Actor in a Musical | Gregg Burge | nominated |
-| 1981 | Outstanding Choreography | Donald McKayle | won |
-| 1981 | Outstanding Choreography | Henry LeTang | won |
-| 1981 | Outstanding Choreography | Michael Smuin | won |
-| 1981 | Theatre World Award | Phyllis Hyman | won |
+| 1981 | Drama Desk Award | Gregg Burge | nominated |
+| 1981 | Outer Critics Circle | Donald McKayle | won |
+| 1981 | Outer Critics Circle | Henry LeTang | won |
+| 1981 | Outer Critics Circle | Michael Smuin | won |
+| 1981 | Theatre World Awards | Phyllis Hyman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

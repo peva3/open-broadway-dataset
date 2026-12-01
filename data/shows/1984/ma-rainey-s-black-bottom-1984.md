@@ -327,7 +327,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
   - id: "playbill-311686-1985-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -342,7 +342,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ma-raineys-black-bottom-cort-theatre-vault-0000003491"
   - id: "playbill-311686-1985-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding New Play"
     result: "nominated"
@@ -357,7 +357,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ma-raineys-black-bottom-cort-theatre-vault-0000003491"
   - id: "playbill-311686-1985-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1985
     category: "Best Play"
     result: "won"
@@ -372,7 +372,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ma-raineys-black-bottom-cort-theatre-vault-0000003491"
   - id: "playbill-311686-1985-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1985
     category: "Theatre World Award"
     result: "won"
@@ -575,10 +575,10 @@ Awards: 3 wins, 4 nominations.
 | 1985 | Actor (Featured Role – Play) | Charles S. Dutton | nominated |
 | 1985 | Actress (Featured Role – Play) | Theresa Merritt | nominated |
 | 1985 | Play | Ma Rainey's Black Bottom | nominated |
-| 1985 | Outstanding Featured Actor in a Play | Charles S. Dutton | won |
-| 1985 | Outstanding New Play | Ma Rainey's Black Bottom | nominated |
-| 1985 | Best Play | August Wilson | won |
-| 1985 | Theatre World Award | Charles S. Dutton | won |
+| 1985 | Drama Desk Award | Charles S. Dutton | won |
+| 1985 | Drama Desk Award | Ma Rainey's Black Bottom | nominated |
+| 1985 | New York Drama Critics' Circle | August Wilson | won |
+| 1985 | Theatre World Awards | Charles S. Dutton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

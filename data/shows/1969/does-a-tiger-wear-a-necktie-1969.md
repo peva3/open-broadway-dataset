@@ -363,7 +363,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
   - id: "playbill-321642-1969-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -378,7 +378,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/does-a-tiger-wear-a-necktie-belasco-theatre-vault-0000010796"
   - id: "playbill-321642-1969-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Director"
     result: "won"
@@ -393,7 +393,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/does-a-tiger-wear-a-necktie-belasco-theatre-vault-0000010796"
   - id: "playbill-321642-1969-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1969
     category: "Theatre World Award"
     result: "won"
@@ -408,7 +408,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/does-a-tiger-wear-a-necktie-belasco-theatre-vault-0000010796"
   - id: "playbill-321642-1969-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1969
     category: "Theatre World Award"
     result: "won"
@@ -597,10 +597,10 @@ Awards: 5 wins, 2 nominations.
 | 1969 | Actor (Featured Role – Play) | Al Pacino | won |
 | 1969 | Actress (Featured Role – Play) | Lauren Jones | nominated |
 | 1969 | Director (Play) | Michael A. Schultz | nominated |
-| 1969 | Outstanding Performance | Al Pacino | won |
-| 1969 | Outstanding Director | Michael Schultz | won |
-| 1969 | Theatre World Award | Lauren Jones | won |
-| 1969 | Theatre World Award | Al Pacino | won |
+| 1969 | Drama Desk Award | Al Pacino | won |
+| 1969 | Drama Desk Award | Michael Schultz | won |
+| 1969 | Theatre World Awards | Lauren Jones | won |
+| 1969 | Theatre World Awards | Al Pacino | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -312,7 +312,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
   - id: "playbill-323526-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -327,7 +327,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-school-for-wives-lyceum-theatre-vault-0000007137"
   - id: "playbill-323526-1971-special-achievement-award-00"
-    award: "Special Achievement Award"
+    award: "Outer Critics Circle"
     year: 1971
     category: "Special Achievement Award"
     result: "won"
@@ -342,7 +342,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-school-for-wives-lyceum-theatre-vault-0000007137"
   - id: "playbill-323526-1971-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1971
     category: "Theatre World Award"
     result: "won"
@@ -536,9 +536,9 @@ Awards: 4 wins, 2 nominations.
 | 1971 | Actor (Play) | Brian Bedford | won |
 | 1971 | Actress (Featured Role – Play) | Joan Van Ark | nominated |
 | 1971 | Director (Play) | Stephen Porter | nominated |
-| 1971 | Outstanding Performance | Brian Bedford | won |
-| 1971 | Special Achievement Award | The School for Wives | won |
-| 1971 | Theatre World Award | Joan van Ark | won |
+| 1971 | Drama Desk Award | Brian Bedford | won |
+| 1971 | Outer Critics Circle | The School for Wives | won |
+| 1971 | Theatre World Awards | Joan van Ark | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

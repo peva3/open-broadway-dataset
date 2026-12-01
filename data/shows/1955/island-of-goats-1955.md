@@ -151,7 +151,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321241-1956-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1956
     category: "Theatre World Award"
     result: "won"
@@ -306,7 +306,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1956 | Theatre World Award | Laurence Harvey | won |
+| 1956 | Theatre World Awards | Laurence Harvey | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

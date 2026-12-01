@@ -661,7 +661,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
   - id: "playbill-311824-1985-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -676,7 +676,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/much-ado-about-nothing-george-gershwin-theatre-vault-0000011047"
   - id: "playbill-311824-1985-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Costume Design"
     result: "won"
@@ -691,7 +691,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/much-ado-about-nothing-george-gershwin-theatre-vault-0000011047"
   - id: "playbill-311824-1985-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Set Design"
     result: "nominated"
@@ -706,7 +706,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/much-ado-about-nothing-george-gershwin-theatre-vault-0000011047"
   - id: "playbill-311824-1985-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Sound Design"
     result: "won"
@@ -963,10 +963,10 @@ Awards: 3 wins, 8 nominations.
 | 1985 | Lighting Designer | Terry Hands | nominated |
 | 1985 | Revival | Much Ado about Nothing | nominated |
 | 1985 | Scenic Designer | Ralph Koltai | nominated |
-| 1985 | Outstanding Actor in a Play | Derek Jacobi | nominated |
-| 1985 | Outstanding Costume Design | Alexander Reid | won |
-| 1985 | Outstanding Set Design | Ralph Koltai | nominated |
-| 1985 | Outstanding Sound Design | Nigel Hess | won |
+| 1985 | Drama Desk Award | Derek Jacobi | nominated |
+| 1985 | Drama Desk Award | Alexander Reid | won |
+| 1985 | Drama Desk Award | Ralph Koltai | nominated |
+| 1985 | Drama Desk Award | Nigel Hess | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

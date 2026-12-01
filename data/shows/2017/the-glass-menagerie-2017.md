@@ -397,7 +397,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331548-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -412,7 +412,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-glass-menagerie-belasco-theatre-2016-2017"
   - id: "playbill-331548-2017-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -614,8 +614,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Actress (Play) | Sally Field | nominated |
-| 2017 | Distinguished Performance | Sally Field | nominated |
-| 2017 | Outstanding Actress in a Play | Sally Field | nominated |
+| 2017 | Drama League | Sally Field | nominated |
+| 2017 | Outer Critics Circle | Sally Field | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

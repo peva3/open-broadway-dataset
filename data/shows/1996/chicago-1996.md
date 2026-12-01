@@ -10764,7 +10764,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-3959-1997-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -10779,7 +10779,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -10794,7 +10794,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -10809,7 +10809,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Choreography"
     result: "won"
@@ -10824,7 +10824,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -10839,7 +10839,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -10854,7 +10854,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Lighting Design"
     result: "won"
@@ -10869,7 +10869,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -10884,7 +10884,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Revival"
     result: "won"
@@ -10899,7 +10899,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1997
     category: "Special Citation"
     result: "won"
@@ -10914,7 +10914,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -10929,7 +10929,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -10944,7 +10944,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -10959,7 +10959,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -10974,7 +10974,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -10989,7 +10989,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -11004,7 +11004,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1997-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -11019,7 +11019,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
   - id: "playbill-3959-1999-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1999
     category: "Theatre World Award"
     result: "won"
@@ -11755,24 +11755,24 @@ Awards: 19 wins, 7 nominations.
 | 1997 | Director (Musical) | Walter Bobbie | won |
 | 1997 | Lighting Designer | Ken Billington | won |
 | 1997 | Revival (Musical) | Chicago | won |
-| 1997 | Outstanding Revival of a Musical | Chicago | won |
-| 1997 | Outstanding Actor in a Musical | James Naughton | nominated |
-| 1997 | Outstanding Actress in a Musical | Bebe Neuwirth | won |
-| 1997 | Outstanding Choreography | Ann Reinking | won |
-| 1997 | Outstanding Director of a Musical | Walter Bobbie | won |
-| 1997 | Outstanding Featured Actress in a Musical | Marcia Lewis | nominated |
-| 1997 | Outstanding Lighting Design | Ken Billington | won |
-| 1997 | Outstanding Featured Actor in a Musical | Joel Grey | won |
-| 1997 | Distinguished Production of a Revival | Chicago | won |
-| 1997 | Special Citation | Chicago | won |
-| 1997 | Outstanding Lighting Design | Ken Billington | nominated |
-| 1997 | Outstanding Director of a Musical | Walter Bobbie | won |
-| 1997 | Outstanding Featured Actor in a Musical | Joel Grey | won |
-| 1997 | Outstanding Featured Actress in a Musical | Marcia Lewis | nominated |
-| 1997 | Outstanding Revival of a Musical | Chicago | won |
-| 1997 | Outstanding Actor in a Musical | James Naughton | nominated |
-| 1997 | Outstanding Actress in a Musical | Bebe Neuwirth | won |
-| 1999 | Theatre World Award | Ute Lemper | won |
+| 1997 | Drama Desk Award | Chicago | won |
+| 1997 | Drama Desk Award | James Naughton | nominated |
+| 1997 | Drama Desk Award | Bebe Neuwirth | won |
+| 1997 | Drama Desk Award | Ann Reinking | won |
+| 1997 | Drama Desk Award | Walter Bobbie | won |
+| 1997 | Drama Desk Award | Marcia Lewis | nominated |
+| 1997 | Drama Desk Award | Ken Billington | won |
+| 1997 | Drama Desk Award | Joel Grey | won |
+| 1997 | Drama League | Chicago | won |
+| 1997 | New York Drama Critics' Circle | Chicago | won |
+| 1997 | Outer Critics Circle | Ken Billington | nominated |
+| 1997 | Outer Critics Circle | Walter Bobbie | won |
+| 1997 | Outer Critics Circle | Joel Grey | won |
+| 1997 | Outer Critics Circle | Marcia Lewis | nominated |
+| 1997 | Outer Critics Circle | Chicago | won |
+| 1997 | Outer Critics Circle | James Naughton | nominated |
+| 1997 | Outer Critics Circle | Bebe Neuwirth | won |
+| 1999 | Theatre World Awards | Ute Lemper | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

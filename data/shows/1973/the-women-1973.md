@@ -463,7 +463,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322138-1973-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Outer Critics Circle"
     year: 1973
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -663,7 +663,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1973 | Outstanding Ensemble Performance | The Women | won |
+| 1973 | Outer Critics Circle | The Women | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

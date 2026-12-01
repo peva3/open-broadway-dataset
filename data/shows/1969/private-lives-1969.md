@@ -224,7 +224,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
   - id: "playbill-323520-1970-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -239,7 +239,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/private-lives-billy-rose-theatre-vault-0000002744"
   - id: "playbill-323520-1970-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -254,7 +254,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/private-lives-billy-rose-theatre-vault-0000002744"
   - id: "playbill-323520-1970-outstanding-performance-02"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -437,9 +437,9 @@ Awards: 4 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1970 | Actress (Play) | Tammy Grimes | won |
-| 1970 | Outstanding Performance | Brian Bedford | won |
-| 1970 | Outstanding Performance | Tammy Grimes | won |
-| 1970 | Outstanding Performance | Brian Bedford | won |
+| 1970 | Drama Desk Award | Brian Bedford | won |
+| 1970 | Drama Desk Award | Tammy Grimes | won |
+| 1970 | Outer Critics Circle | Brian Bedford | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -410,7 +410,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-330040-2012-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -425,7 +425,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/end-of-the-rainbow-belasco-theatre-vault-0000013763"
   - id: "playbill-330040-2012-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -440,7 +440,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/end-of-the-rainbow-belasco-theatre-vault-0000013763"
   - id: "playbill-330040-2012-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2012
     category: "Theatre World Award"
     result: "won"
@@ -639,9 +639,9 @@ Awards: 3 wins, 3 nominations.
 | 2012 | Actress (Play) | Tracie Bennett | nominated |
 | 2012 | Actor (Featured Role – Play) | Michael Cumpsty | nominated |
 | 2012 | Sound Design (Play) | Gareth Owen | nominated |
-| 2012 | Outstanding Actress in a Play | Tracie Bennett | won |
-| 2012 | Outstanding Actress in a Play | Tracie Bennett | won |
-| 2012 | Theatre World Award | Tracie Bennett | won |
+| 2012 | Drama Desk Award | Tracie Bennett | won |
+| 2012 | Outer Critics Circle | Tracie Bennett | won |
+| 2012 | Theatre World Awards | Tracie Bennett | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

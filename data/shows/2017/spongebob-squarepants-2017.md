@@ -781,7 +781,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-332149-2018-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -796,7 +796,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -811,7 +811,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -826,7 +826,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -841,7 +841,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -856,7 +856,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Wig and Hair Design"
     result: "won"
@@ -871,7 +871,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -886,7 +886,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Musical"
     result: "won"
@@ -901,7 +901,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -916,7 +916,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -931,7 +931,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -946,7 +946,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Choreography"
     result: "nominated"
@@ -961,7 +961,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -976,7 +976,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -991,7 +991,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1006,7 +1006,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1021,7 +1021,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1036,7 +1036,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-03"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1051,7 +1051,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-04"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1066,7 +1066,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-05"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1081,7 +1081,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-06"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1096,7 +1096,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-07"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1111,7 +1111,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-08"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1126,7 +1126,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-09"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1141,7 +1141,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-10"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1156,7 +1156,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-11"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1171,7 +1171,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-12"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1186,7 +1186,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-13"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1201,7 +1201,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-14"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1216,7 +1216,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-15"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1231,7 +1231,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-16"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1246,7 +1246,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-17"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1261,7 +1261,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-18"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1276,7 +1276,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-19"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1291,7 +1291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-20"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1306,7 +1306,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-21"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1321,7 +1321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-22"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1336,7 +1336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-23"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1351,7 +1351,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-24"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1366,7 +1366,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1381,7 +1381,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1396,7 +1396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1411,7 +1411,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1426,7 +1426,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1441,7 +1441,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-02"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1456,7 +1456,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-03"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1471,7 +1471,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-04"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1486,7 +1486,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-05"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1501,7 +1501,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-06"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1516,7 +1516,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-07"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1531,7 +1531,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-08"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1546,7 +1546,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-09"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1561,7 +1561,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-10"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1576,7 +1576,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-11"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1591,7 +1591,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-12"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1606,7 +1606,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-13"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1621,7 +1621,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-14"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1636,7 +1636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-15"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1651,7 +1651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-16"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1666,7 +1666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-new-score-17"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "won"
@@ -1681,7 +1681,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1696,7 +1696,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1711,7 +1711,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1726,7 +1726,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1741,7 +1741,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1756,7 +1756,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1771,7 +1771,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1786,7 +1786,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
   - id: "playbill-332149-2018-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2018
     category: "Outstanding Debut Performance"
     result: "won"
@@ -2095,74 +2095,74 @@ Awards: 29 wins, 51 nominations.
 | 2018 | Original Musical Score | SpongeBob SquarePants: The Musical | nominated |
 | 2018 | Scenic Design (Musical) | David Zinn | won |
 | 2018 | Sound Design (Musical) | Walter Trarbach and Mike Dobson | nominated |
-| 2018 | Outstanding Choreography in a Broadway Show | Christopher Gattelli | nominated |
-| 2018 | Outstanding Ensemble in a Broadway Show | Gaelen Gilliland | nominated |
-| 2018 | Outstanding Male Dancer in a Broadway Show | Gavin Lee | nominated |
-| 2018 | Outstanding Set Design for a Musical | David Zinn | won |
-| 2018 | Outstanding Projection Design | Peter Nigrini | nominated |
-| 2018 | Outstanding Wig and Hair Design | Charles G. LaPointe | won |
-| 2018 | Outstanding Costume Design of a Musical | David Zinn | nominated |
-| 2018 | Outstanding Musical | Nickelodeon | won |
-| 2018 | Outstanding Actor in a Musical | Ethan Slater | won |
-| 2018 | Outstanding Featured Actor in a Musical | Gavin Lee | won |
-| 2018 | Outstanding Director of a Musical | Tina Landau | won |
-| 2018 | Outstanding Choreography | Christopher Gattelli | nominated |
-| 2018 | Outstanding Book of a Musical | Kyle Jarrow | nominated |
-| 2018 | Outstanding Orchestrations | Tom Kitt | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Tom Kitt | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | David Bowie | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Cyndi Lauper | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Rob Hyman | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Tina Landau | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Nickelodeon | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | They Might be Giants | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | T. I. | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Kyle Jarrow | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | The Flaming Lips | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Sara Bareilles | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | John Legend | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Yolanda Adams | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Steven Tyler | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Joe Perry | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Jonathan Coulton | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Alex Ebert | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Lady Antebellum | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Panic! At the Disco | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Plain White T's | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Tom Kenny | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Andy Paley | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Domani | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Lil'C | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Brian Eno | nominated |
-| 2018 | Outstanding Actor in a Musical | Ethan Slater | won |
-| 2018 | Outstanding New Broadway Musical | Nickelodeon | won |
-| 2018 | Outstanding Book of a Musical | Kyle Jarrow | nominated |
-| 2018 | Outstanding New Score | Tom Kitt | won |
-| 2018 | Outstanding New Score | Cyndi Lauper | won |
-| 2018 | Outstanding New Score | Rob Hyman | won |
-| 2018 | Outstanding New Score | They Might be Giants | won |
-| 2018 | Outstanding New Score | T. I. | won |
-| 2018 | Outstanding New Score | The Flaming Lips | won |
-| 2018 | Outstanding New Score | Sara Bareilles | won |
-| 2018 | Outstanding New Score | John Legend | won |
-| 2018 | Outstanding New Score | Yolanda Adams | won |
-| 2018 | Outstanding New Score | Steven Tyler | won |
-| 2018 | Outstanding New Score | Joe Perry | won |
-| 2018 | Outstanding New Score | Jonathan Coulton | won |
-| 2018 | Outstanding New Score | Alex Ebert | won |
-| 2018 | Outstanding New Score | Lady Antebellum | won |
-| 2018 | Outstanding New Score | Panic! At the Disco | won |
-| 2018 | Outstanding New Score | Plain White T's | won |
-| 2018 | Outstanding New Score | Domani | won |
-| 2018 | Outstanding New Score | Lil'C | won |
-| 2018 | Outstanding Director of a Musical | Tina Landau | won |
-| 2018 | Outstanding Choreographer | Christopher Gattelli | nominated |
-| 2018 | Outstanding Set Design | David Zinn | nominated |
-| 2018 | Outstanding Costume Design | David Zinn | nominated |
-| 2018 | Outstanding Lighting Design | Kevin Adams | nominated |
-| 2018 | Outstanding Orchestrations | Tom Kitt | nominated |
-| 2018 | Outstanding Featured Actor in a Musical | Gavin Lee | nominated |
-| 2018 | Outstanding Debut Performance | Ethan Slater | won |
+| 2018 | Chita Rivera Awards | Christopher Gattelli | nominated |
+| 2018 | Chita Rivera Awards | Gaelen Gilliland | nominated |
+| 2018 | Chita Rivera Awards | Gavin Lee | nominated |
+| 2018 | Drama Desk Award | David Zinn | won |
+| 2018 | Drama Desk Award | Peter Nigrini | nominated |
+| 2018 | Drama Desk Award | Charles G. LaPointe | won |
+| 2018 | Drama Desk Award | David Zinn | nominated |
+| 2018 | Drama Desk Award | Nickelodeon | won |
+| 2018 | Drama Desk Award | Ethan Slater | won |
+| 2018 | Drama Desk Award | Gavin Lee | won |
+| 2018 | Drama Desk Award | Tina Landau | won |
+| 2018 | Drama Desk Award | Christopher Gattelli | nominated |
+| 2018 | Drama Desk Award | Kyle Jarrow | nominated |
+| 2018 | Drama Desk Award | Tom Kitt | nominated |
+| 2018 | Drama League | Tom Kitt | nominated |
+| 2018 | Drama League | David Bowie | nominated |
+| 2018 | Drama League | Cyndi Lauper | nominated |
+| 2018 | Drama League | Rob Hyman | nominated |
+| 2018 | Drama League | Tina Landau | nominated |
+| 2018 | Drama League | Nickelodeon | nominated |
+| 2018 | Drama League | They Might be Giants | nominated |
+| 2018 | Drama League | T. I. | nominated |
+| 2018 | Drama League | Kyle Jarrow | nominated |
+| 2018 | Drama League | The Flaming Lips | nominated |
+| 2018 | Drama League | Sara Bareilles | nominated |
+| 2018 | Drama League | John Legend | nominated |
+| 2018 | Drama League | Yolanda Adams | nominated |
+| 2018 | Drama League | Steven Tyler | nominated |
+| 2018 | Drama League | Joe Perry | nominated |
+| 2018 | Drama League | Jonathan Coulton | nominated |
+| 2018 | Drama League | Alex Ebert | nominated |
+| 2018 | Drama League | Lady Antebellum | nominated |
+| 2018 | Drama League | Panic! At the Disco | nominated |
+| 2018 | Drama League | Plain White T's | nominated |
+| 2018 | Drama League | Tom Kenny | nominated |
+| 2018 | Drama League | Andy Paley | nominated |
+| 2018 | Drama League | Domani | nominated |
+| 2018 | Drama League | Lil'C | nominated |
+| 2018 | Drama League | Brian Eno | nominated |
+| 2018 | Outer Critics Circle | Ethan Slater | won |
+| 2018 | Outer Critics Circle | Nickelodeon | won |
+| 2018 | Outer Critics Circle | Kyle Jarrow | nominated |
+| 2018 | Outer Critics Circle | Tom Kitt | won |
+| 2018 | Outer Critics Circle | Cyndi Lauper | won |
+| 2018 | Outer Critics Circle | Rob Hyman | won |
+| 2018 | Outer Critics Circle | They Might be Giants | won |
+| 2018 | Outer Critics Circle | T. I. | won |
+| 2018 | Outer Critics Circle | The Flaming Lips | won |
+| 2018 | Outer Critics Circle | Sara Bareilles | won |
+| 2018 | Outer Critics Circle | John Legend | won |
+| 2018 | Outer Critics Circle | Yolanda Adams | won |
+| 2018 | Outer Critics Circle | Steven Tyler | won |
+| 2018 | Outer Critics Circle | Joe Perry | won |
+| 2018 | Outer Critics Circle | Jonathan Coulton | won |
+| 2018 | Outer Critics Circle | Alex Ebert | won |
+| 2018 | Outer Critics Circle | Lady Antebellum | won |
+| 2018 | Outer Critics Circle | Panic! At the Disco | won |
+| 2018 | Outer Critics Circle | Plain White T's | won |
+| 2018 | Outer Critics Circle | Domani | won |
+| 2018 | Outer Critics Circle | Lil'C | won |
+| 2018 | Outer Critics Circle | Tina Landau | won |
+| 2018 | Outer Critics Circle | Christopher Gattelli | nominated |
+| 2018 | Outer Critics Circle | David Zinn | nominated |
+| 2018 | Outer Critics Circle | David Zinn | nominated |
+| 2018 | Outer Critics Circle | Kevin Adams | nominated |
+| 2018 | Outer Critics Circle | Tom Kitt | nominated |
+| 2018 | Outer Critics Circle | Gavin Lee | nominated |
+| 2018 | Theatre World Awards | Ethan Slater | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

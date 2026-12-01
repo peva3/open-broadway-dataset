@@ -394,7 +394,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-11424-2006-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -622,7 +622,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2006 | Actor (Play) | Oliver Platt | nominated |
 | 2006 | Play | Shining City | nominated |
-| 2006 | Outstanding Actor in a Play | Brían F. O'Byrne | nominated |
+| 2006 | Drama Desk Award | Brían F. O'Byrne | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -433,7 +433,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-lead-performer-in-a-play-00"
-    award: "Outstanding Lead Performer in a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lead Performer in a Play"
     result: "nominated"
@@ -448,7 +448,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
   - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-featured-performer-in-a-play-00"
-    award: "Outstanding Featured Performer in a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Featured Performer in a Play"
     result: "nominated"
@@ -463,7 +463,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
   - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -478,7 +478,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
   - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -493,7 +493,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
   - id: "playbill-pb-patriots-2024-04-07-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -508,7 +508,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
   - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -523,7 +523,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
   - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -538,7 +538,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
   - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-video-projections-00"
-    award: "Outstanding Video/Projections"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Video/Projections"
     result: "nominated"
@@ -553,7 +553,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
   - id: "playbill-pb-patriots-2024-04-07-2024-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2024
     category: "Theatre World Award"
     result: "won"
@@ -770,15 +770,15 @@ Awards: 1 win, 9 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Performance by an Actor in a Leading Role in a Play | Michael Stuhlbarg | nominated |
-| 2024 | Outstanding Lead Performer in a Play | Michael Stuhlbarg | nominated |
-| 2024 | Outstanding Featured Performer in a Play | Will Keen | nominated |
-| 2024 | Outstanding Production of a Play | Peter Morgan | nominated |
-| 2024 | Outstanding Direction of a Play | Rupert Goold | nominated |
-| 2024 | Distinguished Performance | Michael Stuhlbarg | nominated |
-| 2024 | Outstanding New Broadway Play | Peter Morgan | nominated |
-| 2024 | Outstanding Lead Performer in a Broadway Play | Michael Stuhlbarg | nominated |
-| 2024 | Outstanding Video/Projections | Ash J Woodward | nominated |
-| 2024 | Theatre World Award | Will Keen | won |
+| 2024 | Drama Desk Award | Michael Stuhlbarg | nominated |
+| 2024 | Drama Desk Award | Will Keen | nominated |
+| 2024 | Drama League | Peter Morgan | nominated |
+| 2024 | Drama League | Rupert Goold | nominated |
+| 2024 | Drama League | Michael Stuhlbarg | nominated |
+| 2024 | Outer Critics Circle | Peter Morgan | nominated |
+| 2024 | Outer Critics Circle | Michael Stuhlbarg | nominated |
+| 2024 | Outer Critics Circle | Ash J Woodward | nominated |
+| 2024 | Theatre World Awards | Will Keen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

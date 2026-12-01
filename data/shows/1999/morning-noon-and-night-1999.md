@@ -178,7 +178,7 @@ synopsis:
   url: "https://playbill.com/production/morning-noon-and-night-vivian-beaumont-theatre-vault-0000011231"
 awards:
   - id: "playbill-311819-2000-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -361,7 +361,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2000 | Outstanding Solo Performance | Spalding Gray | nominated |
+| 2000 | Drama Desk Award | Spalding Gray | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -704,7 +704,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11391-2009-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -719,7 +719,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -734,7 +734,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -749,7 +749,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Musical"
     result: "nominated"
@@ -764,7 +764,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -779,7 +779,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -794,7 +794,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -809,7 +809,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -824,7 +824,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -839,7 +839,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Music"
     result: "nominated"
@@ -854,7 +854,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -869,7 +869,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -884,7 +884,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Drama League"
     year: 2008
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -899,7 +899,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -914,7 +914,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -929,7 +929,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
   - id: "playbill-11391-2008-outstanding-new-broadway-musical-01"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1226,22 +1226,22 @@ Awards: 2 wins, 17 nominations.
 | 2008 | Actor (Musical) | Tom Wopat | nominated |
 | 2008 | Actress (Musical) | Faith Prince | nominated |
 | 2008 | Orchestrations | Jonathan Tunick | nominated |
-| 2009 | Outstanding Actress in a Musical | Faith Prince | nominated |
-| 2008 | Outstanding Director of a Musical | John Doyle | nominated |
-| 2008 | Outstanding Orchestrations | Jonathan Tunick | nominated |
-| 2008 | Outstanding Musical | A Catered Affair | nominated |
-| 2008 | Outstanding Book of a Musical | Harvey Fierstein | nominated |
-| 2008 | Outstanding Costume Design | Ann Hould-Ward | nominated |
-| 2008 | Outstanding Featured Actor in a Musical | Tom Wopat | nominated |
-| 2008 | Outstanding Featured Actress in a Musical | Leslie Rodriguez Kritzer | nominated |
-| 2008 | Outstanding Lyrics | John Bucchino | nominated |
-| 2008 | Outstanding Music | John Bucchino | nominated |
-| 2008 | Outstanding Projection and Video Design | Zachary Borovay | nominated |
-| 2008 | Outstanding Set Design for a Musical | David Gallo | nominated |
-| 2008 | Outstanding New Broadway Musical | A Catered Affair | won |
-| 2008 | Distinguished Production of a Musical | A Catered Affair | won |
-| 2008 | Outstanding Actress in a Musical | Faith Prince | nominated |
-| 2008 | Outstanding New Broadway Musical | A Catered Affair | nominated |
+| 2009 | Drama Desk Award | Faith Prince | nominated |
+| 2008 | Drama Desk Award | John Doyle | nominated |
+| 2008 | Drama Desk Award | Jonathan Tunick | nominated |
+| 2008 | Drama Desk Award | A Catered Affair | nominated |
+| 2008 | Drama Desk Award | Harvey Fierstein | nominated |
+| 2008 | Drama Desk Award | Ann Hould-Ward | nominated |
+| 2008 | Drama Desk Award | Tom Wopat | nominated |
+| 2008 | Drama Desk Award | Leslie Rodriguez Kritzer | nominated |
+| 2008 | Drama Desk Award | John Bucchino | nominated |
+| 2008 | Drama Desk Award | John Bucchino | nominated |
+| 2008 | Drama Desk Award | Zachary Borovay | nominated |
+| 2008 | Drama Desk Award | David Gallo | nominated |
+| 2008 | Drama League | A Catered Affair | won |
+| 2008 | Drama League | A Catered Affair | won |
+| 2008 | Outer Critics Circle | Faith Prince | nominated |
+| 2008 | Outer Critics Circle | A Catered Affair | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

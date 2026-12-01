@@ -405,7 +405,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-11519-2002-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -628,7 +628,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actress (Play) | Kate Burton | nominated |
-| 2002 | Outstanding Actress in a Play | Kate Burton | nominated |
+| 2002 | Outer Critics Circle | Kate Burton | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

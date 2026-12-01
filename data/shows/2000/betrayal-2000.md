@@ -342,7 +342,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-311857-2001-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -357,7 +357,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/betrayal-american-airlines-theatre-vault-0000010395"
   - id: "playbill-311857-2001-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -372,7 +372,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/betrayal-american-airlines-theatre-vault-0000010395"
   - id: "playbill-311857-2001-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -387,7 +387,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/betrayal-american-airlines-theatre-vault-0000010395"
   - id: "playbill-311857-2001-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2001
     category: "Theatre World Award"
     result: "won"
@@ -595,10 +595,10 @@ Awards: 1 win, 5 nominations.
 | --- | --- | --- | --- |
 | 2001 | Actress (Play) | Juliette Binoche | nominated |
 | 2001 | Revival (Play) | Betrayal | nominated |
-| 2001 | Outstanding Actor in a Play | Liev Schreiber | nominated |
-| 2001 | Outstanding Revival of a Play | Betrayal | nominated |
-| 2001 | Outstanding Actress in a Play | Juliette Binoche | nominated |
-| 2001 | Theatre World Award | Juliette Binoche | won |
+| 2001 | Drama Desk Award | Liev Schreiber | nominated |
+| 2001 | Drama Desk Award | Betrayal | nominated |
+| 2001 | Outer Critics Circle | Juliette Binoche | nominated |
+| 2001 | Theatre World Awards | Juliette Binoche | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

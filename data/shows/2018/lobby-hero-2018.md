@@ -347,7 +347,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-332041-2018-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -362,7 +362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
   - id: "playbill-332041-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
   - id: "playbill-332041-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-01"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -392,7 +392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
   - id: "playbill-332041-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
   - id: "playbill-332041-2018-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
   - id: "playbill-332041-2018-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -625,12 +625,12 @@ Awards: 0 wins, 9 nominations.
 | 2018 | Actor (Featured Role – Play) | Michael Cera | nominated |
 | 2018 | Actor (Featured Role – Play) | Brian Tyree Henry | nominated |
 | 2018 | Revival (Play) | Lobby Hero | nominated |
-| 2018 | Outstanding Featured Actor in a Play | Brian Tyree Henry | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Trip Cullman | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Second Stage Theater | nominated |
-| 2018 | Distinguished Performance | Chris Evans | nominated |
-| 2018 | Distinguished Performance | Brian Tyree Henry | nominated |
-| 2018 | Outstanding Revival of a Play | Second Stage Theater | nominated |
+| 2018 | Drama Desk Award | Brian Tyree Henry | nominated |
+| 2018 | Drama League | Trip Cullman | nominated |
+| 2018 | Drama League | Second Stage Theater | nominated |
+| 2018 | Drama League | Chris Evans | nominated |
+| 2018 | Drama League | Brian Tyree Henry | nominated |
+| 2018 | Outer Critics Circle | Second Stage Theater | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

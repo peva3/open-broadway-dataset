@@ -996,7 +996,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
   - id: "playbill-6128-1958-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1958
     category: "Best Musical"
     result: "won"
@@ -1011,7 +1011,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-majestic-theatre-vault-0000007849"
   - id: "playbill-6128-1958-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1958
     category: "Outstanding Musical"
     result: "won"
@@ -1026,7 +1026,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-majestic-theatre-vault-0000007849"
   - id: "playbill-6128-1958-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1958
     category: "Theatre World Award"
     result: "won"
@@ -1366,9 +1366,9 @@ Awards: 9 wins, 4 nominations.
 | 1958 | Musical | The Music Man | won |
 | 1958 | Producer (Musical) | Kermit Bloomgarden, Herbert Greene and Frank Productions | won |
 | 1958 | Stage Technician | Sammy Knapp | nominated |
-| 1958 | Best Musical | Meredith Willson | won |
-| 1958 | Outstanding Musical | The Music Man | won |
-| 1958 | Theatre World Award | Eddie Hodges | won |
+| 1958 | New York Drama Critics' Circle | Meredith Willson | won |
+| 1958 | Outer Critics Circle | The Music Man | won |
+| 1958 | Theatre World Awards | Eddie Hodges | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

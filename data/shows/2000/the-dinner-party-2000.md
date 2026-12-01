@@ -508,7 +508,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311858-2001-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2001
     category: "Theatre World Award"
     result: "won"
@@ -707,7 +707,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2001 | Theatre World Award | John Ritter | won |
+| 2001 | Theatre World Awards | John Ritter | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

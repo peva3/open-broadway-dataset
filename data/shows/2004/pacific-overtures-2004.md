@@ -780,7 +780,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-6485-2005-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2005
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -795,7 +795,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pacific-overtures-studio-54-vault-0000004926"
   - id: "playbill-6485-2005-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -810,7 +810,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pacific-overtures-studio-54-vault-0000004926"
   - id: "playbill-6485-2005-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1118,9 +1118,9 @@ Awards: 0 wins, 7 nominations.
 | 2005 | Orchestrations | Jonathan Tunick | nominated |
 | 2005 | Revival (Musical) | Pacific Overtures | nominated |
 | 2005 | Scenic Design (Musical) | Rumi Matsui | nominated |
-| 2005 | Distinguished Revival of a Musical | Pacific Overtures | nominated |
-| 2005 | Outstanding Costume Design | Junko Koshino | nominated |
-| 2005 | Outstanding Revival of a Musical | Pacific Overtures | nominated |
+| 2005 | Drama League | Pacific Overtures | nominated |
+| 2005 | Outer Critics Circle | Junko Koshino | nominated |
+| 2005 | Outer Critics Circle | Pacific Overtures | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

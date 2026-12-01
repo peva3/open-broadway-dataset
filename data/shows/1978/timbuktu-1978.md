@@ -690,7 +690,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
   - id: "playbill-7566-1978-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -705,7 +705,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/timbuktu-mark-hellinger-theatre-vault-0000005786"
   - id: "playbill-7566-1978-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Choreography"
     result: "nominated"
@@ -970,8 +970,8 @@ Awards: 0 wins, 6 nominations.
 | 1978 | Actress (Musical) | Eartha Kitt | nominated |
 | 1978 | Costume Designer | Geoffrey Holder | nominated |
 | 1978 | Revival | Timbuktu! | nominated |
-| 1978 | Outstanding Costume Design | Geoffrey Holder | nominated |
-| 1978 | Outstanding Choreography | Geoffrey Holder | nominated |
+| 1978 | Drama Desk Award | Geoffrey Holder | nominated |
+| 1978 | Drama Desk Award | Geoffrey Holder | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

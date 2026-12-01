@@ -251,7 +251,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-11550-1979-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -266,7 +266,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-golden-pond-new-apollo-theatre-vault-0000001255"
   - id: "playbill-11550-1979-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding New Play"
     result: "nominated"
@@ -281,7 +281,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-golden-pond-new-apollo-theatre-vault-0000001255"
   - id: "playbill-11550-1979-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Set Design"
     result: "nominated"
@@ -296,7 +296,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-golden-pond-new-apollo-theatre-vault-0000001255"
   - id: "playbill-11550-1979-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -311,7 +311,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-golden-pond-new-apollo-theatre-vault-0000001255"
   - id: "playbill-11550-1979-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -495,11 +495,11 @@ Awards: 0 wins, 6 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actress (Play) | Frances Sternhagen | nominated |
-| 1979 | Outstanding Actress in a Play | Frances Sternhagen | nominated |
-| 1979 | Outstanding New Play | On Golden Pond | nominated |
-| 1979 | Outstanding Set Design | Steven Rubin | nominated |
-| 1979 | Outstanding Costume Design | Steven Rubin | nominated |
-| 1979 | Outstanding Actor in a Play | Tom Aldredge | nominated |
+| 1979 | Drama Desk Award | Frances Sternhagen | nominated |
+| 1979 | Drama Desk Award | On Golden Pond | nominated |
+| 1979 | Drama Desk Award | Steven Rubin | nominated |
+| 1979 | Drama Desk Award | Steven Rubin | nominated |
+| 1979 | Drama Desk Award | Tom Aldredge | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

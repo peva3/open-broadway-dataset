@@ -777,7 +777,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-9569-2006-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -792,7 +792,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lestat-palace-theatre-vault-0000009140"
   - id: "playbill-9569-2006-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1118,8 +1118,8 @@ Awards: 0 wins, 4 nominations.
 | --- | --- | --- | --- |
 | 2006 | Actress (Featured Role – Musical) | Carolee Carmello | nominated |
 | 2006 | Costume Design (Musical) | Susan Hilferty | nominated |
-| 2006 | Outstanding Featured Actress in a Musical | Carolee Carmello | nominated |
-| 2006 | Outstanding Actor in a Musical | Hugh Panaro | nominated |
+| 2006 | Drama Desk Award | Carolee Carmello | nominated |
+| 2006 | Outer Critics Circle | Hugh Panaro | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1449,7 +1449,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-3623-2003-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1464,7 +1464,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1479,7 +1479,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1494,7 +1494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1509,7 +1509,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1524,7 +1524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1539,7 +1539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -1554,7 +1554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Sound Design"
     result: "won"
@@ -1569,7 +1569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -1584,7 +1584,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-costume-design-02"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1599,7 +1599,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-costume-design-03"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1614,7 +1614,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1629,7 +1629,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1644,7 +1644,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1659,7 +1659,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
   - id: "playbill-3623-2003-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Set Design"
     result: "won"
@@ -2005,21 +2005,21 @@ Awards: 7 wins, 14 nominations.
 | 2003 | Orchestrations | Nicholas Kitsopoulos | nominated |
 | 2003 | Revival (Musical) | La Bohème | nominated |
 | 2003 | Scenic Designer | Catherine Martin | won |
-| 2003 | Outstanding Actress in a Musical | Wei Huang | nominated |
-| 2003 | Outstanding Director of a Musical | Baz Luhrmann | nominated |
-| 2003 | Outstanding Revival of a Musical | La Bohème | nominated |
-| 2003 | Outstanding Costume Design | Angus Strathie | nominated |
-| 2003 | Outstanding Costume Design | Catherine Martin | nominated |
-| 2003 | Outstanding Lighting Design | Nigel Levings | won |
-| 2003 | Outstanding Set Design for a Musical | Catherine Martin | won |
-| 2003 | Outstanding Sound Design | Acme Sound Partners | won |
-| 2003 | Distinguished Production of a Revival | La Bohème | nominated |
-| 2003 | Outstanding Costume Design | Angus Strathie | nominated |
-| 2003 | Outstanding Costume Design | Catherine Martin | nominated |
-| 2003 | Outstanding Lighting Design | Nigel Levings | won |
-| 2003 | Outstanding Revival of a Musical | La Bohème | nominated |
-| 2003 | Outstanding Director of a Musical | Baz Luhrmann | nominated |
-| 2003 | Outstanding Set Design | Catherine Martin | won |
+| 2003 | Drama Desk Award | Wei Huang | nominated |
+| 2003 | Drama Desk Award | Baz Luhrmann | nominated |
+| 2003 | Drama Desk Award | La Bohème | nominated |
+| 2003 | Drama Desk Award | Angus Strathie | nominated |
+| 2003 | Drama Desk Award | Catherine Martin | nominated |
+| 2003 | Drama Desk Award | Nigel Levings | won |
+| 2003 | Drama Desk Award | Catherine Martin | won |
+| 2003 | Drama Desk Award | Acme Sound Partners | won |
+| 2003 | Drama League | La Bohème | nominated |
+| 2003 | Outer Critics Circle | Angus Strathie | nominated |
+| 2003 | Outer Critics Circle | Catherine Martin | nominated |
+| 2003 | Outer Critics Circle | Nigel Levings | won |
+| 2003 | Outer Critics Circle | La Bohème | nominated |
+| 2003 | Outer Critics Circle | Baz Luhrmann | nominated |
+| 2003 | Outer Critics Circle | Catherine Martin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

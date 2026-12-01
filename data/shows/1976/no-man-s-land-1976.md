@@ -226,7 +226,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-323332-1977-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -241,7 +241,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
   - id: "playbill-323332-1977-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1977
     category: "Unique Theatrical Experience"
     result: "won"
@@ -256,7 +256,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
   - id: "playbill-323332-1977-outstanding-new-play-foreign-00"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -271,7 +271,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
   - id: "playbill-323332-1977-outstanding-new-play-foreign-01"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -286,7 +286,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
   - id: "playbill-323332-1977-outstanding-new-play-foreign-02"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -301,7 +301,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
   - id: "playbill-323332-1977-outstanding-new-play-foreign-03"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -316,7 +316,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
   - id: "playbill-323332-1977-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1977
     category: "Best Play"
     result: "nominated"
@@ -331,7 +331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
   - id: "playbill-323332-1977-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -346,7 +346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
   - id: "playbill-323332-1977-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -526,15 +526,15 @@ Awards: 3 wins, 8 nominations.
 | --- | --- | --- | --- |
 | 1977 | Actor (Play) | Ralph Richardson | nominated |
 | 1977 | Lighting Designer | John Bury | nominated |
-| 1977 | Outstanding Lighting Design | John Bury | nominated |
-| 1977 | Unique Theatrical Experience | John Gielgud | won |
-| 1977 | Outstanding New Play (Foreign) | Frank Milton | nominated |
-| 1977 | Outstanding New Play (Foreign) | Robert Whitehead | nominated |
-| 1977 | Outstanding New Play (Foreign) | Harold Pinter | nominated |
-| 1977 | Outstanding New Play (Foreign) | Roger L. Stevens | nominated |
-| 1977 | Best Play | Harold Pinter | nominated |
-| 1977 | Outstanding Actor in a Play | Ralph Richardson | won |
-| 1977 | Outstanding Actor in a Play | John Gielgud | won |
+| 1977 | Drama Desk Award | John Bury | nominated |
+| 1977 | Drama Desk Award | John Gielgud | won |
+| 1977 | Drama Desk Award | Frank Milton | nominated |
+| 1977 | Drama Desk Award | Robert Whitehead | nominated |
+| 1977 | Drama Desk Award | Harold Pinter | nominated |
+| 1977 | Drama Desk Award | Roger L. Stevens | nominated |
+| 1977 | New York Drama Critics' Circle | Harold Pinter | nominated |
+| 1977 | Outer Critics Circle | Ralph Richardson | won |
+| 1977 | Outer Critics Circle | John Gielgud | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

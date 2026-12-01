@@ -452,7 +452,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-11466-2005-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2005
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -691,7 +691,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actress (Play) | Mary-Louise Parker | nominated |
-| 2005 | Distinguished Revival of a Play | Reckless | nominated |
+| 2005 | Drama League | Reckless | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

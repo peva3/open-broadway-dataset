@@ -368,7 +368,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-11502-2000-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -383,7 +383,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
   - id: "playbill-11502-2000-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -398,7 +398,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
   - id: "playbill-11502-2000-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -413,7 +413,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
   - id: "playbill-11502-2000-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2000
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -428,7 +428,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
   - id: "playbill-11502-2000-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -443,7 +443,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
   - id: "playbill-11502-2000-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Director of a Play"
     result: "won"
@@ -458,7 +458,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
   - id: "playbill-11502-2000-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -473,7 +473,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
   - id: "playbill-11502-2000-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2000
     category: "Theatre World Award"
     result: "won"
@@ -674,14 +674,14 @@ Awards: 6 wins, 6 nominations.
 | 2000 | Actress (Play) | Cherry Jones | nominated |
 | 2000 | Actor (Featured Role – Play) | Roy Dotrice | won |
 | 2000 | Revival (Play) | A Moon for the Misbegotten | nominated |
-| 2000 | Outstanding Actor in a Play | Gabriel Byrne | nominated |
-| 2000 | Outstanding Featured Actor in a Play | Roy Dotrice | won |
-| 2000 | Outstanding Revival of a Play | Eugene O'Neill | nominated |
-| 2000 | Distinguished Production of a Revival | A Moon for the Misbegotten | nominated |
-| 2000 | Outstanding Featured Actor in a Play | Roy Dotrice | won |
-| 2000 | Outstanding Director of a Play | Daniel Sullivan | won |
-| 2000 | Outstanding Revival of a Play | A Moon for the Misbegotten | won |
-| 2000 | Theatre World Award | Gabriel Byrne | won |
+| 2000 | Drama Desk Award | Gabriel Byrne | nominated |
+| 2000 | Drama Desk Award | Roy Dotrice | won |
+| 2000 | Drama Desk Award | Eugene O'Neill | nominated |
+| 2000 | Drama League | A Moon for the Misbegotten | nominated |
+| 2000 | Outer Critics Circle | Roy Dotrice | won |
+| 2000 | Outer Critics Circle | Daniel Sullivan | won |
+| 2000 | Outer Critics Circle | A Moon for the Misbegotten | won |
+| 2000 | Theatre World Awards | Gabriel Byrne | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

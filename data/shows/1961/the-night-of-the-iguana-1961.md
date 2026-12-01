@@ -314,7 +314,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
   - id: "playbill-321413-1962-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1962
     category: "Best American Play"
     result: "won"
@@ -503,7 +503,7 @@ Awards: 2 wins, 2 nominations.
 | 1962 | Actress (Play) | Margaret Leighton | won |
 | 1962 | Play | The Night of the Iguana | nominated |
 | 1962 | Producer (Play) | Charles Bowden and Viola Rubber | nominated |
-| 1962 | Best American Play | Tennessee Williams | won |
+| 1962 | New York Drama Critics' Circle | Tennessee Williams | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

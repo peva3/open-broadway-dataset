@@ -1226,7 +1226,7 @@ synopsis:
   url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
 awards:
   - id: "playbill-332123-2019-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1241,7 +1241,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-puppet-design-00"
-    award: "Outstanding Puppet Design"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Puppet Design"
     result: "nominated"
@@ -1256,7 +1256,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -1271,7 +1271,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-costume-design-for-a-musical-00"
-    award: "Outstanding Costume Design for a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Costume Design for a Musical"
     result: "nominated"
@@ -1286,7 +1286,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -1301,7 +1301,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-scenic-design-for-a-musical-00"
-    award: "Outstanding Scenic Design for a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Scenic Design for a Musical"
     result: "nominated"
@@ -1316,7 +1316,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -1331,7 +1331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-projection-design-01"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -1346,7 +1346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1361,7 +1361,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1376,7 +1376,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1391,7 +1391,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1406,7 +1406,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1421,7 +1421,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -1436,7 +1436,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -1451,7 +1451,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1466,7 +1466,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1481,7 +1481,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-projection-design-02"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -1496,7 +1496,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Scenic Design"
     result: "won"
@@ -1511,7 +1511,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
   - id: "playbill-332123-2019-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2019
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1808,26 +1808,26 @@ Awards: 3 wins, 17 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2019 | Outstanding Female Dancer in a Broadway Show | Leslie Rodriguez Kritzer | nominated |
-| 2019 | Outstanding Puppet Design | Michael Curry | nominated |
-| 2019 | Outstanding Wig and Hair Design | Charles G. LaPointe | nominated |
-| 2019 | Outstanding Costume Design for a Musical | William Ivey Long | nominated |
-| 2019 | Outstanding Set Design for a Musical | David Korins | won |
-| 2019 | Outstanding Scenic Design for a Musical | Beetlejuice | nominated |
-| 2019 | Outstanding Projection Design | Peter Nigrini | nominated |
-| 2019 | Outstanding Projection Design | Peter Nigrini | nominated |
-| 2019 | Outstanding Book of a Musical | Scott Brown | nominated |
-| 2019 | Outstanding Book of a Musical | Anthony King | nominated |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Eddie Perfect | nominated |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Scott Brown | nominated |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Anthony King | nominated |
-| 2019 | Distinguished Performance | Alex Brightman | nominated |
-| 2019 | Distinguished Performance | Leslie Rodriguez Kritzer | nominated |
-| 2019 | Outstanding Costume Design | William Ivey Long | nominated |
-| 2019 | Outstanding Featured Actress in a Musical | Leslie Rodriguez Kritzer | nominated |
-| 2019 | Outstanding Projection Design | Peter Nigrini | nominated |
-| 2019 | Outstanding Scenic Design | David Korins | won |
-| 2019 | Outstanding Debut Performance | Sophia Anne Caruso | won |
+| 2019 | Chita Rivera Awards | Leslie Rodriguez Kritzer | nominated |
+| 2019 | Drama Desk Award | Michael Curry | nominated |
+| 2019 | Drama Desk Award | Charles G. LaPointe | nominated |
+| 2019 | Drama Desk Award | William Ivey Long | nominated |
+| 2019 | Drama Desk Award | David Korins | won |
+| 2019 | Drama Desk Award | Beetlejuice | nominated |
+| 2019 | Drama Desk Award | Peter Nigrini | nominated |
+| 2019 | Drama Desk Award | Peter Nigrini | nominated |
+| 2019 | Drama Desk Award | Scott Brown | nominated |
+| 2019 | Drama Desk Award | Anthony King | nominated |
+| 2019 | Drama League | Eddie Perfect | nominated |
+| 2019 | Drama League | Scott Brown | nominated |
+| 2019 | Drama League | Anthony King | nominated |
+| 2019 | Drama League | Alex Brightman | nominated |
+| 2019 | Drama League | Leslie Rodriguez Kritzer | nominated |
+| 2019 | Outer Critics Circle | William Ivey Long | nominated |
+| 2019 | Outer Critics Circle | Leslie Rodriguez Kritzer | nominated |
+| 2019 | Outer Critics Circle | Peter Nigrini | nominated |
+| 2019 | Outer Critics Circle | David Korins | won |
+| 2019 | Theatre World Awards | Sophia Anne Caruso | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

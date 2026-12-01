@@ -476,7 +476,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-11458-2005-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -491,7 +491,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gem-of-the-ocean-walter-kerr-theatre-vault-0000010038"
   - id: "playbill-11458-2005-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -506,7 +506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gem-of-the-ocean-walter-kerr-theatre-vault-0000010038"
   - id: "playbill-11458-2005-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -742,9 +742,9 @@ Awards: 0 wins, 8 nominations.
 | 2005 | Lighting Design (Play) | Donald Holder | nominated |
 | 2005 | Play | Gem of the Ocean | nominated |
 | 2005 | Scenic Design (Play) | David Gallo | nominated |
-| 2005 | Outstanding Lighting Design | Donald Holder | nominated |
-| 2005 | Outstanding Lighting Design | Donald Holder | nominated |
-| 2005 | Outstanding New Broadway Play | Gem of the Ocean | nominated |
+| 2005 | Drama Desk Award | Donald Holder | nominated |
+| 2005 | Outer Critics Circle | Donald Holder | nominated |
+| 2005 | Outer Critics Circle | Gem of the Ocean | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

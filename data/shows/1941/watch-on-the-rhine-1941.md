@@ -216,7 +216,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322620-1941-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1941
     category: "Best American Play"
     result: "won"
@@ -385,7 +385,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1941 | Best American Play | Lillian Hellman | won |
+| 1941 | New York Drama Critics' Circle | Lillian Hellman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

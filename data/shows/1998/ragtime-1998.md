@@ -2245,7 +2245,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-6826-1998-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2260,7 +2260,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2275,7 +2275,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2290,7 +2290,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2305,7 +2305,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2320,7 +2320,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2335,7 +2335,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2350,7 +2350,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -2365,7 +2365,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Orchestrations"
     result: "won"
@@ -2380,7 +2380,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Musical"
     result: "won"
@@ -2395,7 +2395,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2410,7 +2410,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -2425,7 +2425,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -2440,7 +2440,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-set-design-for-a-musical-01"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -2455,7 +2455,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Music"
     result: "won"
@@ -2470,7 +2470,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Lyrics"
     result: "won"
@@ -2485,7 +2485,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -2500,7 +2500,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Drama League"
     year: 1998
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -2515,7 +2515,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1998
     category: "Best Musical"
     result: "nominated"
@@ -2530,7 +2530,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1998
     category: "Best Musical"
     result: "nominated"
@@ -2545,7 +2545,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1998
     category: "Best Musical"
     result: "nominated"
@@ -2560,7 +2560,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2575,7 +2575,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -2590,7 +2590,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2605,7 +2605,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-new-broadway-musical-01"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -2620,7 +2620,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2635,7 +2635,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-actor-in-a-musical-02"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2650,7 +2650,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -2665,7 +2665,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-lighting-design-02"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2680,7 +2680,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-lighting-design-03"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2695,7 +2695,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -2710,7 +2710,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Set Design"
     result: "nominated"
@@ -2725,7 +2725,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
   - id: "playbill-6826-1998-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1998
     category: "Theatre World Award"
     result: "won"
@@ -3195,39 +3195,39 @@ Awards: 14 wins, 32 nominations.
 | 1998 | Orchestrations | William David Brohn | won |
 | 1998 | Original Musical Score | Ragtime | won |
 | 1998 | Scenic Designer | Eugene Lee | nominated |
-| 1998 | Outstanding Lighting Design | Jules Fisher | nominated |
-| 1998 | Outstanding Lighting Design | Peggy Eisenhauer | nominated |
-| 1998 | Outstanding Director of a Musical | Frank Galati | nominated |
-| 1998 | Outstanding Choreography | Graciela Daniele | nominated |
-| 1998 | Outstanding Actress in a Musical | Marin Mazzie | nominated |
-| 1998 | Outstanding Actor in a Musical | Brian Stokes Mitchell | nominated |
-| 1998 | Outstanding Actor in a Musical | Peter Friedman | nominated |
-| 1998 | Outstanding Book of a Musical | Terrence McNally | won |
-| 1998 | Outstanding Orchestrations | William David Brohn | won |
-| 1998 | Outstanding Musical | Ragtime | won |
-| 1998 | Outstanding Featured Actor in a Musical | Steven Sutcliffe | nominated |
-| 1998 | Outstanding Costume Design | Santo Loquasto | nominated |
-| 1998 | Outstanding Set Design for a Musical | Wendall K. Harrington | nominated |
-| 1998 | Outstanding Set Design for a Musical | Eugene Lee | nominated |
-| 1998 | Outstanding Music | Stephen Flaherty | won |
-| 1998 | Outstanding Lyrics | Lynn Ahrens | won |
-| 1998 | Distinguished Production of a Musical | Ragtime | won |
-| 1998 | Outstanding New Broadway Musical | Ragtime | won |
-| 1998 | Best Musical | Lynn Ahrens | nominated |
-| 1998 | Best Musical | Stephen Flaherty | nominated |
-| 1998 | Best Musical | Terrence McNally | nominated |
-| 1998 | Outstanding Director of a Musical | Frank Galati | nominated |
-| 1998 | Outstanding Costume Design | Santo Loquasto | nominated |
-| 1998 | Outstanding Choreography | Graciela Daniele | nominated |
-| 1998 | Outstanding New Broadway Musical | Ragtime | won |
-| 1998 | Outstanding Actress in a Musical | Marin Mazzie | nominated |
-| 1998 | Outstanding Actor in a Musical | Brian Stokes Mitchell | nominated |
-| 1998 | Outstanding Featured Actor in a Musical | Peter Friedman | won |
-| 1998 | Outstanding Lighting Design | Jules Fisher | nominated |
-| 1998 | Outstanding Lighting Design | Peggy Eisenhauer | nominated |
-| 1998 | Outstanding Featured Actress in a Musical | Audra McDonald | nominated |
-| 1998 | Outstanding Set Design | Eugene Lee | nominated |
-| 1998 | Theatre World Award | Steven Sutcliffe | won |
+| 1998 | Drama Desk Award | Jules Fisher | nominated |
+| 1998 | Drama Desk Award | Peggy Eisenhauer | nominated |
+| 1998 | Drama Desk Award | Frank Galati | nominated |
+| 1998 | Drama Desk Award | Graciela Daniele | nominated |
+| 1998 | Drama Desk Award | Marin Mazzie | nominated |
+| 1998 | Drama Desk Award | Brian Stokes Mitchell | nominated |
+| 1998 | Drama Desk Award | Peter Friedman | nominated |
+| 1998 | Drama Desk Award | Terrence McNally | won |
+| 1998 | Drama Desk Award | William David Brohn | won |
+| 1998 | Drama Desk Award | Ragtime | won |
+| 1998 | Drama Desk Award | Steven Sutcliffe | nominated |
+| 1998 | Drama Desk Award | Santo Loquasto | nominated |
+| 1998 | Drama Desk Award | Wendall K. Harrington | nominated |
+| 1998 | Drama Desk Award | Eugene Lee | nominated |
+| 1998 | Drama Desk Award | Stephen Flaherty | won |
+| 1998 | Drama Desk Award | Lynn Ahrens | won |
+| 1998 | Drama League | Ragtime | won |
+| 1998 | Drama League | Ragtime | won |
+| 1998 | New York Drama Critics' Circle | Lynn Ahrens | nominated |
+| 1998 | New York Drama Critics' Circle | Stephen Flaherty | nominated |
+| 1998 | New York Drama Critics' Circle | Terrence McNally | nominated |
+| 1998 | Outer Critics Circle | Frank Galati | nominated |
+| 1998 | Outer Critics Circle | Santo Loquasto | nominated |
+| 1998 | Outer Critics Circle | Graciela Daniele | nominated |
+| 1998 | Outer Critics Circle | Ragtime | won |
+| 1998 | Outer Critics Circle | Marin Mazzie | nominated |
+| 1998 | Outer Critics Circle | Brian Stokes Mitchell | nominated |
+| 1998 | Outer Critics Circle | Peter Friedman | won |
+| 1998 | Outer Critics Circle | Jules Fisher | nominated |
+| 1998 | Outer Critics Circle | Peggy Eisenhauer | nominated |
+| 1998 | Outer Critics Circle | Audra McDonald | nominated |
+| 1998 | Outer Critics Circle | Eugene Lee | nominated |
+| 1998 | Theatre World Awards | Steven Sutcliffe | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

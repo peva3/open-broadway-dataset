@@ -889,7 +889,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-7660-1972-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -904,7 +904,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
   - id: "playbill-7660-1972-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -919,7 +919,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
   - id: "playbill-7660-1972-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Lyrics"
     result: "won"
@@ -934,7 +934,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
   - id: "playbill-7660-1972-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Costume Design"
     result: "won"
@@ -949,7 +949,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
   - id: "playbill-7660-1972-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Music"
     result: "won"
@@ -964,7 +964,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
   - id: "playbill-7660-1972-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -979,7 +979,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
   - id: "playbill-7660-1972-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -994,7 +994,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
   - id: "playbill-7660-1972-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Director"
     result: "won"
@@ -1009,7 +1009,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
   - id: "playbill-7660-1972-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Choreography"
     result: "won"
@@ -1024,7 +1024,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
   - id: "playbill-7660-1972-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1972
     category: "Best Musical"
     result: "won"
@@ -1039,7 +1039,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
   - id: "playbill-7660-1972-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1972
     category: "Best Musical"
     result: "won"
@@ -1054,7 +1054,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
   - id: "playbill-7660-1972-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1972
     category: "Theatre World Award"
     result: "won"
@@ -1372,18 +1372,18 @@ Awards: 13 wins, 4 nominations.
 | 1972 | Book (Musical) | Two Gentlemen of Verona | won |
 | 1972 | Choreographer | Jean Erdman | nominated |
 | 1972 | Original Musical Score | Two Gentlemen of Verona | nominated |
-| 1972 | Outstanding Performance | Jonelle Allen | won |
-| 1972 | Outstanding Performance | Raúl Juliá | won |
-| 1972 | Outstanding Lyrics | John Guare | won |
-| 1972 | Outstanding Costume Design | Theoni V. Aldredge | won |
-| 1972 | Outstanding Music | Galt MacDermot | won |
-| 1972 | Outstanding Book of a Musical | John Guare | won |
-| 1972 | Outstanding Book of a Musical | Mel Shapiro | won |
-| 1972 | Outstanding Director | Mel Shapiro | won |
-| 1972 | Outstanding Choreography | Jean Erdman | won |
-| 1972 | Best Musical | Galt MacDermot | won |
-| 1972 | Best Musical | John Guare | won |
-| 1972 | Theatre World Award | Jonelle Allen | won |
+| 1972 | Drama Desk Award | Jonelle Allen | won |
+| 1972 | Drama Desk Award | Raúl Juliá | won |
+| 1972 | Drama Desk Award | John Guare | won |
+| 1972 | Drama Desk Award | Theoni V. Aldredge | won |
+| 1972 | Drama Desk Award | Galt MacDermot | won |
+| 1972 | Drama Desk Award | John Guare | won |
+| 1972 | Drama Desk Award | Mel Shapiro | won |
+| 1972 | Drama Desk Award | Mel Shapiro | won |
+| 1972 | Drama Desk Award | Jean Erdman | won |
+| 1972 | New York Drama Critics' Circle | Galt MacDermot | won |
+| 1972 | New York Drama Critics' Circle | John Guare | won |
+| 1972 | Theatre World Awards | Jonelle Allen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

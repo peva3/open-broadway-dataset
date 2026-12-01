@@ -705,7 +705,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-3800-1981-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -957,7 +957,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1981 | Actor (Featured Role – Musical) | Paxton Whitehead | nominated |
 | 1981 | Revival | Camelot | nominated |
-| 1981 | Outstanding Featured Actor in a Musical | Paxton Whitehead | nominated |
+| 1981 | Drama Desk Award | Paxton Whitehead | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

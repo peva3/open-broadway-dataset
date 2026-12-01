@@ -457,7 +457,7 @@ synopsis:
   url: "https://playbill.com/production/romeo-and-juliet-broadway-circle-in-the-square-theatre-2024"
 awards:
   - id: "playbill-pb-romeoandjuliet-2024-09-29-2025-outstanding-fight-choreography-00"
-    award: "Outstanding Fight Choreography"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Fight Choreography"
     result: "nominated"
@@ -472,7 +472,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/romeo-and-juliet-broadway-circle-in-the-square-theatre-2024"
   - id: "playbill-pb-romeoandjuliet-2024-09-29-2025-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -487,7 +487,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/romeo-and-juliet-broadway-circle-in-the-square-theatre-2024"
   - id: "playbill-pb-romeoandjuliet-2024-09-29-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -502,7 +502,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/romeo-and-juliet-broadway-circle-in-the-square-theatre-2024"
   - id: "playbill-pb-romeoandjuliet-2024-09-29-2025-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -517,7 +517,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/romeo-and-juliet-broadway-circle-in-the-square-theatre-2024"
   - id: "playbill-pb-romeoandjuliet-2024-09-29-2025-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -532,7 +532,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/romeo-and-juliet-broadway-circle-in-the-square-theatre-2024"
   - id: "playbill-pb-romeoandjuliet-2024-09-29-2025-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2025
     category: "Outstanding Debut Performance"
     result: "won"
@@ -738,12 +738,12 @@ Awards: 1 win, 5 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2025 | Outstanding Fight Choreography | Drew Leary | nominated |
-| 2025 | Outstanding Revival of a Play | Romeo and Juliet | nominated |
-| 2025 | Distinguished Performance | Kit Connor | nominated |
-| 2025 | Outstanding Revival of a Play | Romeo and Juliet | nominated |
-| 2025 | Outstanding Lead Performer in a Broadway Play | Kit Connor | nominated |
-| 2025 | Outstanding Debut Performance | Kit Connor | won |
+| 2025 | Drama Desk Award | Drew Leary | nominated |
+| 2025 | Drama League | Romeo and Juliet | nominated |
+| 2025 | Drama League | Kit Connor | nominated |
+| 2025 | Outer Critics Circle | Romeo and Juliet | nominated |
+| 2025 | Outer Critics Circle | Kit Connor | nominated |
+| 2025 | Theatre World Awards | Kit Connor | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

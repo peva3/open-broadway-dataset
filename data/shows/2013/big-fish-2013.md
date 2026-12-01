@@ -898,7 +898,7 @@ synopsis:
   url: "https://playbill.com/productions/big-fish-neil-simon-theatre-vault-0000013997"
 awards:
   - id: "playbill-330111-2014-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -913,7 +913,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/big-fish-neil-simon-theatre-vault-0000013997"
   - id: "playbill-330111-2014-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -928,7 +928,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/big-fish-neil-simon-theatre-vault-0000013997"
   - id: "playbill-330111-2014-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -943,7 +943,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/big-fish-neil-simon-theatre-vault-0000013997"
   - id: "playbill-330111-2014-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Music"
     result: "nominated"
@@ -958,7 +958,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/big-fish-neil-simon-theatre-vault-0000013997"
   - id: "playbill-330111-2014-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1290,11 +1290,11 @@ Awards: 0 wins, 5 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2014 | Outstanding Choreographer in a Broadway Show | Susan Stroman | nominated |
-| 2014 | Outstanding Female Dancer in a Broadway Show | Krystal Joy Brown | nominated |
-| 2014 | Outstanding Orchestrations | Larry Hochman | nominated |
-| 2014 | Outstanding Music | Andrew Lippa | nominated |
-| 2014 | Outstanding Featured Actor in a Musical | Bobby Steggert | nominated |
+| 2014 | Astaire Awards | Susan Stroman | nominated |
+| 2014 | Astaire Awards | Krystal Joy Brown | nominated |
+| 2014 | Drama Desk Award | Larry Hochman | nominated |
+| 2014 | Drama Desk Award | Andrew Lippa | nominated |
+| 2014 | Drama Desk Award | Bobby Steggert | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

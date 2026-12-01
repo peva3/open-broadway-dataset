@@ -190,7 +190,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323778-1983-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -366,7 +366,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1983 | Outstanding Featured Actress in a Play | Kate McGregor-Stewart | nominated |
+| 1983 | Drama Desk Award | Kate McGregor-Stewart | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

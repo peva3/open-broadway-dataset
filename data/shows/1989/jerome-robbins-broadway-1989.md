@@ -2315,7 +2315,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-5313-1989-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2330,7 +2330,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
   - id: "playbill-5313-1989-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2345,7 +2345,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
   - id: "playbill-5313-1989-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Lighting Design"
     result: "won"
@@ -2360,7 +2360,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
   - id: "playbill-5313-1989-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2375,7 +2375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
   - id: "playbill-5313-1989-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -2390,7 +2390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
   - id: "playbill-5313-1989-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Musical"
     result: "won"
@@ -2405,7 +2405,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
   - id: "playbill-5313-1989-outstanding-actor-in-a-musical-02"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1989
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -2420,7 +2420,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
   - id: "playbill-5313-1989-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1989
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -2966,14 +2966,14 @@ Awards: 11 wins, 7 nominations.
 | 1989 | Director (Musical) | Jerome Robbins | won |
 | 1989 | Lighting Designer | Jennifer Tipton | won |
 | 1989 | Musical | Jerome Robbins' Broadway | won |
-| 1989 | Outstanding Actor in a Musical | Scott Wise | nominated |
-| 1989 | Outstanding Actress in a Musical | Faith Prince | nominated |
-| 1989 | Outstanding Lighting Design | Jennifer Tipton | won |
-| 1989 | Outstanding Actress in a Musical | Debbie Gravitte | nominated |
-| 1989 | Outstanding Actor in a Musical | Jason Alexander | won |
-| 1989 | Outstanding Musical | Jerome Robbins' Broadway | won |
-| 1989 | Outstanding Actor in a Musical | Jason Alexander | won |
-| 1989 | Outstanding New Broadway Musical | Jerome Robbins' Broadway | won |
+| 1989 | Drama Desk Award | Scott Wise | nominated |
+| 1989 | Drama Desk Award | Faith Prince | nominated |
+| 1989 | Drama Desk Award | Jennifer Tipton | won |
+| 1989 | Drama Desk Award | Debbie Gravitte | nominated |
+| 1989 | Drama Desk Award | Jason Alexander | won |
+| 1989 | Drama Desk Award | Jerome Robbins' Broadway | won |
+| 1989 | Outer Critics Circle | Jason Alexander | won |
+| 1989 | Outer Critics Circle | Jerome Robbins' Broadway | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

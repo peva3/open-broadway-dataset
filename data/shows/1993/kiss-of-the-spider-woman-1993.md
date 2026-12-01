@@ -1507,7 +1507,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-5475-1993-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1522,7 +1522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
   - id: "playbill-5475-1993-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Music"
     result: "won"
@@ -1537,7 +1537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
   - id: "playbill-5475-1993-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Costume Design"
     result: "won"
@@ -1552,7 +1552,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
   - id: "playbill-5475-1993-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1567,7 +1567,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
   - id: "playbill-5475-1993-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Musical"
     result: "won"
@@ -1582,7 +1582,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
   - id: "playbill-5475-1993-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1597,7 +1597,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
   - id: "playbill-5475-1993-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1993
     category: "Best Musical"
     result: "won"
@@ -1612,7 +1612,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
   - id: "playbill-5475-1993-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1993
     category: "Best Musical"
     result: "won"
@@ -1627,7 +1627,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
   - id: "playbill-5475-1993-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1993
     category: "Best Musical"
     result: "won"
@@ -1642,7 +1642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
   - id: "playbill-5475-1994-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1657,7 +1657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
   - id: "playbill-5475-1994-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1672,7 +1672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
   - id: "playbill-5475-1995-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1995
     category: "Theatre World Award"
     result: "won"
@@ -1687,7 +1687,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
   - id: "playbill-5475-1993-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1993
     category: "Theatre World Award"
     result: "won"
@@ -2046,19 +2046,19 @@ Awards: 19 wins, 6 nominations.
 | 1993 | Original Musical Score | Kiss of the Spider Woman--The Musical | won |
 | 1993 | Original Musical Score | Kiss of the Spider Woman--The Musical | nominated |
 | 1993 | Scenic Designer | Jerome Sirlin | nominated |
-| 1993 | Outstanding Actor in a Musical | Brent Carver | won |
-| 1993 | Outstanding Music | John Kander | won |
-| 1993 | Outstanding Costume Design | Florence Klotz | won |
-| 1993 | Outstanding Set Design | Jerome Sirlin | nominated |
-| 1993 | Outstanding Musical | Kiss of the Spider Woman | won |
-| 1993 | Outstanding Actress in a Musical | Chita Rivera | won |
-| 1993 | Best Musical | John Kander | won |
-| 1993 | Best Musical | Fred Ebb | won |
-| 1993 | Best Musical | Terrence McNally | won |
-| 1994 | Outstanding Actress in a Musical | Chita Rivera | won |
-| 1994 | Outstanding New Broadway Musical | Kiss of the Spider Woman | won |
-| 1995 | Theatre World Award | Vanessa Williams | won |
-| 1993 | Theatre World Award | Brent Carver | won |
+| 1993 | Drama Desk Award | Brent Carver | won |
+| 1993 | Drama Desk Award | John Kander | won |
+| 1993 | Drama Desk Award | Florence Klotz | won |
+| 1993 | Drama Desk Award | Jerome Sirlin | nominated |
+| 1993 | Drama Desk Award | Kiss of the Spider Woman | won |
+| 1993 | Drama Desk Award | Chita Rivera | won |
+| 1993 | New York Drama Critics' Circle | John Kander | won |
+| 1993 | New York Drama Critics' Circle | Fred Ebb | won |
+| 1993 | New York Drama Critics' Circle | Terrence McNally | won |
+| 1994 | Outer Critics Circle | Chita Rivera | won |
+| 1994 | Outer Critics Circle | Kiss of the Spider Woman | won |
+| 1995 | Theatre World Awards | Vanessa Williams | won |
+| 1993 | Theatre World Awards | Brent Carver | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

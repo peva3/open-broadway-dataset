@@ -682,7 +682,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329807-2011-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -963,7 +963,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2011 | Book (Musical) | Alex Timbers | nominated |
 | 2011 | Scenic Design (Musical) | Donyale Werle | nominated |
-| 2011 | Outstanding Choreographer in a Broadway Show | Danny Mefford | nominated |
+| 2011 | Astaire Awards | Danny Mefford | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

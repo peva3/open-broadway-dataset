@@ -573,7 +573,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-311892-2009-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -588,7 +588,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
   - id: "playbill-311892-2009-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -603,7 +603,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
   - id: "playbill-311892-2009-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -618,7 +618,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
   - id: "playbill-311892-2009-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -633,7 +633,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
   - id: "playbill-311892-2009-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -648,7 +648,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
   - id: "playbill-311892-2009-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Set Design"
     result: "nominated"
@@ -663,7 +663,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
   - id: "playbill-311892-2009-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -678,7 +678,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
   - id: "playbill-311892-2009-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -693,7 +693,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
   - id: "playbill-311892-2009-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -708,7 +708,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
   - id: "playbill-311892-2009-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2009
     category: "Theatre World Award"
     result: "won"
@@ -961,16 +961,16 @@ Awards: 2 wins, 13 nominations.
 | 2009 | Lighting Design (Play) | David Lander | nominated |
 | 2009 | Play | 33 Variations | nominated |
 | 2009 | Scenic Design (Play) | Derek McLane | won |
-| 2009 | Outstanding Set Design for a Play | Derek McLane | nominated |
-| 2009 | Outstanding Sound Design | André Pluess | nominated |
-| 2009 | Outstanding Actress in a Play | Jane Fonda | nominated |
-| 2009 | Distinguished Production of a Play | 33 Variations | nominated |
-| 2009 | Outstanding Lighting Design | David Lander | nominated |
-| 2009 | Outstanding Set Design | Derek McLane | nominated |
-| 2009 | Outstanding New Broadway Play | 33 Variations | nominated |
-| 2009 | Outstanding Featured Actor in a Play | Zach Grenier | nominated |
-| 2009 | Outstanding Director of a Play | Moisés Kaufman | nominated |
-| 2009 | Theatre World Award | Colin Hanks | won |
+| 2009 | Drama Desk Award | Derek McLane | nominated |
+| 2009 | Drama Desk Award | André Pluess | nominated |
+| 2009 | Drama Desk Award | Jane Fonda | nominated |
+| 2009 | Drama League | 33 Variations | nominated |
+| 2009 | Outer Critics Circle | David Lander | nominated |
+| 2009 | Outer Critics Circle | Derek McLane | nominated |
+| 2009 | Outer Critics Circle | 33 Variations | nominated |
+| 2009 | Outer Critics Circle | Zach Grenier | nominated |
+| 2009 | Outer Critics Circle | Moisés Kaufman | nominated |
+| 2009 | Theatre World Awards | Colin Hanks | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

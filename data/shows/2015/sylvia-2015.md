@@ -330,7 +330,7 @@ synopsis:
   url: "https://playbill.com/productions/sylvia-cort-theatre-vault-0000014131"
 awards:
   - id: "playbill-331280-2016-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -526,7 +526,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2016 | Outstanding Featured Actor in a Play | Robert Sella | nominated |
+| 2016 | Outer Critics Circle | Robert Sella | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1095,7 +1095,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-10006-2006-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1110,7 +1110,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
   - id: "playbill-10006-2006-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Music"
     result: "nominated"
@@ -1125,7 +1125,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
   - id: "playbill-10006-2006-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1140,7 +1140,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
   - id: "playbill-10006-2006-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1155,7 +1155,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
   - id: "playbill-10006-2006-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1170,7 +1170,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
   - id: "playbill-10006-2006-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1185,7 +1185,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
   - id: "playbill-10006-2006-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Musical"
     result: "nominated"
@@ -1200,7 +1200,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
   - id: "playbill-10006-2006-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1215,7 +1215,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
   - id: "playbill-10006-2006-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2006
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1545,15 +1545,15 @@ Awards: 0 wins, 14 nominations.
 | 2006 | Choreographer | Rob Ashford | nominated |
 | 2006 | Musical | The Wedding Singer | nominated |
 | 2006 | Original Musical Score | The Wedding Singer | nominated |
-| 2006 | Outstanding Set Design for a Musical | Scott Pask | nominated |
-| 2006 | Outstanding Music | Matthew Sklar | nominated |
-| 2006 | Outstanding Lyrics | Chad Beguelin | nominated |
-| 2006 | Outstanding Featured Actress in a Musical | Amy Spanger | nominated |
-| 2006 | Outstanding Costume Design | Gregory Gale | nominated |
-| 2006 | Outstanding Actor in a Musical | Stephen Lynch | nominated |
-| 2006 | Outstanding Musical | The Wedding Singer | nominated |
-| 2006 | Outstanding Choreography | Rob Ashford | nominated |
-| 2006 | Distinguished Production of a Musical | The Wedding Singer | nominated |
+| 2006 | Drama Desk Award | Scott Pask | nominated |
+| 2006 | Drama Desk Award | Matthew Sklar | nominated |
+| 2006 | Drama Desk Award | Chad Beguelin | nominated |
+| 2006 | Drama Desk Award | Amy Spanger | nominated |
+| 2006 | Drama Desk Award | Gregory Gale | nominated |
+| 2006 | Drama Desk Award | Stephen Lynch | nominated |
+| 2006 | Drama Desk Award | The Wedding Singer | nominated |
+| 2006 | Drama Desk Award | Rob Ashford | nominated |
+| 2006 | Drama League | The Wedding Singer | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

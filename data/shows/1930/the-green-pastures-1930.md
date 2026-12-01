@@ -880,7 +880,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2173-1930-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1930
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1146,7 +1146,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1930 | Pulitzer Prize for Drama | Marc Connelly | won |
+| 1930 | Pulitzer Prize | Marc Connelly | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

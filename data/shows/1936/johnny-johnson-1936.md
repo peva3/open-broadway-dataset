@@ -499,7 +499,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2321-1937-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1937
     category: "Best American Play"
     result: "nominated"
@@ -714,7 +714,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1937 | Best American Play | Paul Green | nominated |
+| 1937 | New York Drama Critics' Circle | Paul Green | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

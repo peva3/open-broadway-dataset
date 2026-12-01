@@ -374,7 +374,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-332190-2018-outstanding-production-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -389,7 +389,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/meteorshoweropening"
   - id: "playbill-332190-2018-outstanding-production-of-a-broadway-or-off-broadway-play-01"
-    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -404,7 +404,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/meteorshoweropening"
   - id: "playbill-332190-2018-outstanding-production-of-a-broadway-or-off-broadway-play-02"
-    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -419,7 +419,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/meteorshoweropening"
   - id: "playbill-332190-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -434,7 +434,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/meteorshoweropening"
   - id: "playbill-332190-2018-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -636,11 +636,11 @@ Awards: 0 wins, 6 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actress (Play) | Amy Schumer | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Play | Joey Parnes | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Play | Jerry Zaks | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Play | Steve Martin | nominated |
-| 2018 | Distinguished Performance | Laura Benanti | nominated |
-| 2018 | Distinguished Performance | Amy Schumer | nominated |
+| 2018 | Drama League | Joey Parnes | nominated |
+| 2018 | Drama League | Jerry Zaks | nominated |
+| 2018 | Drama League | Steve Martin | nominated |
+| 2018 | Drama League | Laura Benanti | nominated |
+| 2018 | Drama League | Amy Schumer | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

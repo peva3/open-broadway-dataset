@@ -444,7 +444,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
   - id: "playbill-324346-1986-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Revival"
     result: "nominated"
@@ -459,7 +459,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-iceman-cometh-lunt-fontanne-theatre-vault-0000005034"
   - id: "playbill-324346-1986-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -474,7 +474,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-iceman-cometh-lunt-fontanne-theatre-vault-0000005034"
   - id: "playbill-324346-1986-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -696,9 +696,9 @@ Awards: 0 wins, 7 nominations.
 | 1986 | Lighting Designer | Thomas R. Skelton | nominated |
 | 1986 | Revival | The Iceman Cometh | nominated |
 | 1986 | Scenic Designer | Ben Edwards | nominated |
-| 1986 | Outstanding Revival | The Iceman Cometh | nominated |
-| 1986 | Outstanding Costume Design | Jane Greenwood | nominated |
-| 1986 | Outstanding Featured Actor in a Play | Donald Moffat | nominated |
+| 1986 | Drama Desk Award | The Iceman Cometh | nominated |
+| 1986 | Drama Desk Award | Jane Greenwood | nominated |
+| 1986 | Drama Desk Award | Donald Moffat | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

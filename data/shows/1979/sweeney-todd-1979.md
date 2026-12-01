@@ -811,7 +811,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-7400-1979-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Choreography"
     result: "nominated"
@@ -826,7 +826,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -841,7 +841,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -856,7 +856,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -871,7 +871,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -886,7 +886,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Lyrics"
     result: "won"
@@ -901,7 +901,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Music"
     result: "won"
@@ -916,7 +916,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Set Design"
     result: "nominated"
@@ -931,7 +931,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -946,7 +946,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Musical"
     result: "won"
@@ -961,7 +961,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -976,7 +976,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -991,7 +991,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1006,7 +1006,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1979
     category: "Best Musical"
     result: "won"
@@ -1021,7 +1021,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1979
     category: "Best Musical"
     result: "won"
@@ -1036,7 +1036,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1979
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1051,7 +1051,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1979
     category: "Theatre World Award"
     result: "won"
@@ -1066,7 +1066,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
   - id: "playbill-7400-1979-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1979
     category: "Theatre World Award"
     result: "won"
@@ -1364,24 +1364,24 @@ Awards: 22 wins, 5 nominations.
 | 1979 | Musical | Sweeney Todd | won |
 | 1979 | Original Musical Score | Sweeney Todd | won |
 | 1979 | Scenic Designer | Eugene Lee | won |
-| 1979 | Outstanding Choreography | Larry Fuller | nominated |
-| 1979 | Outstanding Costume Design | Franne Lee | nominated |
-| 1979 | Outstanding Featured Actor in a Musical | Ken Jennings | won |
-| 1979 | Outstanding Featured Actress in a Musical | Merle Louise | won |
-| 1979 | Outstanding Lighting Design | Ken Billington | nominated |
-| 1979 | Outstanding Lyrics | Stephen Sondheim | won |
-| 1979 | Outstanding Music | Stephen Sondheim | won |
-| 1979 | Outstanding Set Design | Eugene Lee | nominated |
-| 1979 | Outstanding Book of a Musical | Hugh Wheeler | won |
-| 1979 | Outstanding Musical | Sweeney Todd | won |
-| 1979 | Outstanding Actor in a Musical | Len Cariou | won |
-| 1979 | Outstanding Actress in a Musical | Angela Lansbury | won |
-| 1979 | Outstanding Director of a Musical | Harold Prince | won |
-| 1979 | Best Musical | Stephen Sondheim | won |
-| 1979 | Best Musical | Hugh Wheeler | won |
-| 1979 | Outstanding New Broadway Musical | Sweeney Todd | won |
-| 1979 | Theatre World Award | Sarah Rice | won |
-| 1979 | Theatre World Award | Ken Jennings | won |
+| 1979 | Drama Desk Award | Larry Fuller | nominated |
+| 1979 | Drama Desk Award | Franne Lee | nominated |
+| 1979 | Drama Desk Award | Ken Jennings | won |
+| 1979 | Drama Desk Award | Merle Louise | won |
+| 1979 | Drama Desk Award | Ken Billington | nominated |
+| 1979 | Drama Desk Award | Stephen Sondheim | won |
+| 1979 | Drama Desk Award | Stephen Sondheim | won |
+| 1979 | Drama Desk Award | Eugene Lee | nominated |
+| 1979 | Drama Desk Award | Hugh Wheeler | won |
+| 1979 | Drama Desk Award | Sweeney Todd | won |
+| 1979 | Drama Desk Award | Len Cariou | won |
+| 1979 | Drama Desk Award | Angela Lansbury | won |
+| 1979 | Drama Desk Award | Harold Prince | won |
+| 1979 | New York Drama Critics' Circle | Stephen Sondheim | won |
+| 1979 | New York Drama Critics' Circle | Hugh Wheeler | won |
+| 1979 | Outer Critics Circle | Sweeney Todd | won |
+| 1979 | Theatre World Awards | Sarah Rice | won |
+| 1979 | Theatre World Awards | Ken Jennings | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

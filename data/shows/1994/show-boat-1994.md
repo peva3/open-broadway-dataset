@@ -2299,7 +2299,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
   - id: "playbill-7143-1995-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2314,7 +2314,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -2329,7 +2329,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Costume Design"
     result: "won"
@@ -2344,7 +2344,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2359,7 +2359,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2374,7 +2374,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Set Design"
     result: "won"
@@ -2389,7 +2389,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Musical"
     result: "won"
@@ -2404,7 +2404,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Set Design"
     result: "won"
@@ -2419,7 +2419,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Costume Design"
     result: "won"
@@ -2434,7 +2434,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Lighting Design"
     result: "won"
@@ -2449,7 +2449,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -2464,7 +2464,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -2479,7 +2479,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Choreography"
     result: "won"
@@ -2494,7 +2494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
   - id: "playbill-7143-1995-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1995
     category: "Theatre World Award"
     result: "won"
@@ -2967,20 +2967,20 @@ Awards: 16 wins, 8 nominations.
 | 1995 | Costume Designer | Florence Klotz | won |
 | 1995 | Director (Musical) | Harold Prince | won |
 | 1995 | Revival (Musical) | Show Boat | won |
-| 1995 | Outstanding Actress in a Musical | Lonette McKee | nominated |
-| 1995 | Outstanding Director of a Musical | Harold Prince | won |
-| 1995 | Outstanding Costume Design | Florence Klotz | won |
-| 1995 | Outstanding Lighting Design | Richard Pilbrow | nominated |
-| 1995 | Outstanding Actress in a Musical | Elaine Stritch | nominated |
-| 1995 | Outstanding Set Design | Eugene Lee | won |
-| 1995 | Outstanding Musical | Show Boat | won |
-| 1995 | Outstanding Set Design | Show Boat | won |
-| 1995 | Outstanding Costume Design | Show Boat | won |
-| 1995 | Outstanding Lighting Design | Show Boat | won |
-| 1995 | Outstanding Director of a Musical | Harold Prince | won |
-| 1995 | Outstanding Revival of a Musical | Show Boat | won |
-| 1995 | Outstanding Choreography | Susan Stroman | won |
-| 1995 | Theatre World Award | Gretha Boston | won |
+| 1995 | Drama Desk Award | Lonette McKee | nominated |
+| 1995 | Drama Desk Award | Harold Prince | won |
+| 1995 | Drama Desk Award | Florence Klotz | won |
+| 1995 | Drama Desk Award | Richard Pilbrow | nominated |
+| 1995 | Drama Desk Award | Elaine Stritch | nominated |
+| 1995 | Drama Desk Award | Eugene Lee | won |
+| 1995 | Drama Desk Award | Show Boat | won |
+| 1995 | Outer Critics Circle | Show Boat | won |
+| 1995 | Outer Critics Circle | Show Boat | won |
+| 1995 | Outer Critics Circle | Show Boat | won |
+| 1995 | Outer Critics Circle | Harold Prince | won |
+| 1995 | Outer Critics Circle | Show Boat | won |
+| 1995 | Outer Critics Circle | Susan Stroman | won |
+| 1995 | Theatre World Awards | Gretha Boston | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

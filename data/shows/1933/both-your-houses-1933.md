@@ -183,7 +183,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-320438-1933-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1933
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -338,7 +338,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1933 | Pulitzer Prize for Drama | Maxwell Anderson | won |
+| 1933 | Pulitzer Prize | Maxwell Anderson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

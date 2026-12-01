@@ -563,7 +563,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-7508-1979-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -578,7 +578,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
   - id: "playbill-7508-1979-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Musical"
     result: "nominated"
@@ -593,7 +593,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
   - id: "playbill-7508-1979-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Music"
     result: "nominated"
@@ -608,7 +608,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
   - id: "playbill-7508-1979-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -623,7 +623,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
   - id: "playbill-7508-1979-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -638,7 +638,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
   - id: "playbill-7508-1979-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1979
     category: "Special Award"
     result: "won"
@@ -653,7 +653,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
   - id: "playbill-7508-1979-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1979
     category: "Theatre World Award"
     result: "won"
@@ -905,13 +905,13 @@ Awards: 2 wins, 9 nominations.
 | 1979 | Book (Musical) | They're Playing Our Song | nominated |
 | 1979 | Director (Musical) | Robert Moore | nominated |
 | 1979 | Musical | They're Playing Our Song | nominated |
-| 1979 | Outstanding Book of a Musical | Neil Simon | nominated |
-| 1979 | Outstanding Musical | They're Playing Our Song | nominated |
-| 1979 | Outstanding Music | Marvin Hamlisch | nominated |
-| 1979 | Outstanding Lighting Design | Tharon Musser | nominated |
-| 1979 | Outstanding Actress in a Musical | Lucie Arnaz | nominated |
-| 1979 | Special Award | Lucie Arnaz | won |
-| 1979 | Theatre World Award | Lucie Arnaz | won |
+| 1979 | Drama Desk Award | Neil Simon | nominated |
+| 1979 | Drama Desk Award | They're Playing Our Song | nominated |
+| 1979 | Drama Desk Award | Marvin Hamlisch | nominated |
+| 1979 | Drama Desk Award | Tharon Musser | nominated |
+| 1979 | Drama Desk Award | Lucie Arnaz | nominated |
+| 1979 | Outer Critics Circle | Lucie Arnaz | won |
+| 1979 | Theatre World Awards | Lucie Arnaz | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

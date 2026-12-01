@@ -433,7 +433,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-311796-1997-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -448,7 +448,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
   - id: "playbill-311796-1997-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -463,7 +463,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
   - id: "playbill-311796-1997-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -478,7 +478,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
   - id: "playbill-311796-1997-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -493,7 +493,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
   - id: "playbill-311796-1997-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -508,7 +508,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
   - id: "playbill-311796-1997-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -523,7 +523,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
   - id: "playbill-311796-1997-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -538,7 +538,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
   - id: "playbill-311796-1997-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1997
     category: "Theatre World Award"
     result: "won"
@@ -755,14 +755,14 @@ Awards: 9 wins, 3 nominations.
 | 1997 | Actor (Featured Role – Play) | Owen Teale | won |
 | 1997 | Director (Play) | Anthony Page | won |
 | 1997 | Revival (Play) | A Doll's House | won |
-| 1997 | Outstanding Actress in a Play | Janet McTeer | won |
-| 1997 | Outstanding Revival of a Play | A Doll's House | won |
-| 1997 | Distinguished Production of a Revival | A Doll's House | nominated |
-| 1997 | Outstanding Actress in a Play | Janet McTeer | won |
-| 1997 | Outstanding Featured Actress in a Play | Jan Maxwell | nominated |
-| 1997 | Outstanding Director of a Play | Anthony Page | nominated |
-| 1997 | Outstanding Revival of a Play | A Doll's House | won |
-| 1997 | Theatre World Award | Janet McTeer | won |
+| 1997 | Drama Desk Award | Janet McTeer | won |
+| 1997 | Drama Desk Award | A Doll's House | won |
+| 1997 | Drama League | A Doll's House | nominated |
+| 1997 | Outer Critics Circle | Janet McTeer | won |
+| 1997 | Outer Critics Circle | Jan Maxwell | nominated |
+| 1997 | Outer Critics Circle | Anthony Page | nominated |
+| 1997 | Outer Critics Circle | A Doll's House | won |
+| 1997 | Theatre World Awards | Janet McTeer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

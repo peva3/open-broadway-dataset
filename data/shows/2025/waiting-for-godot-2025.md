@@ -371,7 +371,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-waitingforgodot-2025-09-14-2026-outstanding-scenic-design-of-a-play-00"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Scenic Design of a Play"
     result: "nominated"
@@ -386,7 +386,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waiting-for-godot-broadway-hudson-theatre-2025"
   - id: "playbill-pb-waitingforgodot-2025-09-14-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -567,8 +567,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Performance by an Actor in a Featured Role in a Play | Brandon J. Dirden | nominated |
-| 2026 | Outstanding Scenic Design of a Play | Soutra Gilmour | nominated |
-| 2026 | Distinguished Performance | Brandon J. Dirden | nominated |
+| 2026 | Drama Desk Award | Soutra Gilmour | nominated |
+| 2026 | Drama League | Brandon J. Dirden | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

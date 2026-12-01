@@ -402,7 +402,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
   - id: "playbill-322985-1959-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1959
     category: "Theatre World Award"
     result: "won"
@@ -610,7 +610,7 @@ Awards: 1 win, 3 nominations.
 | 1960 | Actress (Play) | Geraldine Page | nominated |
 | 1960 | Actor (Featured Role – Play) | Rip Torn | nominated |
 | 1960 | Director (Play) | Elia Kazan | nominated |
-| 1959 | Theatre World Award | Rip Torn | won |
+| 1959 | Theatre World Awards | Rip Torn | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

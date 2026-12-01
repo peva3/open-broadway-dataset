@@ -592,7 +592,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-5258-1999-outstanding-musical-revue-00"
-    award: "Outstanding Musical Revue"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Musical Revue"
     result: "nominated"
@@ -607,7 +607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232"
   - id: "playbill-5258-1999-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -622,7 +622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232"
   - id: "playbill-5258-1999-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -637,7 +637,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232"
   - id: "playbill-5258-1999-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -652,7 +652,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232"
   - id: "playbill-5258-1999-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1999
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -890,11 +890,11 @@ Awards: 0 wins, 9 nominations.
 | 1999 | Actress (Featured Role – Musical) | Gretha Boston | nominated |
 | 1999 | Book (Musical) | Charles Bevel, Lita Gaithers, Randal Myler, Ron Taylor and Dan Wheetman | nominated |
 | 1999 | Musical | It Ain't Nothin' But the Blues. | nominated |
-| 1999 | Outstanding Musical Revue | It Ain't Nothin' But the Blues | nominated |
-| 1999 | Outstanding Featured Actress in a Musical | Eloise Laws | nominated |
-| 1999 | Outstanding Featured Actor in a Musical | Ron Taylor | nominated |
-| 1999 | Outstanding Featured Actress in a Musical | Gretha Boston | nominated |
-| 1999 | Distinguished Production of a Musical | It Ain't Nothin' But the Blues | nominated |
+| 1999 | Drama Desk Award | It Ain't Nothin' But the Blues | nominated |
+| 1999 | Drama Desk Award | Eloise Laws | nominated |
+| 1999 | Drama Desk Award | Ron Taylor | nominated |
+| 1999 | Drama Desk Award | Gretha Boston | nominated |
+| 1999 | Drama League | It Ain't Nothin' But the Blues | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

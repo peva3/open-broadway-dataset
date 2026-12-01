@@ -237,7 +237,7 @@ synopsis:
   url: "https://playbill.com/production/winterset-martin-beck-theatre-vault-0000008343"
 awards:
   - id: "playbill-317403-1936-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1936
     category: "Best American Play"
     result: "won"
@@ -416,7 +416,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1936 | Best American Play | Maxwell Anderson | won |
+| 1936 | New York Drama Critics' Circle | Maxwell Anderson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -655,7 +655,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-324014-1994-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -670,7 +670,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/timon-of-athens-lyceum-theatre-vault-0000007108"
   - id: "playbill-324014-1994-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Music in a Play"
     result: "nominated"
@@ -685,7 +685,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/timon-of-athens-lyceum-theatre-vault-0000007108"
   - id: "playbill-324014-1994-outstanding-music-in-a-play-01"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Music in a Play"
     result: "nominated"
@@ -700,7 +700,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/timon-of-athens-lyceum-theatre-vault-0000007108"
   - id: "playbill-324014-1994-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -965,10 +965,10 @@ Awards: 0 wins, 7 nominations.
 | 1994 | Actor (Play) | Brian Bedford | nominated |
 | 1994 | Director (Play) | Michael Langham | nominated |
 | 1994 | Revival (Play) | Timon of Athens | nominated |
-| 1994 | Outstanding Actor in a Play | Brian Bedford | nominated |
-| 1994 | Outstanding Music in a Play | Duke Ellington | nominated |
-| 1994 | Outstanding Music in a Play | Stanley Silverman | nominated |
-| 1994 | Outstanding Revival of a Play | Timon of Athens | nominated |
+| 1994 | Drama Desk Award | Brian Bedford | nominated |
+| 1994 | Drama Desk Award | Duke Ellington | nominated |
+| 1994 | Drama Desk Award | Stanley Silverman | nominated |
+| 1994 | Drama Desk Award | Timon of Athens | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

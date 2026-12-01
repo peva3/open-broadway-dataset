@@ -878,7 +878,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-6207-2004-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -893,7 +893,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995"
   - id: "playbill-6207-2004-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Choreography"
     result: "nominated"
@@ -908,7 +908,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995"
   - id: "playbill-6207-2004-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -923,7 +923,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995"
   - id: "playbill-6207-2004-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Choreography"
     result: "nominated"
@@ -938,7 +938,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995"
   - id: "playbill-6207-2004-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1260,11 +1260,11 @@ Awards: 1 win, 6 nominations.
 | --- | --- | --- | --- |
 | 2004 | Actress (Featured Role – Musical) | Karen Ziemba | nominated |
 | 2004 | Choreographer | Jerry Mitchell | nominated |
-| 2004 | Outstanding Orchestrations | Harold Wheeler | nominated |
-| 2004 | Outstanding Choreography | Jerry Mitchell | nominated |
-| 2004 | Distinguished Production of a Musical | Never Gonna Dance | nominated |
-| 2004 | Outstanding Choreography | Jerry Mitchell | nominated |
-| 2004 | Outstanding Featured Actress in a Musical | Karen Ziemba | won |
+| 2004 | Drama Desk Award | Harold Wheeler | nominated |
+| 2004 | Drama Desk Award | Jerry Mitchell | nominated |
+| 2004 | Drama League | Never Gonna Dance | nominated |
+| 2004 | Outer Critics Circle | Jerry Mitchell | nominated |
+| 2004 | Outer Critics Circle | Karen Ziemba | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

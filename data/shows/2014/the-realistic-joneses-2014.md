@@ -377,7 +377,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-330860-2014-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -392,7 +392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-realistic-joneses-lyceum-theatre-vault-0000014053"
   - id: "playbill-330860-2014-outstanding-ensemble-performance-01"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-realistic-joneses-lyceum-theatre-vault-0000014053"
   - id: "playbill-330860-2014-outstanding-ensemble-performance-02"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-realistic-joneses-lyceum-theatre-vault-0000014053"
   - id: "playbill-330860-2014-outstanding-ensemble-performance-03"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -437,7 +437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-realistic-joneses-lyceum-theatre-vault-0000014053"
   - id: "playbill-330860-2014-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -452,7 +452,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-realistic-joneses-lyceum-theatre-vault-0000014053"
   - id: "playbill-330860-2014-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -649,12 +649,12 @@ Awards: 4 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2014 | Outstanding Ensemble Performance | Tracy Letts | won |
-| 2014 | Outstanding Ensemble Performance | Marisa Tomei | won |
-| 2014 | Outstanding Ensemble Performance | Toni Collette | won |
-| 2014 | Outstanding Ensemble Performance | Michael C. Hall | won |
-| 2014 | Distinguished Production of a Play | The Realistic Joneses | nominated |
-| 2014 | Outstanding New Broadway Play | The Realistic Joneses | nominated |
+| 2014 | Drama Desk Award | Tracy Letts | won |
+| 2014 | Drama Desk Award | Marisa Tomei | won |
+| 2014 | Drama Desk Award | Toni Collette | won |
+| 2014 | Drama Desk Award | Michael C. Hall | won |
+| 2014 | Drama League | The Realistic Joneses | nominated |
+| 2014 | Outer Critics Circle | The Realistic Joneses | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

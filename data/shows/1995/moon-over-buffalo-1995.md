@@ -559,7 +559,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-324055-1996-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -778,7 +778,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1996 | Actor (Play) | Philip Bosco | nominated |
 | 1996 | Actress (Play) | Carol Burnett | nominated |
-| 1996 | Outstanding New Broadway Play | Moon Over Buffalo | nominated |
+| 1996 | Outer Critics Circle | Moon Over Buffalo | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

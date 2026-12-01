@@ -467,7 +467,7 @@ synopsis:
   url: "https://playbill.com/production/cat-on-a-hot-tin-roof-broadhurst-theatre-vault-0000001990"
 awards:
   - id: "playbill-11387-2008-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -708,7 +708,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2008 | Outstanding Featured Actor in a Play | James Earl Jones | won |
+| 2008 | Outer Critics Circle | James Earl Jones | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -605,7 +605,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329764-2011-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -620,7 +620,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
   - id: "playbill-329764-2011-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -635,7 +635,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
   - id: "playbill-329764-2011-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -650,7 +650,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
   - id: "playbill-329764-2011-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -665,7 +665,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
   - id: "playbill-329764-2011-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -680,7 +680,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
   - id: "playbill-329764-2011-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -695,7 +695,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
   - id: "playbill-329764-2011-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Set Design"
     result: "nominated"
@@ -710,7 +710,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
   - id: "playbill-329764-2011-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -963,14 +963,14 @@ Awards: 3 wins, 8 nominations.
 | 2011 | Actor (Play) | Brian Bedford | nominated |
 | 2011 | Costume Design (Play) | Desmond Heeley | won |
 | 2011 | Revival (Play) | The Importance of Being Earnest | nominated |
-| 2011 | Outstanding Costume Design | Desmond Heeley | nominated |
-| 2011 | Outstanding Featured Actor in a Play | Brian Bedford | won |
-| 2011 | Outstanding Revival of a Play | The Importance of Being Earnest | nominated |
-| 2011 | Distinguished Revival of a Play | The Importance of Being Earnest | nominated |
-| 2011 | Outstanding Featured Actor in a Play | Brian Bedford | won |
-| 2011 | Outstanding Costume Design | Desmond Heeley | nominated |
-| 2011 | Outstanding Set Design | Desmond Heeley | nominated |
-| 2011 | Outstanding Revival of a Play | The Importance of Being Earnest | nominated |
+| 2011 | Drama Desk Award | Desmond Heeley | nominated |
+| 2011 | Drama Desk Award | Brian Bedford | won |
+| 2011 | Drama Desk Award | The Importance of Being Earnest | nominated |
+| 2011 | Drama League | The Importance of Being Earnest | nominated |
+| 2011 | Outer Critics Circle | Brian Bedford | won |
+| 2011 | Outer Critics Circle | Desmond Heeley | nominated |
+| 2011 | Outer Critics Circle | Desmond Heeley | nominated |
+| 2011 | Outer Critics Circle | The Importance of Being Earnest | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

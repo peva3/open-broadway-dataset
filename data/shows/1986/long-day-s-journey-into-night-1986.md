@@ -346,7 +346,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
   - id: "playbill-311728-1986-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -361,7 +361,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-broadhurst-theatre-vault-0000002014"
   - id: "playbill-311728-1986-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -376,7 +376,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-broadhurst-theatre-vault-0000002014"
   - id: "playbill-311728-1986-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Revival"
     result: "nominated"
@@ -580,9 +580,9 @@ Awards: 0 wins, 7 nominations.
 | 1986 | Actor (Featured Role – Play) | Peter Gallagher | nominated |
 | 1986 | Actress (Featured Role – Play) | Bethel Leslie | nominated |
 | 1986 | Director (Play) | Jonathan Miller | nominated |
-| 1986 | Outstanding Director of a Play | Jonathan Miller | nominated |
-| 1986 | Outstanding Actor in a Play | Jack Lemmon | nominated |
-| 1986 | Outstanding Revival | Long Day's Journey Into Night | nominated |
+| 1986 | Drama Desk Award | Jonathan Miller | nominated |
+| 1986 | Drama Desk Award | Jack Lemmon | nominated |
+| 1986 | Drama Desk Award | Long Day's Journey Into Night | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

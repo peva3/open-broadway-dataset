@@ -1988,7 +1988,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-3029-2006-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2006
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -2003,7 +2003,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple"
   - id: "playbill-3029-2006-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2018,7 +2018,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple"
   - id: "playbill-3029-2006-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -2033,7 +2033,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple"
   - id: "playbill-3029-2006-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Set Design"
     result: "nominated"
@@ -2048,7 +2048,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple"
   - id: "playbill-3029-2006-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -2063,7 +2063,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple"
   - id: "playbill-3029-2006-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding New Score"
     result: "nominated"
@@ -2078,7 +2078,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple"
   - id: "playbill-3029-2007-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2007
     category: "Theatre World Award"
     result: "won"
@@ -2093,7 +2093,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple"
   - id: "playbill-3029-2006-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2006
     category: "Theatre World Award"
     result: "won"
@@ -2108,7 +2108,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-color-purple"
   - id: "playbill-3029-2006-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2006
     category: "Theatre World Award"
     result: "won"
@@ -2525,15 +2525,15 @@ Awards: 4 wins, 16 nominations.
 | 2006 | Musical | The Color Purple | nominated |
 | 2006 | Original Musical Score | The Color Purple | nominated |
 | 2006 | Scenic Design (Musical) | John Lee Beatty | nominated |
-| 2006 | Distinguished Production of a Musical | The Color Purple | nominated |
-| 2006 | Outstanding Actress in a Musical | LaChanze | nominated |
-| 2006 | Outstanding Featured Actress in a Musical | Elisabeth Withers-Mendes | nominated |
-| 2006 | Outstanding Set Design | John Lee Beatty | nominated |
-| 2006 | Outstanding New Broadway Musical | The Color Purple | nominated |
-| 2006 | Outstanding New Score | The Color Purple | nominated |
-| 2007 | Theatre World Award | Fantasia Barrino | won |
-| 2006 | Theatre World Award | Felicia P. Fields | won |
-| 2006 | Theatre World Award | Elisabeth Withers-Mendes | won |
+| 2006 | Drama League | The Color Purple | nominated |
+| 2006 | Outer Critics Circle | LaChanze | nominated |
+| 2006 | Outer Critics Circle | Elisabeth Withers-Mendes | nominated |
+| 2006 | Outer Critics Circle | John Lee Beatty | nominated |
+| 2006 | Outer Critics Circle | The Color Purple | nominated |
+| 2006 | Outer Critics Circle | The Color Purple | nominated |
+| 2007 | Theatre World Awards | Fantasia Barrino | won |
+| 2006 | Theatre World Awards | Felicia P. Fields | won |
+| 2006 | Theatre World Awards | Elisabeth Withers-Mendes | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

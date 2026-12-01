@@ -510,7 +510,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-6884-1984-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Musical"
     result: "nominated"
@@ -525,7 +525,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
   - id: "playbill-6884-1984-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -540,7 +540,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
   - id: "playbill-6884-1984-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -555,7 +555,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
   - id: "playbill-6884-1984-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -570,7 +570,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
   - id: "playbill-6884-1984-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Set Design"
     result: "nominated"
@@ -585,7 +585,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
   - id: "playbill-6884-1984-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -843,12 +843,12 @@ Awards: 2 wins, 9 nominations.
 | 1984 | Choreographer | Graciela Daniele | nominated |
 | 1984 | Original Musical Score | The Rink | nominated |
 | 1984 | Scenic Designer | Peter Larkin | nominated |
-| 1984 | Outstanding Musical | The Rink | nominated |
-| 1984 | Outstanding Actress in a Musical | Liza Minnelli | nominated |
-| 1984 | Outstanding Actress in a Musical | Chita Rivera | won |
-| 1984 | Outstanding Director of a Musical | A. J. Antoon | nominated |
-| 1984 | Outstanding Set Design | Peter Larkin | nominated |
-| 1984 | Outstanding Lighting Design | Marc B. Weiss | nominated |
+| 1984 | Drama Desk Award | The Rink | nominated |
+| 1984 | Drama Desk Award | Liza Minnelli | nominated |
+| 1984 | Drama Desk Award | Chita Rivera | won |
+| 1984 | Drama Desk Award | A. J. Antoon | nominated |
+| 1984 | Drama Desk Award | Peter Larkin | nominated |
+| 1984 | Drama Desk Award | Marc B. Weiss | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

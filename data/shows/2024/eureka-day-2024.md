@@ -337,7 +337,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-eurekaday-2024-12-01-2025-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -352,7 +352,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eureka-day-broadway-samuel-j-friedman-theatre-2024"
   - id: "playbill-pb-eurekaday-2024-12-01-2025-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -367,7 +367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eureka-day-broadway-samuel-j-friedman-theatre-2024"
   - id: "playbill-pb-eurekaday-2024-12-01-2025-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -382,7 +382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eureka-day-broadway-samuel-j-friedman-theatre-2024"
   - id: "playbill-pb-eurekaday-2024-12-01-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -582,10 +582,10 @@ Awards: 3 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2025 | Best Revival of a Play | Eureka Day | won |
 | 2025 | Best Performance by an Actress in a Featured Role in a Play | Jessica Hecht | nominated |
-| 2025 | Outstanding Revival of a Play | Eureka Day | won |
-| 2025 | Outstanding Revival of a Play | Eureka Day | won |
-| 2025 | Outstanding Direction of a Play | Anna D. Shapiro | nominated |
-| 2025 | Distinguished Performance | Amber Gray | nominated |
+| 2025 | Drama Desk Award | Eureka Day | won |
+| 2025 | Drama League | Eureka Day | won |
+| 2025 | Drama League | Anna D. Shapiro | nominated |
+| 2025 | Drama League | Amber Gray | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

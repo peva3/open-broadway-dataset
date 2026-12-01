@@ -1450,7 +1450,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-7054-1991-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1465,7 +1465,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Musical"
     result: "nominated"
@@ -1480,7 +1480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1495,7 +1495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1510,7 +1510,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1525,7 +1525,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1540,7 +1540,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1555,7 +1555,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1570,7 +1570,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Music"
     result: "nominated"
@@ -1585,7 +1585,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Set Design"
     result: "won"
@@ -1600,7 +1600,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1615,7 +1615,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1630,7 +1630,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1645,7 +1645,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1660,7 +1660,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1991
     category: "Best Musical"
     result: "nominated"
@@ -1675,7 +1675,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1991
     category: "Best Musical"
     result: "nominated"
@@ -1690,7 +1690,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1705,7 +1705,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1720,7 +1720,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1735,7 +1735,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Costume Design"
     result: "won"
@@ -1750,7 +1750,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1765,7 +1765,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
   - id: "playbill-7054-1991-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Set Design"
     result: "won"
@@ -2093,28 +2093,28 @@ Awards: 9 wins, 20 nominations.
 | 1991 | Musical | The Secret Garden | nominated |
 | 1991 | Original Musical Score | The Secret Garden | nominated |
 | 1991 | Scenic Designer | Heidi Landesman | won |
-| 1991 | Outstanding Director of a Musical | Susan H. Schulman | nominated |
-| 1991 | Outstanding Musical | The Secret Garden | nominated |
-| 1991 | Outstanding Featured Actress in a Musical | Alison Fraser | nominated |
-| 1991 | Outstanding Book of a Musical | Marsha Norman | won |
-| 1991 | Outstanding Orchestrations | William David Brohn | won |
-| 1991 | Outstanding Actress in a Musical | Daisy Eagan | nominated |
-| 1991 | Outstanding Featured Actor in a Musical | John Cameron Mitchell | nominated |
-| 1991 | Outstanding Lighting Design | Tharon Musser | nominated |
-| 1991 | Outstanding Music | Lucy Simon | nominated |
-| 1991 | Outstanding Set Design | The Secret Garden | won |
-| 1991 | Outstanding Featured Actress in a Musical | Rebecca Luker | nominated |
-| 1991 | Outstanding Actor in a Musical | Mandy Patinkin | nominated |
-| 1991 | Outstanding Choreography | Michael Lichtefeld | nominated |
-| 1991 | Outstanding Lyrics | Marsha Norman | nominated |
-| 1991 | Best Musical | Marsha Norman | nominated |
-| 1991 | Best Musical | Lucy Simon | nominated |
-| 1991 | Outstanding Actor in a Musical | Mandy Patinkin | nominated |
-| 1991 | Outstanding Actress in a Musical | Daisy Eagan | nominated |
-| 1991 | Outstanding New Broadway Musical | The Secret Garden | nominated |
-| 1991 | Outstanding Costume Design | The Secret Garden | won |
-| 1991 | Outstanding Lighting Design | The Secret Garden | won |
-| 1991 | Outstanding Set Design | The Secret Garden | won |
+| 1991 | Drama Desk Award | Susan H. Schulman | nominated |
+| 1991 | Drama Desk Award | The Secret Garden | nominated |
+| 1991 | Drama Desk Award | Alison Fraser | nominated |
+| 1991 | Drama Desk Award | Marsha Norman | won |
+| 1991 | Drama Desk Award | William David Brohn | won |
+| 1991 | Drama Desk Award | Daisy Eagan | nominated |
+| 1991 | Drama Desk Award | John Cameron Mitchell | nominated |
+| 1991 | Drama Desk Award | Tharon Musser | nominated |
+| 1991 | Drama Desk Award | Lucy Simon | nominated |
+| 1991 | Drama Desk Award | The Secret Garden | won |
+| 1991 | Drama Desk Award | Rebecca Luker | nominated |
+| 1991 | Drama Desk Award | Mandy Patinkin | nominated |
+| 1991 | Drama Desk Award | Michael Lichtefeld | nominated |
+| 1991 | Drama Desk Award | Marsha Norman | nominated |
+| 1991 | New York Drama Critics' Circle | Marsha Norman | nominated |
+| 1991 | New York Drama Critics' Circle | Lucy Simon | nominated |
+| 1991 | Outer Critics Circle | Mandy Patinkin | nominated |
+| 1991 | Outer Critics Circle | Daisy Eagan | nominated |
+| 1991 | Outer Critics Circle | The Secret Garden | nominated |
+| 1991 | Outer Critics Circle | The Secret Garden | won |
+| 1991 | Outer Critics Circle | The Secret Garden | won |
+| 1991 | Outer Critics Circle | The Secret Garden | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

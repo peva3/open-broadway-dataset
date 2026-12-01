@@ -819,7 +819,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-5243-1973-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1973
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -834,7 +834,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/irene-minskoff-theatre-vault-0000002373"
   - id: "playbill-5243-1973-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1973
     category: "Theatre World Award"
     result: "won"
@@ -1157,8 +1157,8 @@ Awards: 3 wins, 3 nominations.
 | 1973 | Actor (Featured Role – Musical) | George S. Irving | won |
 | 1973 | Actress (Featured Role – Musical) | Patsy Kelly | nominated |
 | 1973 | Choreographer | Peter Gennaro | nominated |
-| 1973 | Outstanding Actress in a Musical | Debbie Reynolds | won |
-| 1973 | Theatre World Award | Monte Markham | won |
+| 1973 | Outer Critics Circle | Debbie Reynolds | won |
+| 1973 | Theatre World Awards | Monte Markham | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

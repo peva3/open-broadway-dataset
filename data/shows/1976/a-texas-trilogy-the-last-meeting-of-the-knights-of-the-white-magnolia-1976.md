@@ -273,7 +273,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311919-1977-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Director of a Play"
     result: "won"
@@ -457,7 +457,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1977 | Outstanding Director of a Play | Alan Schneider | won |
+| 1977 | Drama Desk Award | Alan Schneider | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

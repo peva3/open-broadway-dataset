@@ -230,7 +230,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11377-2007-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -415,7 +415,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2007 | Outstanding Solo Performance | Jay Johnson | nominated |
+| 2007 | Outer Critics Circle | Jay Johnson | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

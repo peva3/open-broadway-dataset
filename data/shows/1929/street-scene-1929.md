@@ -539,7 +539,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-316066-1929-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1929
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -749,7 +749,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1929 | Pulitzer Prize for Drama | Elmer Rice | won |
+| 1929 | Pulitzer Prize | Elmer Rice | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

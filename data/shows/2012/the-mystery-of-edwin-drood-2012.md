@@ -866,7 +866,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330276-2013-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -881,7 +881,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
   - id: "playbill-330276-2013-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Set Design"
     result: "nominated"
@@ -896,7 +896,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
   - id: "playbill-330276-2013-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -911,7 +911,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
   - id: "playbill-330276-2013-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -926,7 +926,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
   - id: "playbill-330276-2013-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -941,7 +941,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
   - id: "playbill-330276-2013-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -956,7 +956,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
   - id: "playbill-330276-2013-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -971,7 +971,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
   - id: "playbill-330276-2013-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -986,7 +986,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
   - id: "playbill-330276-2013-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1001,7 +1001,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
   - id: "playbill-330276-2013-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1016,7 +1016,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
   - id: "playbill-330276-2013-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1031,7 +1031,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
   - id: "playbill-330276-2013-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1324,18 +1324,18 @@ Awards: 1 win, 16 nominations.
 | 2013 | Director (Musical) | Scott Ellis | nominated |
 | 2013 | Revival (Musical) | The Mystery of Edwin Drood | nominated |
 | 2013 | Scenic Design (Musical) | Anna Louizos | nominated |
-| 2013 | Outstanding Actor in a Musical | Jim Norton | nominated |
-| 2013 | Outstanding Set Design | Anna Louizos | nominated |
-| 2013 | Outstanding Sound Design of a Musical | Tony Meola | won |
-| 2013 | Outstanding Revival of a Musical | The Mystery of Edwin Drood | nominated |
-| 2013 | Outstanding Actress in a Musical | Stephanie J. Block | nominated |
-| 2013 | Outstanding Featured Actor in a Musical | Andy Karl | nominated |
-| 2013 | Outstanding Featured Actress in a Musical | Jessie Mueller | nominated |
-| 2013 | Distinguished Revival of a Musical | The Mystery of Edwin Drood | nominated |
-| 2013 | Outstanding Costume Design | William Ivey Long | nominated |
-| 2013 | Outstanding Featured Actor in a Musical | Will Chase | nominated |
-| 2013 | Outstanding Revival of a Musical | The Mystery of Edwin Drood | nominated |
-| 2013 | Outstanding Director of a Musical | Scott Ellis | nominated |
+| 2013 | Drama Desk Award | Jim Norton | nominated |
+| 2013 | Drama Desk Award | Anna Louizos | nominated |
+| 2013 | Drama Desk Award | Tony Meola | won |
+| 2013 | Drama Desk Award | The Mystery of Edwin Drood | nominated |
+| 2013 | Drama Desk Award | Stephanie J. Block | nominated |
+| 2013 | Drama Desk Award | Andy Karl | nominated |
+| 2013 | Drama Desk Award | Jessie Mueller | nominated |
+| 2013 | Drama League | The Mystery of Edwin Drood | nominated |
+| 2013 | Outer Critics Circle | William Ivey Long | nominated |
+| 2013 | Outer Critics Circle | Will Chase | nominated |
+| 2013 | Outer Critics Circle | The Mystery of Edwin Drood | nominated |
+| 2013 | Outer Critics Circle | Scott Ellis | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

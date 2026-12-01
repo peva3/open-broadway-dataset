@@ -1187,7 +1187,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331136-2016-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1202,7 +1202,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1217,7 +1217,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-01"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1232,7 +1232,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-02"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1247,7 +1247,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-03"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1262,7 +1262,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-04"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1277,7 +1277,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-05"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1292,7 +1292,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-06"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1307,7 +1307,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-07"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1322,7 +1322,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-08"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1337,7 +1337,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1352,7 +1352,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1367,7 +1367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1382,7 +1382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1397,7 +1397,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1412,7 +1412,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
   - id: "playbill-331136-2016-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1738,22 +1738,22 @@ Awards: 3 wins, 16 nominations.
 | 2016 | Actor (Musical) | Danny Burstein | nominated |
 | 2016 | Choreographer | Hofesh Shechter | nominated |
 | 2016 | Revival (Musical) | Fiddler on the Roof | nominated |
-| 2016 | Outstanding Choreographer in a Broadway Show | Hofesh Shechter | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Stephen Carrasco | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Jacob Guzman | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Brandt Martinez | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Marla Phelan | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Sarah Parker | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Reed Luplau | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Eric Bourne | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Tess Primack | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Eric Chambliss | nominated |
-| 2016 | Outstanding Revival of a Musical | Fiddler on the Roof | nominated |
-| 2016 | Outstanding Actor in a Musical | Danny Burstein | won |
-| 2016 | Outstanding Director of a Musical | Bartlett Sher | won |
-| 2016 | Distinguished Revival of a Musical | Fiddler on the Roof | nominated |
-| 2016 | Outstanding Actor in a Musical | Danny Burstein | won |
-| 2016 | Outstanding Revival of a Musical | Fiddler on the Roof | nominated |
+| 2016 | Astaire Awards | Hofesh Shechter | nominated |
+| 2016 | Astaire Awards | Stephen Carrasco | nominated |
+| 2016 | Astaire Awards | Jacob Guzman | nominated |
+| 2016 | Astaire Awards | Brandt Martinez | nominated |
+| 2016 | Astaire Awards | Marla Phelan | nominated |
+| 2016 | Astaire Awards | Sarah Parker | nominated |
+| 2016 | Astaire Awards | Reed Luplau | nominated |
+| 2016 | Astaire Awards | Eric Bourne | nominated |
+| 2016 | Astaire Awards | Tess Primack | nominated |
+| 2016 | Astaire Awards | Eric Chambliss | nominated |
+| 2016 | Drama Desk Award | Fiddler on the Roof | nominated |
+| 2016 | Drama Desk Award | Danny Burstein | won |
+| 2016 | Drama Desk Award | Bartlett Sher | won |
+| 2016 | Drama League | Fiddler on the Roof | nominated |
+| 2016 | Outer Critics Circle | Danny Burstein | won |
+| 2016 | Outer Critics Circle | Fiddler on the Roof | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

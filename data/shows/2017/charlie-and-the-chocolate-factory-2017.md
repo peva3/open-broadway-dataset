@@ -990,7 +990,7 @@ synopsis:
   url: "https://playbill.com/production/charlie-and-the-chocolate-factory-lunt-fontanne-theatre-2016-2017"
 awards:
   - id: "playbill-331541-2017-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1005,7 +1005,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/charlie-and-the-chocolate-factory-lunt-fontanne-theatre-2016-2017"
   - id: "playbill-331541-2017-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1020,7 +1020,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/charlie-and-the-chocolate-factory-lunt-fontanne-theatre-2016-2017"
   - id: "playbill-331541-2017-outstanding-puppet-design-00"
-    award: "Outstanding Puppet Design"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Puppet Design"
     result: "won"
@@ -1035,7 +1035,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/charlie-and-the-chocolate-factory-lunt-fontanne-theatre-2016-2017"
   - id: "playbill-331541-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -1340,10 +1340,10 @@ Awards: 1 win, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2017 | Outstanding Choreography in a Broadway Show | Joshua Bergasse | nominated |
-| 2017 | Outstanding Female Dancer in a Broadway Show | Emma Sofia | nominated |
-| 2017 | Outstanding Puppet Design | Basil Twist | won |
-| 2017 | Distinguished Performance | Christian Borle | nominated |
+| 2017 | Chita Rivera Awards | Joshua Bergasse | nominated |
+| 2017 | Chita Rivera Awards | Emma Sofia | nominated |
+| 2017 | Drama Desk Award | Basil Twist | won |
+| 2017 | Drama League | Christian Borle | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

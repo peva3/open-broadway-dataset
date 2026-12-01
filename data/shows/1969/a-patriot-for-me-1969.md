@@ -693,7 +693,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
   - id: "playbill-323208-1970-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Costume Design"
     result: "won"
@@ -950,7 +950,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 1970 | Actor (Featured Role – Play) | Dennis King | nominated |
 | 1970 | Costume Designer | Freddy Wittop | nominated |
-| 1970 | Outstanding Costume Design | Freddy Wittop | won |
+| 1970 | Drama Desk Award | Freddy Wittop | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

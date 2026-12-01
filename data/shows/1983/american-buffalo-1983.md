@@ -195,7 +195,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-311807-1984-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -210,7 +210,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/american-buffalo-booth-theatre-vault-0000001687"
   - id: "playbill-311807-1984-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1984
     category: "Theatre World Award"
     result: "won"
@@ -384,8 +384,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Revival | American Buffalo | nominated |
-| 1984 | Outstanding Actor in a Play | Al Pacino | nominated |
-| 1984 | Theatre World Award | J. J. Johnston | won |
+| 1984 | Drama Desk Award | Al Pacino | nominated |
+| 1984 | Theatre World Awards | J. J. Johnston | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

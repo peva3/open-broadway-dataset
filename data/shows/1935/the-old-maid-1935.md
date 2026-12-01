@@ -261,7 +261,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-315514-1935-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1935
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -444,7 +444,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1935 | Pulitzer Prize for Drama | Zoe Akins | won |
+| 1935 | Pulitzer Prize | Zoe Akins | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

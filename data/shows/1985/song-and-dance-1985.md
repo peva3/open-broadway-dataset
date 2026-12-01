@@ -775,7 +775,7 @@ synopsis:
   url: "https://playbill.com/production/song-and-dance-royale-theatre-vault-0000010203"
 awards:
   - id: "playbill-7243-1986-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -790,7 +790,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/song-and-dance-royale-theatre-vault-0000010203"
   - id: "playbill-7243-1986-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -805,7 +805,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/song-and-dance-royale-theatre-vault-0000010203"
   - id: "playbill-7243-1986-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Music"
     result: "nominated"
@@ -1054,9 +1054,9 @@ Awards: 1 win, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1986 | Outstanding Actress in a Musical | Bernadette Peters | won |
-| 1986 | Outstanding Featured Actor in a Musical | Gregg Burge | nominated |
-| 1986 | Outstanding Music | Andrew Lloyd Webber | nominated |
+| 1986 | Drama Desk Award | Bernadette Peters | won |
+| 1986 | Drama Desk Award | Gregg Burge | nominated |
+| 1986 | Drama Desk Award | Andrew Lloyd Webber | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

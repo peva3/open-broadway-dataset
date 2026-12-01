@@ -486,7 +486,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-323922-1988-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding New Play"
     result: "nominated"
@@ -501,7 +501,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/speed-the-plow-royale-theatre-vault-0000010198"
   - id: "playbill-323922-1988-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -516,7 +516,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/speed-the-plow-royale-theatre-vault-0000010198"
   - id: "playbill-323922-1988-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -531,7 +531,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/speed-the-plow-royale-theatre-vault-0000010198"
   - id: "playbill-323922-1988-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -739,10 +739,10 @@ Awards: 2 wins, 5 nominations.
 | 1988 | Actor (Play) | Ron Silver | won |
 | 1988 | Director (Play) | Gregory Mosher | nominated |
 | 1988 | Play | Speed-the-Plow | nominated |
-| 1988 | Outstanding New Play | Speed-the-Plow | nominated |
-| 1988 | Outstanding Director of a Play | Gregory Mosher | nominated |
-| 1988 | Outstanding Actor in a Play | Ron Silver | won |
-| 1988 | Outstanding Actor in a Play | Joe Mantegna | nominated |
+| 1988 | Drama Desk Award | Speed-the-Plow | nominated |
+| 1988 | Drama Desk Award | Gregory Mosher | nominated |
+| 1988 | Drama Desk Award | Ron Silver | won |
+| 1988 | Drama Desk Award | Joe Mantegna | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

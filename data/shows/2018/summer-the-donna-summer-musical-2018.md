@@ -801,7 +801,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-332139-2018-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Choreography in a Broadway Show"
     result: "won"
@@ -816,7 +816,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
   - id: "playbill-332139-2018-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -831,7 +831,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
   - id: "playbill-332139-2018-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "won"
@@ -846,7 +846,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
   - id: "playbill-332139-2018-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -861,7 +861,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
   - id: "playbill-332139-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -876,7 +876,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
   - id: "playbill-332139-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -891,7 +891,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
   - id: "playbill-332139-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -906,7 +906,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
   - id: "playbill-332139-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-03"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -921,7 +921,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
   - id: "playbill-332139-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -936,7 +936,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
   - id: "playbill-332139-2018-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1240,16 +1240,16 @@ Awards: 2 wins, 10 nominations.
 | --- | --- | --- | --- |
 | 2018 | Actress (Musical) | LaChanze | nominated |
 | 2018 | Actress (Featured Role – Musical) | Ariana DeBose | nominated |
-| 2018 | Outstanding Choreography in a Broadway Show | Sergio Trujillo | won |
-| 2018 | Outstanding Ensemble in a Broadway Show | Angélica Beliard | nominated |
-| 2018 | Outstanding Female Dancer in a Broadway Show | Ariana DeBose | won |
-| 2018 | Outstanding Actress in a Musical | LaChanze | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Des McAnuff | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Colman Domingo | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Robert Cary | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Tommy Mottola | nominated |
-| 2018 | Distinguished Performance | Ariana DeBose | nominated |
-| 2018 | Distinguished Performance | LaChanze | nominated |
+| 2018 | Chita Rivera Awards | Sergio Trujillo | won |
+| 2018 | Chita Rivera Awards | Angélica Beliard | nominated |
+| 2018 | Chita Rivera Awards | Ariana DeBose | won |
+| 2018 | Drama Desk Award | LaChanze | nominated |
+| 2018 | Drama League | Des McAnuff | nominated |
+| 2018 | Drama League | Colman Domingo | nominated |
+| 2018 | Drama League | Robert Cary | nominated |
+| 2018 | Drama League | Tommy Mottola | nominated |
+| 2018 | Drama League | Ariana DeBose | nominated |
+| 2018 | Drama League | LaChanze | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

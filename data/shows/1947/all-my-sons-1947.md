@@ -237,7 +237,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1947/category/any/show/any/"
   - id: "playbill-311717-1947-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1947
     category: "Best American Play"
     result: "won"
@@ -410,7 +410,7 @@ Awards: 3 wins, 0 nominations.
 | --- | --- | --- | --- |
 | 1947 | Author (Play) | Arthur Miller | won |
 | 1947 | Director [Play or Musical] | Elia Kazan | won |
-| 1947 | Best American Play | Arthur Miller | won |
+| 1947 | New York Drama Critics' Circle | Arthur Miller | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

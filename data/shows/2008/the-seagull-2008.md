@@ -476,7 +476,7 @@ synopsis:
   url: "https://playbill.com/production/the-seagull-walter-kerr-theatre-vault-0000010033"
 awards:
   - id: "playbill-311672-2009-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -491,7 +491,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-seagull-walter-kerr-theatre-vault-0000010033"
   - id: "playbill-311672-2009-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -506,7 +506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-seagull-walter-kerr-theatre-vault-0000010033"
   - id: "playbill-311672-2009-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -732,9 +732,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2009 | Outstanding Featured Actress in a Play | Carey Mulligan | nominated |
-| 2009 | Outstanding Featured Actress in a Play | Zoe Kazan | nominated |
-| 2009 | Distinguished Revival of a Play | The Seagull | nominated |
+| 2009 | Drama Desk Award | Carey Mulligan | nominated |
+| 2009 | Drama Desk Award | Zoe Kazan | nominated |
+| 2009 | Drama League | The Seagull | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

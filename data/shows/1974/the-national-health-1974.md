@@ -353,7 +353,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-323612-1975-outstanding-new-play-foreign-00"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -368,7 +368,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-national-health-circle-in-the-square-theatre-vault-0000003299"
   - id: "playbill-323612-1975-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -575,8 +575,8 @@ Awards: 0 wins, 5 nominations.
 | 1975 | Actor (Featured Role – Play) | Leonard Frey | nominated |
 | 1975 | Director (Play) | Arvin Brown | nominated |
 | 1975 | Play | The National Health | nominated |
-| 1975 | Outstanding New Play (Foreign) | The National Health | nominated |
-| 1975 | Outstanding Featured Actor in a Play | Louis Beachner | nominated |
+| 1975 | Drama Desk Award | The National Health | nominated |
+| 1975 | Drama Desk Award | Louis Beachner | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

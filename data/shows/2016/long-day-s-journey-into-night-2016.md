@@ -460,7 +460,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331279-2016-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -475,7 +475,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
   - id: "playbill-331279-2016-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -490,7 +490,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
   - id: "playbill-331279-2016-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -505,7 +505,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
   - id: "playbill-331279-2016-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Performance"
     result: "nominated"
@@ -520,7 +520,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
   - id: "playbill-331279-2016-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -535,7 +535,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
   - id: "playbill-331279-2016-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -550,7 +550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
   - id: "playbill-331279-2016-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -565,7 +565,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
   - id: "playbill-331279-2016-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -580,7 +580,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
   - id: "playbill-331279-2016-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -595,7 +595,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
   - id: "playbill-331279-2016-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -818,16 +818,16 @@ Awards: 7 wins, 10 nominations.
 | 2016 | Director (Play) | Jonathan Kent | nominated |
 | 2016 | Lighting Design (Play) | Natasha Katz | won |
 | 2016 | Revival (Play) | Long Day's Journey Into Night | nominated |
-| 2016 | Outstanding Featured Actor in a Play | Michael Shannon | won |
-| 2016 | Outstanding Actress in a Play | Jessica Lange | won |
-| 2016 | Outstanding Revival of a Play | Long Day's Journey Into Night | nominated |
-| 2016 | Distinguished Performance | Jessica Lange | nominated |
-| 2016 | Distinguished Revival of a Play | Long Day's Journey Into Night | nominated |
-| 2016 | Outstanding Revival of a Play | Long Day's Journey Into Night | won |
-| 2016 | Outstanding Lighting Design | Natasha Katz | nominated |
-| 2016 | Outstanding Featured Actor in a Play | Michael Shannon | won |
-| 2016 | Outstanding Actress in a Play | Jessica Lange | won |
-| 2016 | Outstanding Actor in a Play | Gabriel Byrne | nominated |
+| 2016 | Drama Desk Award | Michael Shannon | won |
+| 2016 | Drama Desk Award | Jessica Lange | won |
+| 2016 | Drama Desk Award | Long Day's Journey Into Night | nominated |
+| 2016 | Drama League | Jessica Lange | nominated |
+| 2016 | Drama League | Long Day's Journey Into Night | nominated |
+| 2016 | Outer Critics Circle | Long Day's Journey Into Night | won |
+| 2016 | Outer Critics Circle | Natasha Katz | nominated |
+| 2016 | Outer Critics Circle | Michael Shannon | won |
+| 2016 | Outer Critics Circle | Jessica Lange | won |
+| 2016 | Outer Critics Circle | Gabriel Byrne | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

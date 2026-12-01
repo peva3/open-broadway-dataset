@@ -307,7 +307,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-323974-1991-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -322,7 +322,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-hate-hamlet-walter-kerr-theatre-vault-0000010055"
   - id: "playbill-323974-1991-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Debut Performance"
     result: "won"
@@ -337,7 +337,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-hate-hamlet-walter-kerr-theatre-vault-0000010055"
   - id: "playbill-323974-1991-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -352,7 +352,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-hate-hamlet-walter-kerr-theatre-vault-0000010055"
   - id: "playbill-323974-1991-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1991
     category: "Theatre World Award"
     result: "won"
@@ -367,7 +367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/i-hate-hamlet-walter-kerr-theatre-vault-0000010055"
   - id: "playbill-323974-1991-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1991
     category: "Theatre World Award"
     result: "won"
@@ -567,11 +567,11 @@ Awards: 3 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1991 | Actor (Featured Role – Play) | Adam Arkin | nominated |
-| 1991 | Outstanding Featured Actress in a Play | Jane Adams | nominated |
-| 1991 | Outstanding Debut Performance | Jane Adams | won |
-| 1991 | Outstanding Actor in a Play | Nicol Williamson | nominated |
-| 1991 | Theatre World Award | Jane Adams | won |
-| 1991 | Theatre World Award | Adam Arkin | won |
+| 1991 | Drama Desk Award | Jane Adams | nominated |
+| 1991 | Outer Critics Circle | Jane Adams | won |
+| 1991 | Outer Critics Circle | Nicol Williamson | nominated |
+| 1991 | Theatre World Awards | Jane Adams | won |
+| 1991 | Theatre World Awards | Adam Arkin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

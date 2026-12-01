@@ -120,7 +120,7 @@ synopsis:
   url: "https://playbill.com/production/a-christmas-carol-richard-rodgers-theatre-vault-0000003076"
 awards:
   - id: "playbill-311789-1995-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Musical"
     result: "nominated"
@@ -135,7 +135,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-christmas-carol-richard-rodgers-theatre-vault-0000003076"
   - id: "playbill-311789-1995-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -150,7 +150,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-christmas-carol-richard-rodgers-theatre-vault-0000003076"
   - id: "playbill-311789-1995-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding Choreography"
     result: "won"
@@ -165,7 +165,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-christmas-carol-richard-rodgers-theatre-vault-0000003076"
   - id: "playbill-311789-1995-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -326,10 +326,10 @@ Awards: 1 win, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1995 | Outstanding Musical | A Christmas Carol | nominated |
-| 1995 | Outstanding Costume Design | William Ivey Long | nominated |
-| 1995 | Outstanding Choreography | Susan Stroman | won |
-| 1995 | Outstanding New Broadway Musical | A Christmas Carol | nominated |
+| 1995 | Drama Desk Award | A Christmas Carol | nominated |
+| 1995 | Drama Desk Award | William Ivey Long | nominated |
+| 1995 | Outer Critics Circle | Susan Stroman | won |
+| 1995 | Outer Critics Circle | A Christmas Carol | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

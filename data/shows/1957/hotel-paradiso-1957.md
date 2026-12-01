@@ -374,7 +374,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322941-1957-special-citation-00"
-    award: "Special Citation"
+    award: "Outer Critics Circle"
     year: 1957
     category: "Special Citation"
     result: "won"
@@ -575,7 +575,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1957 | Special Citation | Osbert Lancaster | won |
+| 1957 | Outer Critics Circle | Osbert Lancaster | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

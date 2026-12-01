@@ -631,7 +631,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-311559-2009-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -646,7 +646,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boeing-boeing-longacre-theatre-vault-0000006849"
   - id: "playbill-311559-2008-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -661,7 +661,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boeing-boeing-longacre-theatre-vault-0000006849"
   - id: "playbill-311559-2008-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -676,7 +676,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boeing-boeing-longacre-theatre-vault-0000006849"
   - id: "playbill-311559-2008-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -691,7 +691,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boeing-boeing-longacre-theatre-vault-0000006849"
   - id: "playbill-311559-2008-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2008
     category: "Theatre World Award"
     result: "won"
@@ -929,11 +929,11 @@ Awards: 5 wins, 6 nominations.
 | 2008 | Director (Play) | Matthew Warchus | nominated |
 | 2008 | Revival (Play) | Boeing-Boeing | won |
 | 2008 | Sound Design (Play) | Simon Baker | nominated |
-| 2009 | Outstanding Actor in a Play | Mark Rylance | won |
-| 2008 | Outstanding Director of a Play | Matthew Warchus | nominated |
-| 2008 | Outstanding Revival of a Play | Boeing-Boeing | won |
-| 2008 | Distinguished Revival of a Play | Boeing-Boeing | nominated |
-| 2008 | Theatre World Award | Mark Rylance | won |
+| 2009 | Drama Desk Award | Mark Rylance | won |
+| 2008 | Drama Desk Award | Matthew Warchus | nominated |
+| 2008 | Drama Desk Award | Boeing-Boeing | won |
+| 2008 | Drama League | Boeing-Boeing | nominated |
+| 2008 | Theatre World Awards | Mark Rylance | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

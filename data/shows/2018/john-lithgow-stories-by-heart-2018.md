@@ -238,7 +238,7 @@ synopsis:
   url: "https://playbill.com/production/john-lithgow-stories-by-heart-american-airlines-theatre-2017-2018"
 awards:
   - id: "playbill-332342-2018-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -422,7 +422,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2018 | Outstanding Solo Performance | John Lithgow | nominated |
+| 2018 | Outer Critics Circle | John Lithgow | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

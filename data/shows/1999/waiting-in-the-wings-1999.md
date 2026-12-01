@@ -541,7 +541,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-311865-2000-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -556,7 +556,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waiting-in-the-wings-walter-kerr-theatre-vault-0000010043"
   - id: "playbill-311865-2000-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -571,7 +571,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/waiting-in-the-wings-walter-kerr-theatre-vault-0000010043"
   - id: "playbill-311865-2000-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -796,9 +796,9 @@ Awards: 0 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 2000 | Actress (Play) | Rosemary Harris | nominated |
 | 2000 | Actress (Featured Role – Play) | Helen Stenborg | nominated |
-| 2000 | Outstanding Featured Actor in a Play | Simon Jones | nominated |
-| 2000 | Outstanding New Broadway Play | Waiting in the Wings | nominated |
-| 2000 | Outstanding Actress in a Play | Rosemary Harris | nominated |
+| 2000 | Outer Critics Circle | Simon Jones | nominated |
+| 2000 | Outer Critics Circle | Waiting in the Wings | nominated |
+| 2000 | Outer Critics Circle | Rosemary Harris | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

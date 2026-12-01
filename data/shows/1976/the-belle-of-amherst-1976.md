@@ -160,7 +160,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-323316-1976-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1976
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -336,7 +336,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actress (Play) | Julie Harris | won |
-| 1976 | Unique Theatrical Experience | The Belle of Amherst | nominated |
+| 1976 | Drama Desk Award | The Belle of Amherst | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

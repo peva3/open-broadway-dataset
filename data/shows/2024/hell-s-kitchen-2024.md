@@ -1573,7 +1573,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1588,7 +1588,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -1603,7 +1603,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Choreography in a Broadway Show"
     result: "won"
@@ -1618,7 +1618,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Projection and Video Design"
     result: "won"
@@ -1633,7 +1633,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1648,7 +1648,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-outstanding-featured-performer-in-a-musical-00"
-    award: "Outstanding Featured Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Featured Performer in a Musical"
     result: "won"
@@ -1663,7 +1663,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-outstanding-featured-performer-in-a-musical-01"
-    award: "Outstanding Featured Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Featured Performer in a Musical"
     result: "nominated"
@@ -1678,7 +1678,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-outstanding-lead-performer-in-a-musical-00"
-    award: "Outstanding Lead Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lead Performer in a Musical"
     result: "won"
@@ -1693,7 +1693,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "won"
@@ -1708,7 +1708,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1723,7 +1723,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1738,7 +1738,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "won"
@@ -1753,7 +1753,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
   - id: "playbill-pb-hellskitchen-2024-03-31-2024-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2024
     category: "Theatre World Award"
     result: "won"
@@ -2077,19 +2077,19 @@ Awards: 9 wins, 17 nominations.
 | 2024 | Best Direction of a Musical | Michael Greif | nominated |
 | 2024 | Best Choreography | Camille A. Brown | nominated |
 | 2024 | Best Orchestrations | Tom Kitt and Adam Blackstone | nominated |
-| 2024 | Outstanding Ensemble in a Broadway Show | Hell's Kitchen | nominated |
-| 2024 | Outstanding Dancer in a Broadway Show | Chloe Davis | nominated |
-| 2024 | Outstanding Choreography in a Broadway Show | Camille A. Brown | won |
-| 2024 | Outstanding Projection and Video Design | Peter Nigrini | won |
-| 2024 | Outstanding Choreography | Camille A. Brown | nominated |
-| 2024 | Outstanding Featured Performer in a Musical | Kecia Lewis | won |
-| 2024 | Outstanding Featured Performer in a Musical | Shoshana Bean | nominated |
-| 2024 | Outstanding Lead Performer in a Musical | Maleah Joi Moon | won |
-| 2024 | Outstanding Production of a Musical | Kristoffer Diaz | won |
-| 2024 | Distinguished Performance | Kecia Lewis | nominated |
-| 2024 | Distinguished Performance | Shoshana Bean | nominated |
-| 2024 | Outstanding Featured Performer in a Broadway Musical | Kecia Lewis | won |
-| 2024 | Theatre World Award | Maleah Joi Moon | won |
+| 2024 | Chita Rivera Awards | Hell's Kitchen | nominated |
+| 2024 | Chita Rivera Awards | Chloe Davis | nominated |
+| 2024 | Chita Rivera Awards | Camille A. Brown | won |
+| 2024 | Drama Desk Award | Peter Nigrini | won |
+| 2024 | Drama Desk Award | Camille A. Brown | nominated |
+| 2024 | Drama Desk Award | Kecia Lewis | won |
+| 2024 | Drama Desk Award | Shoshana Bean | nominated |
+| 2024 | Drama Desk Award | Maleah Joi Moon | won |
+| 2024 | Drama League | Kristoffer Diaz | won |
+| 2024 | Drama League | Kecia Lewis | nominated |
+| 2024 | Drama League | Shoshana Bean | nominated |
+| 2024 | Outer Critics Circle | Kecia Lewis | won |
+| 2024 | Theatre World Awards | Maleah Joi Moon | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

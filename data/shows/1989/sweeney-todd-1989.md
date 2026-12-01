@@ -683,7 +683,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-7408-1989-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -698,7 +698,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
   - id: "playbill-7408-1989-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -713,7 +713,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
   - id: "playbill-7408-1989-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Revival"
     result: "nominated"
@@ -728,7 +728,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
   - id: "playbill-7408-1989-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -743,7 +743,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
   - id: "playbill-7408-1989-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Set Design"
     result: "nominated"
@@ -758,7 +758,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
   - id: "playbill-7408-1990-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -773,7 +773,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
   - id: "playbill-7408-1990-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1029,13 +1029,13 @@ Awards: 0 wins, 11 nominations.
 | 1990 | Actress (Musical) | Beth Fowler | nominated |
 | 1990 | Director (Musical) | Susan H. Schulman | nominated |
 | 1990 | Revival | Sweeney Todd | nominated |
-| 1989 | Outstanding Actress in a Musical | Beth Fowler | nominated |
-| 1989 | Outstanding Actor in a Musical | Bob Gunton | nominated |
-| 1989 | Outstanding Revival | Sweeney Todd | nominated |
-| 1989 | Outstanding Lighting Design | Mary Jo Dondlinger | nominated |
-| 1989 | Outstanding Set Design | James Morgan | nominated |
-| 1990 | Outstanding Actress in a Musical | Beth Fowler | nominated |
-| 1990 | Outstanding Actor in a Musical | Bob Gunton | nominated |
+| 1989 | Drama Desk Award | Beth Fowler | nominated |
+| 1989 | Drama Desk Award | Bob Gunton | nominated |
+| 1989 | Drama Desk Award | Sweeney Todd | nominated |
+| 1989 | Drama Desk Award | Mary Jo Dondlinger | nominated |
+| 1989 | Drama Desk Award | James Morgan | nominated |
+| 1990 | Outer Critics Circle | Beth Fowler | nominated |
+| 1990 | Outer Critics Circle | Bob Gunton | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

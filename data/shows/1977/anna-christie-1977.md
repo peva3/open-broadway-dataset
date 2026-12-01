@@ -303,7 +303,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-323585-1977-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -505,7 +505,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 1977 | Actress (Play) | Liv Ullmann | nominated |
 | 1977 | Actress (Featured Role – Play) | Mary McCarty | nominated |
-| 1977 | Outstanding Actress in a Play | Liv Ullmann | won |
+| 1977 | Outer Critics Circle | Liv Ullmann | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

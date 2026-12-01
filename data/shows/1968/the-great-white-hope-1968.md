@@ -1147,7 +1147,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
   - id: "playbill-323190-1969-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -1162,7 +1162,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886"
   - id: "playbill-323190-1969-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -1177,7 +1177,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886"
   - id: "playbill-323190-1969-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Director"
     result: "won"
@@ -1192,7 +1192,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886"
   - id: "playbill-323190-1969-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1969
     category: "Best Play"
     result: "won"
@@ -1207,7 +1207,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886"
   - id: "playbill-323190-1969-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1969
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1222,7 +1222,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886"
   - id: "playbill-323190-1969-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1969
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1237,7 +1237,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886"
   - id: "playbill-323190-1969-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1969
     category: "Theatre World Award"
     result: "won"
@@ -1252,7 +1252,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886"
   - id: "playbill-323190-1969-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1969
     category: "Theatre World Award"
     result: "won"
@@ -1573,14 +1573,14 @@ Awards: 11 wins, 0 nominations.
 | 1969 | Actor (Play) | James Earl Jones | won |
 | 1969 | Actress (Featured Role – Play) | Jane Alexander | won |
 | 1969 | Play | The Great White Hope | won |
-| 1969 | Outstanding Performance | James Earl Jones | won |
-| 1969 | Outstanding Performance | Jane Alexander | won |
-| 1969 | Outstanding Director | Edwin Sherin | won |
-| 1969 | Best Play | Howard Sackler | won |
-| 1969 | Outstanding Director of a Play | Edwin Sherin | won |
-| 1969 | Pulitzer Prize for Drama | Howard Sackler | won |
-| 1969 | Theatre World Award | Marlene Warfield | won |
-| 1969 | Theatre World Award | Jane Alexander | won |
+| 1969 | Drama Desk Award | James Earl Jones | won |
+| 1969 | Drama Desk Award | Jane Alexander | won |
+| 1969 | Drama Desk Award | Edwin Sherin | won |
+| 1969 | New York Drama Critics' Circle | Howard Sackler | won |
+| 1969 | Outer Critics Circle | Edwin Sherin | won |
+| 1969 | Pulitzer Prize | Howard Sackler | won |
+| 1969 | Theatre World Awards | Marlene Warfield | won |
+| 1969 | Theatre World Awards | Jane Alexander | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

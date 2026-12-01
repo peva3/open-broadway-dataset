@@ -591,7 +591,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324719-2010-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -606,7 +606,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
   - id: "playbill-324719-2010-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -621,7 +621,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
   - id: "playbill-324719-2010-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
   - id: "playbill-324719-2010-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Revival of a Play"
     result: "won"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
   - id: "playbill-324719-2010-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
   - id: "playbill-324719-2010-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -681,7 +681,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
   - id: "playbill-324719-2010-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2010
     category: "Theatre World Award"
     result: "won"
@@ -921,13 +921,13 @@ Awards: 5 wins, 8 nominations.
 | 2010 | Director (Play) | Gregory Mosher | nominated |
 | 2010 | Revival (Play) | A View from the Bridge | nominated |
 | 2010 | Sound Design (Play) | Scott Lehrer | nominated |
-| 2010 | Outstanding Featured Actress in a Play | Scarlett Johansson | nominated |
-| 2010 | Outstanding Revival of a Play | A View from the Bridge | won |
-| 2010 | Outstanding Actor in a Play | Liev Schreiber | won |
-| 2010 | Distinguished Revival of a Play | A View from the Bridge | won |
-| 2010 | Outstanding Actor in a Play | Liev Schreiber | nominated |
-| 2010 | Outstanding Revival of a Play | A View from the Bridge | nominated |
-| 2010 | Theatre World Award | Scarlett Johansson | won |
+| 2010 | Drama Desk Award | Scarlett Johansson | nominated |
+| 2010 | Drama Desk Award | A View from the Bridge | won |
+| 2010 | Drama Desk Award | Liev Schreiber | won |
+| 2010 | Drama League | A View from the Bridge | won |
+| 2010 | Outer Critics Circle | Liev Schreiber | nominated |
+| 2010 | Outer Critics Circle | A View from the Bridge | nominated |
+| 2010 | Theatre World Awards | Scarlett Johansson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

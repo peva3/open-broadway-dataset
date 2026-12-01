@@ -613,7 +613,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-324376-1990-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -628,7 +628,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-merchant-of-venice-46th-street-theatre-vault-0000003085"
   - id: "playbill-324376-1990-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Revival"
     result: "nominated"
@@ -643,7 +643,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-merchant-of-venice-46th-street-theatre-vault-0000003085"
   - id: "playbill-324376-1990-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -893,9 +893,9 @@ Awards: 1 win, 6 nominations.
 | 1990 | Actress (Play) | Geraldine James | nominated |
 | 1990 | Director (Play) | Peter Hall | nominated |
 | 1990 | Revival | The Merchant of Venice | nominated |
-| 1990 | Outstanding Actress in a Play | Geraldine James | won |
-| 1990 | Outstanding Revival | The Merchant of Venice | nominated |
-| 1990 | Outstanding Featured Actor in a Play | Dustin Hoffman | nominated |
+| 1990 | Drama Desk Award | Geraldine James | won |
+| 1990 | Drama Desk Award | The Merchant of Venice | nominated |
+| 1990 | Drama Desk Award | Dustin Hoffman | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

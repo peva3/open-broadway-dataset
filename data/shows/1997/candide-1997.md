@@ -985,7 +985,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-3834-1997-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1000,7 +1000,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
   - id: "playbill-3834-1997-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1015,7 +1015,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
   - id: "playbill-3834-1997-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1030,7 +1030,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
   - id: "playbill-3834-1997-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1045,7 +1045,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
   - id: "playbill-3834-1997-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1060,7 +1060,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
   - id: "playbill-3834-1997-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1075,7 +1075,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
   - id: "playbill-3834-1997-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1997
     category: "Theatre World Award"
     result: "won"
@@ -1393,13 +1393,13 @@ Awards: 2 wins, 9 nominations.
 | 1997 | Actress (Featured Role – Musical) | Andrea Martin | nominated |
 | 1997 | Costume Designer | Judith Dolan | won |
 | 1997 | Revival (Musical) | Candide | nominated |
-| 1997 | Outstanding Actor in a Musical | Jason Danieley | nominated |
-| 1997 | Outstanding Set Design for a Musical | Clarke Dunham | nominated |
-| 1997 | Outstanding Featured Actress in a Musical | Andrea Martin | nominated |
-| 1997 | Outstanding Actor in a Musical | Jim Dale | nominated |
-| 1997 | Outstanding Revival of a Musical | Candide | nominated |
-| 1997 | Outstanding Revival of a Musical | Candide | nominated |
-| 1997 | Theatre World Award | Jason Danieley | won |
+| 1997 | Drama Desk Award | Jason Danieley | nominated |
+| 1997 | Drama Desk Award | Clarke Dunham | nominated |
+| 1997 | Drama Desk Award | Andrea Martin | nominated |
+| 1997 | Drama Desk Award | Jim Dale | nominated |
+| 1997 | Drama Desk Award | Candide | nominated |
+| 1997 | Outer Critics Circle | Candide | nominated |
+| 1997 | Theatre World Awards | Jason Danieley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

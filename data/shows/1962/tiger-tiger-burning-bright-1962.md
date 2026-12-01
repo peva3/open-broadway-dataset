@@ -253,7 +253,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
   - id: "playbill-321436-1963-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1963
     category: "Theatre World Award"
     result: "won"
@@ -419,7 +419,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1963 | Actress (Play) | Claudia McNeil | nominated |
-| 1963 | Theatre World Award | Diana Sands | won |
+| 1963 | Theatre World Awards | Diana Sands | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

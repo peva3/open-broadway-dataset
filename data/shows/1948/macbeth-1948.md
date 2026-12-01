@@ -448,7 +448,7 @@ synopsis:
   url: "https://playbill.com/production/macbeth-national-theatre-vault-0000002810"
 awards:
   - id: "playbill-321975-1948-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1948
     category: "Theatre World Award"
     result: "won"
@@ -649,7 +649,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1948 | Theatre World Award | Whitfield Connor | won |
+| 1948 | Theatre World Awards | Whitfield Connor | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

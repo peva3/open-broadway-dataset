@@ -686,7 +686,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330280-2013-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Set Design"
     result: "nominated"
@@ -701,7 +701,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
   - id: "playbill-330280-2013-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -716,7 +716,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
   - id: "playbill-330280-2013-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -731,7 +731,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
   - id: "playbill-330280-2013-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -746,7 +746,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
   - id: "playbill-330280-2013-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -761,7 +761,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
   - id: "playbill-330280-2013-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -776,7 +776,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
   - id: "playbill-330280-2013-outstanding-featured-actor-in-a-play-02"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -791,7 +791,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
   - id: "playbill-330280-2013-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -806,7 +806,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
   - id: "playbill-330280-2013-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -821,7 +821,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
   - id: "playbill-330280-2013-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Set Design"
     result: "nominated"
@@ -836,7 +836,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
   - id: "playbill-330280-2013-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2013
     category: "Theatre World Award"
     result: "won"
@@ -1087,17 +1087,17 @@ Awards: 1 win, 18 nominations.
 | 2013 | Revival (Play) | Golden Boy | nominated |
 | 2013 | Scenic Design (Play) | Michael Yeargan | nominated |
 | 2013 | Sound Design (Play) | Peter John Still and Marc Salzberg | nominated |
-| 2013 | Outstanding Set Design | Michael Yeargan | nominated |
-| 2013 | Outstanding Revival of a Play | Golden Boy | nominated |
-| 2013 | Outstanding Featured Actor in a Play | Tony Shalhoub | nominated |
-| 2013 | Distinguished Revival of a Play | Golden Boy | nominated |
-| 2013 | Outstanding Lighting Design | Donald Holder | nominated |
-| 2013 | Outstanding Featured Actor in a Play | Danny Burstein | nominated |
-| 2013 | Outstanding Featured Actor in a Play | Tony Shalhoub | nominated |
-| 2013 | Outstanding Revival of a Play | Golden Boy | nominated |
-| 2013 | Outstanding Director of a Play | Bartlett Sher | nominated |
-| 2013 | Outstanding Set Design | Michael Yeargan | nominated |
-| 2013 | Theatre World Award | Yvonne Strahovski | won |
+| 2013 | Drama Desk Award | Michael Yeargan | nominated |
+| 2013 | Drama Desk Award | Golden Boy | nominated |
+| 2013 | Drama Desk Award | Tony Shalhoub | nominated |
+| 2013 | Drama League | Golden Boy | nominated |
+| 2013 | Outer Critics Circle | Donald Holder | nominated |
+| 2013 | Outer Critics Circle | Danny Burstein | nominated |
+| 2013 | Outer Critics Circle | Tony Shalhoub | nominated |
+| 2013 | Outer Critics Circle | Golden Boy | nominated |
+| 2013 | Outer Critics Circle | Bartlett Sher | nominated |
+| 2013 | Outer Critics Circle | Michael Yeargan | nominated |
+| 2013 | Theatre World Awards | Yvonne Strahovski | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -825,7 +825,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331688-2017-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -840,7 +840,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
   - id: "playbill-331688-2017-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -855,7 +855,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
   - id: "playbill-331688-2017-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -870,7 +870,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
   - id: "playbill-331688-2017-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -885,7 +885,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
   - id: "playbill-331688-2017-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Costume Design of a Musical"
     result: "won"
@@ -900,7 +900,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
   - id: "playbill-331688-2017-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -915,7 +915,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
   - id: "playbill-331688-2017-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Wig and Hair Design"
     result: "won"
@@ -930,7 +930,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
   - id: "playbill-331688-2017-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Musical"
     result: "nominated"
@@ -945,7 +945,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
   - id: "playbill-331688-2017-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Costume Design"
     result: "won"
@@ -960,7 +960,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
   - id: "playbill-331688-2017-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -975,7 +975,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
   - id: "playbill-331688-2017-outstanding-actress-in-a-musical-02"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -990,7 +990,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
   - id: "playbill-331688-2017-outstanding-actress-in-a-musical-03"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1269,18 +1269,18 @@ Awards: 3 wins, 13 nominations.
 | 2017 | Actress (Musical) | Patti LuPone | nominated |
 | 2017 | Costume Design (Musical) | Catherine Zuber | nominated |
 | 2017 | Scenic Design (Musical) | David Korins | nominated |
-| 2017 | Outstanding Actress in a Musical | Christine Ebersole | nominated |
-| 2017 | Outstanding Actress in a Musical | Patti LuPone | nominated |
-| 2017 | Outstanding Lyrics | Michael Korie | nominated |
-| 2017 | Outstanding Orchestrations | Bruce Coughlin | nominated |
-| 2017 | Outstanding Costume Design of a Musical | Catherine Zuber | won |
-| 2017 | Outstanding Sound Design of a Musical | Brian Ronan | nominated |
-| 2017 | Outstanding Wig and Hair Design | David Brian Brown | won |
-| 2017 | Outstanding Musical | War Paint | nominated |
-| 2017 | Outstanding Costume Design | Catherine Zuber | won |
-| 2017 | Outstanding Lighting Design | Kenneth Posner | nominated |
-| 2017 | Outstanding Actress in a Musical | Patti LuPone | nominated |
-| 2017 | Outstanding Actress in a Musical | Christine Ebersole | nominated |
+| 2017 | Drama Desk Award | Christine Ebersole | nominated |
+| 2017 | Drama Desk Award | Patti LuPone | nominated |
+| 2017 | Drama Desk Award | Michael Korie | nominated |
+| 2017 | Drama Desk Award | Bruce Coughlin | nominated |
+| 2017 | Drama Desk Award | Catherine Zuber | won |
+| 2017 | Drama Desk Award | Brian Ronan | nominated |
+| 2017 | Drama Desk Award | David Brian Brown | won |
+| 2017 | Drama League | War Paint | nominated |
+| 2017 | Outer Critics Circle | Catherine Zuber | won |
+| 2017 | Outer Critics Circle | Kenneth Posner | nominated |
+| 2017 | Outer Critics Circle | Patti LuPone | nominated |
+| 2017 | Outer Critics Circle | Christine Ebersole | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

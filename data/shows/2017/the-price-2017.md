@@ -337,7 +337,7 @@ synopsis:
   url: "https://playbill.com/production/the-price-american-airlines-theatre-2016-2017"
 awards:
   - id: "playbill-331543-2017-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -352,7 +352,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-price-american-airlines-theatre-2016-2017"
   - id: "playbill-331543-2017-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -367,7 +367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-price-american-airlines-theatre-2016-2017"
   - id: "playbill-331543-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -382,7 +382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-price-american-airlines-theatre-2016-2017"
   - id: "playbill-331543-2017-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -397,7 +397,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-price-american-airlines-theatre-2016-2017"
   - id: "playbill-331543-2017-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -601,11 +601,11 @@ Awards: 2 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2017 | Outstanding Featured Actor in a Play | Danny DeVito | won |
-| 2017 | Outstanding Revival of a Play | The Price | nominated |
-| 2017 | Distinguished Performance | Danny DeVito | nominated |
-| 2017 | Outstanding Revival of a Play | The Price | nominated |
-| 2017 | Outstanding Featured Actor in a Play | Danny DeVito | won |
+| 2017 | Drama Desk Award | Danny DeVito | won |
+| 2017 | Drama League | The Price | nominated |
+| 2017 | Drama League | Danny DeVito | nominated |
+| 2017 | Outer Critics Circle | The Price | nominated |
+| 2017 | Outer Critics Circle | Danny DeVito | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

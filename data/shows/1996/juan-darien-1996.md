@@ -627,7 +627,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-5385-1997-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -642,7 +642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
   - id: "playbill-5385-1997-outstanding-set-design-for-a-musical-01"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -657,7 +657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
   - id: "playbill-5385-1997-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -672,7 +672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
   - id: "playbill-5385-1997-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -687,7 +687,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
   - id: "playbill-5385-1997-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -702,7 +702,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
   - id: "playbill-5385-1997-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -717,7 +717,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
   - id: "playbill-5385-1997-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -732,7 +732,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
   - id: "playbill-5385-1997-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1001,14 +1001,14 @@ Awards: 0 wins, 13 nominations.
 | 1997 | Musical | Juan Darien | nominated |
 | 1997 | Original Musical Score | Juan Darien | nominated |
 | 1997 | Scenic Designer | G. W. Mercier and Julie Taymor | nominated |
-| 1997 | Outstanding Set Design for a Musical | Julie Taymor | nominated |
-| 1997 | Outstanding Set Design for a Musical | G.W. Mercier | nominated |
-| 1997 | Outstanding Lighting Design | Donald Holder | nominated |
-| 1997 | Outstanding Costume Design | Julie Taymor | nominated |
-| 1997 | Outstanding Costume Design | G.W. Mercier | nominated |
-| 1997 | Outstanding Revival of a Musical | Juan Darien | nominated |
-| 1997 | Distinguished Production of a Revival | Juan Darien | nominated |
-| 1997 | Outstanding Revival of a Musical | Juan Darien | nominated |
+| 1997 | Drama Desk Award | Julie Taymor | nominated |
+| 1997 | Drama Desk Award | G.W. Mercier | nominated |
+| 1997 | Drama Desk Award | Donald Holder | nominated |
+| 1997 | Drama Desk Award | Julie Taymor | nominated |
+| 1997 | Drama Desk Award | G.W. Mercier | nominated |
+| 1997 | Drama Desk Award | Juan Darien | nominated |
+| 1997 | Drama League | Juan Darien | nominated |
+| 1997 | Outer Critics Circle | Juan Darien | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

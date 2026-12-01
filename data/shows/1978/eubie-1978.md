@@ -532,7 +532,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-2826-1979-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Musical"
     result: "nominated"
@@ -547,7 +547,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
   - id: "playbill-2826-1979-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -562,7 +562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
   - id: "playbill-2826-1979-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Choreography"
     result: "nominated"
@@ -577,7 +577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
   - id: "playbill-2826-1979-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Choreography"
     result: "nominated"
@@ -592,7 +592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
   - id: "playbill-2826-1979-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1979
     category: "Special Award"
     result: "won"
@@ -607,7 +607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
   - id: "playbill-2826-1979-special-award-01"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1979
     category: "Special Award"
     result: "won"
@@ -622,7 +622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
   - id: "playbill-2826-1979-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1979
     category: "Theatre World Award"
     result: "won"
@@ -857,13 +857,13 @@ Awards: 3 wins, 7 nominations.
 | 1979 | Actor (Featured Role – Musical) | Gregory Hines | nominated |
 | 1979 | Choreographer | Henry LeTang and Billy Wilson | nominated |
 | 1979 | Original Musical Score | Eubie! | nominated |
-| 1979 | Outstanding Musical | Eubie! | nominated |
-| 1979 | Outstanding Featured Actress in a Musical | Lynnie Godfrey | nominated |
-| 1979 | Outstanding Choreography | Billy Wilson | nominated |
-| 1979 | Outstanding Choreography | Henry LeTang | nominated |
-| 1979 | Special Award | Gregory Hines | won |
-| 1979 | Special Award | Maurice Hines | won |
-| 1979 | Theatre World Award | Gregory Hines | won |
+| 1979 | Drama Desk Award | Eubie! | nominated |
+| 1979 | Drama Desk Award | Lynnie Godfrey | nominated |
+| 1979 | Drama Desk Award | Billy Wilson | nominated |
+| 1979 | Drama Desk Award | Henry LeTang | nominated |
+| 1979 | Outer Critics Circle | Gregory Hines | won |
+| 1979 | Outer Critics Circle | Maurice Hines | won |
+| 1979 | Theatre World Awards | Gregory Hines | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

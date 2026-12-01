@@ -408,7 +408,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-4895-1994-outstanding-musical-revue-00"
-    award: "Outstanding Musical Revue"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Musical Revue"
     result: "nominated"
@@ -646,7 +646,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1994 | Book (Musical) | A Grand Night for Singing | nominated |
 | 1994 | Musical | A Grand Night for Singing | nominated |
-| 1994 | Outstanding Musical Revue | A Grand Night for Singing | nominated |
+| 1994 | Drama Desk Award | A Grand Night for Singing | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

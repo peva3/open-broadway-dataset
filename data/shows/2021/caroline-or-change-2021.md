@@ -712,7 +712,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-333314-2022-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -727,7 +727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
   - id: "playbill-333314-2022-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -742,7 +742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
   - id: "playbill-333314-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
   - id: "playbill-333314-2022-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -772,7 +772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
   - id: "playbill-333314-2022-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -787,7 +787,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
   - id: "playbill-333314-2022-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -802,7 +802,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
   - id: "playbill-333314-2022-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2022
     category: "Theatre World Award"
     result: "won"
@@ -1069,13 +1069,13 @@ Awards: 1 win, 9 nominations.
 | 2022 | Best Revival of a Musical | Caroline, or Change | nominated |
 | 2022 | Best Performance by an Actress in a Leading Role in a Musical | Sharon D Clarke | nominated |
 | 2022 | Best Costume Design of a Musical | Fly Davis | nominated |
-| 2022 | Outstanding Revival of a Musical | Caroline, or Change | nominated |
-| 2022 | Outstanding Actress in a Musical | Sharon D Clarke | nominated |
-| 2022 | Distinguished Performance | Sharon D Clarke | nominated |
-| 2022 | Outstanding Revival of a Musical | Caroline, or Change | nominated |
-| 2022 | Outstanding Revival of a Broadway or Off-Broadway Musical | Caroline, or Change | nominated |
-| 2022 | Outstanding Actress in a Musical | Sharon D Clarke | nominated |
-| 2022 | Theatre World Award | Sharon D Clarke | won |
+| 2022 | Drama Desk Award | Caroline, or Change | nominated |
+| 2022 | Drama Desk Award | Sharon D Clarke | nominated |
+| 2022 | Drama League | Sharon D Clarke | nominated |
+| 2022 | Drama League | Caroline, or Change | nominated |
+| 2022 | Outer Critics Circle | Caroline, or Change | nominated |
+| 2022 | Outer Critics Circle | Sharon D Clarke | nominated |
+| 2022 | Theatre World Awards | Sharon D Clarke | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

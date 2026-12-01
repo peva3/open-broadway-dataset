@@ -400,7 +400,7 @@ synopsis:
   url: "https://playbill.com/production/man-of-la-mancha-palace-theatre-vault-0000009157"
 awards:
   - id: "playbill-5860-1978-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -611,7 +611,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1978 | Outstanding Actor in a Musical | Richard Kiley | nominated |
+| 1978 | Drama Desk Award | Richard Kiley | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -299,7 +299,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
   - id: "playbill-322968-1959-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1959
     category: "Theatre World Award"
     result: "won"
@@ -488,7 +488,7 @@ Awards: 2 wins, 3 nominations.
 | 1959 | Actor (Featured Role – Play) | Charlie Ruggles | won |
 | 1959 | Actress (Featured Role – Play) | Dolores Hart | nominated |
 | 1959 | Director [Play or Musical] | Cyril Richard | nominated |
-| 1959 | Theatre World Award | Dolores Hart | won |
+| 1959 | Theatre World Awards | Dolores Hart | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

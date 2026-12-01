@@ -261,7 +261,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
   - id: "playbill-333087-2020-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Solo Performance"
     result: "won"
@@ -446,7 +446,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2020 | Best Performance by an Actress in a Leading Role in a Play | Laura Linney | nominated |
-| 2020 | Outstanding Solo Performance | Laura Linney | won |
+| 2020 | Drama Desk Award | Laura Linney | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

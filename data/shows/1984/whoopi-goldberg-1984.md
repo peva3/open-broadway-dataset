@@ -108,7 +108,7 @@ synopsis:
   url: "https://playbill.com/production/whoopi-goldberg-lyceum-theatre-vault-0000013047"
 awards:
   - id: "playbill-323844-1985-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -123,7 +123,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whoopi-goldberg-lyceum-theatre-vault-0000013047"
   - id: "playbill-323844-1985-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Solo Performance"
     result: "won"
@@ -138,7 +138,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whoopi-goldberg-lyceum-theatre-vault-0000013047"
   - id: "playbill-323844-1985-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1985
     category: "Outstanding Debut Performance"
     result: "won"
@@ -153,7 +153,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whoopi-goldberg-lyceum-theatre-vault-0000013047"
   - id: "playbill-323844-1985-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1985
     category: "Theatre World Award"
     result: "won"
@@ -301,10 +301,10 @@ Awards: 3 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1985 | Outstanding Lighting Design | Jennifer Tipton | nominated |
-| 1985 | Outstanding Solo Performance | Whoopi Goldberg | won |
-| 1985 | Outstanding Debut Performance | Whoopi Goldberg | won |
-| 1985 | Theatre World Award | Whoopi Goldberg | won |
+| 1985 | Drama Desk Award | Jennifer Tipton | nominated |
+| 1985 | Drama Desk Award | Whoopi Goldberg | won |
+| 1985 | Outer Critics Circle | Whoopi Goldberg | won |
+| 1985 | Theatre World Awards | Whoopi Goldberg | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

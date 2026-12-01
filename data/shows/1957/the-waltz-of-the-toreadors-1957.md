@@ -287,7 +287,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
   - id: "playbill-322935-1957-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1957
     category: "Best Foreign Play"
     result: "won"
@@ -302,7 +302,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-waltz-of-the-toreadors-coronet-theatre-vault-0000013468"
   - id: "playbill-322935-1957-best-foreign-play-01"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1957
     category: "Best Foreign Play"
     result: "won"
@@ -488,8 +488,8 @@ Awards: 2 wins, 5 nominations.
 | 1957 | Director [Play or Musical] | Harold Clurman | nominated |
 | 1957 | Play | The Waltz Of The Toreadors | nominated |
 | 1957 | Scenic Designer | Ben Edwards | nominated |
-| 1957 | Best Foreign Play | Jean Anouilh | won |
-| 1957 | Best Foreign Play | Lucienne Hill | won |
+| 1957 | New York Drama Critics' Circle | Jean Anouilh | won |
+| 1957 | New York Drama Critics' Circle | Lucienne Hill | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

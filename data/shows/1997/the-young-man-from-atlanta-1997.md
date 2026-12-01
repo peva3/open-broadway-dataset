@@ -379,7 +379,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-324071-1997-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -394,7 +394,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-young-man-from-atlanta-longacre-theatre-vault-0000006863"
   - id: "playbill-324071-1997-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -409,7 +409,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-young-man-from-atlanta-longacre-theatre-vault-0000006863"
   - id: "playbill-324071-1995-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1995
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -624,9 +624,9 @@ Awards: 1 win, 5 nominations.
 | 1997 | Actress (Play) | Shirley Knight | nominated |
 | 1997 | Actor (Featured Role – Play) | William Biff McGuire | nominated |
 | 1997 | Play | The Young Man From Atlanta | nominated |
-| 1997 | Outstanding Actress in a Play | Shirley Knight | nominated |
-| 1997 | Distinguished Production of a Play | The Young Man from Atlanta | nominated |
-| 1995 | Pulitzer Prize for Drama | Horton Foote | won |
+| 1997 | Drama Desk Award | Shirley Knight | nominated |
+| 1997 | Drama League | The Young Man from Atlanta | nominated |
+| 1995 | Pulitzer Prize | Horton Foote | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

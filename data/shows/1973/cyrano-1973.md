@@ -591,7 +591,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-4158-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -822,7 +822,7 @@ Awards: 2 wins, 1 nomination.
 | --- | --- | --- | --- |
 | 1974 | Actor (Musical) | Christopher Plummer | won |
 | 1974 | Actress (Featured Role – Musical) | Leigh Berry | nominated |
-| 1973 | Outstanding Performance | Christopher Plummer | won |
+| 1973 | Drama Desk Award | Christopher Plummer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

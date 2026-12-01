@@ -546,7 +546,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-333123-2022-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -561,7 +561,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
   - id: "playbill-333123-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -576,13 +576,13 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
   - id: "playbill-333123-2022-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
     recipient: "Jesse Williams"
     recipient_type: "person"
-    person_id: "55140"
+    person_id: "55139"
     productions:
       - "Take Me Out"
     production_ids:
@@ -591,7 +591,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
   - id: "playbill-333123-2022-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -606,7 +606,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
   - id: "playbill-333123-2022-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "won"
@@ -621,7 +621,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
   - id: "playbill-333123-2022-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
   - id: "playbill-333123-2022-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
   - id: "playbill-333123-2022-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
   - id: "playbill-333123-2022-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -681,7 +681,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
   - id: "playbill-333123-2022-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2022
     category: "Theatre World Award"
     result: "won"
@@ -902,16 +902,16 @@ Awards: 6 wins, 8 nominations.
 | 2022 | Best Performance by an Actor in a Featured Role in a Play | Jesse Tyler Ferguson | won |
 | 2022 | Best Performance by an Actor in a Featured Role in a Play | Michael Oberholtzer | nominated |
 | 2022 | Best Performance by an Actor in a Featured Role in a Play | Jesse Williams | nominated |
-| 2022 | Outstanding Actor in a Play | Jesse Tyler Ferguson | nominated |
-| 2022 | Distinguished Performance | Jesse Tyler Ferguson | nominated |
-| 2022 | Distinguished Performance | Jesse Williams | nominated |
-| 2022 | Outstanding Revival of a Play | Take Me Out | won |
-| 2022 | Outstanding Revival of a Broadway or Off-Broadway Play | Take Me Out | won |
-| 2022 | Outstanding Actor in a Play | Patrick J. Adams | nominated |
-| 2022 | Outstanding Featured Actor in a Play | Jesse Tyler Ferguson | won |
-| 2022 | Outstanding Featured Actor in a Play | Michael Oberholtzer | nominated |
-| 2022 | Outstanding Director of a Play | Scott Ellis | nominated |
-| 2022 | Theatre World Award | Patrick J. Adams | won |
+| 2022 | Drama Desk Award | Jesse Tyler Ferguson | nominated |
+| 2022 | Drama League | Jesse Tyler Ferguson | nominated |
+| 2022 | Drama League | Jesse Williams | nominated |
+| 2022 | Drama League | Take Me Out | won |
+| 2022 | Outer Critics Circle | Take Me Out | won |
+| 2022 | Outer Critics Circle | Patrick J. Adams | nominated |
+| 2022 | Outer Critics Circle | Jesse Tyler Ferguson | won |
+| 2022 | Outer Critics Circle | Michael Oberholtzer | nominated |
+| 2022 | Outer Critics Circle | Scott Ellis | nominated |
+| 2022 | Theatre World Awards | Patrick J. Adams | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

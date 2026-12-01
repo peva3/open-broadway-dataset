@@ -517,7 +517,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-macbeth-2022-04-03-2022-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -737,7 +737,7 @@ Awards: 0 wins, 4 nominations.
 | 2022 | Best Performance by an Actress in a Leading Role in a Play | Ruth Negga | nominated |
 | 2022 | Best Lighting Design of a Play | Jane Cox | nominated |
 | 2022 | Best Sound Design of a Play | Mikaal Sulaiman | nominated |
-| 2022 | Outstanding Actress in a Play | Ruth Negga | nominated |
+| 2022 | Drama Desk Award | Ruth Negga | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

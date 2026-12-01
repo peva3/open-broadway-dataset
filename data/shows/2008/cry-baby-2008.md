@@ -973,7 +973,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11418-2008-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Choreography"
     result: "won"
@@ -988,7 +988,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cry-baby-marquis-theatre-vault-0000008179"
   - id: "playbill-11418-2008-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1003,7 +1003,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cry-baby-marquis-theatre-vault-0000008179"
   - id: "playbill-11418-2008-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1018,7 +1018,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cry-baby-marquis-theatre-vault-0000008179"
   - id: "playbill-11418-2008-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1033,7 +1033,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cry-baby-marquis-theatre-vault-0000008179"
   - id: "playbill-11418-2008-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Choreographer"
     result: "won"
@@ -1048,7 +1048,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cry-baby-marquis-theatre-vault-0000008179"
   - id: "playbill-11418-2008-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2008
     category: "Theatre World Award"
     result: "won"
@@ -1394,12 +1394,12 @@ Awards: 3 wins, 7 nominations.
 | 2008 | Choreographer | Rob Ashford | nominated |
 | 2008 | Musical | Cry-Baby | nominated |
 | 2008 | Original Musical Score | Cry-Baby | nominated |
-| 2008 | Outstanding Choreography | Rob Ashford | won |
-| 2008 | Distinguished Production of a Musical | Cry-Baby | nominated |
-| 2008 | Outstanding New Broadway Musical | Cry-Baby | nominated |
-| 2008 | Outstanding Featured Actress in a Musical | Harriet Harris | nominated |
-| 2008 | Outstanding Choreographer | Rob Ashford | won |
-| 2008 | Theatre World Award | Alli Mauzey | won |
+| 2008 | Drama Desk Award | Rob Ashford | won |
+| 2008 | Drama League | Cry-Baby | nominated |
+| 2008 | Outer Critics Circle | Cry-Baby | nominated |
+| 2008 | Outer Critics Circle | Harriet Harris | nominated |
+| 2008 | Outer Critics Circle | Rob Ashford | won |
+| 2008 | Theatre World Awards | Alli Mauzey | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

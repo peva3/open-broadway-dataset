@@ -752,7 +752,7 @@ synopsis:
   url: "https://playbill.com/production/lost-in-the-stars-music-box-theatre-vault-0000002650"
 awards:
   - id: "playbill-5717-1950-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1950
     category: "Special Award"
     result: "won"
@@ -1026,7 +1026,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1950 | Special Award | Sheila Guyse | won |
+| 1950 | Outer Critics Circle | Sheila Guyse | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

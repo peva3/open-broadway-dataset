@@ -347,7 +347,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
   - id: "playbill-323012-1960-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1960
     category: "Best American Play"
     result: "won"
@@ -551,7 +551,7 @@ Awards: 3 wins, 4 nominations.
 | 1960 | Actress (Featured Role – Play) | Anne Revere | won |
 | 1960 | Play | Toys in the Attic | nominated |
 | 1960 | Scenic Design (Play) | Howard Bay | won |
-| 1960 | Best American Play | Lillian Hellman | won |
+| 1960 | New York Drama Critics' Circle | Lillian Hellman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

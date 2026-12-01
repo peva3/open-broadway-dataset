@@ -351,7 +351,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
   - id: "playbill-8456-1971-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1971
     category: "Theatre World Award"
     result: "won"
@@ -556,7 +556,7 @@ Awards: 2 wins, 2 nominations.
 | 1970 | Actress (Featured Role – Play) | Blythe Danner | won |
 | 1970 | Actress (Featured Role – Play) | Eileen Heckart | nominated |
 | 1970 | Director (Play) | Milton Katselas | nominated |
-| 1971 | Theatre World Award | Kipp Osborne | won |
+| 1971 | Theatre World Awards | Kipp Osborne | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

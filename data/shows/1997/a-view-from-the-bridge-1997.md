@@ -863,7 +863,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-311798-1998-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Director of a Play"
     result: "won"
@@ -878,7 +878,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
   - id: "playbill-311798-1998-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -893,7 +893,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
   - id: "playbill-311798-1998-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -908,7 +908,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
   - id: "playbill-311798-1998-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -923,7 +923,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
   - id: "playbill-311798-1998-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -938,7 +938,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
   - id: "playbill-311798-1998-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -953,7 +953,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
   - id: "playbill-311798-1998-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -968,7 +968,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
   - id: "playbill-311798-1998-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Director of a Play"
     result: "won"
@@ -983,7 +983,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
   - id: "playbill-311798-1998-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -998,7 +998,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
   - id: "playbill-311798-1998-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -1013,7 +1013,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
   - id: "playbill-311798-1998-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -1292,17 +1292,17 @@ Awards: 10 wins, 5 nominations.
 | 1998 | Actress (Play) | Allison Janney | nominated |
 | 1998 | Director (Play) | Michael Mayer | nominated |
 | 1998 | Revival (Play) | A View From the Bridge | won |
-| 1998 | Outstanding Director of a Play | Michael Mayer | won |
-| 1998 | Outstanding Sound Design | Mark Bennett | nominated |
-| 1998 | Outstanding Lighting Design | Kenneth Posner | nominated |
-| 1998 | Outstanding Featured Actress in a Play | Allison Janney | won |
-| 1998 | Outstanding Actor in a Play | Anthony LaPaglia | won |
-| 1998 | Outstanding Revival of a Play | Arthur Miller | won |
-| 1998 | Distinguished Production of a Revival | A View from the Bridge | nominated |
-| 1998 | Outstanding Director of a Play | Michael Mayer | won |
-| 1998 | Outstanding Actor in a Play | Anthony LaPaglia | won |
-| 1998 | Outstanding Revival of a Play | A View from the Bridge | won |
-| 1998 | Outstanding Featured Actress in a Play | Allison Janney | won |
+| 1998 | Drama Desk Award | Michael Mayer | won |
+| 1998 | Drama Desk Award | Mark Bennett | nominated |
+| 1998 | Drama Desk Award | Kenneth Posner | nominated |
+| 1998 | Drama Desk Award | Allison Janney | won |
+| 1998 | Drama Desk Award | Anthony LaPaglia | won |
+| 1998 | Drama Desk Award | Arthur Miller | won |
+| 1998 | Drama League | A View from the Bridge | nominated |
+| 1998 | Outer Critics Circle | Michael Mayer | won |
+| 1998 | Outer Critics Circle | Anthony LaPaglia | won |
+| 1998 | Outer Critics Circle | A View from the Bridge | won |
+| 1998 | Outer Critics Circle | Allison Janney | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

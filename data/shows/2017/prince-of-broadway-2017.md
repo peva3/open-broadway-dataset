@@ -514,7 +514,7 @@ synopsis:
   url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
 awards:
   - id: "playbill-331751-2018-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "won"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
   - id: "playbill-331751-2018-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
   - id: "playbill-331751-2018-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
   - id: "playbill-331751-2018-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
   - id: "playbill-331751-2018-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -589,7 +589,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
   - id: "playbill-331751-2018-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -604,7 +604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
   - id: "playbill-331751-2018-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -857,13 +857,13 @@ Awards: 1 win, 6 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2018 | Outstanding Male Dancer in a Broadway Show | Tony Yazbeck | won |
-| 2018 | Outstanding Featured Actor in a Musical | Tony Yazbeck | nominated |
-| 2018 | Outstanding Set Design for a Musical | Beowulf Boritt | nominated |
-| 2018 | Outstanding New Broadway Musical | Manhattan Theatre Club | nominated |
-| 2018 | Outstanding Orchestrations | Jason Robert Brown | nominated |
-| 2018 | Outstanding Featured Actor in a Musical | Tony Yazbeck | nominated |
-| 2018 | Outstanding Featured Actress in a Musical | Emily Skinner | nominated |
+| 2018 | Chita Rivera Awards | Tony Yazbeck | won |
+| 2018 | Drama Desk Award | Tony Yazbeck | nominated |
+| 2018 | Drama Desk Award | Beowulf Boritt | nominated |
+| 2018 | Outer Critics Circle | Manhattan Theatre Club | nominated |
+| 2018 | Outer Critics Circle | Jason Robert Brown | nominated |
+| 2018 | Outer Critics Circle | Tony Yazbeck | nominated |
+| 2018 | Outer Critics Circle | Emily Skinner | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

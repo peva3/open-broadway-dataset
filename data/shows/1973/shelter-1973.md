@@ -303,7 +303,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-7111-1973-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Set Design"
     result: "won"
@@ -490,7 +490,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actress (Musical) | Marcia Rodd | nominated |
-| 1973 | Outstanding Set Design | Tony Walton | won |
+| 1973 | Drama Desk Award | Tony Walton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

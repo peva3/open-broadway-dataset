@@ -312,7 +312,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-323281-1975-outstanding-new-play-foreign-00"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -327,7 +327,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/absurd-person-singular-music-box-theatre-vault-0000002602"
   - id: "playbill-323281-1975-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -342,7 +342,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/absurd-person-singular-music-box-theatre-vault-0000002602"
   - id: "playbill-323281-1975-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -357,7 +357,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/absurd-person-singular-music-box-theatre-vault-0000002602"
   - id: "playbill-323281-1975-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Outstanding Performance"
     result: "won"
@@ -551,10 +551,10 @@ Awards: 1 win, 6 nominations.
 | 1975 | Actor (Featured Role – Play) | Larry Blyden | nominated |
 | 1975 | Actress (Featured Role – Play) | Gerladine Page | nominated |
 | 1975 | Actress (Featured Role – Play) | Carole Shelley | nominated |
-| 1975 | Outstanding New Play (Foreign) | Absurd Person Singular | nominated |
-| 1975 | Outstanding Featured Actress in a Play | Carole Shelley | nominated |
-| 1975 | Outstanding Featured Actor in a Play | Larry Blyden | nominated |
-| 1975 | Outstanding Performance | Geraldine Page | won |
+| 1975 | Drama Desk Award | Absurd Person Singular | nominated |
+| 1975 | Drama Desk Award | Carole Shelley | nominated |
+| 1975 | Drama Desk Award | Larry Blyden | nominated |
+| 1975 | Outer Critics Circle | Geraldine Page | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

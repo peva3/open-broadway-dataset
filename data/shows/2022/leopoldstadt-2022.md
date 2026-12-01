@@ -966,7 +966,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Play"
     result: "won"
@@ -981,7 +981,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
   - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-featured-performance-in-a-play-00"
-    award: "Outstanding Featured Performance in a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Featured Performance in a Play"
     result: "won"
@@ -996,7 +996,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
   - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Play"
     result: "won"
@@ -1011,7 +1011,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
   - id: "playbill-pb-leopoldstadt-2022-09-18-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -1026,7 +1026,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
   - id: "playbill-pb-leopoldstadt-2022-09-18-2023-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 2023
     category: "Best Foreign Play"
     result: "won"
@@ -1041,7 +1041,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
   - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1056,7 +1056,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
   - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -1071,7 +1071,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
   - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1086,7 +1086,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
   - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1101,7 +1101,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
   - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "won"
@@ -1116,7 +1116,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
   - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -1373,17 +1373,17 @@ Awards: 11 wins, 6 nominations.
 | 2023 | Best Costume Design of a Play | Brigitte Reiffenstuel | won |
 | 2023 | Best Lighting Design of a Play | Neil Austin | nominated |
 | 2023 | Best Direction of a Play | Patrick Marber | won |
-| 2023 | Outstanding Play | Tom Stoppard | won |
-| 2023 | Outstanding Featured Performance in a Play | Brandon Uranowitz | won |
-| 2023 | Outstanding Production of a Play | Tom Stoppard | won |
-| 2023 | Distinguished Performance | David Krumholtz | nominated |
-| 2023 | Best Foreign Play | Tom Stoppard | won |
-| 2023 | Outstanding Director of a Play | Patrick Marber | won |
-| 2023 | Outstanding Projection and Video Design | Isaac Madge | nominated |
-| 2023 | Outstanding Lighting Design | Neil Austin | nominated |
-| 2023 | Outstanding Costume Design | Brigitte Reiffenstuel | nominated |
-| 2023 | Outstanding Featured Performer in a Broadway Play | Brandon Uranowitz | won |
-| 2023 | Outstanding New Broadway Play | Leopoldstadt | won |
+| 2023 | Drama Desk Award | Tom Stoppard | won |
+| 2023 | Drama Desk Award | Brandon Uranowitz | won |
+| 2023 | Drama League | Tom Stoppard | won |
+| 2023 | Drama League | David Krumholtz | nominated |
+| 2023 | New York Drama Critics' Circle | Tom Stoppard | won |
+| 2023 | Outer Critics Circle | Patrick Marber | won |
+| 2023 | Outer Critics Circle | Isaac Madge | nominated |
+| 2023 | Outer Critics Circle | Neil Austin | nominated |
+| 2023 | Outer Critics Circle | Brigitte Reiffenstuel | nominated |
+| 2023 | Outer Critics Circle | Brandon Uranowitz | won |
+| 2023 | Outer Critics Circle | Leopoldstadt | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

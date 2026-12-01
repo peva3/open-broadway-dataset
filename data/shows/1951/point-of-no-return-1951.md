@@ -323,7 +323,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1952/category/any/show/any/"
   - id: "playbill-322815-1952-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1952
     category: "Outstanding Play"
     result: "won"
@@ -524,7 +524,7 @@ Awards: 2 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1952 | Actor (Featured Role – Play) | John Cromwell | won |
-| 1952 | Outstanding Play | Point of No Return | won |
+| 1952 | Outer Critics Circle | Point of No Return | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -668,7 +668,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-323529-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -683,7 +683,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/much-ado-about-nothing-winter-garden-theatre-vault-0000011545"
   - id: "playbill-323529-1973-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -698,7 +698,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/much-ado-about-nothing-winter-garden-theatre-vault-0000011545"
   - id: "playbill-323529-1973-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Costume Design"
     result: "won"
@@ -964,9 +964,9 @@ Awards: 3 wins, 7 nominations.
 | 1973 | Director (Play) | A.J. Antoon | nominated |
 | 1973 | Lighting Designer | Martin Aronstein | nominated |
 | 1973 | Original Musical Score | Much Ado About Nothing | nominated |
-| 1973 | Outstanding Performance | Douglass Watson | won |
-| 1973 | Outstanding Performance | Sam Waterston | won |
-| 1973 | Outstanding Costume Design | Theoni V. Aldredge | won |
+| 1973 | Drama Desk Award | Douglass Watson | won |
+| 1973 | Drama Desk Award | Sam Waterston | won |
+| 1973 | Drama Desk Award | Theoni V. Aldredge | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

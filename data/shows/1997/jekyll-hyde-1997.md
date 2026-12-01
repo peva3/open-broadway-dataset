@@ -2002,7 +2002,7 @@ synopsis:
   url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
 awards:
   - id: "playbill-5302-1997-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2017,7 +2017,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
   - id: "playbill-5302-1997-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -2032,7 +2032,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
   - id: "playbill-5302-1997-outstanding-set-design-for-a-musical-01"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -2047,7 +2047,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
   - id: "playbill-5302-1997-outstanding-set-design-for-a-musical-02"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -2062,7 +2062,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
   - id: "playbill-5302-1997-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -2077,7 +2077,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
   - id: "playbill-5302-1997-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -2092,7 +2092,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
   - id: "playbill-5302-1997-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -2107,7 +2107,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
   - id: "playbill-5302-1997-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2122,7 +2122,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
   - id: "playbill-5302-1997-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2137,7 +2137,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
   - id: "playbill-5302-1997-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2152,7 +2152,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
   - id: "playbill-5302-1997-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2167,7 +2167,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
   - id: "playbill-5302-1997-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1997
     category: "Theatre World Award"
     result: "won"
@@ -2526,18 +2526,18 @@ Awards: 6 wins, 6 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1997 | Outstanding Actress in a Musical | Linda Eder | nominated |
-| 1997 | Outstanding Set Design for a Musical | Robin Phillips | won |
-| 1997 | Outstanding Set Design for a Musical | Christina Poddubiuk | won |
-| 1997 | Outstanding Set Design for a Musical | James Noone | won |
-| 1997 | Outstanding Actor in a Musical | Robert Cuccioli | won |
-| 1997 | Outstanding Actor in a Musical | Robert Cuccioli | won |
-| 1997 | Outstanding New Broadway Musical | Jekyll & Hyde | nominated |
-| 1997 | Outstanding Actress in a Musical | Linda Eder | nominated |
-| 1997 | Outstanding Lighting Design | Beverly Emmons | nominated |
-| 1997 | Outstanding Director of a Musical | Robin Phillips | nominated |
-| 1997 | Outstanding Choreography | Joey Pizzi | nominated |
-| 1997 | Theatre World Award | Linda Eder | won |
+| 1997 | Drama Desk Award | Linda Eder | nominated |
+| 1997 | Drama Desk Award | Robin Phillips | won |
+| 1997 | Drama Desk Award | Christina Poddubiuk | won |
+| 1997 | Drama Desk Award | James Noone | won |
+| 1997 | Drama Desk Award | Robert Cuccioli | won |
+| 1997 | Outer Critics Circle | Robert Cuccioli | won |
+| 1997 | Outer Critics Circle | Jekyll & Hyde | nominated |
+| 1997 | Outer Critics Circle | Linda Eder | nominated |
+| 1997 | Outer Critics Circle | Beverly Emmons | nominated |
+| 1997 | Outer Critics Circle | Robin Phillips | nominated |
+| 1997 | Outer Critics Circle | Joey Pizzi | nominated |
+| 1997 | Theatre World Awards | Linda Eder | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

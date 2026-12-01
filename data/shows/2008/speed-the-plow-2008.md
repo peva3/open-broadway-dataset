@@ -437,7 +437,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-311663-2009-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -452,7 +452,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/speed-the-plow-ethel-barrymore-theatre-vault-0000004289"
   - id: "playbill-311663-2009-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -467,7 +467,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/speed-the-plow-ethel-barrymore-theatre-vault-0000004289"
   - id: "playbill-311663-2009-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -670,9 +670,9 @@ Awards: 0 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actor (Play) | Raul Esparza | nominated |
-| 2009 | Outstanding Actor in a Play | Raúl Esparza | nominated |
-| 2009 | Distinguished Revival of a Play | Speed-the-Plow | nominated |
-| 2009 | Outstanding Actor in a Play | Raúl Esparza | nominated |
+| 2009 | Drama Desk Award | Raúl Esparza | nominated |
+| 2009 | Drama League | Speed-the-Plow | nominated |
+| 2009 | Outer Critics Circle | Raúl Esparza | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

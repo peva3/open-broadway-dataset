@@ -375,7 +375,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-311684-2003-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -390,7 +390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vincent-in-brixton-john-golden-theatre-vault-0000008381"
   - id: "playbill-311684-2003-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -405,7 +405,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vincent-in-brixton-john-golden-theatre-vault-0000008381"
   - id: "playbill-311684-2003-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -420,7 +420,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vincent-in-brixton-john-golden-theatre-vault-0000008381"
   - id: "playbill-311684-2003-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -435,7 +435,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vincent-in-brixton-john-golden-theatre-vault-0000008381"
   - id: "playbill-311684-2003-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -450,7 +450,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vincent-in-brixton-john-golden-theatre-vault-0000008381"
   - id: "playbill-311684-2003-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -465,7 +465,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vincent-in-brixton-john-golden-theatre-vault-0000008381"
   - id: "playbill-311684-2003-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2003
     category: "Theatre World Award"
     result: "won"
@@ -480,7 +480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vincent-in-brixton-john-golden-theatre-vault-0000008381"
   - id: "playbill-311684-2003-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2003
     category: "Theatre World Award"
     result: "won"
@@ -708,14 +708,14 @@ Awards: 2 wins, 8 nominations.
 | --- | --- | --- | --- |
 | 2003 | Actress (Play) | Clare Higgins | nominated |
 | 2003 | Play | Vincent in Brixton | nominated |
-| 2003 | Outstanding Lighting Design | Peter Mumford | nominated |
-| 2003 | Outstanding Actress in a Play | Clare Higgins | nominated |
-| 2003 | Distinguished Production of a Play | Vincent in Brixton | nominated |
-| 2003 | Outstanding New Broadway Play | Vincent in Brixton | nominated |
-| 2003 | Outstanding Actress in a Play | Clare Higgins | nominated |
-| 2003 | Outstanding Actor in a Play | Jochem ten Haaf | nominated |
-| 2003 | Theatre World Award | Jochem ten Haaf | won |
-| 2003 | Theatre World Award | Clare Higgins | won |
+| 2003 | Drama Desk Award | Peter Mumford | nominated |
+| 2003 | Drama Desk Award | Clare Higgins | nominated |
+| 2003 | Drama League | Vincent in Brixton | nominated |
+| 2003 | Outer Critics Circle | Vincent in Brixton | nominated |
+| 2003 | Outer Critics Circle | Clare Higgins | nominated |
+| 2003 | Outer Critics Circle | Jochem ten Haaf | nominated |
+| 2003 | Theatre World Awards | Jochem ten Haaf | won |
+| 2003 | Theatre World Awards | Clare Higgins | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

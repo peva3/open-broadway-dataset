@@ -514,7 +514,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-5158-1984-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-human-comedy-royale-theatre-vault-0000010207"
   - id: "playbill-5158-1984-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Music"
     result: "nominated"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-human-comedy-royale-theatre-vault-0000010207"
   - id: "playbill-5158-1984-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1984
     category: "Theatre World Award"
     result: "won"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-human-comedy-royale-theatre-vault-0000010207"
   - id: "playbill-5158-1984-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1984
     category: "Theatre World Award"
     result: "won"
@@ -802,10 +802,10 @@ Awards: 2 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actor (Featured Role – Musical) | Stephen Geoffreys | nominated |
-| 1984 | Outstanding Featured Actress in a Musical | Bonnie Koloc | nominated |
-| 1984 | Outstanding Music | Galt MacDermot | nominated |
-| 1984 | Theatre World Award | Stephen Geoffreys | won |
-| 1984 | Theatre World Award | Bonnie Koloc | won |
+| 1984 | Drama Desk Award | Bonnie Koloc | nominated |
+| 1984 | Drama Desk Award | Galt MacDermot | nominated |
+| 1984 | Theatre World Awards | Stephen Geoffreys | won |
+| 1984 | Theatre World Awards | Bonnie Koloc | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

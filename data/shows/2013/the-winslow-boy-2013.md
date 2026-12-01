@@ -366,7 +366,7 @@ synopsis:
   url: "https://playbill.com/production/the-winslow-boy-american-airlines-theatre-vault-0000014032"
 awards:
   - id: "playbill-330764-2014-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -381,7 +381,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-winslow-boy-american-airlines-theatre-vault-0000014032"
   - id: "playbill-330764-2014-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -396,7 +396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-winslow-boy-american-airlines-theatre-vault-0000014032"
   - id: "playbill-330764-2014-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -610,9 +610,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2014 | Outstanding Director of a Play | Lindsay Posner | nominated |
-| 2014 | Outstanding Revival of a Play | The Winslow Boy | nominated |
-| 2014 | Outstanding Featured Actor in a Play | Alessandro Nivola | nominated |
+| 2014 | Outer Critics Circle | Lindsay Posner | nominated |
+| 2014 | Outer Critics Circle | The Winslow Boy | nominated |
+| 2014 | Outer Critics Circle | Alessandro Nivola | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -602,7 +602,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
   - id: "playbill-2564-1955-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1955
     category: "Best Musical"
     result: "won"
@@ -844,7 +844,7 @@ Awards: 2 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1955 | Conductor and Musical Director | Thomas Schippers | won |
-| 1955 | Best Musical | Gian-Carlo Menotti | won |
+| 1955 | New York Drama Critics' Circle | Gian-Carlo Menotti | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

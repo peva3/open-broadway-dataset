@@ -383,7 +383,7 @@ synopsis:
   url: "https://playbill.com/production/hugh-jackman-back-on-broadway-broadhurst-theatre-vault-0000013768"
 awards:
   - id: "playbill-330064-2012-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -587,7 +587,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2012 | Outstanding Male Dancer in a Broadway Show | Hugh Jackman | nominated |
+| 2012 | Astaire Awards | Hugh Jackman | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

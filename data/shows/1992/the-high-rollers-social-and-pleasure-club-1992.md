@@ -360,7 +360,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-5087-1992-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -584,7 +584,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actress (Featured Role – Musical) | Vivian Reed | nominated |
-| 1992 | Outstanding New Broadway Musical | The High Rollers Social and Pleasure Club | nominated |
+| 1992 | Outer Critics Circle | The High Rollers Social and Pleasure Club | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

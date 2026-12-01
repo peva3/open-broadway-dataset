@@ -657,7 +657,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-7245-1993-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Music in a Play"
     result: "won"
@@ -672,7 +672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-song-of-jacob-zulu-plymouth-theatre-vault-0000009557"
   - id: "playbill-7245-1993-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -687,7 +687,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-song-of-jacob-zulu-plymouth-theatre-vault-0000009557"
   - id: "playbill-7245-1993-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -938,9 +938,9 @@ Awards: 1 win, 8 nominations.
 | 1993 | Director (Play) | Eric Simonson | nominated |
 | 1993 | Original Musical Score | The Song of Jacob Zulu | nominated |
 | 1993 | Play | The Song of Jacob Zulu | nominated |
-| 1993 | Outstanding Music in a Play | The Song of Jacob Zulu | won |
-| 1993 | Outstanding New Broadway Play | The Song of Jacob Zulu | nominated |
-| 1993 | Outstanding Actor in a Play | K. Todd Freeman | nominated |
+| 1993 | Drama Desk Award | The Song of Jacob Zulu | won |
+| 1993 | Outer Critics Circle | The Song of Jacob Zulu | nominated |
+| 1993 | Outer Critics Circle | K. Todd Freeman | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

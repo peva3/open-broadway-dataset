@@ -471,7 +471,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-4766-1999-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -727,7 +727,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1999 | Outstanding Actress in a Musical | Sara Ramirez | nominated |
+| 1999 | Outer Critics Circle | Sara Ramirez | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -744,7 +744,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-3082-1993-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -759,7 +759,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-broadway-grand-lunt-fontanne-theatre-vault-0000005020"
   - id: "playbill-3082-1993-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1033,8 +1033,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Choreographer | Randy Skinner | nominated |
-| 1993 | Outstanding New Broadway Musical | Ain't Broadway Grand | nominated |
-| 1993 | Outstanding Actor in a Musical | Mike Burstyn | nominated |
+| 1993 | Outer Critics Circle | Ain't Broadway Grand | nominated |
+| 1993 | Outer Critics Circle | Mike Burstyn | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

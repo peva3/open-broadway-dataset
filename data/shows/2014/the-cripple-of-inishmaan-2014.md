@@ -490,7 +490,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330871-2014-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -505,7 +505,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054"
   - id: "playbill-330871-2014-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -520,7 +520,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054"
   - id: "playbill-330871-2014-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -535,7 +535,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054"
   - id: "playbill-330871-2014-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -550,7 +550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054"
   - id: "playbill-330871-2014-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -565,7 +565,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054"
   - id: "playbill-330871-2014-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2014
     category: "Theatre World Award"
     result: "won"
@@ -787,12 +787,12 @@ Awards: 1 win, 11 nominations.
 | 2014 | Revival (Play) | The Cripple of Inishmaan | nominated |
 | 2014 | Scenic Design (Play) | Christopher Oram | nominated |
 | 2014 | Sound Design (Play) | Alex Baranowski | nominated |
-| 2014 | Outstanding Actor in a Play | Daniel Radcliffe | nominated |
-| 2014 | Outstanding Revival of a Play | The Cripple of Inishmaan | nominated |
-| 2014 | Distinguished Revival of a Play | The Cripple of Inishmaan | nominated |
-| 2014 | Outstanding Director of a Play | Michael Grandage | nominated |
-| 2014 | Outstanding Revival of a Play | The Cripple of Inishmaan | nominated |
-| 2014 | Theatre World Award | Sarah Greene | won |
+| 2014 | Drama Desk Award | Daniel Radcliffe | nominated |
+| 2014 | Drama Desk Award | The Cripple of Inishmaan | nominated |
+| 2014 | Drama League | The Cripple of Inishmaan | nominated |
+| 2014 | Outer Critics Circle | Michael Grandage | nominated |
+| 2014 | Outer Critics Circle | The Cripple of Inishmaan | nominated |
+| 2014 | Theatre World Awards | Sarah Greene | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

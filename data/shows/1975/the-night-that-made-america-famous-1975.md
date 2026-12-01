@@ -355,7 +355,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-2796-1975-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -370,7 +370,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-night-that-made-america-famous-ethel-barrymore-theatre-vault-0000004327"
   - id: "playbill-2796-1975-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -569,8 +569,8 @@ Awards: 0 wins, 4 nominations.
 | --- | --- | --- | --- |
 | 1975 | Actor (Featured Role – Musical) | Gilbert Price | nominated |
 | 1975 | Actress (Featured Role – Musical) | Kelly Garrett | nominated |
-| 1975 | Outstanding Featured Actress in a Musical | Kelly Garrett | nominated |
-| 1975 | Outstanding Featured Actor in a Musical | Gilbert Price | nominated |
+| 1975 | Drama Desk Award | Kelly Garrett | nominated |
+| 1975 | Drama Desk Award | Gilbert Price | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

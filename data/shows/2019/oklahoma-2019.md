@@ -758,7 +758,7 @@ synopsis:
   url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
 awards:
   - id: "playbill-332978-2019-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -773,7 +773,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -788,7 +788,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -803,7 +803,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -818,7 +818,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -833,7 +833,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -848,7 +848,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -863,7 +863,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Orchestrations"
     result: "won"
@@ -878,7 +878,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -893,7 +893,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -908,7 +908,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -923,7 +923,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -938,7 +938,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -953,7 +953,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -968,7 +968,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -983,7 +983,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-featured-actress-in-a-musical-02"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -998,7 +998,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1013,7 +1013,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1028,7 +1028,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1043,7 +1043,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1058,7 +1058,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
   - id: "playbill-332978-2019-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2019
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1320,27 +1320,27 @@ Awards: 4 wins, 17 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2019 | Outstanding Director of a Musical | Daniel Fish | nominated |
-| 2019 | Outstanding Projection Design | Joshua Thorson | nominated |
-| 2019 | Outstanding Lighting Design for a Musical | Scott Zielinski | nominated |
-| 2019 | Outstanding Set Design for a Musical | Lee Jellinek | nominated |
-| 2019 | Outstanding Featured Actor in a Musical | Patrick Vaill | nominated |
-| 2019 | Outstanding Revival of a Musical | Oklahoma! | nominated |
-| 2019 | Outstanding Sound Design of a Musical | Drew Levy | nominated |
-| 2019 | Outstanding Orchestrations | Daniel Kluger | won |
-| 2019 | Outstanding Featured Actress in a Musical | Ali Stroker | won |
-| 2019 | Outstanding Actress in a Musical | Rebecca Naomi Jones | nominated |
-| 2019 | Outstanding Featured Actress in a Musical | Mary Testa | nominated |
-| 2019 | Outstanding Actor in a Musical | Damon Daunno | nominated |
-| 2019 | Distinguished Performance | Ali Stroker | nominated |
-| 2019 | Outstanding Revival of a Broadway or Off-Broadway Musical | Eva Price | nominated |
-| 2019 | Outstanding Director of a Musical | Daniel Fish | nominated |
-| 2019 | Outstanding Featured Actress in a Musical | Ali Stroker | nominated |
-| 2019 | Outstanding Actor in a Musical | Damon Daunno | nominated |
-| 2019 | Outstanding Orchestrations | Daniel Kluger | won |
-| 2019 | Outstanding Sound Design | Drew Levy | nominated |
-| 2019 | Outstanding Revival of a Musical | Oklahoma! | nominated |
-| 2019 | Outstanding Debut Performance | James Davis | won |
+| 2019 | Drama Desk Award | Daniel Fish | nominated |
+| 2019 | Drama Desk Award | Joshua Thorson | nominated |
+| 2019 | Drama Desk Award | Scott Zielinski | nominated |
+| 2019 | Drama Desk Award | Lee Jellinek | nominated |
+| 2019 | Drama Desk Award | Patrick Vaill | nominated |
+| 2019 | Drama Desk Award | Oklahoma! | nominated |
+| 2019 | Drama Desk Award | Drew Levy | nominated |
+| 2019 | Drama Desk Award | Daniel Kluger | won |
+| 2019 | Drama Desk Award | Ali Stroker | won |
+| 2019 | Drama Desk Award | Rebecca Naomi Jones | nominated |
+| 2019 | Drama Desk Award | Mary Testa | nominated |
+| 2019 | Drama Desk Award | Damon Daunno | nominated |
+| 2019 | Drama League | Ali Stroker | nominated |
+| 2019 | Drama League | Eva Price | nominated |
+| 2019 | Outer Critics Circle | Daniel Fish | nominated |
+| 2019 | Outer Critics Circle | Ali Stroker | nominated |
+| 2019 | Outer Critics Circle | Damon Daunno | nominated |
+| 2019 | Outer Critics Circle | Daniel Kluger | won |
+| 2019 | Outer Critics Circle | Drew Levy | nominated |
+| 2019 | Outer Critics Circle | Oklahoma! | nominated |
+| 2019 | Theatre World Awards | James Davis | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1782,7 +1782,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-7588-1993-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Choreography"
     result: "won"
@@ -1797,7 +1797,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1812,7 +1812,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Sound Design"
     result: "won"
@@ -1827,7 +1827,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1842,7 +1842,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Set Design"
     result: "won"
@@ -1857,7 +1857,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Set Design"
     result: "won"
@@ -1872,7 +1872,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Musical"
     result: "nominated"
@@ -1887,7 +1887,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1902,7 +1902,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-set-design-02"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Set Design"
     result: "won"
@@ -1917,7 +1917,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Costume Design"
     result: "won"
@@ -1932,7 +1932,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1947,7 +1947,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1962,7 +1962,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1977,7 +1977,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1992,7 +1992,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
   - id: "playbill-7588-1993-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1993
     category: "Theatre World Award"
     result: "won"
@@ -2376,21 +2376,21 @@ Awards: 18 wins, 8 nominations.
 | 1993 | Musical | The Who's Tommy | nominated |
 | 1993 | Original Musical Score | The Who's Tommy | won |
 | 1993 | Scenic Designer | John Arnone | won |
-| 1993 | Outstanding Choreography | Wayne Cilento | won |
-| 1993 | Outstanding Lighting Design | Chris Parry | won |
-| 1993 | Outstanding Sound Design | Steve Canyon Kennedy | won |
-| 1993 | Outstanding Orchestrations | Steve Margoshes | won |
-| 1993 | Outstanding Set Design | Wendall K. Harrington | won |
-| 1993 | Outstanding Set Design | John Arnone | won |
-| 1993 | Outstanding Musical | The Who's Tommy | nominated |
-| 1993 | Outstanding Director of a Musical | Des McAnuff | won |
-| 1993 | Outstanding Set Design | The Who's Tommy | won |
-| 1993 | Outstanding Costume Design | The Who's Tommy | won |
-| 1993 | Outstanding Lighting Design | The Who's Tommy | won |
-| 1993 | Outstanding Actor in a Musical | Michael Cerveris | nominated |
-| 1993 | Outstanding New Broadway Musical | The Who's Tommy | won |
-| 1993 | Outstanding Director of a Musical | Des McAnuff | won |
-| 1993 | Theatre World Award | Michael Cerveris | won |
+| 1993 | Drama Desk Award | Wayne Cilento | won |
+| 1993 | Drama Desk Award | Chris Parry | won |
+| 1993 | Drama Desk Award | Steve Canyon Kennedy | won |
+| 1993 | Drama Desk Award | Steve Margoshes | won |
+| 1993 | Drama Desk Award | Wendall K. Harrington | won |
+| 1993 | Drama Desk Award | John Arnone | won |
+| 1993 | Drama Desk Award | The Who's Tommy | nominated |
+| 1993 | Drama Desk Award | Des McAnuff | won |
+| 1993 | Outer Critics Circle | The Who's Tommy | won |
+| 1993 | Outer Critics Circle | The Who's Tommy | won |
+| 1993 | Outer Critics Circle | The Who's Tommy | won |
+| 1993 | Outer Critics Circle | Michael Cerveris | nominated |
+| 1993 | Outer Critics Circle | The Who's Tommy | won |
+| 1993 | Outer Critics Circle | Des McAnuff | won |
+| 1993 | Theatre World Awards | Michael Cerveris | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

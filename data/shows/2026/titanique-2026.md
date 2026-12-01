@@ -687,7 +687,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-titanque-2026-03-29-2026-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -702,7 +702,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanique-broadway-st-james-theatre-2026"
   - id: "playbill-pb-titanque-2026-03-29-2026-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -717,7 +717,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanique-broadway-st-james-theatre-2026"
   - id: "playbill-pb-titanque-2026-03-29-2026-outstanding-dancer-in-a-broadway-show-01"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -732,7 +732,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanique-broadway-st-james-theatre-2026"
   - id: "playbill-pb-titanque-2026-03-29-2026-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -747,7 +747,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanique-broadway-st-james-theatre-2026"
   - id: "playbill-pb-titanque-2026-03-29-2026-outstanding-featured-performance-in-a-musical-00"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Featured Performance in a Musical"
     result: "nominated"
@@ -762,7 +762,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanique-broadway-st-james-theatre-2026"
   - id: "playbill-pb-titanque-2026-03-29-2026-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -777,7 +777,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanique-broadway-st-james-theatre-2026"
   - id: "playbill-pb-titanque-2026-03-29-2026-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -792,7 +792,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanique-broadway-st-james-theatre-2026"
   - id: "playbill-pb-titanque-2026-03-29-2026-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -807,7 +807,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanique-broadway-st-james-theatre-2026"
   - id: "playbill-pb-titanque-2026-03-29-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -822,7 +822,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanique-broadway-st-james-theatre-2026"
   - id: "playbill-pb-titanque-2026-03-29-2026-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -1058,16 +1058,16 @@ Awards: 0 wins, 14 nominations.
 | 2026 | Best Book of a Musical | Titaníque | nominated |
 | 2026 | Best Performance by an Actress in a Leading Role in a Musical | Marla Mindelle | nominated |
 | 2026 | Best Performance by an Actor in a Featured Role in a Musical | Layton Williams | nominated |
-| 2026 | Outstanding Choreography in a Broadway Show | Ellenore Scott | nominated |
-| 2026 | Outstanding Dancer in a Broadway Show | Constantine Rousouli | nominated |
-| 2026 | Outstanding Dancer in a Broadway Show | Layton Williams | nominated |
-| 2026 | Outstanding Ensemble in a Broadway Show | Titaníque | nominated |
-| 2026 | Outstanding Featured Performance in a Musical | Layton Williams | nominated |
-| 2026 | Outstanding Production of a Musical | Marla Mindelle | nominated |
-| 2026 | Outstanding Production of a Musical | Constantine Rousouli | nominated |
-| 2026 | Outstanding Production of a Musical | Tye Blue | nominated |
-| 2026 | Distinguished Performance | Marla Mindelle | nominated |
-| 2026 | Distinguished Performance | Constantine Rousouli | nominated |
+| 2026 | Chita Rivera Awards | Ellenore Scott | nominated |
+| 2026 | Chita Rivera Awards | Constantine Rousouli | nominated |
+| 2026 | Chita Rivera Awards | Layton Williams | nominated |
+| 2026 | Chita Rivera Awards | Titaníque | nominated |
+| 2026 | Drama Desk Award | Layton Williams | nominated |
+| 2026 | Drama League | Marla Mindelle | nominated |
+| 2026 | Drama League | Constantine Rousouli | nominated |
+| 2026 | Drama League | Tye Blue | nominated |
+| 2026 | Drama League | Marla Mindelle | nominated |
+| 2026 | Drama League | Constantine Rousouli | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

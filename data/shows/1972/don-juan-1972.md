@@ -346,7 +346,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322133-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -536,7 +536,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1973 | Outstanding Performance | John McMartin | won |
+| 1973 | Drama Desk Award | John McMartin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

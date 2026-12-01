@@ -298,7 +298,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-320665-1941-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1941
     category: "Best American Play"
     result: "nominated"
@@ -313,7 +313,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/native-son-st-james-theatre-vault-0000004235"
   - id: "playbill-320665-1941-best-american-play-01"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1941
     category: "Best American Play"
     result: "nominated"
@@ -488,8 +488,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1941 | Best American Play | Paul Green | nominated |
-| 1941 | Best American Play | Richard Wright | nominated |
+| 1941 | New York Drama Critics' Circle | Paul Green | nominated |
+| 1941 | New York Drama Critics' Circle | Richard Wright | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

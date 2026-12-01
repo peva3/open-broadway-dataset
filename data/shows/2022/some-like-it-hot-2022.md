@@ -1142,7 +1142,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1157,7 +1157,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1172,7 +1172,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -1187,7 +1187,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Costume Design of a Musical"
     result: "won"
@@ -1202,7 +1202,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1217,7 +1217,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1232,7 +1232,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1247,7 +1247,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1262,7 +1262,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lyrics"
     result: "won"
@@ -1277,7 +1277,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lyrics"
     result: "won"
@@ -1292,7 +1292,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Choreography"
     result: "won"
@@ -1307,7 +1307,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-featured-performance-in-a-musical-00"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Featured Performance in a Musical"
     result: "won"
@@ -1322,7 +1322,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lead Performance in a Musical"
     result: "won"
@@ -1337,7 +1337,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Musical"
     result: "won"
@@ -1352,7 +1352,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1367,7 +1367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -1382,7 +1382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "won"
@@ -1397,7 +1397,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "won"
@@ -1412,7 +1412,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "won"
@@ -1427,7 +1427,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-production-of-a-musical-03"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "won"
@@ -1442,7 +1442,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -1457,7 +1457,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Score"
     result: "won"
@@ -1472,7 +1472,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Score"
     result: "won"
@@ -1487,7 +1487,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-book-of-a-musical-02"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1502,7 +1502,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-book-of-a-musical-03"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1517,7 +1517,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Costume Design"
     result: "won"
@@ -1532,7 +1532,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-orchestrations-02"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1547,7 +1547,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-orchestrations-03"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1562,7 +1562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1577,7 +1577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1592,7 +1592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-featured-performer-in-a-broadway-musical-01"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -1607,7 +1607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1622,7 +1622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-like-it-hot-2022-2023"
   - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "won"
@@ -1904,39 +1904,39 @@ Awards: 26 wins, 20 nominations.
 | 2023 | Best Direction of a Musical | Casey Nicholaw | nominated |
 | 2023 | Best Choreography | Casey Nicholaw | won |
 | 2023 | Best Orchestrations | Charlie Rosen & Bryan Carter | won |
-| 2023 | Outstanding Ensemble in a Broadway Show | Some Like It Hot | nominated |
-| 2023 | Outstanding Choreography in a Broadway Show | Casey Nicholaw | nominated |
-| 2023 | Outstanding Dancer in a Broadway Show | J. Harrison Ghee | nominated |
-| 2023 | Outstanding Costume Design of a Musical | Gregg Barnes | won |
-| 2023 | Outstanding Orchestrations | Charlie Rosen | won |
-| 2023 | Outstanding Orchestrations | Bryan Carter | won |
-| 2023 | Outstanding Book of a Musical | Matthew López | won |
-| 2023 | Outstanding Book of a Musical | Amber Ruffin | won |
-| 2023 | Outstanding Lyrics | Scott Wittman | won |
-| 2023 | Outstanding Lyrics | Marc Shaiman | won |
-| 2023 | Outstanding Choreography | Casey Nicholaw | won |
-| 2023 | Outstanding Featured Performance in a Musical | Kevin Del Aguila | won |
-| 2023 | Outstanding Lead Performance in a Musical | J. Harrison Ghee | won |
-| 2023 | Outstanding Musical | Some Like It Hot | won |
-| 2023 | Outstanding Direction of a Musical | Casey Nicholaw | nominated |
-| 2023 | Distinguished Performance | J. Harrison Ghee | nominated |
-| 2023 | Outstanding Production of a Musical | Matthew López | won |
-| 2023 | Outstanding Production of a Musical | Amber Ruffin | won |
-| 2023 | Outstanding Production of a Musical | Marc Shaiman | won |
-| 2023 | Outstanding Production of a Musical | Scott Wittman | won |
-| 2023 | Outstanding Featured Performer in a Broadway Musical | NaTasha Yvette Williams | nominated |
-| 2023 | Outstanding New Score | Marc Shaiman | won |
-| 2023 | Outstanding New Score | Scott Wittman | won |
-| 2023 | Outstanding Book of a Musical | Matthew López | nominated |
-| 2023 | Outstanding Book of a Musical | Amber Ruffin | nominated |
-| 2023 | Outstanding Costume Design | Gregg Barnes | won |
-| 2023 | Outstanding Orchestrations | Bryan Carter | won |
-| 2023 | Outstanding Orchestrations | Charlie Rosen | won |
-| 2023 | Outstanding Director of a Musical | Casey Nicholaw | nominated |
-| 2023 | Outstanding Choreography | Casey Nicholaw | nominated |
-| 2023 | Outstanding Featured Performer in a Broadway Musical | Kevin Del Aguila | nominated |
-| 2023 | Outstanding New Broadway Musical | Some Like It Hot | won |
-| 2023 | Outstanding Lead Performer in a Broadway Musical | J. Harrison Ghee | won |
+| 2023 | Chita Rivera Awards | Some Like It Hot | nominated |
+| 2023 | Chita Rivera Awards | Casey Nicholaw | nominated |
+| 2023 | Chita Rivera Awards | J. Harrison Ghee | nominated |
+| 2023 | Drama Desk Award | Gregg Barnes | won |
+| 2023 | Drama Desk Award | Charlie Rosen | won |
+| 2023 | Drama Desk Award | Bryan Carter | won |
+| 2023 | Drama Desk Award | Matthew López | won |
+| 2023 | Drama Desk Award | Amber Ruffin | won |
+| 2023 | Drama Desk Award | Scott Wittman | won |
+| 2023 | Drama Desk Award | Marc Shaiman | won |
+| 2023 | Drama Desk Award | Casey Nicholaw | won |
+| 2023 | Drama Desk Award | Kevin Del Aguila | won |
+| 2023 | Drama Desk Award | J. Harrison Ghee | won |
+| 2023 | Drama Desk Award | Some Like It Hot | won |
+| 2023 | Drama League | Casey Nicholaw | nominated |
+| 2023 | Drama League | J. Harrison Ghee | nominated |
+| 2023 | Drama League | Matthew López | won |
+| 2023 | Drama League | Amber Ruffin | won |
+| 2023 | Drama League | Marc Shaiman | won |
+| 2023 | Drama League | Scott Wittman | won |
+| 2023 | Outer Critics Circle | NaTasha Yvette Williams | nominated |
+| 2023 | Outer Critics Circle | Marc Shaiman | won |
+| 2023 | Outer Critics Circle | Scott Wittman | won |
+| 2023 | Outer Critics Circle | Matthew López | nominated |
+| 2023 | Outer Critics Circle | Amber Ruffin | nominated |
+| 2023 | Outer Critics Circle | Gregg Barnes | won |
+| 2023 | Outer Critics Circle | Bryan Carter | won |
+| 2023 | Outer Critics Circle | Charlie Rosen | won |
+| 2023 | Outer Critics Circle | Casey Nicholaw | nominated |
+| 2023 | Outer Critics Circle | Casey Nicholaw | nominated |
+| 2023 | Outer Critics Circle | Kevin Del Aguila | nominated |
+| 2023 | Outer Critics Circle | Some Like It Hot | won |
+| 2023 | Outer Critics Circle | J. Harrison Ghee | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

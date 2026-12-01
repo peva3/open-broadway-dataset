@@ -1172,7 +1172,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331155-2016-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1187,7 +1187,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1202,7 +1202,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-01"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1217,7 +1217,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-02"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1232,7 +1232,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-03"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1247,7 +1247,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-04"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1262,7 +1262,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-05"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1277,7 +1277,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-06"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1292,7 +1292,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-07"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1307,7 +1307,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-08"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1322,7 +1322,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-09"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1337,7 +1337,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-10"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1352,7 +1352,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-11"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1367,7 +1367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-12"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1382,7 +1382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-13"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1397,7 +1397,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-14"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1412,7 +1412,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-15"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1427,7 +1427,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-16"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1442,7 +1442,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-17"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1457,7 +1457,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-18"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1472,7 +1472,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-19"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1487,7 +1487,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-20"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1502,7 +1502,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-21"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1517,7 +1517,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-22"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1532,7 +1532,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-23"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1547,7 +1547,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-24"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1562,7 +1562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Musical"
     result: "nominated"
@@ -1577,7 +1577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Music"
     result: "nominated"
@@ -1592,7 +1592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1607,7 +1607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1622,7 +1622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1637,7 +1637,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1652,7 +1652,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
   - id: "playbill-331155-2016-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2031,39 +2031,39 @@ Awards: 0 wins, 37 nominations.
 | 2016 | Book (Musical) | Julian Fellowes | nominated |
 | 2016 | Musical | School of Rock - The Musical | nominated |
 | 2016 | Original Musical Score | School of Rock - The Musical | nominated |
-| 2016 | Outstanding Male Dancer in a Broadway Show | Alex Brightman | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Alan H Green | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Jeremy Woodard | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | John Hemphill | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Tally Sessions | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Cassie Okenka | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Ethan Khusidman | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Jared Parker | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Emily Cramer | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Luca Padovan | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Natalie Charlé Ellis | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Shahadi Wright Joseph | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Corinne Wilson | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Jersey Sullivan | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Ava Della Pietra | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Taylor Caldwell | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Jonathan Wagner | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Jaygee Macapugay | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Merritt David Janes | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Michael Hartney | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Isabella Russo | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Brandon Niederauer | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Dante Melucci | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Bobbi MacKenzie | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Carly Gendell | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Evie Dolan | nominated |
-| 2016 | Outstanding Musical | School of Rock – The Musical | nominated |
-| 2016 | Outstanding Music | Andrew Lloyd Webber | nominated |
-| 2016 | Outstanding Lyrics | Glenn Slater | nominated |
-| 2016 | Outstanding Orchestrations | Andrew Lloyd Webber | nominated |
-| 2016 | Outstanding Sound Design of a Musical | Mick Potter | nominated |
-| 2016 | Distinguished Production of a Musical | School of Rock – The Musical | nominated |
-| 2016 | Outstanding Actor in a Musical | Alex Brightman | nominated |
+| 2016 | Astaire Awards | Alex Brightman | nominated |
+| 2016 | Astaire Awards | Alan H Green | nominated |
+| 2016 | Astaire Awards | Jeremy Woodard | nominated |
+| 2016 | Astaire Awards | John Hemphill | nominated |
+| 2016 | Astaire Awards | Tally Sessions | nominated |
+| 2016 | Astaire Awards | Cassie Okenka | nominated |
+| 2016 | Astaire Awards | Ethan Khusidman | nominated |
+| 2016 | Astaire Awards | Jared Parker | nominated |
+| 2016 | Astaire Awards | Emily Cramer | nominated |
+| 2016 | Astaire Awards | Luca Padovan | nominated |
+| 2016 | Astaire Awards | Natalie Charlé Ellis | nominated |
+| 2016 | Astaire Awards | Shahadi Wright Joseph | nominated |
+| 2016 | Astaire Awards | Corinne Wilson | nominated |
+| 2016 | Astaire Awards | Jersey Sullivan | nominated |
+| 2016 | Astaire Awards | Ava Della Pietra | nominated |
+| 2016 | Astaire Awards | Taylor Caldwell | nominated |
+| 2016 | Astaire Awards | Jonathan Wagner | nominated |
+| 2016 | Astaire Awards | Jaygee Macapugay | nominated |
+| 2016 | Astaire Awards | Merritt David Janes | nominated |
+| 2016 | Astaire Awards | Michael Hartney | nominated |
+| 2016 | Astaire Awards | Isabella Russo | nominated |
+| 2016 | Astaire Awards | Brandon Niederauer | nominated |
+| 2016 | Astaire Awards | Dante Melucci | nominated |
+| 2016 | Astaire Awards | Bobbi MacKenzie | nominated |
+| 2016 | Astaire Awards | Carly Gendell | nominated |
+| 2016 | Astaire Awards | Evie Dolan | nominated |
+| 2016 | Drama Desk Award | School of Rock – The Musical | nominated |
+| 2016 | Drama Desk Award | Andrew Lloyd Webber | nominated |
+| 2016 | Drama Desk Award | Glenn Slater | nominated |
+| 2016 | Drama Desk Award | Andrew Lloyd Webber | nominated |
+| 2016 | Drama Desk Award | Mick Potter | nominated |
+| 2016 | Drama League | School of Rock – The Musical | nominated |
+| 2016 | Outer Critics Circle | Alex Brightman | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

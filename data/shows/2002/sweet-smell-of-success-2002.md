@@ -905,7 +905,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-7436-2002-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Choreography"
     result: "nominated"
@@ -920,7 +920,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Musical"
     result: "nominated"
@@ -935,7 +935,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -950,7 +950,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -965,7 +965,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -980,7 +980,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -995,7 +995,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1010,7 +1010,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1025,7 +1025,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1040,7 +1040,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1055,7 +1055,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Music"
     result: "nominated"
@@ -1070,7 +1070,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1085,7 +1085,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1100,7 +1100,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1115,7 +1115,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-actor-in-a-musical-02"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1130,7 +1130,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
   - id: "playbill-7436-2002-outstanding-actor-in-a-musical-03"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1453,22 +1453,22 @@ Awards: 3 wins, 20 nominations.
 | 2002 | Musical | Sweet Smell of Success | nominated |
 | 2002 | Orchestrations | William David Brohn | nominated |
 | 2002 | Original Musical Score | Sweet Smell of Success | nominated |
-| 2002 | Outstanding Choreography | Christopher Wheeldon | nominated |
-| 2002 | Outstanding Musical | Sweet Smell of Success | nominated |
-| 2002 | Outstanding Actor in a Musical | John Lithgow | won |
-| 2002 | Outstanding Book of a Musical | John Guare | nominated |
-| 2002 | Outstanding Set Design for a Musical | Bob Crowley | nominated |
-| 2002 | Outstanding Actor in a Musical | Brian d'Arcy James | nominated |
-| 2002 | Outstanding Costume Design | Bob Crowley | nominated |
-| 2002 | Outstanding Director of a Musical | Nicholas Hytner | nominated |
-| 2002 | Outstanding Lighting Design | Natasha Katz | nominated |
-| 2002 | Outstanding Lyrics | Craig Carnelia | nominated |
-| 2002 | Outstanding Music | Marvin Hamlisch | nominated |
-| 2002 | Distinguished Production of a Musical | Sweet Smell of Success | nominated |
-| 2002 | Outstanding New Broadway Musical | Sweet Smell of Success | nominated |
-| 2002 | Outstanding Choreography | Christopher Wheeldon | nominated |
-| 2002 | Outstanding Actor in a Musical | Brian d'Arcy James | nominated |
-| 2002 | Outstanding Actor in a Musical | John Lithgow | won |
+| 2002 | Drama Desk Award | Christopher Wheeldon | nominated |
+| 2002 | Drama Desk Award | Sweet Smell of Success | nominated |
+| 2002 | Drama Desk Award | John Lithgow | won |
+| 2002 | Drama Desk Award | John Guare | nominated |
+| 2002 | Drama Desk Award | Bob Crowley | nominated |
+| 2002 | Drama Desk Award | Brian d'Arcy James | nominated |
+| 2002 | Drama Desk Award | Bob Crowley | nominated |
+| 2002 | Drama Desk Award | Nicholas Hytner | nominated |
+| 2002 | Drama Desk Award | Natasha Katz | nominated |
+| 2002 | Drama Desk Award | Craig Carnelia | nominated |
+| 2002 | Drama Desk Award | Marvin Hamlisch | nominated |
+| 2002 | Drama League | Sweet Smell of Success | nominated |
+| 2002 | Outer Critics Circle | Sweet Smell of Success | nominated |
+| 2002 | Outer Critics Circle | Christopher Wheeldon | nominated |
+| 2002 | Outer Critics Circle | Brian d'Arcy James | nominated |
+| 2002 | Outer Critics Circle | John Lithgow | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

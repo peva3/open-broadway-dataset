@@ -362,7 +362,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-betweenriversideandcrazy-2022-12-04-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -564,7 +564,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2023 | Best Play | Between Riverside and Crazy | nominated |
 | 2023 | Best Performance by an Actor in a Leading Role in a Play | Stephen McKinley Henderson | nominated |
-| 2023 | Distinguished Performance | Stephen McKinley Henderson | nominated |
+| 2023 | Drama League | Stephen McKinley Henderson | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

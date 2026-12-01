@@ -755,7 +755,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-6088-1992-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -770,7 +770,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
   - id: "playbill-6088-1992-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -785,7 +785,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
   - id: "playbill-6088-1992-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Revival"
     result: "nominated"
@@ -800,7 +800,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
   - id: "playbill-6088-1992-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -815,7 +815,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
   - id: "playbill-6088-1992-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -830,7 +830,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
   - id: "playbill-6088-1992-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -845,7 +845,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
   - id: "playbill-6088-1992-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -860,7 +860,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
   - id: "playbill-6088-1992-outstanding-actress-in-a-musical-02"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -875,7 +875,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
   - id: "playbill-6088-1992-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -890,7 +890,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
   - id: "playbill-6088-1992-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -905,7 +905,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
   - id: "playbill-6088-1992-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Choreography"
     result: "nominated"
@@ -920,7 +920,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
   - id: "playbill-6088-1992-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1992
     category: "Theatre World Award"
     result: "won"
@@ -1189,18 +1189,18 @@ Awards: 3 wins, 13 nominations.
 | 1992 | Actor (Featured Role – Musical) | Scott Waara | won |
 | 1992 | Actress (Featured Role – Musical) | Liz Larson | nominated |
 | 1992 | Revival | The Most Happy Fella | nominated |
-| 1992 | Outstanding Actress in a Musical | Sophie Hayden | nominated |
-| 1992 | Outstanding Featured Actress in a Musical | Liz Larsen | nominated |
-| 1992 | Outstanding Revival | The Most Happy Fella | nominated |
-| 1992 | Outstanding Director of a Musical | Gerald Gutierrez | nominated |
-| 1992 | Outstanding Actor in a Musical | Spiro Malas | nominated |
-| 1992 | Outstanding Featured Actor in a Musical | Scott Waara | won |
-| 1992 | Outstanding Actress in a Musical | Liz Larsen | nominated |
-| 1992 | Outstanding Actress in a Musical | Sophie Hayden | nominated |
-| 1992 | Outstanding Actor in a Musical | Spiro Malas | nominated |
-| 1992 | Outstanding Revival of a Musical | The Most Happy Fella | nominated |
-| 1992 | Outstanding Choreography | Liza Gennaro | nominated |
-| 1992 | Theatre World Award | Spiro Malas | won |
+| 1992 | Drama Desk Award | Sophie Hayden | nominated |
+| 1992 | Drama Desk Award | Liz Larsen | nominated |
+| 1992 | Drama Desk Award | The Most Happy Fella | nominated |
+| 1992 | Drama Desk Award | Gerald Gutierrez | nominated |
+| 1992 | Drama Desk Award | Spiro Malas | nominated |
+| 1992 | Drama Desk Award | Scott Waara | won |
+| 1992 | Outer Critics Circle | Liz Larsen | nominated |
+| 1992 | Outer Critics Circle | Sophie Hayden | nominated |
+| 1992 | Outer Critics Circle | Spiro Malas | nominated |
+| 1992 | Outer Critics Circle | The Most Happy Fella | nominated |
+| 1992 | Outer Critics Circle | Liza Gennaro | nominated |
+| 1992 | Theatre World Awards | Spiro Malas | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -278,7 +278,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2853-1981-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1981
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -293,7 +293,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/blackstone-majestic-theatre-vault-0000007821"
   - id: "playbill-2853-1981-unique-theatrical-experience-01"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1981
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -481,8 +481,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1981 | Unique Theatrical Experience | The Columbia Concerts Corporation | nominated |
-| 1981 | Unique Theatrical Experience | Blackstone Magik Enterprises, inc. | nominated |
+| 1981 | Drama Desk Award | The Columbia Concerts Corporation | nominated |
+| 1981 | Drama Desk Award | Blackstone Magik Enterprises, inc. | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

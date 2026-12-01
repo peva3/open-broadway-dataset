@@ -591,7 +591,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-4002-1996-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Musical"
     result: "nominated"
@@ -606,7 +606,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
   - id: "playbill-4002-1996-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Music"
     result: "nominated"
@@ -621,7 +621,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
   - id: "playbill-4002-1996-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Music"
     result: "nominated"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
   - id: "playbill-4002-1996-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
   - id: "playbill-4002-1996-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
   - id: "playbill-4002-1996-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -681,7 +681,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
   - id: "playbill-4002-1996-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Choreography"
     result: "nominated"
@@ -696,7 +696,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
   - id: "playbill-4002-1996-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1996
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -966,14 +966,14 @@ Awards: 0 wins, 11 nominations.
 | 1996 | Book (Musical) | Graciela Daniele, Jim Lewis and Michael John LaChiusa | nominated |
 | 1996 | Choreographer | Graciela Daniele | nominated |
 | 1996 | Musical | Chronicle of a Death Foretold | nominated |
-| 1996 | Outstanding Musical | Chronicle of a Death Foretold | nominated |
-| 1996 | Outstanding Music | Bob Telson | nominated |
-| 1996 | Outstanding Music | Michael John LaChiusa | nominated |
-| 1996 | Outstanding Lighting Design | Jules Fisher | nominated |
-| 1996 | Outstanding Lighting Design | Beverly Emmons | nominated |
-| 1996 | Outstanding Director of a Musical | Graciela Daniele | nominated |
-| 1996 | Outstanding Choreography | Graciela Daniele | nominated |
-| 1996 | Distinguished Production of a Musical | Chronicle of a Death Foretold | nominated |
+| 1996 | Drama Desk Award | Chronicle of a Death Foretold | nominated |
+| 1996 | Drama Desk Award | Bob Telson | nominated |
+| 1996 | Drama Desk Award | Michael John LaChiusa | nominated |
+| 1996 | Drama Desk Award | Jules Fisher | nominated |
+| 1996 | Drama Desk Award | Beverly Emmons | nominated |
+| 1996 | Drama Desk Award | Graciela Daniele | nominated |
+| 1996 | Drama Desk Award | Graciela Daniele | nominated |
+| 1996 | Drama League | Chronicle of a Death Foretold | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -708,7 +708,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
   - id: "playbill-6276-1962-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1962
     category: "Special Award"
     result: "won"
@@ -974,7 +974,7 @@ Awards: 4 wins, 6 nominations.
 | 1962 | Musical | No Strings | nominated |
 | 1962 | Original Musical Score | Richard Rodgers | won |
 | 1962 | Scenic Designer | David Hays | nominated |
-| 1962 | Special Award | No Strings | won |
+| 1962 | Outer Critics Circle | No Strings | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

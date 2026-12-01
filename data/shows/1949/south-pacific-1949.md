@@ -1093,7 +1093,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
   - id: "playbill-7271-1949-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1949
     category: "Best Musical"
     result: "won"
@@ -1108,7 +1108,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-majestic-theatre-vault-0000007854"
   - id: "playbill-7271-1949-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1949
     category: "Best Musical"
     result: "won"
@@ -1123,7 +1123,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-majestic-theatre-vault-0000007854"
   - id: "playbill-7271-1950-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1950
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1138,7 +1138,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-majestic-theatre-vault-0000007854"
   - id: "playbill-7271-1950-pulitzer-prize-for-drama-01"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1950
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1153,7 +1153,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-majestic-theatre-vault-0000007854"
   - id: "playbill-7271-1950-pulitzer-prize-for-drama-02"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1950
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1484,11 +1484,11 @@ Awards: 15 wins, 0 nominations.
 | 1950 | Musical | South Pacific | won |
 | 1950 | Original Musical Score | Richard Rodgers | won |
 | 1950 | Producer (Musical) | South Pacific | won |
-| 1949 | Best Musical | Richard Rodgers | won |
-| 1949 | Best Musical | Oscar Hammerstein II | won |
-| 1950 | Pulitzer Prize for Drama | Joshua Logan | won |
-| 1950 | Pulitzer Prize for Drama | Richard Rodgers | won |
-| 1950 | Pulitzer Prize for Drama | Oscar Hammerstein II | won |
+| 1949 | New York Drama Critics' Circle | Richard Rodgers | won |
+| 1949 | New York Drama Critics' Circle | Oscar Hammerstein II | won |
+| 1950 | Pulitzer Prize | Joshua Logan | won |
+| 1950 | Pulitzer Prize | Richard Rodgers | won |
+| 1950 | Pulitzer Prize | Oscar Hammerstein II | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

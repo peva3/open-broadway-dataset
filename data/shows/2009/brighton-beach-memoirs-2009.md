@@ -306,7 +306,7 @@ synopsis:
   url: "https://playbill.com/production/brighton-beach-memoirs-nederlander-theatre-vault-0000002706"
 awards:
   - id: "playbill-324669-2010-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -321,7 +321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brighton-beach-memoirs-nederlander-theatre-vault-0000002706"
   - id: "playbill-324669-2010-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -336,7 +336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brighton-beach-memoirs-nederlander-theatre-vault-0000002706"
   - id: "playbill-324669-2010-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -351,7 +351,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brighton-beach-memoirs-nederlander-theatre-vault-0000002706"
   - id: "playbill-324669-2010-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -553,10 +553,10 @@ Awards: 1 win, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2010 | Outstanding Featured Actor in a Play | Santino Fontana | won |
-| 2010 | Outstanding Revival of a Play | Brighton Beach Memoirs | nominated |
-| 2010 | Distinguished Revival of a Play | Brighton Beach Memoirs | nominated |
-| 2010 | Outstanding Featured Actor in a Play | Noah Robbins | nominated |
+| 2010 | Drama Desk Award | Santino Fontana | won |
+| 2010 | Drama Desk Award | Brighton Beach Memoirs | nominated |
+| 2010 | Drama League | Brighton Beach Memoirs | nominated |
+| 2010 | Outer Critics Circle | Noah Robbins | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -694,7 +694,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-6684-1997-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -709,7 +709,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/play-on-brooks-atkinson-theatre-vault-0000008001"
   - id: "playbill-6684-1997-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -987,8 +987,8 @@ Awards: 0 wins, 5 nominations.
 | 1997 | Actress (Musical) | Tonya Pinkins | nominated |
 | 1997 | Actor (Featured Role – Musical) | André De Shields | nominated |
 | 1997 | Orchestrations | Luther Henderson | nominated |
-| 1997 | Outstanding Featured Actor in a Musical | André De Shields | nominated |
-| 1997 | Distinguished Production of a Musical | Play On! | nominated |
+| 1997 | Drama Desk Award | André De Shields | nominated |
+| 1997 | Drama League | Play On! | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

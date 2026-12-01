@@ -349,7 +349,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-8194-1977-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Lighting Design"
     result: "won"
@@ -364,7 +364,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-booth-theatre-vault-0000001696"
   - id: "playbill-8194-1977-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -379,7 +379,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-booth-theatre-vault-0000001696"
   - id: "playbill-8194-1977-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -394,7 +394,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-booth-theatre-vault-0000001696"
   - id: "playbill-8194-1977-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1977
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -409,7 +409,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-booth-theatre-vault-0000001696"
   - id: "playbill-8194-1977-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -424,7 +424,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-booth-theatre-vault-0000001696"
   - id: "playbill-8194-1977-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1977
     category: "Theatre World Award"
     result: "won"
@@ -623,12 +623,12 @@ Awards: 4 wins, 4 nominations.
 | --- | --- | --- | --- |
 | 1977 | Actress (Featured Role – Play) | Trazana Beverley | won |
 | 1977 | Play | For Colored Girls Who Have Considered Suicide/When the Rainbow is Enuf | nominated |
-| 1977 | Outstanding Lighting Design | Jennifer Tipton | won |
-| 1977 | Outstanding Director of a Play | Oz Scott | nominated |
-| 1977 | Outstanding Actress in a Play | Trezana Beverley | nominated |
-| 1977 | Unique Theatrical Experience | Joseph Papp | nominated |
-| 1977 | Outstanding New Broadway Musical | For Colored Girls Who Have Considered Suicide/When the Rainbow Is Enuf | won |
-| 1977 | Theatre World Award | Trezana Beverley | won |
+| 1977 | Drama Desk Award | Jennifer Tipton | won |
+| 1977 | Drama Desk Award | Oz Scott | nominated |
+| 1977 | Drama Desk Award | Trezana Beverley | nominated |
+| 1977 | Drama Desk Award | Joseph Papp | nominated |
+| 1977 | Outer Critics Circle | For Colored Girls Who Have Considered Suicide/When the Rainbow Is Enuf | won |
+| 1977 | Theatre World Awards | Trezana Beverley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

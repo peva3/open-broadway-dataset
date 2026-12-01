@@ -47,3 +47,6 @@ docs/AGENT_INSTRUCTIONS.md
 .continue/config.md
 .github/copilot-instructions.md
 .next/
+
+# TypeScript incremental build cache
+web/tsconfig.tsbuildinfo

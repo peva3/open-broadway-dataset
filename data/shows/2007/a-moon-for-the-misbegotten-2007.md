@@ -374,7 +374,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11364-2007-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -389,7 +389,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-brooks-atkinson-theatre-vault-0000007983"
   - id: "playbill-11364-2007-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -404,7 +404,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-brooks-atkinson-theatre-vault-0000007983"
   - id: "playbill-11364-2007-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -419,7 +419,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-brooks-atkinson-theatre-vault-0000007983"
   - id: "playbill-11364-2007-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2007
     category: "Theatre World Award"
     result: "won"
@@ -637,10 +637,10 @@ Awards: 3 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actress (Play) | Eve Best | nominated |
-| 2007 | Outstanding Actor in a Play | Kevin Spacey | nominated |
-| 2007 | Outstanding Actress in a Play | Eve Best | won |
-| 2007 | Outstanding Actress in a Play | Eve Best | won |
-| 2007 | Theatre World Award | Eve Best | won |
+| 2007 | Drama Desk Award | Kevin Spacey | nominated |
+| 2007 | Drama Desk Award | Eve Best | won |
+| 2007 | Outer Critics Circle | Eve Best | won |
+| 2007 | Theatre World Awards | Eve Best | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

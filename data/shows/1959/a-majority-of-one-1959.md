@@ -345,7 +345,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
   - id: "playbill-322982-1959-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1959
     category: "Theatre World Award"
     result: "won"
@@ -540,7 +540,7 @@ Awards: 3 wins, 2 nominations.
 | 1959 | Actress (Play) | Gertrude Berg | won |
 | 1959 | Director [Play or Musical] | Dore Schary | nominated |
 | 1959 | Scenic Designer | Donald Oenslager | won |
-| 1959 | Theatre World Award | Ina Balin | won |
+| 1959 | Theatre World Awards | Ina Balin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

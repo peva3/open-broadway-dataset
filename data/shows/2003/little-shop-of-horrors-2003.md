@@ -992,7 +992,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-5679-2004-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1007,7 +1007,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-shop-of-horrors-virginia-theatre-vault-0000005228"
   - id: "playbill-5679-2004-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1022,7 +1022,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-shop-of-horrors-virginia-theatre-vault-0000005228"
   - id: "playbill-5679-2004-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1037,7 +1037,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-shop-of-horrors-virginia-theatre-vault-0000005228"
   - id: "playbill-5679-2004-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1052,7 +1052,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-shop-of-horrors-virginia-theatre-vault-0000005228"
   - id: "playbill-5679-2004-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1358,11 +1358,11 @@ Awards: 0 wins, 6 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Musical) | Hunter Foster | nominated |
-| 2004 | Outstanding Actor in a Musical | Hunter Foster | nominated |
-| 2004 | Distinguished Revival of a Musical | Little Shop of Horrors | nominated |
-| 2004 | Outstanding Actress in a Musical | Kerry Butler | nominated |
-| 2004 | Outstanding Actor in a Musical | Hunter Foster | nominated |
-| 2004 | Outstanding Revival of a Musical | Little Shop of Horrors | nominated |
+| 2004 | Drama Desk Award | Hunter Foster | nominated |
+| 2004 | Drama League | Little Shop of Horrors | nominated |
+| 2004 | Outer Critics Circle | Kerry Butler | nominated |
+| 2004 | Outer Critics Circle | Hunter Foster | nominated |
+| 2004 | Outer Critics Circle | Little Shop of Horrors | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

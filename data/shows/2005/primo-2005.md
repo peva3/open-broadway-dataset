@@ -243,7 +243,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11400-2006-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2006
     category: "Outstanding Solo Performance"
     result: "won"
@@ -258,7 +258,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/primo-music-box-theatre-vault-0000002568"
   - id: "playbill-11400-2006-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -273,7 +273,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/primo-music-box-theatre-vault-0000002568"
   - id: "playbill-11400-2006-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Solo Performance"
     result: "won"
@@ -490,9 +490,9 @@ Awards: 2 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2006 | Outstanding Solo Performance | Antony Sher | won |
-| 2006 | Outstanding New Broadway Play | Primo | nominated |
-| 2006 | Outstanding Solo Performance | Antony Sher | won |
+| 2006 | Drama Desk Award | Antony Sher | won |
+| 2006 | Outer Critics Circle | Primo | nominated |
+| 2006 | Outer Critics Circle | Antony Sher | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

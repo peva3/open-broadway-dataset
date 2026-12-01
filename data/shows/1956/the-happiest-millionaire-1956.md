@@ -277,7 +277,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
   - id: "playbill-322932-1957-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1957
     category: "Theatre World Award"
     result: "won"
@@ -464,7 +464,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 1957 | Actress (Featured Role – Play) | Diana Van Der Vlis | nominated |
 | 1957 | Scenic Designer | George Jenkins | nominated |
-| 1957 | Theatre World Award | George Grizzard | won |
+| 1957 | Theatre World Awards | George Grizzard | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

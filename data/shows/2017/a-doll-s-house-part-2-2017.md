@@ -604,7 +604,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331687-2017-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -619,7 +619,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
   - id: "playbill-331687-2017-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -634,7 +634,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
   - id: "playbill-331687-2017-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Play"
     result: "nominated"
@@ -649,7 +649,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
   - id: "playbill-331687-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -664,7 +664,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
   - id: "playbill-331687-2017-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -679,7 +679,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
   - id: "playbill-331687-2017-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -694,7 +694,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
   - id: "playbill-331687-2017-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -903,13 +903,13 @@ Awards: 1 win, 14 nominations.
 | 2017 | Director (Play) | Sam Gold | nominated |
 | 2017 | Lighting Design (Play) | Jennifer Tipton | nominated |
 | 2017 | Play | A Doll's House, Part 2 | nominated |
-| 2017 | Outstanding Actress in a Play | Laurie Metcalf | nominated |
-| 2017 | Outstanding Featured Actress in a Play | Jayne Houdyshell | nominated |
-| 2017 | Outstanding Play | A Doll's House, Part 2 | nominated |
-| 2017 | Distinguished Performance | Laurie Metcalf | nominated |
-| 2017 | Outstanding New Broadway Play | A Doll's House, Part 2 | nominated |
-| 2017 | Outstanding Actress in a Play | Laurie Metcalf | nominated |
-| 2017 | Outstanding Featured Actress in a Play | Jayne Houdyshell | nominated |
+| 2017 | Drama Desk Award | Laurie Metcalf | nominated |
+| 2017 | Drama Desk Award | Jayne Houdyshell | nominated |
+| 2017 | Drama League | A Doll's House, Part 2 | nominated |
+| 2017 | Drama League | Laurie Metcalf | nominated |
+| 2017 | Outer Critics Circle | A Doll's House, Part 2 | nominated |
+| 2017 | Outer Critics Circle | Laurie Metcalf | nominated |
+| 2017 | Outer Critics Circle | Jayne Houdyshell | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

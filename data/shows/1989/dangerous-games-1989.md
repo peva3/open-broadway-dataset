@@ -504,7 +504,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-2946-1990-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Music"
     result: "nominated"
@@ -519,7 +519,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dangerous-games-nederlander-theatre-vault-0000002712"
   - id: "playbill-2946-1990-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -534,7 +534,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dangerous-games-nederlander-theatre-vault-0000002712"
   - id: "playbill-2946-1990-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -785,9 +785,9 @@ Awards: 0 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Choreographer | Graciela Daniele and Tina Paul | nominated |
-| 1990 | Outstanding Music | Astor Piazzolla | nominated |
-| 1990 | Outstanding Orchestrations | Rodolfo Alchourron | nominated |
-| 1990 | Outstanding Orchestrations | James Kowal | nominated |
+| 1990 | Drama Desk Award | Astor Piazzolla | nominated |
+| 1990 | Drama Desk Award | Rodolfo Alchourron | nominated |
+| 1990 | Drama Desk Award | James Kowal | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

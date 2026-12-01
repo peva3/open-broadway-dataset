@@ -234,7 +234,7 @@ synopsis:
   url: "https://playbill.com/production/melissa-etheridge-my-window-broadway-circle-in-the-square-theatre-2023"
 awards:
   - id: "playbill-pb-melissaetheridgemywindow-2023-09-17-2024-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -249,7 +249,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/melissa-etheridge-my-window-broadway-circle-in-the-square-theatre-2023"
   - id: "playbill-pb-melissaetheridgemywindow-2023-09-17-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -421,8 +421,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2024 | Outstanding Projection and Video Design | Olivia Sebesky | nominated |
-| 2024 | Distinguished Performance | Melissa Etheridge | nominated |
+| 2024 | Drama Desk Award | Olivia Sebesky | nominated |
+| 2024 | Drama League | Melissa Etheridge | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -544,7 +544,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-311797-1997-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-daughter-cort-theatre-vault-0000003482"
   - id: "playbill-311797-1997-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-daughter-cort-theatre-vault-0000003482"
   - id: "playbill-311797-1997-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -811,9 +811,9 @@ Awards: 1 win, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actress (Featured Role – Play) | Lynne Thigpen | won |
-| 1997 | Outstanding New Broadway Play | An American Daughter | nominated |
-| 1997 | Outstanding Actress in a Play | Kate Nelligan | nominated |
-| 1997 | Outstanding Director of a Play | Daniel Sullivan | nominated |
+| 1997 | Outer Critics Circle | An American Daughter | nominated |
+| 1997 | Outer Critics Circle | Kate Nelligan | nominated |
+| 1997 | Outer Critics Circle | Daniel Sullivan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

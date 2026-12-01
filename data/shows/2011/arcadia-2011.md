@@ -505,7 +505,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329906-2011-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -520,7 +520,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/arcadia-ethel-barrymore-theatre-vault-0000013712"
   - id: "playbill-329906-2011-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -535,7 +535,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/arcadia-ethel-barrymore-theatre-vault-0000013712"
   - id: "playbill-329906-2011-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2011
     category: "Theatre World Award"
     result: "won"
@@ -768,9 +768,9 @@ Awards: 1 win, 4 nominations.
 | --- | --- | --- | --- |
 | 2011 | Actor (Featured Role – Play) | Billy Crudup | nominated |
 | 2011 | Revival (Play) | Arcadia | nominated |
-| 2011 | Outstanding Featured Actor in a Play | Tom Riley | nominated |
-| 2011 | Distinguished Revival of a Play | Arcadia | nominated |
-| 2011 | Theatre World Award | Grace Gummer | won |
+| 2011 | Drama Desk Award | Tom Riley | nominated |
+| 2011 | Drama League | Arcadia | nominated |
+| 2011 | Theatre World Awards | Grace Gummer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

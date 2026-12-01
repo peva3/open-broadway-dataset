@@ -278,7 +278,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321532-1966-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1966
     category: "Theatre World Award"
     result: "won"
@@ -446,7 +446,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1966 | Theatre World Award | Richard Mulligan | won |
+| 1966 | Theatre World Awards | Richard Mulligan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

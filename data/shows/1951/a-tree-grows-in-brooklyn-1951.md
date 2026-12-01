@@ -696,7 +696,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-7615-1951-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1951
     category: "Special Award"
     result: "won"
@@ -711,7 +711,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-tree-grows-in-brooklyn-alvin-theatre-vault-0000000921"
   - id: "playbill-7615-1951-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1951
     category: "Theatre World Award"
     result: "won"
@@ -978,8 +978,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1951 | Special Award | Naomi Mitty | won |
-| 1951 | Theatre World Award | Marcia Van Dyke | won |
+| 1951 | Outer Critics Circle | Naomi Mitty | won |
+| 1951 | Theatre World Awards | Marcia Van Dyke | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

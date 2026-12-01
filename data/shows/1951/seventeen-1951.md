@@ -516,7 +516,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-7080-1952-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1952
     category: "Theatre World Award"
     result: "won"
@@ -531,7 +531,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/seventeen-broadhurst-theatre-vault-0000002085"
   - id: "playbill-7080-1952-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1952
     category: "Theatre World Award"
     result: "won"
@@ -763,8 +763,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1952 | Theatre World Award | Dick Kallman | won |
-| 1952 | Theatre World Award | Helen Wood | won |
+| 1952 | Theatre World Awards | Dick Kallman | won |
+| 1952 | Theatre World Awards | Helen Wood | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -230,7 +230,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
   - id: "playbill-321299-1958-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1958
     category: "Best Foreign Play"
     result: "won"
@@ -403,7 +403,7 @@ Awards: 1 win, 3 nominations.
 | 1958 | Actress (Play) | Mary Ure | nominated |
 | 1958 | Costume Designer | Motley | nominated |
 | 1958 | Play | Look Back In Anger | nominated |
-| 1958 | Best Foreign Play | John Osborne | won |
+| 1958 | New York Drama Critics' Circle | John Osborne | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

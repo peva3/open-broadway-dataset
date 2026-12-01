@@ -165,7 +165,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321764-1975-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1975
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -314,7 +314,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Unique Theatrical Experience | Flowers | nominated |
+| 1975 | Drama Desk Award | Flowers | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

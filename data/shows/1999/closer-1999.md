@@ -387,7 +387,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-311588-1999-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -402,7 +402,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -417,7 +417,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -432,7 +432,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -447,7 +447,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding New Play"
     result: "nominated"
@@ -462,7 +462,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1999
     category: "Best Foreign Play"
     result: "won"
@@ -477,7 +477,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -492,7 +492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -507,7 +507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Special Award"
     result: "won"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-special-award-01"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Special Award"
     result: "won"
@@ -537,7 +537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-special-award-02"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Special Award"
     result: "won"
@@ -552,7 +552,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-special-award-03"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Special Award"
     result: "won"
@@ -567,7 +567,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1999
     category: "Theatre World Award"
     result: "won"
@@ -582,7 +582,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1999
     category: "Theatre World Award"
     result: "won"
@@ -597,7 +597,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
   - id: "playbill-311588-1999-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1999
     category: "Theatre World Award"
     result: "won"
@@ -809,21 +809,21 @@ Awards: 9 wins, 7 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Play | Closer | nominated |
-| 1999 | Outstanding Featured Actress in a Play | Natasha Richardson | nominated |
-| 1999 | Outstanding Featured Actress in a Play | Anna Friel | won |
-| 1999 | Outstanding Featured Actor in a Play | Ciarán Hinds | nominated |
-| 1999 | Outstanding Director of a Play | Patrick Marber | nominated |
-| 1999 | Outstanding New Play | Patrick Marber | nominated |
-| 1999 | Best Foreign Play | Patrick Marber | won |
-| 1999 | Outstanding New Broadway Play | Closer | nominated |
-| 1999 | Outstanding Director of a Play | Patrick Marber | nominated |
-| 1999 | Special Award | Anna Friel | won |
-| 1999 | Special Award | Natasha Richardson | won |
-| 1999 | Special Award | Ciarán Hinds | won |
-| 1999 | Special Award | Rupert Graves | won |
-| 1999 | Theatre World Award | Ciarán Hinds | won |
-| 1999 | Theatre World Award | Anna Friel | won |
-| 1999 | Theatre World Award | Rupert Graves | won |
+| 1999 | Drama Desk Award | Natasha Richardson | nominated |
+| 1999 | Drama Desk Award | Anna Friel | won |
+| 1999 | Drama Desk Award | Ciarán Hinds | nominated |
+| 1999 | Drama Desk Award | Patrick Marber | nominated |
+| 1999 | Drama Desk Award | Patrick Marber | nominated |
+| 1999 | New York Drama Critics' Circle | Patrick Marber | won |
+| 1999 | Outer Critics Circle | Closer | nominated |
+| 1999 | Outer Critics Circle | Patrick Marber | nominated |
+| 1999 | Outer Critics Circle | Anna Friel | won |
+| 1999 | Outer Critics Circle | Natasha Richardson | won |
+| 1999 | Outer Critics Circle | Ciarán Hinds | won |
+| 1999 | Outer Critics Circle | Rupert Graves | won |
+| 1999 | Theatre World Awards | Ciarán Hinds | won |
+| 1999 | Theatre World Awards | Anna Friel | won |
+| 1999 | Theatre World Awards | Rupert Graves | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

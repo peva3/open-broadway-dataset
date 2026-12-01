@@ -373,7 +373,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-311821-1999-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -388,7 +388,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/electra-ethel-barrymore-theatre-vault-0000004301"
   - id: "playbill-311821-1999-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -403,7 +403,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/electra-ethel-barrymore-theatre-vault-0000004301"
   - id: "playbill-311821-1999-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -418,7 +418,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/electra-ethel-barrymore-theatre-vault-0000004301"
   - id: "playbill-311821-1999-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1999
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -433,7 +433,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/electra-ethel-barrymore-theatre-vault-0000004301"
   - id: "playbill-311821-1999-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -448,7 +448,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/electra-ethel-barrymore-theatre-vault-0000004301"
   - id: "playbill-311821-1999-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -463,7 +463,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/electra-ethel-barrymore-theatre-vault-0000004301"
   - id: "playbill-311821-1999-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -663,13 +663,13 @@ Awards: 1 win, 9 nominations.
 | 1999 | Actress (Play) | Zoë Wanamaker | nominated |
 | 1999 | Actress (Featured Role – Play) | Claire Bloom | nominated |
 | 1999 | Revival (Play) | Electra. | nominated |
-| 1999 | Outstanding Sound Design | Fergus O'Hare | nominated |
-| 1999 | Outstanding Revival of a Play | Electra | nominated |
-| 1999 | Outstanding Actress in a Play | Zoë Wanamaker | nominated |
-| 1999 | Distinguished Production of a Revival | Electra | nominated |
-| 1999 | Outstanding Actress in a Play | Zoë Wanamaker | nominated |
-| 1999 | Outstanding Revival of a Play | Electra | nominated |
-| 1999 | Outstanding Featured Actress in a Play | Claire Bloom | won |
+| 1999 | Drama Desk Award | Fergus O'Hare | nominated |
+| 1999 | Drama Desk Award | Electra | nominated |
+| 1999 | Drama Desk Award | Zoë Wanamaker | nominated |
+| 1999 | Drama League | Electra | nominated |
+| 1999 | Outer Critics Circle | Zoë Wanamaker | nominated |
+| 1999 | Outer Critics Circle | Electra | nominated |
+| 1999 | Outer Critics Circle | Claire Bloom | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

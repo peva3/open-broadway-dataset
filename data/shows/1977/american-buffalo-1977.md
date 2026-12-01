@@ -211,7 +211,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-323345-1977-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -226,7 +226,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/american-buffalo-ethel-barrymore-theatre-vault-0000004323"
   - id: "playbill-323345-1977-outstanding-new-play-american-00"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -241,7 +241,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/american-buffalo-ethel-barrymore-theatre-vault-0000004323"
   - id: "playbill-323345-1977-outstanding-new-play-american-01"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -256,7 +256,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/american-buffalo-ethel-barrymore-theatre-vault-0000004323"
   - id: "playbill-323345-1977-outstanding-new-play-american-02"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -271,7 +271,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/american-buffalo-ethel-barrymore-theatre-vault-0000004323"
   - id: "playbill-323345-1977-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -286,7 +286,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/american-buffalo-ethel-barrymore-theatre-vault-0000004323"
   - id: "playbill-323345-1977-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Set Design"
     result: "won"
@@ -301,7 +301,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/american-buffalo-ethel-barrymore-theatre-vault-0000004323"
   - id: "playbill-323345-1977-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1977
     category: "Best American Play"
     result: "won"
@@ -476,13 +476,13 @@ Awards: 2 wins, 7 nominations.
 | --- | --- | --- | --- |
 | 1977 | Director (Play) | Ulu Grosbard | nominated |
 | 1977 | Scenic Designer | Santo Loquasto | nominated |
-| 1977 | Outstanding Director of a Play | Ulu Grosbard | nominated |
-| 1977 | Outstanding New Play (American) | Joseph Beruh | nominated |
-| 1977 | Outstanding New Play (American) | David Mamet | nominated |
-| 1977 | Outstanding New Play (American) | Edgar Lansbury | nominated |
-| 1977 | Outstanding Actor in a Play | Robert Duvall | nominated |
-| 1977 | Outstanding Set Design | Santo Loquasto | won |
-| 1977 | Best American Play | David Mamet | won |
+| 1977 | Drama Desk Award | Ulu Grosbard | nominated |
+| 1977 | Drama Desk Award | Joseph Beruh | nominated |
+| 1977 | Drama Desk Award | David Mamet | nominated |
+| 1977 | Drama Desk Award | Edgar Lansbury | nominated |
+| 1977 | Drama Desk Award | Robert Duvall | nominated |
+| 1977 | Drama Desk Award | Santo Loquasto | won |
+| 1977 | New York Drama Critics' Circle | David Mamet | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

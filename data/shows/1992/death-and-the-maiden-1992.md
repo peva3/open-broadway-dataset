@@ -360,7 +360,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-323992-1992-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -375,7 +375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-and-the-maiden-brooks-atkinson-theatre-vault-0000008008"
   - id: "playbill-323992-1992-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -571,8 +571,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actress (Play) | Glenn Close | won |
-| 1992 | Outstanding Actress in a Play | Glenn Close | nominated |
-| 1992 | Outstanding Actress in a Play | Glenn Close | nominated |
+| 1992 | Drama Desk Award | Glenn Close | nominated |
+| 1992 | Outer Critics Circle | Glenn Close | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -265,7 +265,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2764-1972-most-promising-costume-design-00"
-    award: "Most Promising Costume Design"
+    award: "Drama Desk Award"
     year: 1972
     category: "Most Promising Costume Design"
     result: "won"
@@ -446,7 +446,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1972 | Most Promising Costume Design | Carrie F. Robbins | won |
+| 1972 | Drama Desk Award | Carrie F. Robbins | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

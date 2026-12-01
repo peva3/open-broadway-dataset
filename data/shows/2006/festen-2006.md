@@ -390,7 +390,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11435-2006-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -620,7 +620,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2006 | Outstanding New Broadway Play | Festen | nominated |
+| 2006 | Outer Critics Circle | Festen | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

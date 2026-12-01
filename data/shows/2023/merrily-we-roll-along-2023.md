@@ -979,7 +979,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-merrilywerollalong-2023-09-24-2024-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -994,7 +994,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merrily-we-roll-along-broadway-2023"
   - id: "playbill-pb-merrilywerollalong-2023-09-24-2024-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Direction of a Musical"
     result: "won"
@@ -1009,7 +1009,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merrily-we-roll-along-broadway-2023"
   - id: "playbill-pb-merrilywerollalong-2023-09-24-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1024,7 +1024,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merrily-we-roll-along-broadway-2023"
   - id: "playbill-pb-merrilywerollalong-2023-09-24-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1039,7 +1039,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merrily-we-roll-along-broadway-2023"
   - id: "playbill-pb-merrilywerollalong-2023-09-24-2024-distinguished-performance-02"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1054,7 +1054,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merrily-we-roll-along-broadway-2023"
   - id: "playbill-pb-merrilywerollalong-2023-09-24-2024-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2024
     category: "Special Citation"
     result: "won"
@@ -1318,12 +1318,12 @@ Awards: 7 wins, 6 nominations.
 | 2024 | Best Sound Design of a Musical | Kai Harada | nominated |
 | 2024 | Best Direction of a Musical | Maria Friedman | nominated |
 | 2024 | Best Orchestrations | Jonathan Tunick | won |
-| 2024 | Outstanding Revival of a Musical | Merrily We Roll Along | won |
-| 2024 | Outstanding Direction of a Musical | Maria Friedman | won |
-| 2024 | Distinguished Performance | Jonathan Groff | nominated |
-| 2024 | Distinguished Performance | Lindsay Mendez | nominated |
-| 2024 | Distinguished Performance | Daniel Radcliffe | nominated |
-| 2024 | Special Citation | Merrily We Roll Along | won |
+| 2024 | Drama League | Merrily We Roll Along | won |
+| 2024 | Drama League | Maria Friedman | won |
+| 2024 | Drama League | Jonathan Groff | nominated |
+| 2024 | Drama League | Lindsay Mendez | nominated |
+| 2024 | Drama League | Daniel Radcliffe | nominated |
+| 2024 | New York Drama Critics' Circle | Merrily We Roll Along | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

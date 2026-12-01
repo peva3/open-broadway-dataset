@@ -437,7 +437,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Play"
     result: "won"
@@ -452,7 +452,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
   - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-lead-performance-in-a-play-00"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lead Performance in a Play"
     result: "nominated"
@@ -467,7 +467,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
   - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-featured-performance-in-a-play-00"
-    award: "Outstanding Featured Performance in a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Featured Performance in a Play"
     result: "nominated"
@@ -482,7 +482,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
   - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-featured-performance-in-a-play-01"
-    award: "Outstanding Featured Performance in a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Featured Performance in a Play"
     result: "nominated"
@@ -497,7 +497,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
   - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -512,7 +512,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
   - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-scenic-design-of-a-play-00"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Scenic Design of a Play"
     result: "nominated"
@@ -527,7 +527,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
   - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-costume-design-of-a-play-00"
-    award: "Outstanding Costume Design of a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Costume Design of a Play"
     result: "nominated"
@@ -542,7 +542,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
   - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-fight-choreography-00"
-    award: "Outstanding Fight Choreography"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Fight Choreography"
     result: "nominated"
@@ -557,7 +557,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
   - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -572,7 +572,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
   - id: "playbill-pb-thebalusters-2026-04-05-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -587,7 +587,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
   - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -798,17 +798,17 @@ Awards: 2 wins, 14 nominations.
 | 2026 | Best Performance by an Actress in a Featured Role in a Play | Marylouise Burke | nominated |
 | 2026 | Best Costume Design of a Play | Emilio Sosa | nominated |
 | 2026 | Best Direction of a Play | Kenny Leon | nominated |
-| 2026 | Outstanding Play | David Lindsay-Abaire | won |
-| 2026 | Outstanding Lead Performance in a Play | Anika Noni Rose | nominated |
-| 2026 | Outstanding Featured Performance in a Play | Maria-Christina Oliveras | nominated |
-| 2026 | Outstanding Featured Performance in a Play | Richard Thomas | nominated |
-| 2026 | Outstanding Direction of a Play | Kenny Leon | nominated |
-| 2026 | Outstanding Scenic Design of a Play | Derek McLane | nominated |
-| 2026 | Outstanding Costume Design of a Play | Emilio Sosa | nominated |
-| 2026 | Outstanding Fight Choreography | Thomas Schall | nominated |
-| 2026 | Outstanding Production of a Play | David Lindsay-Abaire | nominated |
-| 2026 | Distinguished Performance | Marylouise Burke | nominated |
-| 2026 | Outstanding New Broadway Play | David Lindsay-Abaire | won |
+| 2026 | Drama Desk Award | David Lindsay-Abaire | won |
+| 2026 | Drama Desk Award | Anika Noni Rose | nominated |
+| 2026 | Drama Desk Award | Maria-Christina Oliveras | nominated |
+| 2026 | Drama Desk Award | Richard Thomas | nominated |
+| 2026 | Drama Desk Award | Kenny Leon | nominated |
+| 2026 | Drama Desk Award | Derek McLane | nominated |
+| 2026 | Drama Desk Award | Emilio Sosa | nominated |
+| 2026 | Drama Desk Award | Thomas Schall | nominated |
+| 2026 | Drama League | David Lindsay-Abaire | nominated |
+| 2026 | Drama League | Marylouise Burke | nominated |
+| 2026 | Outer Critics Circle | David Lindsay-Abaire | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

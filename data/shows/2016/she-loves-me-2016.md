@@ -861,7 +861,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -876,7 +876,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-01"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -891,7 +891,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-02"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -906,7 +906,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-03"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -921,7 +921,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-04"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -936,7 +936,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-05"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -951,7 +951,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-06"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -966,7 +966,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-07"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -981,7 +981,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-08"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -996,7 +996,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-09"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1011,7 +1011,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1026,7 +1026,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "won"
@@ -1041,7 +1041,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -1056,7 +1056,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -1071,7 +1071,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -1086,7 +1086,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1101,7 +1101,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1116,7 +1116,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1131,7 +1131,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1146,7 +1146,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1161,7 +1161,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1176,7 +1176,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1191,7 +1191,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Set Design"
     result: "won"
@@ -1206,7 +1206,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1221,7 +1221,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1236,7 +1236,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1251,7 +1251,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1266,7 +1266,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1281,7 +1281,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Costume Design"
     result: "won"
@@ -1296,7 +1296,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1311,7 +1311,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
   - id: "playbill-331296-2016-dorothy-loudon-award-for-excellence-in-the-theater-00"
-    award: "Dorothy Loudon Award for Excellence in the Theater"
+    award: "Theatre World Awards"
     year: 2016
     category: "Dorothy Loudon Award for Excellence in the Theater"
     result: "won"
@@ -1602,37 +1602,37 @@ Awards: 11 wins, 28 nominations.
 | 2016 | Orchestrations | Larry Hochman | nominated |
 | 2016 | Revival (Musical) | She Loves Me | nominated |
 | 2016 | Scenic Design (Musical) | David Rockwell | won |
-| 2016 | Outstanding Ensemble in a Broadway Show | Alison Cimmet | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Andrew Kober | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Benjamin Eakeley | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Cameron Adams | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Laura Shoop | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Gina Ferrall | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Jenifer Foote | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Jim Walton | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Michael Fatica | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Justin Bowen | nominated |
-| 2016 | Outstanding Choreographer in a Broadway Show | Warren Carlyle | nominated |
-| 2016 | Outstanding Female Dancer in a Broadway Show | Jane Krakowski | won |
-| 2016 | Outstanding Wig and Hair Design | David Brian Brown | nominated |
-| 2016 | Outstanding Costume Design of a Musical | Jeff Mahshie | nominated |
-| 2016 | Outstanding Set Design for a Musical | David Rockwell | won |
-| 2016 | Outstanding Orchestrations | Larry Hochman | won |
-| 2016 | Outstanding Featured Actress in a Musical | Jane Krakowski | won |
-| 2016 | Outstanding Featured Actor in a Musical | Nicholas Barasch | nominated |
-| 2016 | Outstanding Actress in a Musical | Laura Benanti | nominated |
-| 2016 | Outstanding Actor in a Musical | Zachary Levi | nominated |
-| 2016 | Outstanding Revival of a Musical | She Loves Me | won |
-| 2016 | Distinguished Revival of a Musical | She Loves Me | nominated |
-| 2016 | Outstanding Set Design | David Rockwell | won |
-| 2016 | Outstanding Revival of a Musical | She Loves Me | won |
-| 2016 | Outstanding Lighting Design | Donald Holder | nominated |
-| 2016 | Outstanding Featured Actress in a Musical | Jane Krakowski | won |
-| 2016 | Outstanding Featured Actor in a Musical | Nicholas Barasch | nominated |
-| 2016 | Outstanding Director of a Musical | Scott Ellis | nominated |
-| 2016 | Outstanding Costume Design | Jeff Mahshie | won |
-| 2016 | Outstanding Actress in a Musical | Laura Benanti | nominated |
-| 2016 | Dorothy Loudon Award for Excellence in the Theater | Nicholas Barasch | won |
+| 2016 | Astaire Awards | Alison Cimmet | nominated |
+| 2016 | Astaire Awards | Andrew Kober | nominated |
+| 2016 | Astaire Awards | Benjamin Eakeley | nominated |
+| 2016 | Astaire Awards | Cameron Adams | nominated |
+| 2016 | Astaire Awards | Laura Shoop | nominated |
+| 2016 | Astaire Awards | Gina Ferrall | nominated |
+| 2016 | Astaire Awards | Jenifer Foote | nominated |
+| 2016 | Astaire Awards | Jim Walton | nominated |
+| 2016 | Astaire Awards | Michael Fatica | nominated |
+| 2016 | Astaire Awards | Justin Bowen | nominated |
+| 2016 | Astaire Awards | Warren Carlyle | nominated |
+| 2016 | Astaire Awards | Jane Krakowski | won |
+| 2016 | Drama Desk Award | David Brian Brown | nominated |
+| 2016 | Drama Desk Award | Jeff Mahshie | nominated |
+| 2016 | Drama Desk Award | David Rockwell | won |
+| 2016 | Drama Desk Award | Larry Hochman | won |
+| 2016 | Drama Desk Award | Jane Krakowski | won |
+| 2016 | Drama Desk Award | Nicholas Barasch | nominated |
+| 2016 | Drama Desk Award | Laura Benanti | nominated |
+| 2016 | Drama Desk Award | Zachary Levi | nominated |
+| 2016 | Drama Desk Award | She Loves Me | won |
+| 2016 | Drama League | She Loves Me | nominated |
+| 2016 | Outer Critics Circle | David Rockwell | won |
+| 2016 | Outer Critics Circle | She Loves Me | won |
+| 2016 | Outer Critics Circle | Donald Holder | nominated |
+| 2016 | Outer Critics Circle | Jane Krakowski | won |
+| 2016 | Outer Critics Circle | Nicholas Barasch | nominated |
+| 2016 | Outer Critics Circle | Scott Ellis | nominated |
+| 2016 | Outer Critics Circle | Jeff Mahshie | won |
+| 2016 | Outer Critics Circle | Laura Benanti | nominated |
+| 2016 | Theatre World Awards | Nicholas Barasch | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

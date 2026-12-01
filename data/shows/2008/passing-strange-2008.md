@@ -710,7 +710,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11394-2008-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -725,7 +725,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -740,7 +740,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -755,7 +755,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -770,7 +770,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Musical"
     result: "won"
@@ -785,7 +785,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Choreography"
     result: "nominated"
@@ -800,7 +800,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Lyrics"
     result: "won"
@@ -815,7 +815,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Music"
     result: "won"
@@ -830,7 +830,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Music"
     result: "won"
@@ -845,7 +845,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -860,7 +860,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2008
     category: "Best Musical"
     result: "won"
@@ -875,7 +875,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2008
     category: "Best Musical"
     result: "won"
@@ -890,7 +890,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding New Score"
     result: "nominated"
@@ -905,7 +905,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2008
     category: "Theatre World Award"
     result: "won"
@@ -920,7 +920,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
   - id: "playbill-11394-2008-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2008
     category: "Theatre World Award"
     result: "won"
@@ -1188,21 +1188,21 @@ Awards: 9 wins, 13 nominations.
 | 2008 | Musical | Passing Strange | nominated |
 | 2008 | Orchestrations | Stew & Heidi Rodewald | nominated |
 | 2008 | Original Musical Score | Passing Strange | nominated |
-| 2008 | Outstanding Actor in a Musical | Daniel Breaker | nominated |
-| 2008 | Outstanding Book of a Musical | Stew | nominated |
-| 2008 | Outstanding Orchestrations | Stew | nominated |
-| 2008 | Outstanding Orchestrations | Heidi Rodewald | nominated |
-| 2008 | Outstanding Musical | Passing Strange | won |
-| 2008 | Outstanding Choreography | Karole Armitage | nominated |
-| 2008 | Outstanding Lyrics | Stew | won |
-| 2008 | Outstanding Music | Stew | won |
-| 2008 | Outstanding Music | Heidi Rodewald | won |
-| 2008 | Distinguished Production of a Musical | Passing Strange | nominated |
-| 2008 | Best Musical | Stew | won |
-| 2008 | Best Musical | Heidi Rodewald | won |
-| 2008 | Outstanding New Score | Passing Strange | nominated |
-| 2008 | Theatre World Award | de'Adre Aziza | won |
-| 2008 | Theatre World Award | Daniel Breaker | won |
+| 2008 | Drama Desk Award | Daniel Breaker | nominated |
+| 2008 | Drama Desk Award | Stew | nominated |
+| 2008 | Drama Desk Award | Stew | nominated |
+| 2008 | Drama Desk Award | Heidi Rodewald | nominated |
+| 2008 | Drama Desk Award | Passing Strange | won |
+| 2008 | Drama Desk Award | Karole Armitage | nominated |
+| 2008 | Drama Desk Award | Stew | won |
+| 2008 | Drama Desk Award | Stew | won |
+| 2008 | Drama Desk Award | Heidi Rodewald | won |
+| 2008 | Drama League | Passing Strange | nominated |
+| 2008 | New York Drama Critics' Circle | Stew | won |
+| 2008 | New York Drama Critics' Circle | Heidi Rodewald | won |
+| 2008 | Outer Critics Circle | Passing Strange | nominated |
+| 2008 | Theatre World Awards | de'Adre Aziza | won |
+| 2008 | Theatre World Awards | Daniel Breaker | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

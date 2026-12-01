@@ -656,7 +656,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-6383-1972-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1972
     category: "Theatre World Award"
     result: "won"
@@ -920,7 +920,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actress (Featured Role – Musical) | Bernadette Peters | nominated |
-| 1972 | Theatre World Award | Jess Richards | won |
+| 1972 | Theatre World Awards | Jess Richards | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

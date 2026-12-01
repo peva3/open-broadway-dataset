@@ -164,7 +164,7 @@ synopsis:
   url: "https://playbill.com/production/blithe-spirit-morosco-theatre-vault-0000001787"
 awards:
   - id: "playbill-312372-1942-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1942
     category: "Best Foreign Play"
     result: "won"
@@ -332,7 +332,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1942 | Best Foreign Play | Noël Coward | won |
+| 1942 | New York Drama Critics' Circle | Noël Coward | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

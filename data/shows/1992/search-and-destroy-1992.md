@@ -334,7 +334,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323985-1992-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -349,7 +349,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/search-and-destroy-circle-in-the-square-theatre-vault-0000003244"
   - id: "playbill-323985-1992-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Debut Performance"
     result: "nominated"
@@ -364,7 +364,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/search-and-destroy-circle-in-the-square-theatre-vault-0000003244"
   - id: "playbill-323985-1992-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1992
     category: "Theatre World Award"
     result: "won"
@@ -562,9 +562,9 @@ Awards: 1 win, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1992 | Outstanding Director of a Play | David Chambers | nominated |
-| 1992 | Outstanding Debut Performance | Griffin Dunne | nominated |
-| 1992 | Theatre World Award | Griffin Dunne | won |
+| 1992 | Drama Desk Award | David Chambers | nominated |
+| 1992 | Outer Critics Circle | Griffin Dunne | nominated |
+| 1992 | Theatre World Awards | Griffin Dunne | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

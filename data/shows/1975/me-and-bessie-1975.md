@@ -226,7 +226,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2794-1976-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1976
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -410,7 +410,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1976 | Unique Theatrical Experience | Me and Bessie | nominated |
+| 1976 | Drama Desk Award | Me and Bessie | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

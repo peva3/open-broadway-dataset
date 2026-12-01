@@ -444,7 +444,7 @@ synopsis:
   url: "https://playbill.com/production/the-crucible-belasco-theatre-vault-0000010773"
 awards:
   - id: "playbill-324385-1992-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -672,7 +672,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1992 | Outstanding Revival of a Play | The Crucible | nominated |
+| 1992 | Outer Critics Circle | The Crucible | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

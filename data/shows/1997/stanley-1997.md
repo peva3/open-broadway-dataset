@@ -412,7 +412,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-324068-1997-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -427,7 +427,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stanley-circle-in-the-square-theatre-vault-0000003226"
   - id: "playbill-324068-1997-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -442,7 +442,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stanley-circle-in-the-square-theatre-vault-0000003226"
   - id: "playbill-324068-1997-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -457,7 +457,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stanley-circle-in-the-square-theatre-vault-0000003226"
   - id: "playbill-324068-1997-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Director of a Play"
     result: "won"
@@ -472,7 +472,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stanley-circle-in-the-square-theatre-vault-0000003226"
   - id: "playbill-324068-1997-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1997
     category: "Theatre World Award"
     result: "won"
@@ -698,11 +698,11 @@ Awards: 3 wins, 5 nominations.
 | 1997 | Actor (Play) | Antony Sher | nominated |
 | 1997 | Director (Play) | John Caird | nominated |
 | 1997 | Play | Stanley | nominated |
-| 1997 | Outstanding Actor in a Play | Stanley | nominated |
-| 1997 | Outstanding New Broadway Play | Stanley | nominated |
-| 1997 | Outstanding Featured Actress in a Play | Deborah Findlay | won |
-| 1997 | Outstanding Director of a Play | John Caird | won |
-| 1997 | Theatre World Award | Antony Sher | won |
+| 1997 | Outer Critics Circle | Stanley | nominated |
+| 1997 | Outer Critics Circle | Stanley | nominated |
+| 1997 | Outer Critics Circle | Deborah Findlay | won |
+| 1997 | Outer Critics Circle | John Caird | won |
+| 1997 | Theatre World Awards | Antony Sher | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

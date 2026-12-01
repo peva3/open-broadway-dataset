@@ -309,7 +309,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
   - id: "playbill-322793-1951-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1951
     category: "Best American Play"
     result: "won"
@@ -324,7 +324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/darkness-at-noon-alvin-theatre-vault-0000000922"
   - id: "playbill-322793-1951-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1951
     category: "Theatre World Award"
     result: "won"
@@ -509,8 +509,8 @@ Awards: 3 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1951 | Actor (Play) | Claude Rains | won |
-| 1951 | Best American Play | Sidney Kingsley | won |
-| 1951 | Theatre World Award | Jack Palance | won |
+| 1951 | New York Drama Critics' Circle | Sidney Kingsley | won |
+| 1951 | Theatre World Awards | Jack Palance | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

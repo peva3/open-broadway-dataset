@@ -947,7 +947,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330767-2014-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -962,7 +962,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
   - id: "playbill-330767-2014-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -977,7 +977,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
   - id: "playbill-330767-2014-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -992,7 +992,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
   - id: "playbill-330767-2014-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1007,7 +1007,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
   - id: "playbill-330767-2014-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Revival of a Musical"
     result: "won"
@@ -1022,7 +1022,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
   - id: "playbill-330767-2014-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Performance"
     result: "won"
@@ -1037,7 +1037,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
   - id: "playbill-330767-2014-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1052,7 +1052,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
   - id: "playbill-330767-2014-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1067,7 +1067,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
   - id: "playbill-330767-2014-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1321,15 +1321,15 @@ Awards: 10 wins, 7 nominations.
 | 2014 | Revival (Musical) | Hedwig and the Angry Inch | won |
 | 2014 | Scenic Design (Musical) | Julian Crouch | nominated |
 | 2014 | Sound Design (Musical) | Tim O'Heir | nominated |
-| 2014 | Outstanding Male Dancer in a Broadway Show | Neil Patrick Harris | nominated |
-| 2014 | Outstanding Revival of a Musical | Hedwig and the Angry Inch | won |
-| 2014 | Outstanding Actor in a Musical | Neil Patrick Harris | won |
-| 2014 | Outstanding Director of a Musical | Michael Mayer | nominated |
-| 2014 | Distinguished Revival of a Musical | Hedwig and the Angry Inch | won |
-| 2014 | Distinguished Performance | Neil Patrick Harris | won |
-| 2014 | Outstanding Revival of a Musical | Hedwig and the Angry Inch | won |
-| 2014 | Outstanding Actor in a Musical | Neil Patrick Harris | nominated |
-| 2014 | Outstanding Lighting Design | Kevin Adams | won |
+| 2014 | Astaire Awards | Neil Patrick Harris | nominated |
+| 2014 | Drama Desk Award | Hedwig and the Angry Inch | won |
+| 2014 | Drama Desk Award | Neil Patrick Harris | won |
+| 2014 | Drama Desk Award | Michael Mayer | nominated |
+| 2014 | Drama League | Hedwig and the Angry Inch | won |
+| 2014 | Drama League | Neil Patrick Harris | won |
+| 2014 | Outer Critics Circle | Hedwig and the Angry Inch | won |
+| 2014 | Outer Critics Circle | Neil Patrick Harris | nominated |
+| 2014 | Outer Critics Circle | Kevin Adams | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

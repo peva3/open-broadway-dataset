@@ -391,7 +391,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-324007-1993-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1993
     category: "Best Foreign Play"
     result: "won"
@@ -406,7 +406,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/someone-wholl-watch-over-me-booth-theatre-vault-0000001679"
   - id: "playbill-324007-1993-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Debut Performance"
     result: "won"
@@ -421,7 +421,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/someone-wholl-watch-over-me-booth-theatre-vault-0000001679"
   - id: "playbill-324007-1993-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -436,7 +436,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/someone-wholl-watch-over-me-booth-theatre-vault-0000001679"
   - id: "playbill-324007-1993-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1993
     category: "Theatre World Award"
     result: "won"
@@ -635,10 +635,10 @@ Awards: 3 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1993 | Actor (Play) | Stephen Rea | nominated |
 | 1993 | Play | Someone Who'll Watch Over Me | nominated |
-| 1993 | Best Foreign Play | Frank McGuinness | won |
-| 1993 | Outstanding Debut Performance | Stephen Rea | won |
-| 1993 | Outstanding New Broadway Play | Someone Who'll Watch Over Me | nominated |
-| 1993 | Theatre World Award | Stephen Rea | won |
+| 1993 | New York Drama Critics' Circle | Frank McGuinness | won |
+| 1993 | Outer Critics Circle | Stephen Rea | won |
+| 1993 | Outer Critics Circle | Someone Who'll Watch Over Me | nominated |
+| 1993 | Theatre World Awards | Stephen Rea | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

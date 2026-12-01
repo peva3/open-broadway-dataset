@@ -603,7 +603,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -618,7 +618,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -633,7 +633,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -648,7 +648,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Musical"
     result: "nominated"
@@ -663,7 +663,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-wig-and-hair-00"
-    award: "Outstanding Wig and Hair"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Wig and Hair"
     result: "nominated"
@@ -678,7 +678,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-lighting-design-of-a-musical-00"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lighting Design of a Musical"
     result: "nominated"
@@ -693,7 +693,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Costume Design of a Musical"
     result: "won"
@@ -708,7 +708,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Scenic Design of a Musical"
     result: "nominated"
@@ -723,7 +723,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-scenic-design-of-a-musical-01"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Scenic Design of a Musical"
     result: "nominated"
@@ -738,7 +738,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -753,7 +753,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -768,7 +768,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Music"
     result: "nominated"
@@ -783,7 +783,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Choreography"
     result: "won"
@@ -798,7 +798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -813,7 +813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Musical"
     result: "won"
@@ -828,7 +828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -843,7 +843,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -858,7 +858,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -873,7 +873,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -888,7 +888,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -903,7 +903,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-video-projections-00"
-    award: "Outstanding Video/Projections"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Video/Projections"
     result: "nominated"
@@ -918,7 +918,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Costume Design"
     result: "won"
@@ -933,7 +933,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Choreography"
     result: "won"
@@ -948,7 +948,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-direction-of-a-musical-02"
-    award: "Outstanding Direction of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -963,7 +963,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-score-00"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Score"
     result: "nominated"
@@ -978,7 +978,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-score-01"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Score"
     result: "nominated"
@@ -993,7 +993,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1008,7 +1008,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "won"
@@ -1023,7 +1023,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1038,7 +1038,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
   - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2025
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1287,36 +1287,36 @@ Awards: 7 wins, 26 nominations.
 | 2025 | Best Performance by an Actress in a Leading Role in a Musical | Jasmine Amy Rogers | nominated |
 | 2025 | Best Costume Design of a Musical | Gregg Barnes | nominated |
 | 2025 | Best Choreography | Jerry Mitchell | nominated |
-| 2025 | Outstanding Ensemble in a Broadway Show | BOOP! The Musical | nominated |
-| 2025 | Outstanding Dancer in a Broadway Show | Jasmine Amy Rogers | nominated |
-| 2025 | Outstanding Choreography in a Broadway Show | Jerry Mitchell | nominated |
-| 2025 | Outstanding Musical | BOOP! The Musical | nominated |
-| 2025 | Outstanding Wig and Hair | Sabana Majeed | nominated |
-| 2025 | Outstanding Lighting Design of a Musical | Philip S. Rosenberg | nominated |
-| 2025 | Outstanding Costume Design of a Musical | Gregg Barnes | won |
-| 2025 | Outstanding Scenic Design of a Musical | David Rockwell | nominated |
-| 2025 | Outstanding Scenic Design of a Musical | Finn Ross | nominated |
-| 2025 | Outstanding Orchestrations | Doug Besterman | nominated |
-| 2025 | Outstanding Book of a Musical | Bob Martin | nominated |
-| 2025 | Outstanding Music | David Foster | nominated |
-| 2025 | Outstanding Choreography | Jerry Mitchell | won |
-| 2025 | Outstanding Direction of a Musical | Jerry Mitchell | nominated |
-| 2025 | Outstanding Lead Performance in a Musical | Jasmine Amy Rogers | won |
-| 2025 | Outstanding Production of a Musical | Bob Martin | nominated |
-| 2025 | Outstanding Production of a Musical | David Foster | nominated |
-| 2025 | Outstanding Production of a Musical | Susan Birkenhead | nominated |
-| 2025 | Distinguished Performance | Jasmine Amy Rogers | nominated |
-| 2025 | Outstanding Direction of a Musical | Jerry Mitchell | nominated |
-| 2025 | Outstanding Video/Projections | Finn Ross | nominated |
-| 2025 | Outstanding Costume Design | Gregg Barnes | won |
-| 2025 | Outstanding Choreography | Jerry Mitchell | won |
-| 2025 | Outstanding Direction of a Musical | Jerry Mitchell | nominated |
-| 2025 | Outstanding Score | David Foster | nominated |
-| 2025 | Outstanding Score | Susan Birkenhead | nominated |
-| 2025 | Outstanding Book of a Musical | Bob Martin | nominated |
-| 2025 | Outstanding Lead Performer in a Broadway Musical | Jasmine Amy Rogers | won |
-| 2025 | Outstanding New Broadway Musical | BOOP! The Musical | nominated |
-| 2025 | Outstanding Debut Performance | Jasmine Amy Rogers | won |
+| 2025 | Chita Rivera Awards | BOOP! The Musical | nominated |
+| 2025 | Chita Rivera Awards | Jasmine Amy Rogers | nominated |
+| 2025 | Chita Rivera Awards | Jerry Mitchell | nominated |
+| 2025 | Drama Desk Award | BOOP! The Musical | nominated |
+| 2025 | Drama Desk Award | Sabana Majeed | nominated |
+| 2025 | Drama Desk Award | Philip S. Rosenberg | nominated |
+| 2025 | Drama Desk Award | Gregg Barnes | won |
+| 2025 | Drama Desk Award | David Rockwell | nominated |
+| 2025 | Drama Desk Award | Finn Ross | nominated |
+| 2025 | Drama Desk Award | Doug Besterman | nominated |
+| 2025 | Drama Desk Award | Bob Martin | nominated |
+| 2025 | Drama Desk Award | David Foster | nominated |
+| 2025 | Drama Desk Award | Jerry Mitchell | won |
+| 2025 | Drama Desk Award | Jerry Mitchell | nominated |
+| 2025 | Drama Desk Award | Jasmine Amy Rogers | won |
+| 2025 | Drama League | Bob Martin | nominated |
+| 2025 | Drama League | David Foster | nominated |
+| 2025 | Drama League | Susan Birkenhead | nominated |
+| 2025 | Drama League | Jasmine Amy Rogers | nominated |
+| 2025 | Drama League | Jerry Mitchell | nominated |
+| 2025 | Outer Critics Circle | Finn Ross | nominated |
+| 2025 | Outer Critics Circle | Gregg Barnes | won |
+| 2025 | Outer Critics Circle | Jerry Mitchell | won |
+| 2025 | Outer Critics Circle | Jerry Mitchell | nominated |
+| 2025 | Outer Critics Circle | David Foster | nominated |
+| 2025 | Outer Critics Circle | Susan Birkenhead | nominated |
+| 2025 | Outer Critics Circle | Bob Martin | nominated |
+| 2025 | Outer Critics Circle | Jasmine Amy Rogers | won |
+| 2025 | Outer Critics Circle | BOOP! The Musical | nominated |
+| 2025 | Theatre World Awards | Jasmine Amy Rogers | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -228,7 +228,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
   - id: "playbill-322852-1955-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1955
     category: "Theatre World Award"
     result: "won"
@@ -243,7 +243,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tea-and-sympathy-ethel-barrymore-theatre-vault-0000004389"
   - id: "playbill-322852-1955-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1955
     category: "Theatre World Award"
     result: "won"
@@ -429,8 +429,8 @@ Awards: 3 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1954 | Actor (Featured Role – Play) | John Kerr | won |
-| 1955 | Theatre World Award | Anthony Perkins | won |
-| 1955 | Theatre World Award | Mary Fickett | won |
+| 1955 | Theatre World Awards | Anthony Perkins | won |
+| 1955 | Theatre World Awards | Mary Fickett | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

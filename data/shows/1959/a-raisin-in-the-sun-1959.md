@@ -362,7 +362,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
   - id: "playbill-322986-1959-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1959
     category: "Best American Play"
     result: "won"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000004376"
   - id: "playbill-322986-1959-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1959
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -571,8 +571,8 @@ Awards: 2 wins, 4 nominations.
 | 1960 | Actress (Play) | Claudia McNeil | nominated |
 | 1960 | Director (Play) | Lloyd Richards | nominated |
 | 1960 | Play | A Raisin in the Sun | nominated |
-| 1959 | Best American Play | Lorraine Hansberry | won |
-| 1959 | Outstanding Actress in a Play | Diana Sands | won |
+| 1959 | New York Drama Critics' Circle | Lorraine Hansberry | won |
+| 1959 | Outer Critics Circle | Diana Sands | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

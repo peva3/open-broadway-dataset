@@ -417,7 +417,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
   - id: "playbill-323090-1964-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1964
     category: "Best Play"
     result: "won"
@@ -633,7 +633,7 @@ Awards: 2 wins, 1 nomination.
 | --- | --- | --- | --- |
 | 1964 | Actor (Play) | Albert Finney | nominated |
 | 1964 | Play | Luther | won |
-| 1964 | Best Play | John Osborne | won |
+| 1964 | New York Drama Critics' Circle | John Osborne | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

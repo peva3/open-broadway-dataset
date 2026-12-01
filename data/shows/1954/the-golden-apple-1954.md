@@ -606,7 +606,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-4840-1954-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1954
     category: "Best Musical"
     result: "won"
@@ -621,7 +621,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-golden-apple-alvin-theatre-vault-0000000917"
   - id: "playbill-4840-1954-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1954
     category: "Best Musical"
     result: "won"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-golden-apple-alvin-theatre-vault-0000000917"
   - id: "playbill-4840-1954-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1954
     category: "Special Award"
     result: "won"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-golden-apple-alvin-theatre-vault-0000000917"
   - id: "playbill-4840-1954-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1954
     category: "Theatre World Award"
     result: "won"
@@ -892,10 +892,10 @@ Awards: 4 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1954 | Best Musical | John La Touche | won |
-| 1954 | Best Musical | Jerome Moross | won |
-| 1954 | Special Award | Bibi Osterwald | won |
-| 1954 | Theatre World Award | Jonathan Lucas | won |
+| 1954 | New York Drama Critics' Circle | John La Touche | won |
+| 1954 | New York Drama Critics' Circle | Jerome Moross | won |
+| 1954 | Outer Critics Circle | Bibi Osterwald | won |
+| 1954 | Theatre World Awards | Jonathan Lucas | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

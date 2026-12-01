@@ -452,7 +452,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
   - id: "playbill-322922-1956-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1956
     category: "Theatre World Award"
     result: "won"
@@ -668,7 +668,7 @@ Awards: 2 wins, 2 nominations.
 | 1956 | Actress (Featured Role – Play) | Una Merkel | won |
 | 1956 | Scenic Designer | Ben Edwards | nominated |
 | 1956 | Stage Technician | Larry Bland, carpenter | nominated |
-| 1956 | Theatre World Award | Sarah Marshall | won |
+| 1956 | Theatre World Awards | Sarah Marshall | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

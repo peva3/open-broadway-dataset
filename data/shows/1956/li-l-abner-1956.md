@@ -839,7 +839,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
   - id: "playbill-5574-1957-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1957
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -854,7 +854,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lil-abner-st-james-theatre-vault-0000004208"
   - id: "playbill-5574-1958-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1958
     category: "Theatre World Award"
     result: "won"
@@ -869,7 +869,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lil-abner-st-james-theatre-vault-0000004208"
   - id: "playbill-5574-1957-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1957
     category: "Theatre World Award"
     result: "won"
@@ -1159,9 +1159,9 @@ Awards: 5 wins, 1 nomination.
 | 1957 | Actress (Featured Role – Musical) | Edith Adams | won |
 | 1957 | Choreographer | Michael Kidd | won |
 | 1957 | Costume Designer | Alvin Colt | nominated |
-| 1957 | Outstanding Actor in a Musical | Stubby Kaye | won |
-| 1958 | Theatre World Award | Wynne Miller | won |
-| 1957 | Theatre World Award | Peter Palmer | won |
+| 1957 | Outer Critics Circle | Stubby Kaye | won |
+| 1958 | Theatre World Awards | Wynne Miller | won |
+| 1957 | Theatre World Awards | Peter Palmer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

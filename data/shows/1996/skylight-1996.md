@@ -345,7 +345,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-324062-1997-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -360,7 +360,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skylight-royale-theatre-vault-0000010192"
   - id: "playbill-324062-1997-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -375,7 +375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skylight-royale-theatre-vault-0000010192"
   - id: "playbill-324062-1997-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -390,7 +390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skylight-royale-theatre-vault-0000010192"
   - id: "playbill-324062-1997-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1997
     category: "Best Foreign Play"
     result: "won"
@@ -405,7 +405,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skylight-royale-theatre-vault-0000010192"
   - id: "playbill-324062-1997-theatre-world-special-award-00"
-    award: "Theatre World Special Award"
+    award: "Theatre World Awards"
     year: 1997
     category: "Theatre World Special Award"
     result: "won"
@@ -601,11 +601,11 @@ Awards: 2 wins, 7 nominations.
 | 1997 | Actress (Play) | Lia Williams | nominated |
 | 1997 | Director (Play) | Richard Eyre | nominated |
 | 1997 | Play | Skylight | nominated |
-| 1997 | Outstanding Actress in a Play | Lia Williams | nominated |
-| 1997 | Outstanding Actor in a Play | Michael Gambon | nominated |
-| 1997 | Distinguished Production of a Play | Skylight | nominated |
-| 1997 | Best Foreign Play | David Hare | won |
-| 1997 | Theatre World Special Award | Skylight | won |
+| 1997 | Drama Desk Award | Lia Williams | nominated |
+| 1997 | Drama Desk Award | Michael Gambon | nominated |
+| 1997 | Drama League | Skylight | nominated |
+| 1997 | New York Drama Critics' Circle | David Hare | won |
+| 1997 | Theatre World Awards | Skylight | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

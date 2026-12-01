@@ -702,7 +702,7 @@ synopsis:
   url: "https://playbill.com/production/harmony-broadway-ethel-barrymore-theatre-2023"
 awards:
   - id: "playbill-pb-harmony-2023-10-22-2024-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -717,7 +717,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harmony-broadway-ethel-barrymore-theatre-2023"
   - id: "playbill-pb-harmony-2023-10-22-2024-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -961,8 +961,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2024 | Outstanding Production of a Musical | Bruce Sussman | nominated |
-| 2024 | Outstanding Production of a Musical | Barry Manilow | nominated |
+| 2024 | Drama League | Bruce Sussman | nominated |
+| 2024 | Drama League | Barry Manilow | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

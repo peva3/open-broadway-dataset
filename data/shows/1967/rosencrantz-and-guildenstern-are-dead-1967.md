@@ -621,7 +621,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
   - id: "playbill-9317-1968-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1968
     category: "Best Play"
     result: "won"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rosencrantz-and-guildenstern-are-dead-alvin-theatre-vault-0000000888"
   - id: "playbill-9317-1968-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1968
     category: "Outstanding Play"
     result: "won"
@@ -884,8 +884,8 @@ Awards: 6 wins, 4 nominations.
 | 1968 | Play | Rosencrantz and Guildenstern Are Dead | won |
 | 1968 | Producer (Play) | David Merrick Arts Foundation | won |
 | 1968 | Scenic Designer | Desmond Heeley | won |
-| 1968 | Best Play | Tom Stoppard | won |
-| 1968 | Outstanding Play | Rosencrantz and Guildenstern Are Dead | won |
+| 1968 | New York Drama Critics' Circle | Tom Stoppard | won |
+| 1968 | Outer Critics Circle | Rosencrantz and Guildenstern Are Dead | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

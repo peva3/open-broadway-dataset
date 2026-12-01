@@ -135,7 +135,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311836-2002-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -150,7 +150,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-charles-dickens-belasco-theatre-vault-0000010758"
   - id: "playbill-311836-2002-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2002
     category: "Theatre World Award"
     result: "won"
@@ -320,8 +320,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2002 | Outstanding Solo Performance | Simon Callow | nominated |
-| 2002 | Theatre World Award | Simon Callow | won |
+| 2002 | Drama Desk Award | Simon Callow | nominated |
+| 2002 | Theatre World Awards | Simon Callow | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -798,7 +798,7 @@ synopsis:
   url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
 awards:
   - id: "playbill-332129-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -813,7 +813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
   - id: "playbill-332129-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -828,7 +828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
   - id: "playbill-332129-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -843,7 +843,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
   - id: "playbill-332129-2019-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -858,7 +858,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
   - id: "playbill-332129-2019-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -873,7 +873,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
   - id: "playbill-332129-2019-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -888,7 +888,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
   - id: "playbill-332129-2019-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -903,7 +903,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
   - id: "playbill-332129-2019-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -918,7 +918,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
   - id: "playbill-332129-2019-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2019
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1181,15 +1181,15 @@ Awards: 1 win, 8 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | James Magruder | nominated |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Jeff Whitty | nominated |
-| 2019 | Distinguished Performance | Bonnie Milligan | nominated |
-| 2019 | Outstanding New Broadway Musical | Christine Russell | nominated |
-| 2019 | Outstanding Book of a Musical | James Magruder | nominated |
-| 2019 | Outstanding Book of a Musical | Jeff Whitty | nominated |
-| 2019 | Outstanding Costume Design | Arianne Phillips | nominated |
-| 2019 | Outstanding Featured Actress in a Musical | Bonnie Milligan | nominated |
-| 2019 | Outstanding Debut Performance | Bonnie Milligan | won |
+| 2019 | Drama League | James Magruder | nominated |
+| 2019 | Drama League | Jeff Whitty | nominated |
+| 2019 | Drama League | Bonnie Milligan | nominated |
+| 2019 | Outer Critics Circle | Christine Russell | nominated |
+| 2019 | Outer Critics Circle | James Magruder | nominated |
+| 2019 | Outer Critics Circle | Jeff Whitty | nominated |
+| 2019 | Outer Critics Circle | Arianne Phillips | nominated |
+| 2019 | Outer Critics Circle | Bonnie Milligan | nominated |
+| 2019 | Theatre World Awards | Bonnie Milligan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

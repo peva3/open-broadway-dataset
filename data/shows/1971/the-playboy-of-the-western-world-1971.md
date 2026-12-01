@@ -272,7 +272,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322116-1971-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1971
     category: "Theatre World Award"
     result: "won"
@@ -447,7 +447,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1971 | Theatre World Award | Martha Henry | won |
+| 1971 | Theatre World Awards | Martha Henry | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

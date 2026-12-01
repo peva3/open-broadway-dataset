@@ -477,7 +477,7 @@ synopsis:
   url: "https://playbill.com/production/a-man-for-all-seasons-american-airlines-theatre-vault-0000010370"
 awards:
   - id: "playbill-311671-2009-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -704,7 +704,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2009 | Outstanding Featured Actor in a Play | Patrick Page | nominated |
+| 2009 | Outer Critics Circle | Patrick Page | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

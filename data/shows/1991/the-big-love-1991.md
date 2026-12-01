@@ -188,7 +188,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323968-1991-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -203,7 +203,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-big-love-plymouth-theatre-vault-0000009560"
   - id: "playbill-323968-1991-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1991
     category: "Theatre World Award"
     result: "won"
@@ -377,8 +377,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1991 | Outstanding Solo Performance | Tracey Ullman | nominated |
-| 1991 | Theatre World Award | Tracey Ullman | won |
+| 1991 | Drama Desk Award | Tracey Ullman | nominated |
+| 1991 | Theatre World Awards | Tracey Ullman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -694,7 +694,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-311843-2002-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -709,7 +709,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
   - id: "playbill-311843-2002-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -724,7 +724,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
   - id: "playbill-311843-2002-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -739,7 +739,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
   - id: "playbill-311843-2002-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -754,7 +754,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
   - id: "playbill-311843-2002-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Revival"
     result: "won"
@@ -769,7 +769,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
   - id: "playbill-311843-2002-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -784,7 +784,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
   - id: "playbill-311843-2002-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -799,7 +799,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
   - id: "playbill-311843-2002-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -1058,14 +1058,14 @@ Awards: 1 win, 13 nominations.
 | 2002 | Director (Play) | Richard Eyre | nominated |
 | 2002 | Lighting Designer | Paul Gallo | nominated |
 | 2002 | Revival (Play) | The Crucible | nominated |
-| 2002 | Outstanding Director of a Play | Richard Eyre | nominated |
-| 2002 | Outstanding Featured Actor in a Play | Brian Murray | nominated |
-| 2002 | Outstanding Actor in a Play | Liam Neeson | nominated |
-| 2002 | Outstanding Revival of a Play | The Crucible | nominated |
-| 2002 | Distinguished Production of a Revival | The Crucible | won |
-| 2002 | Outstanding Actor in a Play | Liam Neeson | nominated |
-| 2002 | Outstanding Revival of a Play | The Crucible | nominated |
-| 2002 | Outstanding Actress in a Play | Laura Linney | nominated |
+| 2002 | Drama Desk Award | Richard Eyre | nominated |
+| 2002 | Drama Desk Award | Brian Murray | nominated |
+| 2002 | Drama Desk Award | Liam Neeson | nominated |
+| 2002 | Drama Desk Award | The Crucible | nominated |
+| 2002 | Drama League | The Crucible | won |
+| 2002 | Outer Critics Circle | Liam Neeson | nominated |
+| 2002 | Outer Critics Circle | The Crucible | nominated |
+| 2002 | Outer Critics Circle | Laura Linney | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

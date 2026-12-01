@@ -752,7 +752,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332818-2019-outstanding-production-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -767,7 +767,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/networkbelasco-theatre-2018-2019"
   - id: "playbill-332818-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "won"
@@ -782,7 +782,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/networkbelasco-theatre-2018-2019"
   - id: "playbill-332818-2019-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -797,7 +797,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/networkbelasco-theatre-2018-2019"
   - id: "playbill-332818-2019-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -812,7 +812,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/networkbelasco-theatre-2018-2019"
   - id: "playbill-332818-2019-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -827,7 +827,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/networkbelasco-theatre-2018-2019"
   - id: "playbill-332818-2019-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -1066,12 +1066,12 @@ Awards: 3 wins, 8 nominations.
 | 2019 | Best Lighting Design of a Play | Jan Versweyveld and Tal Yarden | nominated |
 | 2019 | Best Sound Design of a Play | Eric Sleichim | nominated |
 | 2019 | Best Direction of a Play | Ivo van Hove | nominated |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Play | Lee Hall | nominated |
-| 2019 | Distinguished Performance | Bryan Cranston | won |
-| 2019 | Outstanding New Broadway Play | Lee Hall | nominated |
-| 2019 | Outstanding Projection Design | Tal Yarden | nominated |
-| 2019 | Outstanding Sound Design | Eric Sleichim | nominated |
-| 2019 | Outstanding Actor in a Play | Bryan Cranston | won |
+| 2019 | Drama League | Lee Hall | nominated |
+| 2019 | Drama League | Bryan Cranston | won |
+| 2019 | Outer Critics Circle | Lee Hall | nominated |
+| 2019 | Outer Critics Circle | Tal Yarden | nominated |
+| 2019 | Outer Critics Circle | Eric Sleichim | nominated |
+| 2019 | Outer Critics Circle | Bryan Cranston | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

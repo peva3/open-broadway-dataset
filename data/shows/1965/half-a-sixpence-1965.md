@@ -909,7 +909,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
   - id: "playbill-4983-1965-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1965
     category: "Outstanding Performance"
     result: "won"
@@ -1216,7 +1216,7 @@ Awards: 1 win, 9 nominations.
 | 1965 | Musical | Half a Sixpence | nominated |
 | 1965 | Original Musical Score | David Heneker | nominated |
 | 1965 | Producer (Musical) | Allen-Hodgdon, Stevens Productions and Harold Fielding | nominated |
-| 1965 | Outstanding Performance | Tommy Steele | won |
+| 1965 | Outer Critics Circle | Tommy Steele | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

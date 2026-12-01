@@ -572,7 +572,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-deadoutlaw-2025-04-13-2025-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -587,7 +587,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dead-outlaw-broadway-longacre-theatre-2025"
   - id: "playbill-pb-deadoutlaw-2025-04-13-2025-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -602,7 +602,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dead-outlaw-broadway-longacre-theatre-2025"
   - id: "playbill-pb-deadoutlaw-2025-04-13-2025-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -617,7 +617,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dead-outlaw-broadway-longacre-theatre-2025"
   - id: "playbill-pb-deadoutlaw-2025-04-13-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -841,10 +841,10 @@ Awards: 0 wins, 11 nominations.
 | 2025 | Best Performance by an Actor in a Featured Role in a Musical | Jeb Brown | nominated |
 | 2025 | Best Performance by an Actress in a Featured Role in a Musical | Julia Knitel | nominated |
 | 2025 | Best Direction of a Musical | David Cromer | nominated |
-| 2025 | Outstanding Production of a Musical | Itamar Moses | nominated |
-| 2025 | Outstanding Production of a Musical | David Yazbek | nominated |
-| 2025 | Outstanding Production of a Musical | Erik Della Penna | nominated |
-| 2025 | Distinguished Performance | Andrew Durand | nominated |
+| 2025 | Drama League | Itamar Moses | nominated |
+| 2025 | Drama League | David Yazbek | nominated |
+| 2025 | Drama League | Erik Della Penna | nominated |
+| 2025 | Drama League | Andrew Durand | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

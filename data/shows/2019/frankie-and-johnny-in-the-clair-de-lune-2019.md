@@ -360,7 +360,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
   - id: "playbill-333020-2020-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -375,7 +375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frankie-and-johnny-in-the-clair-de-lunebroadhurst-theatre-2018-2019"
   - id: "playbill-333020-2020-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -569,8 +569,8 @@ Awards: 0 wins, 4 nominations.
 | --- | --- | --- | --- |
 | 2020 | Best Revival of a Play | Frankie and Johnny in the Clair de Lune | nominated |
 | 2020 | Best Performance by an Actress in a Leading Role in a Play | Audra McDonald | nominated |
-| 2020 | Outstanding Revival of a Play | Frankie and Johnny in the Clair de Lune | nominated |
-| 2020 | Distinguished Performance | Michael Shannon | nominated |
+| 2020 | Drama League | Frankie and Johnny in the Clair de Lune | nominated |
+| 2020 | Drama League | Michael Shannon | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

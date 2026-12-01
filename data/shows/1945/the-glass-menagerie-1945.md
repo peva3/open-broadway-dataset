@@ -203,7 +203,7 @@ synopsis:
   url: "https://playbill.com/production/the-glass-menagerie-playhouse-theatre-vault-0000009400"
 awards:
   - id: "playbill-11540-1945-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1945
     category: "Best American Play"
     result: "won"
@@ -370,7 +370,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1945 | Best American Play | Tennessee Williams | won |
+| 1945 | New York Drama Critics' Circle | Tennessee Williams | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

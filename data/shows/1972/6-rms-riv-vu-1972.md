@@ -240,7 +240,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-323255-1973-most-promising-playwright-00"
-    award: "Most Promising Playwright"
+    award: "Drama Desk Award"
     year: 1973
     category: "Most Promising Playwright"
     result: "won"
@@ -255,7 +255,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/6-rms-riv-vu-helen-hayes-theatre-vault-0000004484"
   - id: "playbill-323255-1973-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1973
     category: "Theatre World Award"
     result: "won"
@@ -440,8 +440,8 @@ Awards: 2 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actress (Play) | Jane Alexander | nominated |
-| 1973 | Most Promising Playwright | Bob Randall | won |
-| 1973 | Theatre World Award | Jennifer Warren | won |
+| 1973 | Drama Desk Award | Bob Randall | won |
+| 1973 | Theatre World Awards | Jennifer Warren | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

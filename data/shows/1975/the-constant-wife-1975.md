@@ -261,7 +261,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323550-1975-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -448,7 +448,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Outstanding Featured Actress in a Play | Caroline Lagerfelt | nominated |
+| 1975 | Drama Desk Award | Caroline Lagerfelt | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -816,7 +816,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -831,7 +831,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
   - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-fight-choreography-00"
-    award: "Outstanding Fight Choreography"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Fight Choreography"
     result: "nominated"
@@ -846,7 +846,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
   - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -861,7 +861,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
   - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -876,7 +876,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
   - id: "playbill-pb-thewhostommy-2024-03-10-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -891,7 +891,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
   - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -906,7 +906,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
   - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -921,7 +921,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
   - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Choreography"
     result: "nominated"
@@ -936,7 +936,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
   - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -951,7 +951,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
   - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -966,7 +966,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
   - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-video-projections-00"
-    award: "Outstanding Video/Projections"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Video/Projections"
     result: "won"
@@ -981,7 +981,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
   - id: "playbill-pb-thewhostommy-2024-03-10-2024-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2024
     category: "Theatre World Award"
     result: "won"
@@ -1263,18 +1263,18 @@ Awards: 2 wins, 11 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Revival of a Musical | The Who's Tommy | nominated |
-| 2024 | Outstanding Choreography in a Broadway Show | Lorin Latarro | nominated |
-| 2024 | Outstanding Fight Choreography | Steve Rankin | nominated |
-| 2024 | Outstanding Revival of a Musical | The Who's Tommy | nominated |
-| 2024 | Outstanding Direction of a Musical | Des McAnuff | nominated |
-| 2024 | Distinguished Performance | Ali Louis Bourzgui | nominated |
-| 2024 | Outstanding Revival of a Musical | The Who's Tommy | nominated |
-| 2024 | Outstanding Lead Performer in a Broadway Musical | Ali Louis Bourzgui | nominated |
-| 2024 | Outstanding Choreography | Lorin Latarro | nominated |
-| 2024 | Outstanding Lighting Design | Amanda Zieve | nominated |
-| 2024 | Outstanding Sound Design | Gareth Owen | nominated |
-| 2024 | Outstanding Video/Projections | Peter Nigrini | won |
-| 2024 | Theatre World Award | Ali Louis Bourzgui | won |
+| 2024 | Chita Rivera Awards | Lorin Latarro | nominated |
+| 2024 | Drama Desk Award | Steve Rankin | nominated |
+| 2024 | Drama League | The Who's Tommy | nominated |
+| 2024 | Drama League | Des McAnuff | nominated |
+| 2024 | Drama League | Ali Louis Bourzgui | nominated |
+| 2024 | Outer Critics Circle | The Who's Tommy | nominated |
+| 2024 | Outer Critics Circle | Ali Louis Bourzgui | nominated |
+| 2024 | Outer Critics Circle | Lorin Latarro | nominated |
+| 2024 | Outer Critics Circle | Amanda Zieve | nominated |
+| 2024 | Outer Critics Circle | Gareth Owen | nominated |
+| 2024 | Outer Critics Circle | Peter Nigrini | won |
+| 2024 | Theatre World Awards | Ali Louis Bourzgui | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

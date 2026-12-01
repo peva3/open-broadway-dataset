@@ -566,7 +566,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-6238-1992-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -827,7 +827,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1992 | Outstanding Actress in a Musical | Faith Prince | won |
+| 1992 | Outer Critics Circle | Faith Prince | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

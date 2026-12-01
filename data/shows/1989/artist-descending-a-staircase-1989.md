@@ -280,7 +280,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311775-1990-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -295,7 +295,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/artist-descending-a-staircase-helen-hayes-theatre-vault-0000006723"
   - id: "playbill-311775-1990-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -499,8 +499,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1990 | Outstanding Lighting Design | Tharon Musser | nominated |
-| 1990 | Outstanding Featured Actress in a Play | Stephanie Roth Haberle | nominated |
+| 1990 | Drama Desk Award | Tharon Musser | nominated |
+| 1990 | Drama Desk Award | Stephanie Roth Haberle | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

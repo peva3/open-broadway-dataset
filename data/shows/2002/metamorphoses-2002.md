@@ -714,7 +714,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-11529-2002-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Music in a Play"
     result: "won"
@@ -729,7 +729,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/metamorphoses-circle-in-the-square-theatre-vault-0000003222"
   - id: "playbill-11529-2002-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Lighting Design"
     result: "won"
@@ -744,7 +744,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/metamorphoses-circle-in-the-square-theatre-vault-0000003222"
   - id: "playbill-11529-2002-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Play"
     result: "won"
@@ -759,7 +759,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/metamorphoses-circle-in-the-square-theatre-vault-0000003222"
   - id: "playbill-11529-2002-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Director of a Play"
     result: "won"
@@ -774,7 +774,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/metamorphoses-circle-in-the-square-theatre-vault-0000003222"
   - id: "playbill-11529-2002-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Drama League"
     year: 2002
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -789,7 +789,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/metamorphoses-circle-in-the-square-theatre-vault-0000003222"
   - id: "playbill-11529-2002-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Play"
     result: "won"
@@ -804,7 +804,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/metamorphoses-circle-in-the-square-theatre-vault-0000003222"
   - id: "playbill-11529-2002-outstanding-new-broadway-play-01"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -819,7 +819,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/metamorphoses-circle-in-the-square-theatre-vault-0000003222"
   - id: "playbill-11529-2002-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1055,14 +1055,14 @@ Awards: 8 wins, 3 nominations.
 | 2002 | Director (Play) | Mary Zimmerman | won |
 | 2002 | Play | Metamorphoses | nominated |
 | 2002 | Scenic Designer | Daniel Ostling | nominated |
-| 2002 | Outstanding Music in a Play | Willy Schwarz | won |
-| 2002 | Outstanding Lighting Design | T. J. Gerckens | won |
-| 2002 | Outstanding Play | Mary Zimmerman | won |
-| 2002 | Outstanding Director of a Play | Mary Zimmerman | won |
-| 2002 | Outstanding New Broadway Play | Metamorphoses | won |
-| 2002 | Distinguished Production of a Play | Metamorphoses | won |
-| 2002 | Outstanding New Broadway Play | Metamorphoses | nominated |
-| 2002 | Outstanding Director of a Play | Mary Zimmerman | won |
+| 2002 | Drama Desk Award | Willy Schwarz | won |
+| 2002 | Drama Desk Award | T. J. Gerckens | won |
+| 2002 | Drama Desk Award | Mary Zimmerman | won |
+| 2002 | Drama Desk Award | Mary Zimmerman | won |
+| 2002 | Drama League | Metamorphoses | won |
+| 2002 | Drama League | Metamorphoses | won |
+| 2002 | Outer Critics Circle | Metamorphoses | nominated |
+| 2002 | Outer Critics Circle | Mary Zimmerman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

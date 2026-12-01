@@ -232,7 +232,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
   - id: "playbill-322916-1956-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1956
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -247,7 +247,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-hatful-of-rain-lyceum-theatre-vault-0000007178"
   - id: "playbill-322916-1956-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1956
     category: "Theatre World Award"
     result: "won"
@@ -424,8 +424,8 @@ Awards: 2 wins, 2 nominations.
 | --- | --- | --- | --- |
 | 1956 | Actor (Play) | Ben Gazzara | nominated |
 | 1956 | Actor (Featured Role – Play) | Anthony Franciosa | nominated |
-| 1956 | Outstanding Actor in a Play | Anthony Franciosa | won |
-| 1956 | Theatre World Award | Anthony Franciosa | won |
+| 1956 | Outer Critics Circle | Anthony Franciosa | won |
+| 1956 | Theatre World Awards | Anthony Franciosa | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

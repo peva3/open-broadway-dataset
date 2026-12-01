@@ -186,7 +186,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-321773-1975-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -201,7 +201,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sizwe-banzi-is-dead-edison-theatre-vault-0000013406"
   - id: "playbill-321773-1975-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -216,7 +216,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sizwe-banzi-is-dead-edison-theatre-vault-0000013406"
   - id: "playbill-321773-1975-outstanding-new-play-foreign-00"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -231,7 +231,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sizwe-banzi-is-dead-edison-theatre-vault-0000013406"
   - id: "playbill-321773-1975-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -391,10 +391,10 @@ Awards: 1 win, 6 nominations.
 | 1975 | Actor (Play) | John Kani and Winston Ntshona | won |
 | 1975 | Director (Play) | Athol Fugard | nominated |
 | 1975 | Play | Sizwe Banzi is Dead and The Island | nominated |
-| 1975 | Outstanding Actor in a Play | Winston Ntshona | nominated |
-| 1975 | Outstanding Actor in a Play | John Kani | nominated |
-| 1975 | Outstanding New Play (Foreign) | Sizwe Banzi Is Dead | nominated |
-| 1975 | Outstanding Director of a Play | Athol Fugard | nominated |
+| 1975 | Drama Desk Award | Winston Ntshona | nominated |
+| 1975 | Drama Desk Award | John Kani | nominated |
+| 1975 | Drama Desk Award | Sizwe Banzi Is Dead | nominated |
+| 1975 | Drama Desk Award | Athol Fugard | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

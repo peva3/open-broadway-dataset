@@ -477,7 +477,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-324378-1990-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -492,7 +492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cat-on-a-hot-tin-roof-eugene-oneill-theatre-vault-0000004704"
   - id: "playbill-324378-1990-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Revival"
     result: "nominated"
@@ -507,7 +507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cat-on-a-hot-tin-roof-eugene-oneill-theatre-vault-0000004704"
   - id: "playbill-324378-1990-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cat-on-a-hot-tin-roof-eugene-oneill-theatre-vault-0000004704"
   - id: "playbill-324378-1990-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -537,7 +537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cat-on-a-hot-tin-roof-eugene-oneill-theatre-vault-0000004704"
   - id: "playbill-324378-1990-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -762,11 +762,11 @@ Awards: 3 wins, 5 nominations.
 | 1990 | Actress (Play) | Kathleen Turner | nominated |
 | 1990 | Actor (Featured Role – Play) | Charles Durning | won |
 | 1990 | Actress (Featured Role – Play) | Polly Holliday | nominated |
-| 1990 | Outstanding Featured Actor in a Play | Charles Durning | won |
-| 1990 | Outstanding Revival | Cat on a Hot Tin Roof | nominated |
-| 1990 | Outstanding Revival of a Play | Cat on a Hot Tin Roof | won |
-| 1990 | Outstanding Actress in a Play | Kathleen Turner | nominated |
-| 1990 | Outstanding Actor in a Play | Charles Durning | nominated |
+| 1990 | Drama Desk Award | Charles Durning | won |
+| 1990 | Drama Desk Award | Cat on a Hot Tin Roof | nominated |
+| 1990 | Outer Critics Circle | Cat on a Hot Tin Roof | won |
+| 1990 | Outer Critics Circle | Kathleen Turner | nominated |
+| 1990 | Outer Critics Circle | Charles Durning | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

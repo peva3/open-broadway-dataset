@@ -309,7 +309,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-321704-1972-most-promising-playwright-00"
-    award: "Most Promising Playwright"
+    award: "Drama Desk Award"
     year: 1972
     category: "Most Promising Playwright"
     result: "won"
@@ -324,7 +324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/moonchildren-royale-theatre-vault-0000010216"
   - id: "playbill-321704-1972-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1972
     category: "Theatre World Award"
     result: "won"
@@ -339,7 +339,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/moonchildren-royale-theatre-vault-0000010216"
   - id: "playbill-321704-1972-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1972
     category: "Theatre World Award"
     result: "won"
@@ -354,7 +354,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/moonchildren-royale-theatre-vault-0000010216"
   - id: "playbill-321704-1972-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1972
     category: "Theatre World Award"
     result: "won"
@@ -541,10 +541,10 @@ Awards: 4 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actress (Featured Role – Play) | Cara Duff-MacCormick | nominated |
-| 1972 | Most Promising Playwright | Michael Weller | won |
-| 1972 | Theatre World Award | Cara Duff-MacCormick | won |
-| 1972 | Theatre World Award | Maureen Anderman | won |
-| 1972 | Theatre World Award | James Woods | won |
+| 1972 | Drama Desk Award | Michael Weller | won |
+| 1972 | Theatre World Awards | Cara Duff-MacCormick | won |
+| 1972 | Theatre World Awards | Maureen Anderman | won |
+| 1972 | Theatre World Awards | James Woods | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -362,7 +362,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
   - id: "playbill-323129-1965-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1965
     category: "Outstanding Play"
     result: "won"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tartuffe-anta-washington-square-theatre-vault-0000013264"
   - id: "playbill-323129-1965-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1965
     category: "Theatre World Award"
     result: "won"
@@ -571,8 +571,8 @@ Awards: 2 wins, 3 nominations.
 | 1965 | Costume Designer | Jane Greenwood | nominated |
 | 1965 | Director (Play) | William Ball | nominated |
 | 1965 | Producer (Play) | Robert Whitehead | nominated |
-| 1965 | Outstanding Play | Tartuffe | won |
-| 1965 | Theatre World Award | Michael O'Sullivan | won |
+| 1965 | Outer Critics Circle | Tartuffe | won |
+| 1965 | Theatre World Awards | Michael O'Sullivan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

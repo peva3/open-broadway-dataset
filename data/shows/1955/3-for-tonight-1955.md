@@ -323,7 +323,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2570-1955-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1955
     category: "Outstanding Musical"
     result: "won"
@@ -522,7 +522,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1955 | Outstanding Musical | 3 for Tonight | won |
+| 1955 | Outer Critics Circle | 3 for Tonight | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

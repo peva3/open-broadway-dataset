@@ -548,7 +548,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-311650-2009-outstanding-lighting-design-for-a-play-00"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Lighting Design for a Play"
     result: "won"
@@ -563,7 +563,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-broadhurst-theatre-vault-0000001989"
   - id: "playbill-311650-2009-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -578,7 +578,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-broadhurst-theatre-vault-0000001989"
   - id: "playbill-311650-2009-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -593,7 +593,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-broadhurst-theatre-vault-0000001989"
   - id: "playbill-311650-2009-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -608,7 +608,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-broadhurst-theatre-vault-0000001989"
   - id: "playbill-311650-2009-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -839,11 +839,11 @@ Awards: 2 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 2009 | Lighting Design (Play) | David Hersey | nominated |
 | 2009 | Sound Design (Play) | Gregory Clarke | won |
-| 2009 | Outstanding Lighting Design for a Play | David Hersey | won |
-| 2009 | Outstanding Actor in a Play | Daniel Radcliffe | nominated |
-| 2009 | Outstanding Sound Design | Gregory Clarke | nominated |
-| 2009 | Outstanding Costume Design | John Napier | nominated |
-| 2009 | Outstanding Lighting Design | David Hersey | nominated |
+| 2009 | Drama Desk Award | David Hersey | won |
+| 2009 | Drama Desk Award | Daniel Radcliffe | nominated |
+| 2009 | Drama Desk Award | Gregory Clarke | nominated |
+| 2009 | Outer Critics Circle | John Napier | nominated |
+| 2009 | Outer Critics Circle | David Hersey | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

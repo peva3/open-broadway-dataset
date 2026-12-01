@@ -589,7 +589,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-7632-1998-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -604,7 +604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/triumph-of-love-royale-theatre-vault-0000010190"
   - id: "playbill-7632-1998-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -619,7 +619,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/triumph-of-love-royale-theatre-vault-0000010190"
   - id: "playbill-7632-1998-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -634,7 +634,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/triumph-of-love-royale-theatre-vault-0000010190"
   - id: "playbill-7632-1998-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -916,10 +916,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actress (Musical) | Betty Buckley | nominated |
-| 1998 | Outstanding Costume Design | Catherine Zuber | nominated |
-| 1998 | Outstanding Lyrics | Susan Birkenhead | nominated |
-| 1998 | Outstanding Featured Actress in a Musical | Betty Buckley | nominated |
-| 1998 | Distinguished Production of a Musical | Triumph of Love | nominated |
+| 1998 | Drama Desk Award | Catherine Zuber | nominated |
+| 1998 | Drama Desk Award | Susan Birkenhead | nominated |
+| 1998 | Drama Desk Award | Betty Buckley | nominated |
+| 1998 | Drama League | Triumph of Love | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

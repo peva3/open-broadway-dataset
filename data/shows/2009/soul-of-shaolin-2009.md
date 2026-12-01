@@ -377,7 +377,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311896-2009-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 2009
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -583,7 +583,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2009 | Unique Theatrical Experience | China on Broadway | nominated |
+| 2009 | Drama Desk Award | China on Broadway | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

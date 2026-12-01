@@ -393,7 +393,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-323849-1983-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -408,7 +408,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/torch-song-trilogy-little-theatre-vault-0000006731"
   - id: "playbill-323849-1983-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding New Play"
     result: "won"
@@ -423,7 +423,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/torch-song-trilogy-little-theatre-vault-0000006731"
   - id: "playbill-323849-1982-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -438,7 +438,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/torch-song-trilogy-little-theatre-vault-0000006731"
   - id: "playbill-323849-1982-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1982
     category: "Best American Play"
     result: "nominated"
@@ -453,7 +453,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/torch-song-trilogy-little-theatre-vault-0000006731"
   - id: "playbill-323849-1983-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1983
     category: "Theatre World Award"
     result: "won"
@@ -670,11 +670,11 @@ Awards: 5 wins, 2 nominations.
 | --- | --- | --- | --- |
 | 1983 | Actor (Play) | Harvey Fierstein | won |
 | 1983 | Play | Torch Song Trilogy | won |
-| 1983 | Outstanding Actor in a Play | Harvey Fierstein | won |
-| 1983 | Outstanding New Play | Harvey Fierstein | won |
-| 1982 | Outstanding Featured Actress in a Play | Estelle Getty | nominated |
-| 1982 | Best American Play | Harvey Fierstein | nominated |
-| 1983 | Theatre World Award | Harvey Fierstein | won |
+| 1983 | Drama Desk Award | Harvey Fierstein | won |
+| 1983 | Drama Desk Award | Harvey Fierstein | won |
+| 1982 | Drama Desk Award | Estelle Getty | nominated |
+| 1982 | New York Drama Critics' Circle | Harvey Fierstein | nominated |
+| 1983 | Theatre World Awards | Harvey Fierstein | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

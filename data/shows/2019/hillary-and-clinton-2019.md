@@ -318,7 +318,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332891-2019-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -333,7 +333,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hillary-and-clintonjohn-golden-theatre-2018-2019"
   - id: "playbill-332891-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -527,8 +527,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Performance by an Actress in a Leading Role in a Play | Laurie Metcalf | nominated |
-| 2019 | Outstanding Actress in a Play | Laurie Metcalf | nominated |
-| 2019 | Distinguished Performance | Laurie Metcalf | nominated |
+| 2019 | Drama Desk Award | Laurie Metcalf | nominated |
+| 2019 | Drama League | Laurie Metcalf | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

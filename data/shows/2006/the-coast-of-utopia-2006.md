@@ -212,7 +212,7 @@ synopsis:
   url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
 awards:
   - id: "playbill-329656-2007-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -227,7 +227,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -242,7 +242,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-set-design-for-a-play-01"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -257,7 +257,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Director of a Play"
     result: "won"
@@ -272,7 +272,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -287,7 +287,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -302,7 +302,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Play"
     result: "won"
@@ -317,7 +317,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Costume Design"
     result: "won"
@@ -332,7 +332,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-lighting-design-for-a-play-00"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Lighting Design for a Play"
     result: "won"
@@ -347,7 +347,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-lighting-design-for-a-play-01"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Lighting Design for a Play"
     result: "won"
@@ -362,7 +362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-lighting-design-for-a-play-02"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Lighting Design for a Play"
     result: "won"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Music in a Play"
     result: "won"
@@ -392,7 +392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Production of a Play"
     result: "won"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2007
     category: "Best Play"
     result: "won"
@@ -437,7 +437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Director of a Play"
     result: "won"
@@ -452,7 +452,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Set Design"
     result: "won"
@@ -467,7 +467,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Set Design"
     result: "won"
@@ -482,7 +482,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Costume Design"
     result: "won"
@@ -497,7 +497,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Lighting Design"
     result: "won"
@@ -512,7 +512,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Lighting Design"
     result: "won"
@@ -527,7 +527,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-lighting-design-02"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Lighting Design"
     result: "won"
@@ -542,7 +542,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -557,7 +557,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -572,7 +572,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -587,7 +587,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -602,7 +602,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
   - id: "playbill-329656-2007-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -751,33 +751,33 @@ Awards: 21 wins, 6 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2007 | Outstanding Actor in a Play | Brían F. O'Byrne | nominated |
-| 2007 | Outstanding Set Design for a Play | Scott Pask | won |
-| 2007 | Outstanding Set Design for a Play | Bob Crowley | won |
-| 2007 | Outstanding Director of a Play | Jack O'Brien | won |
-| 2007 | Outstanding Featured Actress in a Play | Martha Plimpton | won |
-| 2007 | Outstanding Featured Actor in a Play | Billy Crudup | nominated |
-| 2007 | Outstanding Play | Tom Stoppard | won |
-| 2007 | Outstanding Costume Design | Catherine Zuber | won |
-| 2007 | Outstanding Lighting Design for a Play | Brian MacDevitt | won |
-| 2007 | Outstanding Lighting Design for a Play | Kenneth Posner | won |
-| 2007 | Outstanding Lighting Design for a Play | Natasha Katz | won |
-| 2007 | Outstanding Music in a Play | Mark Bennett | won |
-| 2007 | Outstanding Sound Design | Mark Bennett | nominated |
-| 2007 | Distinguished Production of a Play | The Coast of Utopia | won |
-| 2007 | Best Play | Tom Stoppard | won |
-| 2007 | Outstanding Director of a Play | Jack O'Brien | won |
-| 2007 | Outstanding Set Design | Scott Pask | won |
-| 2007 | Outstanding Set Design | Bob Crowley | won |
-| 2007 | Outstanding Costume Design | Catherine Zuber | won |
-| 2007 | Outstanding Lighting Design | Brian MacDevitt | won |
-| 2007 | Outstanding Lighting Design | Kenneth Posner | won |
-| 2007 | Outstanding Lighting Design | Natasha Katz | won |
-| 2007 | Outstanding Actor in a Play | Brían F. O'Byrne | nominated |
-| 2007 | Outstanding Actress in a Play | Jennifer Ehle | nominated |
-| 2007 | Outstanding Featured Actor in a Play | Billy Crudup | nominated |
-| 2007 | Outstanding Featured Actress in a Play | Martha Plimpton | won |
-| 2007 | Outstanding New Broadway Play | The Coast of Utopia | won |
+| 2007 | Drama Desk Award | Brían F. O'Byrne | nominated |
+| 2007 | Drama Desk Award | Scott Pask | won |
+| 2007 | Drama Desk Award | Bob Crowley | won |
+| 2007 | Drama Desk Award | Jack O'Brien | won |
+| 2007 | Drama Desk Award | Martha Plimpton | won |
+| 2007 | Drama Desk Award | Billy Crudup | nominated |
+| 2007 | Drama Desk Award | Tom Stoppard | won |
+| 2007 | Drama Desk Award | Catherine Zuber | won |
+| 2007 | Drama Desk Award | Brian MacDevitt | won |
+| 2007 | Drama Desk Award | Kenneth Posner | won |
+| 2007 | Drama Desk Award | Natasha Katz | won |
+| 2007 | Drama Desk Award | Mark Bennett | won |
+| 2007 | Drama Desk Award | Mark Bennett | nominated |
+| 2007 | Drama League | The Coast of Utopia | won |
+| 2007 | New York Drama Critics' Circle | Tom Stoppard | won |
+| 2007 | Outer Critics Circle | Jack O'Brien | won |
+| 2007 | Outer Critics Circle | Scott Pask | won |
+| 2007 | Outer Critics Circle | Bob Crowley | won |
+| 2007 | Outer Critics Circle | Catherine Zuber | won |
+| 2007 | Outer Critics Circle | Brian MacDevitt | won |
+| 2007 | Outer Critics Circle | Kenneth Posner | won |
+| 2007 | Outer Critics Circle | Natasha Katz | won |
+| 2007 | Outer Critics Circle | Brían F. O'Byrne | nominated |
+| 2007 | Outer Critics Circle | Jennifer Ehle | nominated |
+| 2007 | Outer Critics Circle | Billy Crudup | nominated |
+| 2007 | Outer Critics Circle | Martha Plimpton | won |
+| 2007 | Outer Critics Circle | The Coast of Utopia | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

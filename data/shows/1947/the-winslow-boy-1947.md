@@ -175,7 +175,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321009-1948-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1948
     category: "Best Foreign Play"
     result: "won"
@@ -329,7 +329,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1948 | Best Foreign Play | Terence Rattigan | won |
+| 1948 | New York Drama Critics' Circle | Terence Rattigan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

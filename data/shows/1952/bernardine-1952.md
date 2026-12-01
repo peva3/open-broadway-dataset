@@ -253,7 +253,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322830-1953-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -268,7 +268,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bernardine-playhouse-theatre-vault-0000009379"
   - id: "playbill-322830-1953-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -444,8 +444,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1953 | Theatre World Award | Johnny Stewart | won |
-| 1953 | Theatre World Award | John Kerr | won |
+| 1953 | Theatre World Awards | Johnny Stewart | won |
+| 1953 | Theatre World Awards | John Kerr | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

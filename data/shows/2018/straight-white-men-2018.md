@@ -340,7 +340,7 @@ synopsis:
   url: "https://playbill.com/production/straight-white-men-helen-hayes-theater-2018-2019"
 awards:
   - id: "playbill-332137-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -545,7 +545,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2019 | Distinguished Performance | Josh Charles | nominated |
+| 2019 | Drama League | Josh Charles | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

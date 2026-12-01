@@ -355,7 +355,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-332999-2020-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -559,7 +559,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2020 | Distinguished Performance | Jonathan Pryce | nominated |
+| 2020 | Drama League | Jonathan Pryce | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

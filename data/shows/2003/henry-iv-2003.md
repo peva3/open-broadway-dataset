@@ -777,7 +777,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-311568-2004-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -792,7 +792,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
   - id: "playbill-311568-2004-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -807,7 +807,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
   - id: "playbill-311568-2004-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -822,7 +822,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
   - id: "playbill-311568-2004-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Director of a Play"
     result: "won"
@@ -837,7 +837,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
   - id: "playbill-311568-2004-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -852,7 +852,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
   - id: "playbill-311568-2004-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -867,7 +867,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
   - id: "playbill-311568-2004-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -882,7 +882,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
   - id: "playbill-311568-2004-special-award-00"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2004
     category: "Special Award"
     result: "won"
@@ -897,7 +897,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
   - id: "playbill-311568-2004-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Director of a Play"
     result: "won"
@@ -912,7 +912,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
   - id: "playbill-311568-2004-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Set Design"
     result: "nominated"
@@ -927,7 +927,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
   - id: "playbill-311568-2004-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -942,7 +942,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
   - id: "playbill-311568-2004-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1219,18 +1219,18 @@ Awards: 7 wins, 11 nominations.
 | 2004 | Lighting Designer | Brian MacDevitt | nominated |
 | 2004 | Revival (Play) | Henry IV | won |
 | 2004 | Scenic Designer | Ralph Funicello | nominated |
-| 2004 | Outstanding Costume Design | Jess Goldstein | nominated |
-| 2004 | Outstanding Revival of a Play | Henry IV | won |
-| 2004 | Outstanding Actor in a Play | Kevin Kline | won |
-| 2004 | Outstanding Director of a Play | Jack O'Brien | won |
-| 2004 | Outstanding Lighting Design | Brian MacDevitt | nominated |
-| 2004 | Outstanding Set Design for a Play | Ralph Funicello | nominated |
-| 2004 | Outstanding Sound Design | Mark Bennett | nominated |
-| 2004 | Special Award | Dakin Matthews | won |
-| 2004 | Outstanding Director of a Play | Jack O'Brien | won |
-| 2004 | Outstanding Set Design | Ralph Funicello | nominated |
-| 2004 | Outstanding Actor in a Play | Kevin Kline | nominated |
-| 2004 | Outstanding Costume Design | Jess Goldstein | nominated |
+| 2004 | Drama Desk Award | Jess Goldstein | nominated |
+| 2004 | Drama Desk Award | Henry IV | won |
+| 2004 | Drama Desk Award | Kevin Kline | won |
+| 2004 | Drama Desk Award | Jack O'Brien | won |
+| 2004 | Drama Desk Award | Brian MacDevitt | nominated |
+| 2004 | Drama Desk Award | Ralph Funicello | nominated |
+| 2004 | Drama Desk Award | Mark Bennett | nominated |
+| 2004 | Drama Desk Award | Dakin Matthews | won |
+| 2004 | Outer Critics Circle | Jack O'Brien | won |
+| 2004 | Outer Critics Circle | Ralph Funicello | nominated |
+| 2004 | Outer Critics Circle | Kevin Kline | nominated |
+| 2004 | Outer Critics Circle | Jess Goldstein | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

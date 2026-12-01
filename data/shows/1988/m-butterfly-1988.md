@@ -1049,7 +1049,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-323943-1988-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1064,7 +1064,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705"
   - id: "playbill-323943-1988-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1079,7 +1079,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705"
   - id: "playbill-323943-1988-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding New Play"
     result: "won"
@@ -1094,7 +1094,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705"
   - id: "playbill-323943-1988-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -1109,7 +1109,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705"
   - id: "playbill-323943-1988-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -1124,7 +1124,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705"
   - id: "playbill-323943-1988-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1139,7 +1139,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705"
   - id: "playbill-323943-1988-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1988
     category: "Best Play"
     result: "nominated"
@@ -1154,7 +1154,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705"
   - id: "playbill-323943-1988-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1988
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -1169,7 +1169,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705"
   - id: "playbill-323943-1988-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1988
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1184,7 +1184,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705"
   - id: "playbill-323943-1988-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 1988
     category: "John Gassner Award"
     result: "won"
@@ -1199,7 +1199,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705"
   - id: "playbill-323943-1988-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1988
     category: "Theatre World Award"
     result: "won"
@@ -1452,17 +1452,17 @@ Awards: 10 wins, 8 nominations.
 | 1988 | Lighting Designer | Andy Phillips | nominated |
 | 1988 | Play | M. Butterfly | won |
 | 1988 | Scenic Designer | Eiko Ishioka | nominated |
-| 1988 | Outstanding Set Design | Eiko Ishioka | nominated |
-| 1988 | Outstanding Costume Design | Eiko Ishioka | nominated |
-| 1988 | Outstanding New Play | David Henry Hwang | won |
-| 1988 | Outstanding Actor in a Play | John Lithgow | nominated |
-| 1988 | Outstanding Featured Actor in a Play | BD Wong | won |
-| 1988 | Outstanding Director of a Play | John Dexter | won |
-| 1988 | Best Play | David Henry Hwang | nominated |
-| 1988 | Outstanding New Broadway Play | M. Butterfly | won |
-| 1988 | Outstanding Debut Performance | BD Wong | won |
-| 1988 | John Gassner Award | David Henry Hwang | won |
-| 1988 | Theatre World Award | BD Wong | won |
+| 1988 | Drama Desk Award | Eiko Ishioka | nominated |
+| 1988 | Drama Desk Award | Eiko Ishioka | nominated |
+| 1988 | Drama Desk Award | David Henry Hwang | won |
+| 1988 | Drama Desk Award | John Lithgow | nominated |
+| 1988 | Drama Desk Award | BD Wong | won |
+| 1988 | Drama Desk Award | John Dexter | won |
+| 1988 | New York Drama Critics' Circle | David Henry Hwang | nominated |
+| 1988 | Outer Critics Circle | M. Butterfly | won |
+| 1988 | Outer Critics Circle | BD Wong | won |
+| 1988 | Outer Critics Circle | David Henry Hwang | won |
+| 1988 | Theatre World Awards | BD Wong | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

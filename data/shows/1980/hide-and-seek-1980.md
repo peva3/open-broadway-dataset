@@ -276,7 +276,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323621-1980-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding Set Design"
     result: "won"
@@ -458,7 +458,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1980 | Outstanding Set Design | John Lee Beatty | won |
+| 1980 | Outer Critics Circle | John Lee Beatty | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

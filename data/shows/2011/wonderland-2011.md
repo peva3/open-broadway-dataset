@@ -693,7 +693,7 @@ synopsis:
   url: "https://playbill.com/production/wonderland-marquis-theatre-vault-0000013731"
 awards:
   - id: "playbill-329831-2011-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -972,7 +972,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2011 | Outstanding Choreographer in a Broadway Show | Marguerite Derricks | nominated |
+| 2011 | Astaire Awards | Marguerite Derricks | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

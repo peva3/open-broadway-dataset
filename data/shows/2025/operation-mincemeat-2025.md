@@ -979,7 +979,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -994,7 +994,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1009,7 +1009,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-02"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1024,7 +1024,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-03"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1039,7 +1039,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1054,7 +1054,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1069,7 +1069,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-lyrics-02"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1084,7 +1084,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-lyrics-03"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1099,7 +1099,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-featured-performance-in-a-musical-00"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Featured Performance in a Musical"
     result: "won"
@@ -1114,7 +1114,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1129,7 +1129,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1144,7 +1144,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1159,7 +1159,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-production-of-a-musical-03"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1174,7 +1174,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -1189,7 +1189,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1204,7 +1204,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1219,7 +1219,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1234,7 +1234,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-score-00"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Score"
     result: "nominated"
@@ -1249,7 +1249,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-score-01"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Score"
     result: "nominated"
@@ -1264,7 +1264,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-score-02"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Score"
     result: "nominated"
@@ -1279,7 +1279,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-score-03"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Score"
     result: "nominated"
@@ -1294,7 +1294,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-04"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1309,7 +1309,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-05"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1324,7 +1324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-06"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1339,7 +1339,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-07"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1354,7 +1354,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "won"
@@ -1369,7 +1369,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1384,7 +1384,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
   - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2025
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1612,34 +1612,34 @@ Awards: 4 wins, 28 nominations.
 | 2025 | Best Book of a Musical | Operation Mincemeat: A New Musical | nominated |
 | 2025 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Operation Mincemeat: A New Musical | nominated |
 | 2025 | Best Performance by an Actor in a Featured Role in a Musical | Jak Malone | won |
-| 2025 | Outstanding Book of a Musical | David Cumming | nominated |
-| 2025 | Outstanding Book of a Musical | Felix Hagan | nominated |
-| 2025 | Outstanding Book of a Musical | Natasha Hodgson | nominated |
-| 2025 | Outstanding Book of a Musical | Zoë Roberts | nominated |
-| 2025 | Outstanding Lyrics | David Cumming | nominated |
-| 2025 | Outstanding Lyrics | Felix Hagan | nominated |
-| 2025 | Outstanding Lyrics | Natasha Hodgson | nominated |
-| 2025 | Outstanding Lyrics | Zoë Roberts | nominated |
-| 2025 | Outstanding Featured Performance in a Musical | Jak Malone | won |
-| 2025 | Outstanding Production of a Musical | David Cumming | nominated |
-| 2025 | Outstanding Production of a Musical | Felix Hagan | nominated |
-| 2025 | Outstanding Production of a Musical | Natasha Hodgson | nominated |
-| 2025 | Outstanding Production of a Musical | Zoë Roberts | nominated |
-| 2025 | Distinguished Performance | Jak Malone | nominated |
-| 2025 | Outstanding Direction of a Musical | Robert Hastie | nominated |
-| 2025 | Outstanding Choreography | Jenny Arnold | nominated |
-| 2025 | Outstanding Direction of a Musical | Robert Hastie | nominated |
-| 2025 | Outstanding Score | David Cumming | nominated |
-| 2025 | Outstanding Score | Felix Hagan | nominated |
-| 2025 | Outstanding Score | Natasha Hodgson | nominated |
-| 2025 | Outstanding Score | Zoë Roberts | nominated |
-| 2025 | Outstanding Book of a Musical | David Cumming | nominated |
-| 2025 | Outstanding Book of a Musical | Felix Hagan | nominated |
-| 2025 | Outstanding Book of a Musical | Natasha Hodgson | nominated |
-| 2025 | Outstanding Book of a Musical | Zoë Roberts | nominated |
-| 2025 | Outstanding Featured Performer in a Broadway Musical | Jak Malone | won |
-| 2025 | Outstanding New Broadway Musical | Operation Mincemeat | nominated |
-| 2025 | Outstanding Debut Performance | Jak Malone | won |
+| 2025 | Drama Desk Award | David Cumming | nominated |
+| 2025 | Drama Desk Award | Felix Hagan | nominated |
+| 2025 | Drama Desk Award | Natasha Hodgson | nominated |
+| 2025 | Drama Desk Award | Zoë Roberts | nominated |
+| 2025 | Drama Desk Award | David Cumming | nominated |
+| 2025 | Drama Desk Award | Felix Hagan | nominated |
+| 2025 | Drama Desk Award | Natasha Hodgson | nominated |
+| 2025 | Drama Desk Award | Zoë Roberts | nominated |
+| 2025 | Drama Desk Award | Jak Malone | won |
+| 2025 | Drama League | David Cumming | nominated |
+| 2025 | Drama League | Felix Hagan | nominated |
+| 2025 | Drama League | Natasha Hodgson | nominated |
+| 2025 | Drama League | Zoë Roberts | nominated |
+| 2025 | Drama League | Jak Malone | nominated |
+| 2025 | Drama League | Robert Hastie | nominated |
+| 2025 | Outer Critics Circle | Jenny Arnold | nominated |
+| 2025 | Outer Critics Circle | Robert Hastie | nominated |
+| 2025 | Outer Critics Circle | David Cumming | nominated |
+| 2025 | Outer Critics Circle | Felix Hagan | nominated |
+| 2025 | Outer Critics Circle | Natasha Hodgson | nominated |
+| 2025 | Outer Critics Circle | Zoë Roberts | nominated |
+| 2025 | Outer Critics Circle | David Cumming | nominated |
+| 2025 | Outer Critics Circle | Felix Hagan | nominated |
+| 2025 | Outer Critics Circle | Natasha Hodgson | nominated |
+| 2025 | Outer Critics Circle | Zoë Roberts | nominated |
+| 2025 | Outer Critics Circle | Jak Malone | won |
+| 2025 | Outer Critics Circle | Operation Mincemeat | nominated |
+| 2025 | Theatre World Awards | Jak Malone | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

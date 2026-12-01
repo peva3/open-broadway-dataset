@@ -392,7 +392,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-323349-1977-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
   - id: "playbill-323349-1977-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
   - id: "playbill-323349-1977-outstanding-new-play-american-00"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -437,7 +437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
   - id: "playbill-323349-1977-outstanding-new-play-american-01"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -452,7 +452,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
   - id: "playbill-323349-1977-outstanding-new-play-american-02"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -467,7 +467,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
   - id: "playbill-323349-1977-outstanding-new-play-american-03"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -482,7 +482,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
   - id: "playbill-323349-1977-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1977
     category: "Outstanding Director of a Play"
     result: "won"
@@ -497,7 +497,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
   - id: "playbill-323349-1977-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1977
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -695,14 +695,14 @@ Awards: 4 wins, 9 nominations.
 | 1977 | Actress (Featured Role – Play) | Rose Gregorio | nominated |
 | 1977 | Director (Play) | Gordon Davidson | won |
 | 1977 | Play | The Shadow Box | won |
-| 1977 | Outstanding Featured Actress in a Play | Rose Gregorio | nominated |
-| 1977 | Outstanding Featured Actress in a Play | Joyce Ebert | nominated |
-| 1977 | Outstanding New Play (American) | Leonard Soloway | nominated |
-| 1977 | Outstanding New Play (American) | Allan Francis | nominated |
-| 1977 | Outstanding New Play (American) | Ken Marsolais | nominated |
-| 1977 | Outstanding New Play (American) | Michael Cristofer | nominated |
-| 1977 | Outstanding Director of a Play | Gordon Davidson | won |
-| 1977 | Pulitzer Prize for Drama | Michael Cristofer | won |
+| 1977 | Drama Desk Award | Rose Gregorio | nominated |
+| 1977 | Drama Desk Award | Joyce Ebert | nominated |
+| 1977 | Drama Desk Award | Leonard Soloway | nominated |
+| 1977 | Drama Desk Award | Allan Francis | nominated |
+| 1977 | Drama Desk Award | Ken Marsolais | nominated |
+| 1977 | Drama Desk Award | Michael Cristofer | nominated |
+| 1977 | Outer Critics Circle | Gordon Davidson | won |
+| 1977 | Pulitzer Prize | Michael Cristofer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

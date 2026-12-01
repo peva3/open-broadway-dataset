@@ -325,7 +325,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-324086-1998-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -340,7 +340,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-chairs-john-golden-theatre-vault-0000008386"
   - id: "playbill-324086-1998-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -355,7 +355,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-chairs-john-golden-theatre-vault-0000008386"
   - id: "playbill-324086-1998-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -370,7 +370,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-chairs-john-golden-theatre-vault-0000008386"
   - id: "playbill-324086-1998-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -385,7 +385,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-chairs-john-golden-theatre-vault-0000008386"
   - id: "playbill-324086-1998-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -400,7 +400,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-chairs-john-golden-theatre-vault-0000008386"
   - id: "playbill-324086-1998-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -415,7 +415,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-chairs-john-golden-theatre-vault-0000008386"
   - id: "playbill-324086-1998-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -610,13 +610,13 @@ Awards: 1 win, 12 nominations.
 | 1998 | Lighting Designer | Paul Anderson | nominated |
 | 1998 | Revival (Play) | The Chairs | nominated |
 | 1998 | Scenic Designer | Quay Brothers | nominated |
-| 1998 | Outstanding Sound Design | Paul Arditti | nominated |
-| 1998 | Outstanding Lighting Design | Paul Anderson | nominated |
-| 1998 | Outstanding Director of a Play | Simon McBurney | nominated |
-| 1998 | Outstanding Actor in a Play | Richard Briers | nominated |
-| 1998 | Outstanding Set Design for a Play | The Chairs | won |
-| 1998 | Outstanding Revival of a Play | Eugène Ionesco | nominated |
-| 1998 | Distinguished Production of a Revival | The Chairs | nominated |
+| 1998 | Drama Desk Award | Paul Arditti | nominated |
+| 1998 | Drama Desk Award | Paul Anderson | nominated |
+| 1998 | Drama Desk Award | Simon McBurney | nominated |
+| 1998 | Drama Desk Award | Richard Briers | nominated |
+| 1998 | Drama Desk Award | The Chairs | won |
+| 1998 | Drama Desk Award | Eugène Ionesco | nominated |
+| 1998 | Drama League | The Chairs | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

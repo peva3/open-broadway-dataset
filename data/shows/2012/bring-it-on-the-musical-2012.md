@@ -791,7 +791,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330357-2013-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -806,7 +806,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-it-on-the-musical-st-james-theatre-vault-0000013953"
   - id: "playbill-330357-2013-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -821,7 +821,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-it-on-the-musical-st-james-theatre-vault-0000013953"
   - id: "playbill-330357-2013-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -836,7 +836,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-it-on-the-musical-st-james-theatre-vault-0000013953"
   - id: "playbill-330357-2013-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -851,7 +851,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-it-on-the-musical-st-james-theatre-vault-0000013953"
   - id: "playbill-330357-2013-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Choreography"
     result: "nominated"
@@ -866,7 +866,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-it-on-the-musical-st-james-theatre-vault-0000013953"
   - id: "playbill-330357-2013-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -881,7 +881,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-it-on-the-musical-st-james-theatre-vault-0000013953"
   - id: "playbill-330357-2013-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -896,7 +896,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bring-it-on-the-musical-st-james-theatre-vault-0000013953"
   - id: "playbill-330357-2013-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1202,14 +1202,14 @@ Awards: 0 wins, 10 nominations.
 | --- | --- | --- | --- |
 | 2013 | Choreographer | Andy Blankenbuehler | nominated |
 | 2013 | Musical | Bring It On: The Musical | nominated |
-| 2013 | Outstanding Female Dancer in a Broadway Show | Taylor Louderman | nominated |
-| 2013 | Outstanding Choreographer in a Broadway Show | Andy Blankenbuehler | nominated |
-| 2013 | Outstanding Lyrics | Amanda Green | nominated |
-| 2013 | Outstanding Lyrics | Lin-Manuel Miranda | nominated |
-| 2013 | Outstanding Choreography | Andy Blankenbuehler | nominated |
-| 2013 | Outstanding Director of a Musical | Andy Blankenbuehler | nominated |
-| 2013 | Outstanding Book of a Musical | Jeff Whitty | nominated |
-| 2013 | Outstanding Sound Design of a Musical | Brian Ronan | nominated |
+| 2013 | Astaire Awards | Taylor Louderman | nominated |
+| 2013 | Astaire Awards | Andy Blankenbuehler | nominated |
+| 2013 | Drama Desk Award | Amanda Green | nominated |
+| 2013 | Drama Desk Award | Lin-Manuel Miranda | nominated |
+| 2013 | Drama Desk Award | Andy Blankenbuehler | nominated |
+| 2013 | Drama Desk Award | Andy Blankenbuehler | nominated |
+| 2013 | Drama Desk Award | Jeff Whitty | nominated |
+| 2013 | Drama Desk Award | Brian Ronan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -251,7 +251,7 @@ synopsis:
   url: "https://playbill.com/production/the-heiress-broadhurst-theatre-vault-0000002025"
 awards:
   - id: "playbill-323572-1976-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -266,7 +266,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heiress-broadhurst-theatre-vault-0000002025"
   - id: "playbill-323572-1976-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -447,8 +447,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1976 | Outstanding Actor in a Play | Richard Kiley | nominated |
-| 1976 | Outstanding Featured Actress in a Play | Toni Darnay | nominated |
+| 1976 | Drama Desk Award | Richard Kiley | nominated |
+| 1976 | Drama Desk Award | Toni Darnay | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

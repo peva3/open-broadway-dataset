@@ -573,7 +573,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331102-2015-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -588,7 +588,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
   - id: "playbill-331102-2015-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -603,7 +603,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
   - id: "playbill-331102-2015-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -618,7 +618,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
   - id: "playbill-331102-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -633,7 +633,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
   - id: "playbill-331102-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -648,7 +648,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
   - id: "playbill-331102-2015-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -663,7 +663,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
   - id: "playbill-331102-2015-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -678,7 +678,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
   - id: "playbill-331102-2015-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -693,7 +693,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
   - id: "playbill-331102-2015-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -708,7 +708,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
   - id: "playbill-331102-2015-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -723,7 +723,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
   - id: "playbill-331102-2015-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -949,17 +949,17 @@ Awards: 5 wins, 9 nominations.
 | 2015 | Actress (Play) | Helen Mirren | won |
 | 2015 | Actor (Featured Role – Play) | Richard McCabe | won |
 | 2015 | Costume Design (Play) | Bob Crowley | nominated |
-| 2015 | Outstanding Actress in a Play | Helen Mirren | won |
-| 2015 | Outstanding Costume Design | Bob Crowley | nominated |
-| 2015 | Distinguished Production of a Play | The Audience | nominated |
-| 2015 | Distinguished Performance | Helen Mirren | nominated |
-| 2015 | Distinguished Performance | Richard McCabe | nominated |
-| 2015 | Outstanding New Broadway Play | The Audience | nominated |
-| 2015 | Outstanding Director of a Play | Stephen Daldry | nominated |
-| 2015 | Outstanding Featured Actor in a Play | Richard McCabe | won |
-| 2015 | Outstanding Actress in a Play | Helen Mirren | won |
-| 2015 | Outstanding Lighting Design | Rick Fisher | nominated |
-| 2015 | Outstanding Costume Design | Bob Crowley | nominated |
+| 2015 | Drama Desk Award | Helen Mirren | won |
+| 2015 | Drama Desk Award | Bob Crowley | nominated |
+| 2015 | Drama League | The Audience | nominated |
+| 2015 | Drama League | Helen Mirren | nominated |
+| 2015 | Drama League | Richard McCabe | nominated |
+| 2015 | Outer Critics Circle | The Audience | nominated |
+| 2015 | Outer Critics Circle | Stephen Daldry | nominated |
+| 2015 | Outer Critics Circle | Richard McCabe | won |
+| 2015 | Outer Critics Circle | Helen Mirren | won |
+| 2015 | Outer Critics Circle | Rick Fisher | nominated |
+| 2015 | Outer Critics Circle | Bob Crowley | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

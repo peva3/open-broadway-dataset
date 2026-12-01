@@ -138,8 +138,13 @@ carries one open licence.
   gzip JSON file per production under `data/cache/playbill_awards/<show_id>.json.gz`.
 - **Use here:** Playbill is the structured non-Tony award source. Tony rows are
   skipped so the official Tony Awards pages remain the single Tony authority.
-  After ingestion **2,191 productions have award records** and
-  **15,843 award lines** are rendered, up from 1,648 shows and 6,104 lines.
+  After ingestion **1,796 Playbill pages** contribute 9,747 rows and, combined
+  with the official Tony records, **2,191 productions have award records** and
+  **15,843 award lines** are rendered, up from 1,648 shows and 6,104 lines. The
+  rendered `award` field carries the awarding body (`Drama Desk Award`,
+  `Outer Critics Circle`, `Drama League`, `Theatre World Awards`,
+  `New York Drama Critics' Circle`, `Astaire Awards`, `Chita Rivera Awards`,
+  `Pulitzer Prize`, `Clarence Derwent Award`) and `category` the prize itself.
 - **Limits:** only award tables Playbill publishes are visible; early ceremonies
   and defunct bodies are uneven. Recipient names are linked only when the person
   already appears in that production's credits.

@@ -45,7 +45,10 @@ def test_parse_keeps_non_tony_awards_and_skips_tony_rows():
     ]
     assert [row["result"] for row in rows] == ["won", "nominated", "won", "won"]
     assert rows[1]["recipient_type"] == "show"
-    assert rows[0]["award"] == "Pulitzer Prize for Drama"
+    assert rows[0]["award"] == "Pulitzer Prize"
+    assert rows[0]["category"] == "Pulitzer Prize for Drama"
+    assert rows[1]["award"] == "Drama Desk Award"
+    assert rows[1]["category"] == "Outstanding Musical"
     assert all("tony" not in row["award"].lower() for row in rows)
     assert len({row["id"] for row in rows}) == 4
 

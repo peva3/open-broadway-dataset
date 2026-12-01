@@ -621,7 +621,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331368-2016-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
   - id: "playbill-331368-2016-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Music in a Play"
     result: "won"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
   - id: "playbill-331368-2016-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
   - id: "playbill-331368-2016-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -681,7 +681,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
   - id: "playbill-331368-2016-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -696,7 +696,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
   - id: "playbill-331368-2016-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -711,7 +711,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
   - id: "playbill-331368-2016-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2016
     category: "Theatre World Award"
     result: "won"
@@ -946,13 +946,13 @@ Awards: 2 wins, 9 nominations.
 | 2016 | Actor (Featured Role – Play) | Bill Camp | nominated |
 | 2016 | Lighting Design (Play) | Jan Versweyveld | nominated |
 | 2016 | Revival (Play) | Arthur Miller's The Crucible | nominated |
-| 2016 | Outstanding Featured Actor in a Play | Bill Camp | nominated |
-| 2016 | Outstanding Music in a Play | Philip Glass | won |
-| 2016 | Distinguished Revival of a Play | The Crucible | nominated |
-| 2016 | Outstanding Actor in a Play | Ben Whishaw | nominated |
-| 2016 | Outstanding Featured Actor in a Play | Jim Norton | nominated |
-| 2016 | Outstanding Revival of a Play | The Crucible | nominated |
-| 2016 | Theatre World Award | Ben Whishaw | won |
+| 2016 | Drama Desk Award | Bill Camp | nominated |
+| 2016 | Drama Desk Award | Philip Glass | won |
+| 2016 | Drama League | The Crucible | nominated |
+| 2016 | Outer Critics Circle | Ben Whishaw | nominated |
+| 2016 | Outer Critics Circle | Jim Norton | nominated |
+| 2016 | Outer Critics Circle | The Crucible | nominated |
+| 2016 | Theatre World Awards | Ben Whishaw | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

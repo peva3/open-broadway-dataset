@@ -409,7 +409,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-333388-2022-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -424,7 +424,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/american-buffalocircle-in-the-square-theatre-2021-2022"
   - id: "playbill-333388-2022-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -439,7 +439,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/american-buffalocircle-in-the-square-theatre-2021-2022"
   - id: "playbill-333388-2022-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -636,9 +636,9 @@ Awards: 0 wins, 7 nominations.
 | 2022 | Best Performance by an Actor in a Leading Role in a Play | Sam Rockwell | nominated |
 | 2022 | Best Scenic Design of a Play | Scott Pask | nominated |
 | 2022 | Best Direction of a Play | Neil Pepe | nominated |
-| 2022 | Outstanding Revival of a Play | American Buffalo | nominated |
-| 2022 | Outstanding Actor in a Play | Sam Rockwell | nominated |
-| 2022 | Outstanding Scenic Design | Scott Pask | nominated |
+| 2022 | Drama League | American Buffalo | nominated |
+| 2022 | Outer Critics Circle | Sam Rockwell | nominated |
+| 2022 | Outer Critics Circle | Scott Pask | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

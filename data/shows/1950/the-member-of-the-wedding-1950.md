@@ -246,7 +246,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322768-1950-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1950
     category: "Best American Play"
     result: "won"
@@ -415,7 +415,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1950 | Best American Play | Carson McCullers | won |
+| 1950 | New York Drama Critics' Circle | Carson McCullers | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

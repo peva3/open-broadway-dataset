@@ -494,7 +494,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-330014-2012-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -509,7 +509,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lysistrata-jones-walter-kerr-theatre-vault-0000013755"
   - id: "playbill-330014-2012-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2012
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -524,7 +524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lysistrata-jones-walter-kerr-theatre-vault-0000013755"
   - id: "playbill-330014-2012-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -765,9 +765,9 @@ Awards: 0 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Book (Musical) | Douglas Carter Beane | nominated |
-| 2012 | Outstanding Female Dancer in a Broadway Show | Patti Murin | nominated |
-| 2012 | Outstanding Male Dancer in a Broadway Show | Jason Tam | nominated |
-| 2012 | Outstanding Book of a Musical | Douglas Carter Beane | nominated |
+| 2012 | Astaire Awards | Patti Murin | nominated |
+| 2012 | Astaire Awards | Jason Tam | nominated |
+| 2012 | Drama Desk Award | Douglas Carter Beane | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

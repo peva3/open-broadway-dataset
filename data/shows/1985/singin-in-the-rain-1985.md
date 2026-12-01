@@ -963,7 +963,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
   - id: "playbill-7184-1986-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Choreography"
     result: "nominated"
@@ -978,7 +978,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/singin-in-the-rain-george-gershwin-theatre-vault-0000013332"
   - id: "playbill-7184-1986-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Choreography"
     result: "nominated"
@@ -993,7 +993,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/singin-in-the-rain-george-gershwin-theatre-vault-0000013332"
   - id: "playbill-7184-1986-outstanding-choreography-02"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1008,7 +1008,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/singin-in-the-rain-george-gershwin-theatre-vault-0000013332"
   - id: "playbill-7184-1986-outstanding-choreography-03"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1023,7 +1023,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/singin-in-the-rain-george-gershwin-theatre-vault-0000013332"
   - id: "playbill-7184-1986-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1038,7 +1038,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/singin-in-the-rain-george-gershwin-theatre-vault-0000013332"
   - id: "playbill-7184-1986-outstanding-special-effects-00"
-    award: "Outstanding Special Effects"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Special Effects"
     result: "won"
@@ -1332,12 +1332,12 @@ Awards: 1 win, 7 nominations.
 | --- | --- | --- | --- |
 | 1986 | Actor (Musical) | Don Correia | nominated |
 | 1986 | Book (Musical) | Singin' in the Rain | nominated |
-| 1986 | Outstanding Choreography | Peter Martins | nominated |
-| 1986 | Outstanding Choreography | Twyla Tharp | nominated |
-| 1986 | Outstanding Choreography | Gene Kelly | nominated |
-| 1986 | Outstanding Choreography | Stanley Donen | nominated |
-| 1986 | Outstanding Featured Actress in a Musical | Faye Grant | nominated |
-| 1986 | Outstanding Special Effects | J&M Special Effects | won |
+| 1986 | Drama Desk Award | Peter Martins | nominated |
+| 1986 | Drama Desk Award | Twyla Tharp | nominated |
+| 1986 | Drama Desk Award | Gene Kelly | nominated |
+| 1986 | Drama Desk Award | Stanley Donen | nominated |
+| 1986 | Drama Desk Award | Faye Grant | nominated |
+| 1986 | Drama Desk Award | J&M Special Effects | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

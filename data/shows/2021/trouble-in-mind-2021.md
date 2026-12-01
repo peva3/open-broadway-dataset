@@ -388,7 +388,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -403,7 +403,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
   - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -418,7 +418,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
   - id: "playbill-pb-troubleinmind-2021-10-31-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -433,7 +433,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
   - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -448,7 +448,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
   - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -463,7 +463,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
   - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -478,7 +478,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
   - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -493,7 +493,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
   - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -696,14 +696,14 @@ Awards: 1 win, 11 nominations.
 | 2022 | Best Performance by an Actress in a Leading Role in a Play | LaChanze | nominated |
 | 2022 | Best Performance by an Actor in a Featured Role in a Play | Chuck Cooper | nominated |
 | 2022 | Best Costume Design of a Play | Emilio Sosa | nominated |
-| 2022 | Outstanding Revival of a Play | Trouble in Mind | nominated |
-| 2022 | Outstanding Featured Actor in a Play | Chuck Cooper | nominated |
-| 2022 | Distinguished Performance | LaChanze | nominated |
-| 2022 | Outstanding Revival of a Play | Trouble in Mind | nominated |
-| 2022 | Outstanding Revival of a Broadway or Off-Broadway Play | Trouble in Mind | nominated |
-| 2022 | Outstanding Actress in a Play | LaChanze | won |
-| 2022 | Outstanding Featured Actor in a Play | Chuck Cooper | nominated |
-| 2022 | Outstanding Costume Design | Emilio Sosa | nominated |
+| 2022 | Drama Desk Award | Trouble in Mind | nominated |
+| 2022 | Drama Desk Award | Chuck Cooper | nominated |
+| 2022 | Drama League | LaChanze | nominated |
+| 2022 | Drama League | Trouble in Mind | nominated |
+| 2022 | Outer Critics Circle | Trouble in Mind | nominated |
+| 2022 | Outer Critics Circle | LaChanze | won |
+| 2022 | Outer Critics Circle | Chuck Cooper | nominated |
+| 2022 | Outer Critics Circle | Emilio Sosa | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -692,7 +692,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-5884-1984-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -962,7 +962,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1984 | Outstanding Actress in a Musical | Alyson Reed | nominated |
+| 1984 | Drama Desk Award | Alyson Reed | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -299,7 +299,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321763-1974-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -314,7 +314,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/scapino-circle-in-the-square-theatre-vault-0000003300"
   - id: "playbill-321763-1974-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Director"
     result: "won"
@@ -515,8 +515,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1974 | Outstanding Performance | Jim Dale | won |
-| 1974 | Outstanding Director | Frank Dunlop | won |
+| 1974 | Drama Desk Award | Jim Dale | won |
+| 1974 | Drama Desk Award | Frank Dunlop | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

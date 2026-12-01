@@ -638,7 +638,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-323282-1975-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -653,7 +653,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -668,7 +668,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -683,7 +683,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Set Design"
     result: "nominated"
@@ -698,7 +698,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -713,7 +713,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Director of a Play"
     result: "won"
@@ -728,7 +728,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-outstanding-new-play-foreign-00"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding New Play (Foreign)"
     result: "won"
@@ -743,7 +743,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -758,7 +758,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1975
     category: "Best Play"
     result: "won"
@@ -773,7 +773,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Outstanding Performance"
     result: "won"
@@ -788,7 +788,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Outstanding Performance"
     result: "won"
@@ -803,7 +803,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Outstanding Play"
     result: "won"
@@ -818,7 +818,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Special Award"
     result: "won"
@@ -833,7 +833,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
   - id: "playbill-323282-1975-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1975
     category: "Theatre World Award"
     result: "won"
@@ -1088,20 +1088,20 @@ Awards: 12 wins, 7 nominations.
 | 1975 | Director (Play) | John Dexter | won |
 | 1975 | Lighting Designer | Andy Phillips | nominated |
 | 1975 | Play | Equus | won |
-| 1975 | Outstanding Actor in a Play | Peter Firth | nominated |
-| 1975 | Outstanding Costume Design | John Napier | nominated |
-| 1975 | Outstanding Lighting Design | Andy Phillips | nominated |
-| 1975 | Outstanding Set Design | John Napier | nominated |
-| 1975 | Outstanding Featured Actress in a Play | Frances Sternhagen | won |
-| 1975 | Outstanding Director of a Play | John Dexter | won |
-| 1975 | Outstanding New Play (Foreign) | Equus | won |
-| 1975 | Outstanding Actor in a Play | Anthony Hopkins | won |
-| 1975 | Best Play | Peter Shaffer | won |
-| 1975 | Outstanding Performance | Anthony Hopkins | won |
-| 1975 | Outstanding Performance | Peter Firth | won |
-| 1975 | Outstanding Play | Equus | won |
-| 1975 | Special Award | Peter Firth | won |
-| 1975 | Theatre World Award | Peter Firth | won |
+| 1975 | Drama Desk Award | Peter Firth | nominated |
+| 1975 | Drama Desk Award | John Napier | nominated |
+| 1975 | Drama Desk Award | Andy Phillips | nominated |
+| 1975 | Drama Desk Award | John Napier | nominated |
+| 1975 | Drama Desk Award | Frances Sternhagen | won |
+| 1975 | Drama Desk Award | John Dexter | won |
+| 1975 | Drama Desk Award | Equus | won |
+| 1975 | Drama Desk Award | Anthony Hopkins | won |
+| 1975 | New York Drama Critics' Circle | Peter Shaffer | won |
+| 1975 | Outer Critics Circle | Anthony Hopkins | won |
+| 1975 | Outer Critics Circle | Peter Firth | won |
+| 1975 | Outer Critics Circle | Equus | won |
+| 1975 | Outer Critics Circle | Peter Firth | won |
+| 1975 | Theatre World Awards | Peter Firth | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

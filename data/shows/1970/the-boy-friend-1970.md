@@ -396,7 +396,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
   - id: "playbill-3665-1970-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -411,7 +411,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-boy-friend-ambassador-theatre-vault-0000001008"
   - id: "playbill-3665-1970-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -613,8 +613,8 @@ Awards: 2 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1971 | Actress (Musical) | Sandy Duncan | nominated |
-| 1970 | Outstanding Performance | Sandy Duncan | won |
-| 1970 | Outstanding Performance | Sandy Duncan | won |
+| 1970 | Drama Desk Award | Sandy Duncan | won |
+| 1970 | Outer Critics Circle | Sandy Duncan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

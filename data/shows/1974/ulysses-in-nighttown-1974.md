@@ -591,7 +591,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-323274-1974-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -832,7 +832,7 @@ Awards: 2 wins, 5 nominations.
 | 1974 | Lighting Designer | Jules Fisher | won |
 | 1974 | Play | Ulysses in Nighttown | nominated |
 | 1974 | Scenic Designer | Ed Wittstein | nominated |
-| 1974 | Outstanding Performance | Zero Mostel | won |
+| 1974 | Drama Desk Award | Zero Mostel | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

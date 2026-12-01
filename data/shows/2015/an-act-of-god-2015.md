@@ -303,7 +303,7 @@ synopsis:
   url: "https://playbill.com/production/an-act-of-god-studio-54-vault-0000014102"
 awards:
   - id: "playbill-331190-2016-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -494,7 +494,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2016 | Outstanding Sound Design of a Play | Fitz Patton | nominated |
+| 2016 | Drama Desk Award | Fitz Patton | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

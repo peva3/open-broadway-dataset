@@ -315,7 +315,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
   - id: "playbill-323234-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -330,7 +330,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sleuth-music-box-theatre-vault-0000002605"
   - id: "playbill-323234-1971-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -525,8 +525,8 @@ Awards: 4 wins, 2 nominations.
 | 1971 | Lighting Designer | William Ritman | nominated |
 | 1971 | Play | Sleuth | won |
 | 1971 | Producer (Play) | Helen Bonfils, Morton Gottlieb, and Michael White | won |
-| 1971 | Outstanding Performance | Anthony Quayle | won |
-| 1971 | Outstanding Performance | Keith Baxter | won |
+| 1971 | Drama Desk Award | Anthony Quayle | won |
+| 1971 | Drama Desk Award | Keith Baxter | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

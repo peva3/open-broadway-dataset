@@ -1602,7 +1602,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331083-2015-best-male-dancer-00"
-    award: "Best Male Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Male Dancer"
     result: "won"
@@ -1617,7 +1617,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-best-choreographer-00"
-    award: "Best Choreographer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Choreographer"
     result: "won"
@@ -1632,7 +1632,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-best-female-dancer-00"
-    award: "Best Female Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Female Dancer"
     result: "nominated"
@@ -1647,7 +1647,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-best-female-dancer-01"
-    award: "Best Female Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Female Dancer"
     result: "won"
@@ -1662,7 +1662,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1677,7 +1677,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1692,7 +1692,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1707,7 +1707,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Musical"
     result: "nominated"
@@ -1722,7 +1722,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1737,7 +1737,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1752,7 +1752,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1767,7 +1767,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -1782,7 +1782,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1797,7 +1797,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Set Design"
     result: "won"
@@ -1812,7 +1812,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Choreography"
     result: "won"
@@ -1827,7 +1827,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1842,7 +1842,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -1857,7 +1857,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1872,7 +1872,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -1887,7 +1887,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1902,7 +1902,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Choreographer"
     result: "won"
@@ -1917,7 +1917,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1932,7 +1932,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1947,7 +1947,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1962,7 +1962,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1977,7 +1977,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1992,7 +1992,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -2007,7 +2007,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-dorothy-loudon-award-for-excellence-in-the-theater-00"
-    award: "Dorothy Loudon Award for Excellence in the Theater"
+    award: "Theatre World Awards"
     year: 2015
     category: "Dorothy Loudon Award for Excellence in the Theater"
     result: "won"
@@ -2022,7 +2022,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
   - id: "playbill-331083-2015-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2015
     category: "Theatre World Award"
     result: "won"
@@ -2379,35 +2379,35 @@ Awards: 18 wins, 23 nominations.
 | 2015 | Musical | An American in Paris | nominated |
 | 2015 | Orchestrations | Christopher Austin, Don Sebesky, Bill Elliott | won |
 | 2015 | Scenic Design (Musical) | Bob Crowley, 59 Productions | won |
-| 2015 | Best Male Dancer | Robert Fairchild | won |
-| 2015 | Best Choreographer | Christopher Wheeldon | won |
-| 2015 | Best Female Dancer | Jill Paice | nominated |
-| 2015 | Best Female Dancer | Leanne Cope | won |
-| 2015 | Outstanding Featured Actor in a Musical | Max von Essen | nominated |
-| 2015 | Outstanding Orchestrations | Christopher Austin | won |
-| 2015 | Outstanding Book of a Musical | Craig Lucas | nominated |
-| 2015 | Outstanding Musical | An American in Paris | nominated |
-| 2015 | Outstanding Actress in a Musical | Leanne Cope | nominated |
-| 2015 | Outstanding Actor in a Musical | Robert Fairchild | won |
-| 2015 | Outstanding Sound Design of a Musical | Jon Weston | nominated |
-| 2015 | Outstanding Projection Design | 59 Studio | nominated |
-| 2015 | Outstanding Costume Design | Bob Crowley | nominated |
-| 2015 | Outstanding Set Design | Bob Crowley | won |
-| 2015 | Outstanding Choreography | Christopher Wheeldon | won |
-| 2015 | Outstanding Director of a Musical | Christopher Wheeldon | nominated |
-| 2015 | Distinguished Production of a Musical | An American in Paris | won |
-| 2015 | Distinguished Performance | Robert Fairchild | nominated |
-| 2015 | Distinguished Performance | Leanne Cope | nominated |
-| 2015 | Outstanding Set Design | Bob Crowley | nominated |
-| 2015 | Outstanding Choreographer | Christopher Wheeldon | won |
-| 2015 | Outstanding Director of a Musical | Christopher Wheeldon | won |
-| 2015 | Outstanding Featured Actor in a Musical | Max von Essen | nominated |
-| 2015 | Outstanding Actress in a Musical | Leanne Cope | nominated |
-| 2015 | Outstanding Actor in a Musical | Robert Fairchild | won |
-| 2015 | Outstanding Lighting Design | Natasha Katz | nominated |
-| 2015 | Outstanding New Broadway Musical | An American in Paris | won |
-| 2015 | Dorothy Loudon Award for Excellence in the Theater | Leanne Cope | won |
-| 2015 | Theatre World Award | Robert Fairchild | won |
+| 2015 | Astaire Awards | Robert Fairchild | won |
+| 2015 | Astaire Awards | Christopher Wheeldon | won |
+| 2015 | Astaire Awards | Jill Paice | nominated |
+| 2015 | Astaire Awards | Leanne Cope | won |
+| 2015 | Drama Desk Award | Max von Essen | nominated |
+| 2015 | Drama Desk Award | Christopher Austin | won |
+| 2015 | Drama Desk Award | Craig Lucas | nominated |
+| 2015 | Drama Desk Award | An American in Paris | nominated |
+| 2015 | Drama Desk Award | Leanne Cope | nominated |
+| 2015 | Drama Desk Award | Robert Fairchild | won |
+| 2015 | Drama Desk Award | Jon Weston | nominated |
+| 2015 | Drama Desk Award | 59 Studio | nominated |
+| 2015 | Drama Desk Award | Bob Crowley | nominated |
+| 2015 | Drama Desk Award | Bob Crowley | won |
+| 2015 | Drama Desk Award | Christopher Wheeldon | won |
+| 2015 | Drama Desk Award | Christopher Wheeldon | nominated |
+| 2015 | Drama League | An American in Paris | won |
+| 2015 | Drama League | Robert Fairchild | nominated |
+| 2015 | Drama League | Leanne Cope | nominated |
+| 2015 | Outer Critics Circle | Bob Crowley | nominated |
+| 2015 | Outer Critics Circle | Christopher Wheeldon | won |
+| 2015 | Outer Critics Circle | Christopher Wheeldon | won |
+| 2015 | Outer Critics Circle | Max von Essen | nominated |
+| 2015 | Outer Critics Circle | Leanne Cope | nominated |
+| 2015 | Outer Critics Circle | Robert Fairchild | won |
+| 2015 | Outer Critics Circle | Natasha Katz | nominated |
+| 2015 | Outer Critics Circle | An American in Paris | won |
+| 2015 | Theatre World Awards | Leanne Cope | won |
+| 2015 | Theatre World Awards | Robert Fairchild | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

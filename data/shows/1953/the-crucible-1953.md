@@ -396,7 +396,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
   - id: "playbill-322840-1953-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1953
     category: "Best American Play"
     result: "nominated"
@@ -606,7 +606,7 @@ Awards: 3 wins, 1 nomination.
 | 1953 | Actress (Featured Role – Play) | Beatrice Straight | won |
 | 1953 | Play | The Crucible | won |
 | 1953 | Producer (Play) | Kermit Bloomgarden | won |
-| 1953 | Best American Play | Arthur Miller | nominated |
+| 1953 | New York Drama Critics' Circle | Arthur Miller | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

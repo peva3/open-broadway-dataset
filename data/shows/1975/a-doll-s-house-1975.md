@@ -334,7 +334,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-323548-1975-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -551,7 +551,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actress (Play) | Liv Ullmann | nominated |
-| 1975 | Outstanding Actress in a Play | Liv Ullmann | nominated |
+| 1975 | Drama Desk Award | Liv Ullmann | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

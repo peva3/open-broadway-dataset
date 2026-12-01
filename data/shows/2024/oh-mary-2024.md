@@ -1122,7 +1122,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-ohmary-2024-06-30-2025-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Play"
     result: "won"
@@ -1137,7 +1137,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oh-mary-broadway-lyceum-theatre-2024"
   - id: "playbill-pb-ohmary-2024-06-30-2025-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -1152,7 +1152,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oh-mary-broadway-lyceum-theatre-2024"
   - id: "playbill-pb-ohmary-2024-06-30-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -1167,7 +1167,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oh-mary-broadway-lyceum-theatre-2024"
   - id: "playbill-pb-ohmary-2024-06-30-2025-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2025
     category: "Special Citation"
     result: "won"
@@ -1389,10 +1389,10 @@ Awards: 5 wins, 4 nominations.
 | 2025 | Best Performance by an Actor in a Featured Role in a Play | Conrad Ricamora | nominated |
 | 2025 | Best Costume Design of a Play | Holly Pierson | nominated |
 | 2025 | Best Direction of a Play | Sam Pinkleton | won |
-| 2025 | Outstanding Production of a Play | Cole Escola | won |
-| 2025 | Outstanding Direction of a Play | Sam Pinkleton | won |
-| 2025 | Distinguished Performance | Cole Escola | nominated |
-| 2025 | Special Citation | Cole Escola | won |
+| 2025 | Drama League | Cole Escola | won |
+| 2025 | Drama League | Sam Pinkleton | won |
+| 2025 | Drama League | Cole Escola | nominated |
+| 2025 | New York Drama Critics' Circle | Cole Escola | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -806,7 +806,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
   - id: "playbill-5014-1968-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1968
     category: "Theatre World Award"
     result: "won"
@@ -821,7 +821,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-happy-time-broadway-theatre-vault-0000012274"
   - id: "playbill-5014-1968-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1968
     category: "Theatre World Award"
     result: "won"
@@ -1100,8 +1100,8 @@ Awards: 5 wins, 7 nominations.
 | 1968 | Musical | The Happy Time | nominated |
 | 1968 | Original Musical Score | John Kander and Fred Ebb | nominated |
 | 1968 | Scenic Designer | Peter Wexler | nominated |
-| 1968 | Theatre World Award | Michael Rupert | won |
-| 1968 | Theatre World Award | Julie Gregg | won |
+| 1968 | Theatre World Awards | Michael Rupert | won |
+| 1968 | Theatre World Awards | Julie Gregg | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

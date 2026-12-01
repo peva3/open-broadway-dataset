@@ -1313,7 +1313,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-4706-1996-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1328,7 +1328,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-st-james-theatre-vault-0000004175"
   - id: "playbill-4706-1996-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1343,7 +1343,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-st-james-theatre-vault-0000004175"
   - id: "playbill-4706-1996-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1996
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -1358,7 +1358,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-st-james-theatre-vault-0000004175"
   - id: "playbill-4706-1996-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1373,7 +1373,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-st-james-theatre-vault-0000004175"
   - id: "playbill-4706-1996-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1693,11 +1693,11 @@ Awards: 4 wins, 5 nominations.
 | 1996 | Actor (Featured Role – Musical) | Lewis J. Stadlen | nominated |
 | 1996 | Director (Musical) | Jerry Zaks | nominated |
 | 1996 | Revival (Musical) | A Funny Thing Happened on the Way to the Forum | nominated |
-| 1996 | Outstanding Revival of a Musical | A Funny Thing Happened on the Way to the Forum | nominated |
-| 1996 | Outstanding Actor in a Musical | Nathan Lane | won |
-| 1996 | Distinguished Production of a Revival | A Funny Thing Happened on the Way to the Forum | nominated |
-| 1996 | Outstanding Director of a Musical | Jerry Zaks | won |
-| 1996 | Outstanding Actor in a Musical | Nathan Lane | won |
+| 1996 | Drama Desk Award | A Funny Thing Happened on the Way to the Forum | nominated |
+| 1996 | Drama Desk Award | Nathan Lane | won |
+| 1996 | Drama League | A Funny Thing Happened on the Way to the Forum | nominated |
+| 1996 | Outer Critics Circle | Jerry Zaks | won |
+| 1996 | Outer Critics Circle | Nathan Lane | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

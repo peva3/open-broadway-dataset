@@ -212,7 +212,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-323613-1974-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Set Design"
     result: "won"
@@ -395,7 +395,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1974 | Actress (Featured Role – Play) | Regina Baff | nominated |
-| 1974 | Outstanding Set Design | Douglas W. Schmidt | won |
+| 1974 | Drama Desk Award | Douglas W. Schmidt | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -2001,7 +2001,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
   - id: "playbill-7216-1995-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -2304,7 +2304,7 @@ Awards: 0 wins, 8 nominations.
 | 1995 | Choreographer | Joey McKneely | nominated |
 | 1995 | Director (Musical) | Jerry Zaks | nominated |
 | 1995 | Musical | Smokey Joe's Cafe | nominated |
-| 1995 | Outstanding New Broadway Musical | Smokey Joe's Cafe | nominated |
+| 1995 | Outer Critics Circle | Smokey Joe's Cafe | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

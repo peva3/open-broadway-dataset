@@ -352,7 +352,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-315871-1934-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1934
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -547,7 +547,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1934 | Pulitzer Prize for Drama | Sidney Kingsley | won |
+| 1934 | Pulitzer Prize | Sidney Kingsley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -457,7 +457,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321255-1956-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1956
     category: "Theatre World Award"
     result: "won"
@@ -472,7 +472,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mister-johnson-martin-beck-theatre-vault-0000008273"
   - id: "playbill-321255-1956-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1956
     category: "Theatre World Award"
     result: "won"
@@ -674,8 +674,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1956 | Theatre World Award | Earle Hyman | won |
-| 1956 | Theatre World Award | Gaby Rodgers | won |
+| 1956 | Theatre World Awards | Earle Hyman | won |
+| 1956 | Theatre World Awards | Gaby Rodgers | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

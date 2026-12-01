@@ -602,7 +602,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-adaptation-00"
-    award: "Outstanding Adaptation"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Adaptation"
     result: "won"
@@ -617,7 +617,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
   - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-lead-performance-in-a-play-00"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lead Performance in a Play"
     result: "won"
@@ -632,7 +632,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
   - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -647,7 +647,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
   - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Projection and Video Design"
     result: "won"
@@ -662,7 +662,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
   - id: "playbill-pb-oedipus-2025-11-02-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -677,7 +677,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
   - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -692,7 +692,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
   - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -707,7 +707,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
   - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -722,7 +722,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
   - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
-    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    award: "Theatre World Awards"
     year: 2026
     category: "Outstanding Broadway or Off-Broadway Debut Performance"
     result: "won"
@@ -935,15 +935,15 @@ Awards: 6 wins, 10 nominations.
 | 2026 | Best Lighting Design of a Play | Natasha Chivers | nominated |
 | 2026 | Best Sound Design of a Play | Tom Gibbons | nominated |
 | 2026 | Best Direction of a Play | Robert Icke | nominated |
-| 2026 | Outstanding Adaptation | Robert Icke | won |
-| 2026 | Outstanding Lead Performance in a Play | Lesley Manville | won |
-| 2026 | Outstanding Sound Design of a Play | Tom Gibbons | won |
-| 2026 | Outstanding Projection and Video Design | Tal Yarden | won |
-| 2026 | Distinguished Performance | Lesley Manville | nominated |
-| 2026 | Outstanding New Broadway Play | Robert Icke | nominated |
-| 2026 | Outstanding Direction of a Play | Robert Icke | nominated |
-| 2026 | Outstanding Lead Performer in a Broadway Play | Lesley Manville | nominated |
-| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Lesley Manville | won |
+| 2026 | Drama Desk Award | Robert Icke | won |
+| 2026 | Drama Desk Award | Lesley Manville | won |
+| 2026 | Drama Desk Award | Tom Gibbons | won |
+| 2026 | Drama Desk Award | Tal Yarden | won |
+| 2026 | Drama League | Lesley Manville | nominated |
+| 2026 | Outer Critics Circle | Robert Icke | nominated |
+| 2026 | Outer Critics Circle | Robert Icke | nominated |
+| 2026 | Outer Critics Circle | Lesley Manville | nominated |
+| 2026 | Theatre World Awards | Lesley Manville | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

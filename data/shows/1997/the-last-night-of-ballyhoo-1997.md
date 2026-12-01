@@ -788,7 +788,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-324088-1997-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding New Play"
     result: "nominated"
@@ -803,7 +803,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
   - id: "playbill-324088-1997-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -818,7 +818,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
   - id: "playbill-324088-1997-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -833,7 +833,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
   - id: "playbill-324088-1997-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Drama League"
     year: 1997
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -848,7 +848,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
   - id: "playbill-324088-1997-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Play"
     result: "won"
@@ -863,7 +863,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
   - id: "playbill-324088-1997-outstanding-new-broadway-play-01"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -878,7 +878,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
   - id: "playbill-324088-1997-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -893,7 +893,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
   - id: "playbill-324088-1997-outstanding-featured-actress-in-a-play-02"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -908,7 +908,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
   - id: "playbill-324088-1997-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -923,7 +923,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
   - id: "playbill-324088-1997-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -938,7 +938,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
   - id: "playbill-324088-1997-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -953,7 +953,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
   - id: "playbill-324088-1997-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1997
     category: "Theatre World Award"
     result: "won"
@@ -1185,18 +1185,18 @@ Awards: 8 wins, 8 nominations.
 | 1997 | Actress (Featured Role – Play) | Dana Ivey | nominated |
 | 1997 | Actress (Featured Role – Play) | Celia Weston | nominated |
 | 1997 | Play | The Last Night of Ballyhoo | won |
-| 1997 | Outstanding New Play | Alfred Uhry | nominated |
-| 1997 | Outstanding Featured Actress in a Play | Celia Weston | nominated |
-| 1997 | Outstanding Featured Actress in a Play | Dana Ivey | won |
-| 1997 | Outstanding New Broadway Play | The Last Night of Ballyhoo | won |
-| 1997 | Distinguished Production of a Play | The Last Night of Ballyhoo | won |
-| 1997 | Outstanding New Broadway Play | The Last Night of Ballyhoo | won |
-| 1997 | Outstanding Actress in a Play | Dana Ivey | nominated |
-| 1997 | Outstanding Featured Actress in a Play | Celia Weston | won |
-| 1997 | Outstanding Featured Actor in a Play | Terry Beaver | won |
-| 1997 | Outstanding Director of a Play | Ron Lagomarsino | nominated |
-| 1997 | Outstanding Costume Design | Jane Greenwood | nominated |
-| 1997 | Theatre World Award | Terry Beaver | won |
+| 1997 | Drama Desk Award | Alfred Uhry | nominated |
+| 1997 | Drama Desk Award | Celia Weston | nominated |
+| 1997 | Drama Desk Award | Dana Ivey | won |
+| 1997 | Drama League | The Last Night of Ballyhoo | won |
+| 1997 | Drama League | The Last Night of Ballyhoo | won |
+| 1997 | Outer Critics Circle | The Last Night of Ballyhoo | won |
+| 1997 | Outer Critics Circle | Dana Ivey | nominated |
+| 1997 | Outer Critics Circle | Celia Weston | won |
+| 1997 | Outer Critics Circle | Terry Beaver | won |
+| 1997 | Outer Critics Circle | Ron Lagomarsino | nominated |
+| 1997 | Outer Critics Circle | Jane Greenwood | nominated |
+| 1997 | Theatre World Awards | Terry Beaver | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

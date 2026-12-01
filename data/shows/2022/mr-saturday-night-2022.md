@@ -580,7 +580,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -595,7 +595,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -610,7 +610,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -625,7 +625,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -640,7 +640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-02"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -655,7 +655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -670,7 +670,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -685,7 +685,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -700,7 +700,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -715,7 +715,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -730,7 +730,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-03"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -745,7 +745,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-04"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -760,7 +760,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-05"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -775,7 +775,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
   - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -994,20 +994,20 @@ Awards: 0 wins, 19 nominations.
 | 2022 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Mr. Saturday Night | nominated |
 | 2022 | Best Performance by an Actor in a Leading Role in a Musical | Billy Crystal | nominated |
 | 2022 | Best Performance by an Actress in a Featured Role in a Musical | Shoshana Bean | nominated |
-| 2022 | Outstanding Actor in a Musical | Billy Crystal | nominated |
-| 2022 | Outstanding Lyrics | Amanda Green | nominated |
-| 2022 | Outstanding Book of a Musical | Billy Crystal | nominated |
-| 2022 | Outstanding Book of a Musical | Lowell Ganz | nominated |
-| 2022 | Outstanding Book of a Musical | Babaloo Mandel | nominated |
-| 2022 | Distinguished Performance | Shoshana Bean | nominated |
-| 2022 | Distinguished Performance | Billy Crystal | nominated |
-| 2022 | Outstanding Production of a Musical | Mr. Saturday Night | nominated |
-| 2022 | Outstanding New Broadway Musical | Mr. Saturday Night | nominated |
-| 2022 | Outstanding Featured Actress in a Musical | Shoshana Bean | nominated |
-| 2022 | Outstanding Book of a Musical | Billy Crystal | nominated |
-| 2022 | Outstanding Book of a Musical | Lowell Ganz | nominated |
-| 2022 | Outstanding Book of a Musical | Babaloo Mandel | nominated |
-| 2022 | Outstanding Projection and Video Design | Jeff Sugg | nominated |
+| 2022 | Drama Desk Award | Billy Crystal | nominated |
+| 2022 | Drama Desk Award | Amanda Green | nominated |
+| 2022 | Drama Desk Award | Billy Crystal | nominated |
+| 2022 | Drama Desk Award | Lowell Ganz | nominated |
+| 2022 | Drama Desk Award | Babaloo Mandel | nominated |
+| 2022 | Drama League | Shoshana Bean | nominated |
+| 2022 | Drama League | Billy Crystal | nominated |
+| 2022 | Drama League | Mr. Saturday Night | nominated |
+| 2022 | Outer Critics Circle | Mr. Saturday Night | nominated |
+| 2022 | Outer Critics Circle | Shoshana Bean | nominated |
+| 2022 | Outer Critics Circle | Billy Crystal | nominated |
+| 2022 | Outer Critics Circle | Lowell Ganz | nominated |
+| 2022 | Outer Critics Circle | Babaloo Mandel | nominated |
+| 2022 | Outer Critics Circle | Jeff Sugg | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

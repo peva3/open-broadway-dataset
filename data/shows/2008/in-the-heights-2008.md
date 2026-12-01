@@ -2008,7 +2008,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11342-2007-most-promising-male-performer-00"
-    award: "Most Promising Male Performer"
+    award: "Clarence Derwent Award"
     year: 2007
     category: "Most Promising Male Performer"
     result: "won"
@@ -2389,7 +2389,7 @@ Awards: 5 wins, 9 nominations.
 | 2008 | Original Musical Score | In The Heights | won |
 | 2008 | Scenic Design (Musical) | Anna Louizos | nominated |
 | 2008 | Sound Design (Musical) | Acme Sound Partners | nominated |
-| 2007 | Most Promising Male Performer | Lin-Manuel Miranda | won |
+| 2007 | Clarence Derwent Award | Lin-Manuel Miranda | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

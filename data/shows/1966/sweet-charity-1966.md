@@ -769,7 +769,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
   - id: "playbill-7427-1966-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1966
     category: "Outstanding Performance"
     result: "won"
@@ -1041,7 +1041,7 @@ Awards: 2 wins, 8 nominations.
 | 1966 | Musical | Sweet Charity | nominated |
 | 1966 | Original Musical Score | Cy Coleman and Dorothy Fields | nominated |
 | 1966 | Scenic Designer | Robert Randolph | nominated |
-| 1966 | Outstanding Performance | Gwen Verdon | won |
+| 1966 | Outer Critics Circle | Gwen Verdon | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

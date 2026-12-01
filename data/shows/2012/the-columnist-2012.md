@@ -355,7 +355,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-329978-2012-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -564,7 +564,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actor (Play) | John Lithgow | nominated |
-| 2012 | Distinguished Production of a Play | The Columnist | nominated |
+| 2012 | Drama League | The Columnist | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

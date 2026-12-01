@@ -439,7 +439,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-3012-2000-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2000
     category: "Outstanding Solo Performance"
     result: "won"
@@ -454,7 +454,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dame-edna-the-royal-tour-booth-theatre-vault-0000001668"
   - id: "playbill-3012-2000-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Special Award"
     result: "won"
@@ -645,8 +645,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2000 | Outstanding Solo Performance | Barry Humphries | won |
-| 2000 | Special Award | Barry Humphries | won |
+| 2000 | Drama Desk Award | Barry Humphries | won |
+| 2000 | Outer Critics Circle | Barry Humphries | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

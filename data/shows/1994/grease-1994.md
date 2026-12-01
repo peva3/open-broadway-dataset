@@ -2217,7 +2217,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-4905-1994-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2232,7 +2232,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grease-eugene-oneill-theatre-vault-0000004699"
   - id: "playbill-4905-1994-outstanding-supporting-actor-in-a-musical-00"
-    award: "Outstanding Supporting Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Supporting Actor in a Musical"
     result: "nominated"
@@ -2630,8 +2630,8 @@ Awards: 0 wins, 5 nominations.
 | 1994 | Actress (Featured Role – Musical) | Marcia Lewis | nominated |
 | 1994 | Choreographer | Jeff Calhoun | nominated |
 | 1994 | Revival (Musical) | Grease | nominated |
-| 1994 | Outstanding Choreography | Jeff Calhoun | nominated |
-| 1994 | Outstanding Supporting Actor in a Musical | Sam Harris | nominated |
+| 1994 | Drama Desk Award | Jeff Calhoun | nominated |
+| 1994 | Drama Desk Award | Sam Harris | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

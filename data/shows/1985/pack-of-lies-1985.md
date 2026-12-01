@@ -244,7 +244,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
   - id: "playbill-323850-1985-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -259,7 +259,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pack-of-lies-royale-theatre-vault-0000010204"
   - id: "playbill-323850-1985-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -274,7 +274,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pack-of-lies-royale-theatre-vault-0000010204"
   - id: "playbill-323850-1985-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1985
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -458,9 +458,9 @@ Awards: 2 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1985 | Actress (Play) | Rosemary Harris | nominated |
-| 1985 | Outstanding Actress in a Play | Rosemary Harris | won |
-| 1985 | Outstanding Actor in a Play | Patrick McGoohan | nominated |
-| 1985 | Outstanding Actress in a Play | Rosemary Harris | won |
+| 1985 | Drama Desk Award | Rosemary Harris | won |
+| 1985 | Drama Desk Award | Patrick McGoohan | nominated |
+| 1985 | Outer Critics Circle | Rosemary Harris | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -519,7 +519,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
   - id: "playbill-322966-1959-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1959
     category: "Theatre World Award"
     result: "won"
@@ -534,7 +534,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-world-of-suzie-wong-broadhurst-theatre-vault-0000002068"
   - id: "playbill-322966-1959-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1959
     category: "Theatre World Award"
     result: "won"
@@ -767,8 +767,8 @@ Awards: 2 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1959 | Costume Designer | Dorothy Jenkins | nominated |
-| 1959 | Theatre World Award | William Shatner | won |
-| 1959 | Theatre World Award | France Nuyen | won |
+| 1959 | Theatre World Awards | William Shatner | won |
+| 1959 | Theatre World Awards | France Nuyen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

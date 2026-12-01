@@ -844,7 +844,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
   - id: "playbill-4929-1951-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1951
     category: "Best Musical"
     result: "won"
@@ -859,7 +859,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-46th-street-theatre-vault-0000003122"
   - id: "playbill-4929-1951-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1951
     category: "Best Musical"
     result: "won"
@@ -874,7 +874,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-46th-street-theatre-vault-0000003122"
   - id: "playbill-4929-1951-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1951
     category: "Best Musical"
     result: "won"
@@ -889,7 +889,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-46th-street-theatre-vault-0000003122"
   - id: "playbill-4929-1951-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1951
     category: "Outstanding Musical"
     result: "won"
@@ -904,7 +904,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-46th-street-theatre-vault-0000003122"
   - id: "playbill-4929-1951-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1951
     category: "Theatre World Award"
     result: "won"
@@ -1199,11 +1199,11 @@ Awards: 11 wins, 0 nominations.
 | 1951 | Director [Play or Musical] | George S. Kaufman | won |
 | 1951 | Musical | Guys and Dolls | won |
 | 1951 | Producer (Musical) | Cy Feuer and Ernest H. Martin | won |
-| 1951 | Best Musical | Frank Loesser | won |
-| 1951 | Best Musical | Jo Swerling | won |
-| 1951 | Best Musical | Abe Burrows | won |
-| 1951 | Outstanding Musical | Guys and Dolls | won |
-| 1951 | Theatre World Award | Isabel Bigley | won |
+| 1951 | New York Drama Critics' Circle | Frank Loesser | won |
+| 1951 | New York Drama Critics' Circle | Jo Swerling | won |
+| 1951 | New York Drama Critics' Circle | Abe Burrows | won |
+| 1951 | Outer Critics Circle | Guys and Dolls | won |
+| 1951 | Theatre World Awards | Isabel Bigley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

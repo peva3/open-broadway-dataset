@@ -469,7 +469,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331641-2017-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -484,7 +484,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
   - id: "playbill-331641-2017-outstanding-costume-design-of-a-play-00"
-    award: "Outstanding Costume Design of a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Costume Design of a Play"
     result: "nominated"
@@ -499,7 +499,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
   - id: "playbill-331641-2017-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -514,7 +514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
   - id: "playbill-331641-2017-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
   - id: "playbill-331641-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
   - id: "playbill-331641-2017-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
   - id: "playbill-331641-2017-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
   - id: "playbill-331641-2017-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -589,7 +589,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
   - id: "playbill-331641-2017-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2017
     category: "Outstanding Debut Performance"
     result: "won"
@@ -808,15 +808,15 @@ Awards: 4 wins, 9 nominations.
 | 2017 | Actress (Play) | Cate Blanchett | nominated |
 | 2017 | Costume Design (Play) | Susan Hilferty | nominated |
 | 2017 | Revival (Play) | Present Laughter | nominated |
-| 2017 | Outstanding Actor in a Play | Kevin Kline | won |
-| 2017 | Outstanding Costume Design of a Play | Susan Hilferty | nominated |
-| 2017 | Outstanding Wig and Hair Design | Josh Marquette | nominated |
-| 2017 | Outstanding Revival of a Play | Present Laughter | nominated |
-| 2017 | Distinguished Performance | Kate Burton | nominated |
-| 2017 | Distinguished Performance | Kevin Kline | nominated |
-| 2017 | Outstanding Costume Design | Susan Hilferty | nominated |
-| 2017 | Outstanding Actor in a Play | Kevin Kline | won |
-| 2017 | Outstanding Debut Performance | Cobie Smulders | won |
+| 2017 | Drama Desk Award | Kevin Kline | won |
+| 2017 | Drama Desk Award | Susan Hilferty | nominated |
+| 2017 | Drama Desk Award | Josh Marquette | nominated |
+| 2017 | Drama League | Present Laughter | nominated |
+| 2017 | Drama League | Kate Burton | nominated |
+| 2017 | Drama League | Kevin Kline | nominated |
+| 2017 | Outer Critics Circle | Susan Hilferty | nominated |
+| 2017 | Outer Critics Circle | Kevin Kline | won |
+| 2017 | Theatre World Awards | Cobie Smulders | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

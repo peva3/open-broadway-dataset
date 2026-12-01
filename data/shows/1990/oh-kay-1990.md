@@ -758,7 +758,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-6335-1991-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Choreography"
     result: "nominated"
@@ -773,7 +773,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oh-kay-richard-rodgers-theatre-vault-0000003083"
   - id: "playbill-6335-1991-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1991
     category: "Theatre World Award"
     result: "won"
@@ -1078,8 +1078,8 @@ Awards: 1 win, 3 nominations.
 | --- | --- | --- | --- |
 | 1991 | Actor (Featured Role – Musical) | Gregg Burge | nominated |
 | 1991 | Choreographer | Dan Siretta | nominated |
-| 1991 | Outstanding Choreography | Dan Siretta | nominated |
-| 1991 | Theatre World Award | Kevin Ramsey | won |
+| 1991 | Drama Desk Award | Dan Siretta | nominated |
+| 1991 | Theatre World Awards | Kevin Ramsey | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

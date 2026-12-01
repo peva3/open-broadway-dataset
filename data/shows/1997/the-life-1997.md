@@ -1201,7 +1201,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-5584-1997-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1216,7 +1216,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1231,7 +1231,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1246,7 +1246,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1261,7 +1261,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1276,7 +1276,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1291,7 +1291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-new-musical-00"
-    award: "Outstanding New Musical"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding New Musical"
     result: "won"
@@ -1306,7 +1306,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Music"
     result: "won"
@@ -1321,7 +1321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1336,7 +1336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -1351,7 +1351,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Drama League"
     year: 1997
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1366,7 +1366,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1997
     category: "Best Musical"
     result: "nominated"
@@ -1381,7 +1381,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1997
     category: "Best Musical"
     result: "nominated"
@@ -1396,7 +1396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1997
     category: "Best Musical"
     result: "nominated"
@@ -1411,7 +1411,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1426,7 +1426,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1441,7 +1441,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1456,7 +1456,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1471,7 +1471,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1486,7 +1486,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1501,7 +1501,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-new-broadway-musical-01"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1516,7 +1516,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
   - id: "playbill-5584-1997-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1834,28 +1834,28 @@ Awards: 9 wins, 25 nominations.
 | 1997 | Musical | The Life | nominated |
 | 1997 | Orchestrations | Don Sebesky and Harold Wheeler | nominated |
 | 1997 | Original Musical Score | The Life | nominated |
-| 1997 | Outstanding Costume Design | Martin Pakledinaz | nominated |
-| 1997 | Outstanding Orchestrations | Harold Wheeler | nominated |
-| 1997 | Outstanding Actress in a Musical | Pamela Isaacs | nominated |
-| 1997 | Outstanding Director of a Musical | Michael Blakemore | nominated |
-| 1997 | Outstanding Featured Actor in a Musical | Sam Harris | nominated |
-| 1997 | Outstanding Featured Actress in a Musical | Lillias White | won |
-| 1997 | Outstanding New Musical | The Life | won |
-| 1997 | Outstanding Music | Cy Coleman | won |
-| 1997 | Outstanding Lighting Design | Richard Pilbrow | nominated |
-| 1997 | Distinguished Production of a Musical | The Life | won |
-| 1997 | Outstanding New Broadway Musical | The Life | won |
-| 1997 | Best Musical | Cy Coleman | nominated |
-| 1997 | Best Musical | Ira Gasman | nominated |
-| 1997 | Best Musical | David Newman | nominated |
-| 1997 | Outstanding Choreography | Joey McKneely | nominated |
-| 1997 | Outstanding Director of a Musical | Michael Blakemore | nominated |
-| 1997 | Outstanding Featured Actor in a Musical | Chuck Cooper | nominated |
-| 1997 | Outstanding Featured Actor in a Musical | Kevin Ramsey | nominated |
-| 1997 | Outstanding Featured Actress in a Musical | Lillias White | won |
-| 1997 | Outstanding Actress in a Musical | Pamela Isaacs | nominated |
-| 1997 | Outstanding New Broadway Musical | The Life | won |
-| 1997 | Outstanding Actor in a Musical | Sam Harris | nominated |
+| 1997 | Drama Desk Award | Martin Pakledinaz | nominated |
+| 1997 | Drama Desk Award | Harold Wheeler | nominated |
+| 1997 | Drama Desk Award | Pamela Isaacs | nominated |
+| 1997 | Drama Desk Award | Michael Blakemore | nominated |
+| 1997 | Drama Desk Award | Sam Harris | nominated |
+| 1997 | Drama Desk Award | Lillias White | won |
+| 1997 | Drama Desk Award | The Life | won |
+| 1997 | Drama Desk Award | Cy Coleman | won |
+| 1997 | Drama Desk Award | Richard Pilbrow | nominated |
+| 1997 | Drama League | The Life | won |
+| 1997 | Drama League | The Life | won |
+| 1997 | New York Drama Critics' Circle | Cy Coleman | nominated |
+| 1997 | New York Drama Critics' Circle | Ira Gasman | nominated |
+| 1997 | New York Drama Critics' Circle | David Newman | nominated |
+| 1997 | Outer Critics Circle | Joey McKneely | nominated |
+| 1997 | Outer Critics Circle | Michael Blakemore | nominated |
+| 1997 | Outer Critics Circle | Chuck Cooper | nominated |
+| 1997 | Outer Critics Circle | Kevin Ramsey | nominated |
+| 1997 | Outer Critics Circle | Lillias White | won |
+| 1997 | Outer Critics Circle | Pamela Isaacs | nominated |
+| 1997 | Outer Critics Circle | The Life | won |
+| 1997 | Outer Critics Circle | Sam Harris | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

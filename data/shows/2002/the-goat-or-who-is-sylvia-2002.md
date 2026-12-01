@@ -519,7 +519,7 @@ synopsis:
   url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
 awards:
   - id: "playbill-311842-2002-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -534,7 +534,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
   - id: "playbill-311842-2002-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Play"
     result: "won"
@@ -549,7 +549,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
   - id: "playbill-311842-2002-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -564,7 +564,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
   - id: "playbill-311842-2002-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2002
     category: "Best Play"
     result: "won"
@@ -579,7 +579,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
   - id: "playbill-311842-2002-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -594,7 +594,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
   - id: "playbill-311842-2002-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -609,7 +609,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
   - id: "playbill-311842-2002-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -821,13 +821,13 @@ Awards: 4 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2002 | Outstanding Actor in a Play | Bill Pullman | nominated |
-| 2002 | Outstanding Play | Edward Albee | won |
-| 2002 | Outstanding Actress in a Play | Mercedes Ruehl | nominated |
-| 2002 | Best Play | Edward Albee | won |
-| 2002 | Outstanding Actor in a Play | Bill Pullman | nominated |
-| 2002 | Outstanding New Broadway Play | The Goat, or Who Is Sylvia? | won |
-| 2002 | Outstanding Actress in a Play | Mercedes Ruehl | won |
+| 2002 | Drama Desk Award | Bill Pullman | nominated |
+| 2002 | Drama Desk Award | Edward Albee | won |
+| 2002 | Drama Desk Award | Mercedes Ruehl | nominated |
+| 2002 | New York Drama Critics' Circle | Edward Albee | won |
+| 2002 | Outer Critics Circle | Bill Pullman | nominated |
+| 2002 | Outer Critics Circle | The Goat, or Who Is Sylvia? | won |
+| 2002 | Outer Critics Circle | Mercedes Ruehl | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

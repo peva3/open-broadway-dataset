@@ -574,7 +574,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
   - id: "playbill-2835-1978-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -589,7 +589,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/runaways-plymouth-theatre-vault-0000009573"
   - id: "playbill-2835-1978-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Musical"
     result: "nominated"
@@ -604,7 +604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/runaways-plymouth-theatre-vault-0000009573"
   - id: "playbill-2835-1978-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Music"
     result: "nominated"
@@ -619,7 +619,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/runaways-plymouth-theatre-vault-0000009573"
   - id: "playbill-2835-1978-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -870,10 +870,10 @@ Awards: 0 wins, 9 nominations.
 | 1978 | Director (Musical) | Elizabeth Swados | nominated |
 | 1978 | Musical | Runaways | nominated |
 | 1978 | Original Musical Score | Runaways | nominated |
-| 1978 | Outstanding Director of a Musical | Elizabeth Swados | nominated |
-| 1978 | Outstanding Musical | Runaways | nominated |
-| 1978 | Outstanding Music | Elizabeth Swados | nominated |
-| 1978 | Outstanding Lyrics | Elizabeth Swados | nominated |
+| 1978 | Drama Desk Award | Elizabeth Swados | nominated |
+| 1978 | Drama Desk Award | Runaways | nominated |
+| 1978 | Drama Desk Award | Elizabeth Swados | nominated |
+| 1978 | Drama Desk Award | Elizabeth Swados | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

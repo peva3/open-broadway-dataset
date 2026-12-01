@@ -279,7 +279,7 @@ synopsis:
   url: "https://playbill.com/production/the-collaboration-broadway-samuel-j-friedman-theatre-2022"
 awards:
   - id: "playbill-pb-thecollaboration-2022-12-04-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -468,7 +468,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2023 | Distinguished Performance | Jeremy Pope | nominated |
+| 2023 | Drama League | Jeremy Pope | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

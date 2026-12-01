@@ -682,7 +682,7 @@ synopsis:
   url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
 awards:
   - id: "playbill-323917-1987-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding New Play"
     result: "nominated"
@@ -697,7 +697,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
   - id: "playbill-323917-1987-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -712,7 +712,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
   - id: "playbill-323917-1987-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -727,7 +727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
   - id: "playbill-323917-1987-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -742,7 +742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
   - id: "playbill-323917-1987-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1987
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
   - id: "playbill-323917-1987-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1987
     category: "Pulitzer Prize for Drama"
     result: "nominated"
@@ -969,12 +969,12 @@ Awards: 3 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1987 | Outstanding New Play | Broadway Bound | nominated |
-| 1987 | Outstanding Featured Actor in a Play | John Randolph | won |
-| 1987 | Outstanding Actress in a Play | Linda Lavin | won |
-| 1987 | Outstanding Director of a Play | Gene Saks | nominated |
-| 1987 | Outstanding Actress in a Play | Linda Lavin | won |
-| 1987 | Pulitzer Prize for Drama | Neil Simon | nominated |
+| 1987 | Drama Desk Award | Broadway Bound | nominated |
+| 1987 | Drama Desk Award | John Randolph | won |
+| 1987 | Drama Desk Award | Linda Lavin | won |
+| 1987 | Drama Desk Award | Gene Saks | nominated |
+| 1987 | Outer Critics Circle | Linda Lavin | won |
+| 1987 | Pulitzer Prize | Neil Simon | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

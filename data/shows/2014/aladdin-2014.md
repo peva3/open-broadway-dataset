@@ -4623,7 +4623,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330623-2014-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -4638,7 +4638,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -4653,7 +4653,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Choreography"
     result: "nominated"
@@ -4668,7 +4668,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Music"
     result: "nominated"
@@ -4683,7 +4683,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -4698,7 +4698,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -4713,7 +4713,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Musical"
     result: "nominated"
@@ -4728,7 +4728,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -4743,7 +4743,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -4758,7 +4758,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-lyrics-02"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -4773,7 +4773,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -4788,7 +4788,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -4803,7 +4803,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -4818,7 +4818,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -4833,7 +4833,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -4848,7 +4848,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -4863,7 +4863,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Score"
     result: "nominated"
@@ -4878,7 +4878,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Score"
     result: "nominated"
@@ -4893,7 +4893,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-new-score-02"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Score"
     result: "nominated"
@@ -4908,7 +4908,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-new-score-03"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Score"
     result: "nominated"
@@ -4923,7 +4923,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -4938,7 +4938,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -4953,7 +4953,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
   - id: "playbill-330623-2014-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Set Design"
     result: "nominated"
@@ -5440,29 +5440,29 @@ Awards: 2 wins, 26 nominations.
 | 2014 | Choreographer | Casey Nicholaw | nominated |
 | 2014 | Musical | Aladdin | nominated |
 | 2014 | Original Musical Score | Aladdin | nominated |
-| 2014 | Outstanding Male Dancer in a Broadway Show | James Monroe Iglehart | nominated |
-| 2014 | Outstanding Choreographer in a Broadway Show | Casey Nicholaw | nominated |
-| 2014 | Outstanding Choreography | Casey Nicholaw | nominated |
-| 2014 | Outstanding Music | Alan Menken | nominated |
-| 2014 | Outstanding Actor in a Musical | Adam Jacobs | nominated |
-| 2014 | Outstanding Featured Actor in a Musical | James Monroe Iglehart | won |
-| 2014 | Outstanding Musical | Aladdin | nominated |
-| 2014 | Outstanding Lyrics | Chad Beguelin | nominated |
-| 2014 | Outstanding Lyrics | Howard Ashman | nominated |
-| 2014 | Outstanding Lyrics | Tim Rice | nominated |
-| 2014 | Outstanding Book of a Musical | Chad Beguelin | nominated |
-| 2014 | Distinguished Production of a Musical | Aladdin | nominated |
-| 2014 | Outstanding Featured Actor in a Musical | James Monroe Iglehart | nominated |
-| 2014 | Outstanding New Broadway Musical | Aladdin | nominated |
-| 2014 | Outstanding Costume Design | Gregg Barnes | nominated |
-| 2014 | Outstanding Book of a Musical | Chad Beguelin | nominated |
-| 2014 | Outstanding New Score | Chad Beguelin | nominated |
-| 2014 | Outstanding New Score | Howard Ashman | nominated |
-| 2014 | Outstanding New Score | Tim Rice | nominated |
-| 2014 | Outstanding New Score | Alan Menken | nominated |
-| 2014 | Outstanding Lighting Design | Natasha Katz | nominated |
-| 2014 | Outstanding Choreographer | Casey Nicholaw | nominated |
-| 2014 | Outstanding Set Design | Bob Crowley | nominated |
+| 2014 | Astaire Awards | James Monroe Iglehart | nominated |
+| 2014 | Astaire Awards | Casey Nicholaw | nominated |
+| 2014 | Drama Desk Award | Casey Nicholaw | nominated |
+| 2014 | Drama Desk Award | Alan Menken | nominated |
+| 2014 | Drama Desk Award | Adam Jacobs | nominated |
+| 2014 | Drama Desk Award | James Monroe Iglehart | won |
+| 2014 | Drama Desk Award | Aladdin | nominated |
+| 2014 | Drama Desk Award | Chad Beguelin | nominated |
+| 2014 | Drama Desk Award | Howard Ashman | nominated |
+| 2014 | Drama Desk Award | Tim Rice | nominated |
+| 2014 | Drama Desk Award | Chad Beguelin | nominated |
+| 2014 | Drama League | Aladdin | nominated |
+| 2014 | Outer Critics Circle | James Monroe Iglehart | nominated |
+| 2014 | Outer Critics Circle | Aladdin | nominated |
+| 2014 | Outer Critics Circle | Gregg Barnes | nominated |
+| 2014 | Outer Critics Circle | Chad Beguelin | nominated |
+| 2014 | Outer Critics Circle | Chad Beguelin | nominated |
+| 2014 | Outer Critics Circle | Howard Ashman | nominated |
+| 2014 | Outer Critics Circle | Tim Rice | nominated |
+| 2014 | Outer Critics Circle | Alan Menken | nominated |
+| 2014 | Outer Critics Circle | Natasha Katz | nominated |
+| 2014 | Outer Critics Circle | Casey Nicholaw | nominated |
+| 2014 | Outer Critics Circle | Bob Crowley | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

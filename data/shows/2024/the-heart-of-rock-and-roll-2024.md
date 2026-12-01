@@ -629,7 +629,7 @@ synopsis:
   url: "https://playbill.com/production/the-heart-of-rock-and-roll-broadway-james-earl-jones-theatre-2024"
 awards:
   - id: "playbill-pb-theheartofrockandroll-2024-03-31-2024-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -644,7 +644,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heart-of-rock-and-roll-broadway-james-earl-jones-theatre-2024"
   - id: "playbill-pb-theheartofrockandroll-2024-03-31-2024-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -659,7 +659,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heart-of-rock-and-roll-broadway-james-earl-jones-theatre-2024"
   - id: "playbill-pb-theheartofrockandroll-2024-03-31-2024-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Choreography"
     result: "nominated"
@@ -674,7 +674,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heart-of-rock-and-roll-broadway-james-earl-jones-theatre-2024"
   - id: "playbill-pb-theheartofrockandroll-2024-03-31-2024-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -917,10 +917,10 @@ Awards: 0 wins, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2024 | Outstanding Choreography in a Broadway Show | Lorin Latarro | nominated |
-| 2024 | Outstanding Ensemble in a Broadway Show | The Heart of Rock and Roll | nominated |
-| 2024 | Outstanding Choreography | Lorin Latarro | nominated |
-| 2024 | Outstanding Production of a Musical | Jonathan A. Abrams | nominated |
+| 2024 | Chita Rivera Awards | Lorin Latarro | nominated |
+| 2024 | Chita Rivera Awards | The Heart of Rock and Roll | nominated |
+| 2024 | Drama Desk Award | Lorin Latarro | nominated |
+| 2024 | Drama League | Jonathan A. Abrams | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

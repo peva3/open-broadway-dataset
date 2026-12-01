@@ -483,7 +483,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331205-2017-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -498,7 +498,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/falsettos-walter-kerr-theatre-2016-2017"
   - id: "playbill-331205-2017-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -513,7 +513,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/falsettos-walter-kerr-theatre-2016-2017"
   - id: "playbill-331205-2017-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -528,7 +528,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/falsettos-walter-kerr-theatre-2016-2017"
   - id: "playbill-331205-2017-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -543,7 +543,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/falsettos-walter-kerr-theatre-2016-2017"
   - id: "playbill-331205-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -558,7 +558,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/falsettos-walter-kerr-theatre-2016-2017"
   - id: "playbill-331205-2017-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -573,7 +573,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/falsettos-walter-kerr-theatre-2016-2017"
   - id: "playbill-331205-2017-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -588,7 +588,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/falsettos-walter-kerr-theatre-2016-2017"
   - id: "playbill-331205-2017-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -832,14 +832,14 @@ Awards: 0 wins, 13 nominations.
 | 2017 | Actor (Featured Role – Musical) | Brandon Uranowitz | nominated |
 | 2017 | Actress (Featured Role – Musical) | Stephanie J. Block | nominated |
 | 2017 | Revival (Musical) | Falsettos | nominated |
-| 2017 | Outstanding Revival of a Musical | Lincoln Center Theater | nominated |
-| 2017 | Outstanding Featured Actor in a Musical | Brandon Uranowitz | nominated |
-| 2017 | Outstanding Featured Actress in a Musical | Stephanie J. Block | nominated |
-| 2017 | Outstanding Revival of a Musical | Falsettos | nominated |
-| 2017 | Distinguished Performance | Christian Borle | nominated |
-| 2017 | Outstanding Actor in a Musical | Christian Borle | nominated |
-| 2017 | Outstanding Featured Actor in a Musical | Andrew Rannells | nominated |
-| 2017 | Outstanding Featured Actress in a Musical | Stephanie J. Block | nominated |
+| 2017 | Drama Desk Award | Lincoln Center Theater | nominated |
+| 2017 | Drama Desk Award | Brandon Uranowitz | nominated |
+| 2017 | Drama Desk Award | Stephanie J. Block | nominated |
+| 2017 | Drama League | Falsettos | nominated |
+| 2017 | Drama League | Christian Borle | nominated |
+| 2017 | Outer Critics Circle | Christian Borle | nominated |
+| 2017 | Outer Critics Circle | Andrew Rannells | nominated |
+| 2017 | Outer Critics Circle | Stephanie J. Block | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

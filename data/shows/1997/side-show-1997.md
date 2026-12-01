@@ -895,7 +895,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-3003-1998-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -910,7 +910,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/side-show-richard-rodgers-theatre-vault-0000003072"
   - id: "playbill-3003-1998-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1211,8 +1211,8 @@ Awards: 0 wins, 6 nominations.
 | 1998 | Book (Musical) | Bill Russell | nominated |
 | 1998 | Musical | Side Show | nominated |
 | 1998 | Original Musical Score | Side Show | nominated |
-| 1998 | Outstanding Actress in a Musical | Alice Ripley | nominated |
-| 1998 | Distinguished Production of a Musical | Side Show | nominated |
+| 1998 | Drama Desk Award | Alice Ripley | nominated |
+| 1998 | Drama League | Side Show | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

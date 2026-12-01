@@ -9285,7 +9285,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-7848-2004-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -9300,7 +9300,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -9315,7 +9315,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Musical"
     result: "won"
@@ -9330,7 +9330,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -9345,7 +9345,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -9360,7 +9360,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Costume Design"
     result: "won"
@@ -9375,7 +9375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -9390,7 +9390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -9405,7 +9405,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Lyrics"
     result: "won"
@@ -9420,7 +9420,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Music"
     result: "nominated"
@@ -9435,7 +9435,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -9450,7 +9450,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -9465,7 +9465,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Drama League"
     year: 2004
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -9480,7 +9480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -9495,7 +9495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Choreography"
     result: "nominated"
@@ -9510,7 +9510,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-new-broadway-musical-01"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -9525,7 +9525,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-actress-in-a-musical-02"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -9540,7 +9540,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-actress-in-a-musical-03"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -9555,7 +9555,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Set Design"
     result: "won"
@@ -9570,7 +9570,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -9585,7 +9585,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -9600,7 +9600,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -9615,7 +9615,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
   - id: "playbill-7848-2004-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Costume Design"
     result: "won"
@@ -10437,29 +10437,29 @@ Awards: 15 wins, 18 nominations.
 | 2004 | Orchestrations | William David Brohn | nominated |
 | 2004 | Original Musical Score | Wicked | nominated |
 | 2004 | Scenic Designer | Eugene Lee | won |
-| 2004 | Outstanding Actress in a Musical | Idina Menzel | nominated |
-| 2004 | Outstanding Actress in a Musical | Kristin Chenoweth | nominated |
-| 2004 | Outstanding Musical | Wicked | won |
-| 2004 | Outstanding Orchestrations | William David Brohn | nominated |
-| 2004 | Outstanding Book of a Musical | Winnie Holzman | won |
-| 2004 | Outstanding Costume Design | Susan Hilferty | won |
-| 2004 | Outstanding Director of a Musical | Joe Mantello | won |
-| 2004 | Outstanding Lighting Design | Kenneth Posner | nominated |
-| 2004 | Outstanding Lyrics | Stephen Schwartz | won |
-| 2004 | Outstanding Music | Stephen Schwartz | nominated |
-| 2004 | Outstanding Set Design for a Musical | Eugene Lee | won |
-| 2004 | Distinguished Production of a Musical | Wicked | won |
-| 2004 | Outstanding New Broadway Musical | Wicked | won |
-| 2004 | Outstanding Director of a Musical | Joe Mantello | won |
-| 2004 | Outstanding Choreography | Wayne Cilento | nominated |
-| 2004 | Outstanding New Broadway Musical | Wicked | won |
-| 2004 | Outstanding Actress in a Musical | Idina Menzel | nominated |
-| 2004 | Outstanding Actress in a Musical | Kristin Chenoweth | nominated |
-| 2004 | Outstanding Set Design | Eugene Lee | won |
-| 2004 | Outstanding Lighting Design | Kenneth Posner | nominated |
-| 2004 | Outstanding Featured Actress in a Musical | Carole Shelley | nominated |
-| 2004 | Outstanding Featured Actor in a Musical | Joel Grey | nominated |
-| 2004 | Outstanding Costume Design | Susan Hilferty | won |
+| 2004 | Drama Desk Award | Idina Menzel | nominated |
+| 2004 | Drama Desk Award | Kristin Chenoweth | nominated |
+| 2004 | Drama Desk Award | Wicked | won |
+| 2004 | Drama Desk Award | William David Brohn | nominated |
+| 2004 | Drama Desk Award | Winnie Holzman | won |
+| 2004 | Drama Desk Award | Susan Hilferty | won |
+| 2004 | Drama Desk Award | Joe Mantello | won |
+| 2004 | Drama Desk Award | Kenneth Posner | nominated |
+| 2004 | Drama Desk Award | Stephen Schwartz | won |
+| 2004 | Drama Desk Award | Stephen Schwartz | nominated |
+| 2004 | Drama Desk Award | Eugene Lee | won |
+| 2004 | Drama League | Wicked | won |
+| 2004 | Drama League | Wicked | won |
+| 2004 | Outer Critics Circle | Joe Mantello | won |
+| 2004 | Outer Critics Circle | Wayne Cilento | nominated |
+| 2004 | Outer Critics Circle | Wicked | won |
+| 2004 | Outer Critics Circle | Idina Menzel | nominated |
+| 2004 | Outer Critics Circle | Kristin Chenoweth | nominated |
+| 2004 | Outer Critics Circle | Eugene Lee | won |
+| 2004 | Outer Critics Circle | Kenneth Posner | nominated |
+| 2004 | Outer Critics Circle | Carole Shelley | nominated |
+| 2004 | Outer Critics Circle | Joel Grey | nominated |
+| 2004 | Outer Critics Circle | Susan Hilferty | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

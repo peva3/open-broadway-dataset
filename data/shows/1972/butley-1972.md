@@ -291,7 +291,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-11509-1973-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1973
     category: "Outstanding Performance"
     result: "won"
@@ -482,7 +482,7 @@ Awards: 2 wins, 2 nominations.
 | 1973 | Actor (Play) | Alan Bates | won |
 | 1973 | Actor (Featured Role – Play) | Hayward Morse | nominated |
 | 1973 | Play | Butley | nominated |
-| 1973 | Outstanding Performance | Alan Bates | won |
+| 1973 | Drama Desk Award | Alan Bates | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

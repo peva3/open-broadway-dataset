@@ -230,7 +230,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321760-1974-outstanding-new-playwright-00"
-    award: "Outstanding New Playwright"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding New Playwright"
     result: "won"
@@ -245,7 +245,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-sister-my-sister-little-theatre-vault-0000006742"
   - id: "playbill-321760-1974-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -404,8 +404,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1974 | Outstanding New Playwright | Ray Aranha | won |
-| 1974 | Outstanding Performance | Seret Scott | won |
+| 1974 | Drama Desk Award | Ray Aranha | won |
+| 1974 | Drama Desk Award | Seret Scott | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

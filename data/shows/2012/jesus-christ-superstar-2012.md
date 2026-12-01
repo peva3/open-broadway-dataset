@@ -822,7 +822,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-330110-2012-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -837,7 +837,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jesus-christ-superstar-neil-simon-theatre-vault-0000013824"
   - id: "playbill-330110-2012-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -852,7 +852,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jesus-christ-superstar-neil-simon-theatre-vault-0000013824"
   - id: "playbill-330110-2012-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -867,7 +867,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jesus-christ-superstar-neil-simon-theatre-vault-0000013824"
   - id: "playbill-330110-2012-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2012
     category: "Theatre World Award"
     result: "won"
@@ -1159,10 +1159,10 @@ Awards: 1 win, 5 nominations.
 | --- | --- | --- | --- |
 | 2012 | Actor (Featured Role – Musical) | Josh Young | nominated |
 | 2012 | Revival (Musical) | Jesus Christ Superstar | nominated |
-| 2012 | Outstanding Revival of a Musical | Jesus Christ Superstar | nominated |
-| 2012 | Outstanding Sound Design of a Musical | Steve Canyon Kennedy | nominated |
-| 2012 | Distinguished Revival of a Musical | Jesus Christ Superstar | nominated |
-| 2012 | Theatre World Award | Josh Young | won |
+| 2012 | Drama Desk Award | Jesus Christ Superstar | nominated |
+| 2012 | Drama Desk Award | Steve Canyon Kennedy | nominated |
+| 2012 | Drama League | Jesus Christ Superstar | nominated |
+| 2012 | Theatre World Awards | Josh Young | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

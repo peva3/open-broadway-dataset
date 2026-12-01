@@ -195,7 +195,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
   - id: "playbill-321409-1962-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1962
     category: "Theatre World Award"
     result: "won"
@@ -363,7 +363,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1962 | Actress (Featured Role – Play) | Pat Stanly | nominated |
-| 1962 | Theatre World Award | Robert Redford | won |
+| 1962 | Theatre World Awards | Robert Redford | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -825,7 +825,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-324027-1993-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding New Play"
     result: "nominated"
@@ -840,7 +840,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
   - id: "playbill-324027-1993-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -855,7 +855,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
   - id: "playbill-324027-1993-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -870,7 +870,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
   - id: "playbill-324027-1993-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -885,7 +885,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
   - id: "playbill-324027-1993-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -900,7 +900,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
   - id: "playbill-324027-1993-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Director of a Play"
     result: "won"
@@ -915,7 +915,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
   - id: "playbill-324027-1993-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -930,7 +930,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
   - id: "playbill-324027-1993-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -945,7 +945,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
   - id: "playbill-324027-1993-outstanding-actress-in-a-play-02"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -960,7 +960,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
   - id: "playbill-324027-1993-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -1196,16 +1196,16 @@ Awards: 7 wins, 8 nominations.
 | 1993 | Costume Designer | Jane Greenwood | nominated |
 | 1993 | Director (Play) | Daniel Sullivan | nominated |
 | 1993 | Play | The Sisters Rosensweig | nominated |
-| 1993 | Outstanding New Play | Wendy Wasserstein | nominated |
-| 1993 | Outstanding Director of a Play | Daniel Sullivan | nominated |
-| 1993 | Outstanding Actress in a Play | Jane Alexander | won |
-| 1993 | Outstanding Featured Actor in a Play | Robert Klein | nominated |
-| 1993 | Outstanding Featured Actress in a Play | Madeline Kahn | won |
-| 1993 | Outstanding Director of a Play | Daniel Sullivan | won |
-| 1993 | Outstanding New Broadway Play | The Sisters Rosensweig | won |
-| 1993 | Outstanding Actress in a Play | Jane Alexander | nominated |
-| 1993 | Outstanding Actress in a Play | Madeline Kahn | won |
-| 1993 | Outstanding Actor in a Play | Robert Klein | won |
+| 1993 | Drama Desk Award | Wendy Wasserstein | nominated |
+| 1993 | Drama Desk Award | Daniel Sullivan | nominated |
+| 1993 | Drama Desk Award | Jane Alexander | won |
+| 1993 | Drama Desk Award | Robert Klein | nominated |
+| 1993 | Drama Desk Award | Madeline Kahn | won |
+| 1993 | Outer Critics Circle | Daniel Sullivan | won |
+| 1993 | Outer Critics Circle | The Sisters Rosensweig | won |
+| 1993 | Outer Critics Circle | Jane Alexander | nominated |
+| 1993 | Outer Critics Circle | Madeline Kahn | won |
+| 1993 | Outer Critics Circle | Robert Klein | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

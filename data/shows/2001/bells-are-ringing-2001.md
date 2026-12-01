@@ -871,7 +871,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-3469-2001-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -886,7 +886,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bells-are-ringing-plymouth-theatre-vault-0000009550"
   - id: "playbill-3469-2001-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -901,7 +901,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bells-are-ringing-plymouth-theatre-vault-0000009550"
   - id: "playbill-3469-2001-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1217,9 +1217,9 @@ Awards: 0 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 2001 | Actress (Musical) | Faith Prince | nominated |
 | 2001 | Revival (Musical) | Bells Are Ringing | nominated |
-| 2001 | Outstanding Revival of a Musical | Bells Are Ringing | nominated |
-| 2001 | Outstanding Revival of a Musical | Bells Are Ringing | nominated |
-| 2001 | Outstanding Actress in a Musical | Faith Prince | nominated |
+| 2001 | Drama Desk Award | Bells Are Ringing | nominated |
+| 2001 | Outer Critics Circle | Bells Are Ringing | nominated |
+| 2001 | Outer Critics Circle | Faith Prince | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

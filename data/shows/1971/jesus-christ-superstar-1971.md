@@ -1066,7 +1066,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-5322-1972-most-promising-composer-00"
-    award: "Most Promising Composer"
+    award: "Drama Desk Award"
     year: 1972
     category: "Most Promising Composer"
     result: "won"
@@ -1081,7 +1081,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jesus-christ-superstar-mark-hellinger-theatre-vault-0000005794"
   - id: "playbill-5322-1972-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1972
     category: "Theatre World Award"
     result: "won"
@@ -1420,8 +1420,8 @@ Awards: 2 wins, 5 nominations.
 | 1972 | Lighting Designer | Jules Fisher | nominated |
 | 1972 | Original Musical Score | Jesus Christ Superstar | nominated |
 | 1972 | Scenic Designer | Robin Wagner | nominated |
-| 1972 | Most Promising Composer | Andrew Lloyd Webber | won |
-| 1972 | Theatre World Award | Ben Vereen | won |
+| 1972 | Drama Desk Award | Andrew Lloyd Webber | won |
+| 1972 | Theatre World Awards | Ben Vereen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

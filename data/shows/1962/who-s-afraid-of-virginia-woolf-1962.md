@@ -352,7 +352,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
   - id: "playbill-323071-1963-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1963
     category: "Best Play"
     result: "won"
@@ -367,7 +367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-billy-rose-theatre-vault-0000002773"
   - id: "playbill-323071-1963-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1963
     category: "Special Award"
     result: "won"
@@ -382,7 +382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-billy-rose-theatre-vault-0000002773"
   - id: "playbill-323071-1963-special-award-01"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1963
     category: "Special Award"
     result: "won"
@@ -397,7 +397,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-billy-rose-theatre-vault-0000002773"
   - id: "playbill-323071-1963-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1963
     category: "Theatre World Award"
     result: "won"
@@ -587,10 +587,10 @@ Awards: 9 wins, 1 nomination.
 | 1963 | Director (Play) | Alan Schneider | won |
 | 1963 | Play | Who's Afraid of Virginia Woolf? | won |
 | 1963 | Producer (Play) | Richard Barr and Clinton Wilder, Theatre 1963 | won |
-| 1963 | Best Play | Edward Albee | won |
-| 1963 | Special Award | Edward Albee | won |
-| 1963 | Special Award | Alan Schneider | won |
-| 1963 | Theatre World Award | Melinda Dillon | won |
+| 1963 | New York Drama Critics' Circle | Edward Albee | won |
+| 1963 | Outer Critics Circle | Edward Albee | won |
+| 1963 | Outer Critics Circle | Alan Schneider | won |
+| 1963 | Theatre World Awards | Melinda Dillon | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

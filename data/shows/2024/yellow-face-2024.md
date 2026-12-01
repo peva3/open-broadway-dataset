@@ -332,7 +332,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-yellowface-2024-09-15-2025-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -347,7 +347,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/yellow-face-broadway-todd-haimes-theatre-2024"
   - id: "playbill-pb-yellowface-2024-09-15-2025-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -362,7 +362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/yellow-face-broadway-todd-haimes-theatre-2024"
   - id: "playbill-pb-yellowface-2024-09-15-2025-outstanding-revival-of-a-play-02"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/yellow-face-broadway-todd-haimes-theatre-2024"
   - id: "playbill-pb-yellowface-2024-09-15-2025-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "won"
@@ -574,10 +574,10 @@ Awards: 2 wins, 5 nominations.
 | 2025 | Best Revival of a Play | Yellow Face | nominated |
 | 2025 | Best Performance by an Actor in a Leading Role in a Play | Daniel Dae Kim | nominated |
 | 2025 | Best Performance by an Actor in a Featured Role in a Play | Francis Jue | won |
-| 2025 | Outstanding Revival of a Play | Yellow Face | nominated |
-| 2025 | Outstanding Revival of a Play | Yellow Face | nominated |
-| 2025 | Outstanding Revival of a Play | Yellow Face | nominated |
-| 2025 | Outstanding Featured Performer in a Broadway Play | Francis Jue | won |
+| 2025 | Drama Desk Award | Yellow Face | nominated |
+| 2025 | Drama League | Yellow Face | nominated |
+| 2025 | Outer Critics Circle | Yellow Face | nominated |
+| 2025 | Outer Critics Circle | Francis Jue | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

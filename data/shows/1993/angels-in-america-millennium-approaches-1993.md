@@ -650,7 +650,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-311782-1993-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -665,7 +665,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1993-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -680,7 +680,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1993-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding New Play"
     result: "won"
@@ -695,7 +695,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1993-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -710,7 +710,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1993-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Director of a Play"
     result: "won"
@@ -725,7 +725,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1993-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -740,7 +740,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1993-outstanding-featured-actor-in-a-play-02"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -755,7 +755,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1993-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -770,7 +770,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1993-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -785,7 +785,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1993-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1993
     category: "Best Play"
     result: "won"
@@ -800,7 +800,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1994-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -815,7 +815,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1994-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Debut Performance"
     result: "won"
@@ -830,7 +830,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1993-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1993
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -845,7 +845,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1993-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1993
     category: "Theatre World Award"
     result: "won"
@@ -860,7 +860,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
   - id: "playbill-311782-1993-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1993
     category: "Theatre World Award"
     result: "won"
@@ -1097,21 +1097,21 @@ Awards: 15 wins, 9 nominations.
 | 1993 | Lighting Designer | Jules Fisher | nominated |
 | 1993 | Play | Angels in America: Millennium Approaches | won |
 | 1993 | Scenic Designer | Robin Wagner | nominated |
-| 1993 | Outstanding Featured Actor in a Play | David Marshall Grant | nominated |
-| 1993 | Outstanding Lighting Design | Jules Fisher | nominated |
-| 1993 | Outstanding New Play | Tony Kushner | won |
-| 1993 | Outstanding Actor in a Play | Ron Leibman | won |
-| 1993 | Outstanding Director of a Play | George C. Wolfe | won |
-| 1993 | Outstanding Featured Actor in a Play | Joe Mantello | won |
-| 1993 | Outstanding Featured Actor in a Play | Stephen Spinella | won |
-| 1993 | Outstanding Featured Actress in a Play | Kathleen Chalfant | nominated |
-| 1993 | Outstanding Featured Actress in a Play | Marcia Gay Harden | nominated |
-| 1993 | Best Play | Tony Kushner | won |
-| 1994 | Outstanding New Broadway Play | Angels in America: Millennium Approaches | won |
-| 1994 | Outstanding Debut Performance | Jeffrey Wright | won |
-| 1993 | Pulitzer Prize for Drama | Tony Kushner | won |
-| 1993 | Theatre World Award | Stephen Spinella | won |
-| 1993 | Theatre World Award | Marcia Gay Harden | won |
+| 1993 | Drama Desk Award | David Marshall Grant | nominated |
+| 1993 | Drama Desk Award | Jules Fisher | nominated |
+| 1993 | Drama Desk Award | Tony Kushner | won |
+| 1993 | Drama Desk Award | Ron Leibman | won |
+| 1993 | Drama Desk Award | George C. Wolfe | won |
+| 1993 | Drama Desk Award | Joe Mantello | won |
+| 1993 | Drama Desk Award | Stephen Spinella | won |
+| 1993 | Drama Desk Award | Kathleen Chalfant | nominated |
+| 1993 | Drama Desk Award | Marcia Gay Harden | nominated |
+| 1993 | New York Drama Critics' Circle | Tony Kushner | won |
+| 1994 | Outer Critics Circle | Angels in America: Millennium Approaches | won |
+| 1994 | Outer Critics Circle | Jeffrey Wright | won |
+| 1993 | Pulitzer Prize | Tony Kushner | won |
+| 1993 | Theatre World Awards | Stephen Spinella | won |
+| 1993 | Theatre World Awards | Marcia Gay Harden | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

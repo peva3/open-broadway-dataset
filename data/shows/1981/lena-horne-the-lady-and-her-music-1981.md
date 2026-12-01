@@ -276,7 +276,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2877-1981-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Musical"
     result: "nominated"
@@ -291,7 +291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lena-horne-the-lady-and-her-music-nederlander-theatre-vault-0000002722"
   - id: "playbill-2877-1981-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -306,7 +306,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lena-horne-the-lady-and-her-music-nederlander-theatre-vault-0000002722"
   - id: "playbill-2877-1981-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -321,7 +321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lena-horne-the-lady-and-her-music-nederlander-theatre-vault-0000002722"
   - id: "playbill-2877-1981-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -336,7 +336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lena-horne-the-lady-and-her-music-nederlander-theatre-vault-0000002722"
   - id: "playbill-2877-1981-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1981
     category: "Special Citation"
     result: "won"
@@ -525,11 +525,11 @@ Awards: 2 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1981 | Outstanding Musical | Lena Horne: The Lady and Her Music | nominated |
-| 1981 | Outstanding Lighting Design | Thomas R. Skelton | nominated |
-| 1981 | Outstanding Director of a Musical | Arthur Faria | nominated |
-| 1981 | Outstanding Actress in a Musical | Lena Horne | won |
-| 1981 | Special Citation | Lena Horne | won |
+| 1981 | Drama Desk Award | Lena Horne: The Lady and Her Music | nominated |
+| 1981 | Drama Desk Award | Thomas R. Skelton | nominated |
+| 1981 | Drama Desk Award | Arthur Faria | nominated |
+| 1981 | Drama Desk Award | Lena Horne | won |
+| 1981 | New York Drama Critics' Circle | Lena Horne | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

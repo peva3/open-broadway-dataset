@@ -353,7 +353,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
   - id: "playbill-333096-2020-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -368,7 +368,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020"
   - id: "playbill-333096-2020-outstanding-production-of-a-play-01"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -383,7 +383,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020"
   - id: "playbill-333096-2020-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -398,7 +398,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020"
   - id: "playbill-333096-2020-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -583,10 +583,10 @@ Awards: 0 wins, 8 nominations.
 | 2020 | Best Performance by an Actor in a Leading Role in a Play | Jake Gyllenhaal | nominated |
 | 2020 | Best Performance by an Actor in a Leading Role in a Play | Tom Sturridge | nominated |
 | 2020 | Best Sound Design of a Play | Daniel Kluger | nominated |
-| 2020 | Outstanding Production of a Play | Simon Stephens | nominated |
-| 2020 | Outstanding Production of a Play | Nick Payne | nominated |
-| 2020 | Distinguished Performance | Jake Gyllenhaal | nominated |
-| 2020 | Distinguished Performance | Tom Sturridge | nominated |
+| 2020 | Drama League | Simon Stephens | nominated |
+| 2020 | Drama League | Nick Payne | nominated |
+| 2020 | Drama League | Jake Gyllenhaal | nominated |
+| 2020 | Drama League | Tom Sturridge | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

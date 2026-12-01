@@ -666,7 +666,7 @@ synopsis:
   url: "https://playbill.com/production/the-three-musketeers-broadway-theatre-vault-0000012261"
 awards:
   - id: "playbill-7539-1985-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -936,7 +936,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1985 | Outstanding Featured Actress in a Musical | Marianne Tatum | nominated |
+| 1985 | Drama Desk Award | Marianne Tatum | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

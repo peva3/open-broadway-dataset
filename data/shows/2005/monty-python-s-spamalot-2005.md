@@ -2382,7 +2382,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-7285-2005-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2397,7 +2397,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2412,7 +2412,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Musical"
     result: "won"
@@ -2427,7 +2427,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2442,7 +2442,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2457,7 +2457,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2472,7 +2472,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -2487,7 +2487,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -2502,7 +2502,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -2517,7 +2517,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Costume Design"
     result: "won"
@@ -2532,7 +2532,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2547,7 +2547,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Lyrics"
     result: "won"
@@ -2562,7 +2562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-actor-in-a-musical-02"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2577,7 +2577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2592,7 +2592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Costume Design"
     result: "won"
@@ -2607,7 +2607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Set Design"
     result: "nominated"
@@ -2622,7 +2622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2637,7 +2637,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -2652,7 +2652,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -2667,7 +2667,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -2682,7 +2682,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
   - id: "playbill-7285-2005-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2005
     category: "Theatre World Award"
     result: "won"
@@ -3086,27 +3086,27 @@ Awards: 11 wins, 24 nominations.
 | 2005 | Orchestrations | Larry Hochman | nominated |
 | 2005 | Original Musical Score | Monty Python’s Spamalot | nominated |
 | 2005 | Scenic Design (Musical) | Tim Hatley | nominated |
-| 2005 | Outstanding Featured Actor in a Musical | Michael McGrath | nominated |
-| 2005 | Outstanding Featured Actor in a Musical | Christian Borle | nominated |
-| 2005 | Outstanding Musical | Spamalot | won |
-| 2005 | Outstanding Actor in a Musical | Hank Azaria | nominated |
-| 2005 | Outstanding Director of a Musical | Mike Nichols | nominated |
-| 2005 | Outstanding Choreography | Casey Nicholaw | nominated |
-| 2005 | Outstanding Set Design for a Musical | Tim Hatley | nominated |
-| 2005 | Outstanding Book of a Musical | Eric Idle | nominated |
-| 2005 | Outstanding Orchestrations | Larry Hochman | nominated |
-| 2005 | Outstanding Costume Design | Tim Hatley | won |
-| 2005 | Outstanding Actor in a Musical | David Hyde Pierce | nominated |
-| 2005 | Outstanding Lyrics | Eric Idle | won |
-| 2005 | Outstanding Actor in a Musical | Tim Curry | nominated |
-| 2005 | Outstanding Lighting Design | Hugh Vanstone | nominated |
-| 2005 | Outstanding Costume Design | Tim Hatley | won |
-| 2005 | Outstanding Set Design | Tim Hatley | nominated |
-| 2005 | Outstanding Choreography | Casey Nicholaw | nominated |
-| 2005 | Outstanding Director of a Musical | Mike Nichols | won |
-| 2005 | Outstanding Featured Actress in a Musical | Sara Ramirez | won |
-| 2005 | Outstanding New Broadway Musical | Spamalot | won |
-| 2005 | Theatre World Award | Hank Azaria | won |
+| 2005 | Drama Desk Award | Michael McGrath | nominated |
+| 2005 | Drama Desk Award | Christian Borle | nominated |
+| 2005 | Drama Desk Award | Spamalot | won |
+| 2005 | Drama Desk Award | Hank Azaria | nominated |
+| 2005 | Drama Desk Award | Mike Nichols | nominated |
+| 2005 | Drama Desk Award | Casey Nicholaw | nominated |
+| 2005 | Drama Desk Award | Tim Hatley | nominated |
+| 2005 | Drama Desk Award | Eric Idle | nominated |
+| 2005 | Drama Desk Award | Larry Hochman | nominated |
+| 2005 | Drama Desk Award | Tim Hatley | won |
+| 2005 | Drama Desk Award | David Hyde Pierce | nominated |
+| 2005 | Drama Desk Award | Eric Idle | won |
+| 2005 | Outer Critics Circle | Tim Curry | nominated |
+| 2005 | Outer Critics Circle | Hugh Vanstone | nominated |
+| 2005 | Outer Critics Circle | Tim Hatley | won |
+| 2005 | Outer Critics Circle | Tim Hatley | nominated |
+| 2005 | Outer Critics Circle | Casey Nicholaw | nominated |
+| 2005 | Outer Critics Circle | Mike Nichols | won |
+| 2005 | Outer Critics Circle | Sara Ramirez | won |
+| 2005 | Outer Critics Circle | Spamalot | won |
+| 2005 | Theatre World Awards | Hank Azaria | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -316,7 +316,7 @@ synopsis:
   url: "https://playbill.com/production/living-on-love-longacre-theatre-vault-0000014097"
 awards:
   - id: "playbill-331159-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -331,7 +331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/living-on-love-longacre-theatre-vault-0000014097"
   - id: "playbill-331159-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -526,8 +526,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2015 | Distinguished Performance | Douglas Sills | nominated |
-| 2015 | Distinguished Performance | Renée Fleming | nominated |
+| 2015 | Drama League | Douglas Sills | nominated |
+| 2015 | Drama League | Renée Fleming | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

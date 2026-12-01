@@ -779,7 +779,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-7460-2004-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -794,7 +794,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/taboo-plymouth-theatre-vault-0000009546"
   - id: "playbill-7460-2004-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -809,7 +809,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/taboo-plymouth-theatre-vault-0000009546"
   - id: "playbill-7460-2004-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -824,7 +824,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/taboo-plymouth-theatre-vault-0000009546"
   - id: "playbill-7460-2004-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Music"
     result: "nominated"
@@ -839,7 +839,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/taboo-plymouth-theatre-vault-0000009546"
   - id: "playbill-7460-2004-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -854,7 +854,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/taboo-plymouth-theatre-vault-0000009546"
   - id: "playbill-7460-2004-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -869,7 +869,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/taboo-plymouth-theatre-vault-0000009546"
   - id: "playbill-7460-2004-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -884,7 +884,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/taboo-plymouth-theatre-vault-0000009546"
   - id: "playbill-7460-2004-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -899,7 +899,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/taboo-plymouth-theatre-vault-0000009546"
   - id: "playbill-7460-2004-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -914,7 +914,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/taboo-plymouth-theatre-vault-0000009546"
   - id: "playbill-7460-2004-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2004
     category: "Theatre World Award"
     result: "won"
@@ -1231,16 +1231,16 @@ Awards: 2 wins, 12 nominations.
 | 2004 | Actor (Featured Role – Musical) | Raul Esparza | nominated |
 | 2004 | Costume Designer | Mike Nicholls and Bobby Pearce | nominated |
 | 2004 | Original Musical Score | Taboo | nominated |
-| 2004 | Outstanding Featured Actor in a Musical | Jeffrey Carlson | nominated |
-| 2004 | Outstanding Actor in a Musical | Euan Morton | nominated |
-| 2004 | Outstanding Lyrics | Boy George | nominated |
-| 2004 | Outstanding Music | Boy George | nominated |
-| 2004 | Outstanding Featured Actor in a Musical | Raúl Esparza | won |
-| 2004 | Distinguished Production of a Musical | Taboo | nominated |
-| 2004 | Outstanding Costume Design | Bobby Pearce | nominated |
-| 2004 | Outstanding Costume Design | Mike Nicholls | nominated |
-| 2004 | Outstanding Actor in a Musical | Euan Morton | nominated |
-| 2004 | Theatre World Award | Euan Morton | won |
+| 2004 | Drama Desk Award | Jeffrey Carlson | nominated |
+| 2004 | Drama Desk Award | Euan Morton | nominated |
+| 2004 | Drama Desk Award | Boy George | nominated |
+| 2004 | Drama Desk Award | Boy George | nominated |
+| 2004 | Drama Desk Award | Raúl Esparza | won |
+| 2004 | Drama League | Taboo | nominated |
+| 2004 | Outer Critics Circle | Bobby Pearce | nominated |
+| 2004 | Outer Critics Circle | Mike Nicholls | nominated |
+| 2004 | Outer Critics Circle | Euan Morton | nominated |
+| 2004 | Theatre World Awards | Euan Morton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

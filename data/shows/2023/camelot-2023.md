@@ -753,7 +753,7 @@ synopsis:
   url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
 awards:
   - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-fight-choreography-00"
-    award: "Outstanding Fight Choreography"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Fight Choreography"
     result: "won"
@@ -768,7 +768,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
   - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -783,7 +783,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
   - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Scenic Design of a Musical"
     result: "nominated"
@@ -798,7 +798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
   - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -813,7 +813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
   - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -828,7 +828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
   - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -843,7 +843,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
   - id: "playbill-pb-camelot-2023-03-12-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -1110,13 +1110,13 @@ Awards: 1 win, 6 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2023 | Outstanding Fight Choreography | B. H. Barry | won |
-| 2023 | Outstanding Costume Design of a Musical | Jennifer Moeller | nominated |
-| 2023 | Outstanding Scenic Design of a Musical | Michael Yeargan | nominated |
-| 2023 | Outstanding Lead Performance in a Musical | Andrew Burnap | nominated |
-| 2023 | Outstanding Revival of a Musical | Camelot | nominated |
-| 2023 | Outstanding Direction of a Musical | Bartlett Sher | nominated |
-| 2023 | Distinguished Performance | Phillipa Soo | nominated |
+| 2023 | Drama Desk Award | B. H. Barry | won |
+| 2023 | Drama Desk Award | Jennifer Moeller | nominated |
+| 2023 | Drama Desk Award | Michael Yeargan | nominated |
+| 2023 | Drama Desk Award | Andrew Burnap | nominated |
+| 2023 | Drama League | Camelot | nominated |
+| 2023 | Drama League | Bartlett Sher | nominated |
+| 2023 | Drama League | Phillipa Soo | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

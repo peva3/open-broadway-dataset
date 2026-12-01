@@ -316,7 +316,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-4295-1984-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -331,7 +331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doonesbury-biltmore-theatre-vault-0000001530"
   - id: "playbill-4295-1984-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -346,7 +346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doonesbury-biltmore-theatre-vault-0000001530"
   - id: "playbill-4295-1984-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -361,7 +361,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doonesbury-biltmore-theatre-vault-0000001530"
   - id: "playbill-4295-1984-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -376,7 +376,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doonesbury-biltmore-theatre-vault-0000001530"
   - id: "playbill-4295-1984-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1984
     category: "Theatre World Award"
     result: "won"
@@ -585,11 +585,11 @@ Awards: 1 win, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1984 | Outstanding Lyrics | Garry Trudeau | nominated |
-| 1984 | Outstanding Featured Actress in a Musical | Laura Dean | nominated |
-| 1984 | Outstanding Book of a Musical | Garry Trudeau | nominated |
-| 1984 | Outstanding Director of a Musical | Jacques Levy | nominated |
-| 1984 | Theatre World Award | Laura Dean | won |
+| 1984 | Drama Desk Award | Garry Trudeau | nominated |
+| 1984 | Drama Desk Award | Laura Dean | nominated |
+| 1984 | Drama Desk Award | Garry Trudeau | nominated |
+| 1984 | Drama Desk Award | Jacques Levy | nominated |
+| 1984 | Theatre World Awards | Laura Dean | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

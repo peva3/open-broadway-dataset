@@ -816,7 +816,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-3062-2001-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -831,7 +831,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
   - id: "playbill-3062-2001-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -846,7 +846,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
   - id: "playbill-3062-2001-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -861,7 +861,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
   - id: "playbill-3062-2001-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -876,7 +876,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
   - id: "playbill-3062-2001-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2001
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -891,7 +891,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
   - id: "playbill-3062-2001-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Set Design"
     result: "nominated"
@@ -906,7 +906,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
   - id: "playbill-3062-2001-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -921,7 +921,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
   - id: "playbill-3062-2001-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2001
     category: "Theatre World Award"
     result: "won"
@@ -1252,14 +1252,14 @@ Awards: 1 win, 9 nominations.
 | --- | --- | --- | --- |
 | 2001 | Lighting Designer | Kenneth Posner | nominated |
 | 2001 | Scenic Designer | Heidi Ettinger | nominated |
-| 2001 | Outstanding Set Design for a Musical | Heidi Ettinger | nominated |
-| 2001 | Outstanding Orchestrations | Michael Starobin | nominated |
-| 2001 | Outstanding Lighting Design | Kenneth Posner | nominated |
-| 2001 | Outstanding Costume Design | Anthony Powell | nominated |
-| 2001 | Distinguished Production of a Musical | The Adventures of Tom Sawyer | nominated |
-| 2001 | Outstanding Set Design | Heidi Ettinger | nominated |
-| 2001 | Outstanding Lighting Design | Kenneth Posner | nominated |
-| 2001 | Theatre World Award | Joshua Park | won |
+| 2001 | Drama Desk Award | Heidi Ettinger | nominated |
+| 2001 | Drama Desk Award | Michael Starobin | nominated |
+| 2001 | Drama Desk Award | Kenneth Posner | nominated |
+| 2001 | Drama Desk Award | Anthony Powell | nominated |
+| 2001 | Drama League | The Adventures of Tom Sawyer | nominated |
+| 2001 | Outer Critics Circle | Heidi Ettinger | nominated |
+| 2001 | Outer Critics Circle | Kenneth Posner | nominated |
+| 2001 | Theatre World Awards | Joshua Park | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

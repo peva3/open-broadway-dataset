@@ -287,7 +287,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-323715-1980-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Set Design"
     result: "won"
@@ -302,7 +302,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
   - id: "playbill-323715-1980-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -317,7 +317,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
   - id: "playbill-323715-1980-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -332,7 +332,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
   - id: "playbill-323715-1980-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding New Play"
     result: "nominated"
@@ -347,7 +347,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
   - id: "playbill-323715-1980-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Lighting Design"
     result: "won"
@@ -362,7 +362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
   - id: "playbill-323715-1979-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
   - id: "playbill-323715-1979-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding New Play"
     result: "nominated"
@@ -392,7 +392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
   - id: "playbill-323715-1979-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Set Design"
     result: "won"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
   - id: "playbill-323715-1980-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1980
     category: "Best Play"
     result: "won"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
   - id: "playbill-323715-1980-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding Set Design"
     result: "won"
@@ -437,7 +437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
   - id: "playbill-323715-1980-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1980
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -622,17 +622,17 @@ Awards: 7 wins, 9 nominations.
 | 1980 | Lighting Designer | Dennis Parichy | nominated |
 | 1980 | Play | Talley's Folly | nominated |
 | 1980 | Scenic Designer | John Lee Beatty | won |
-| 1980 | Outstanding Set Design | John Lee Beatty | won |
-| 1980 | Outstanding Director of a Play | Marshall W. Mason | nominated |
-| 1980 | Outstanding Actor in a Play | Judd Hirsch | nominated |
-| 1980 | Outstanding New Play | Talley's Folly | nominated |
-| 1980 | Outstanding Lighting Design | Dennis Parichy | won |
-| 1979 | Outstanding Actor in a Play | Judd Hirsch | nominated |
-| 1979 | Outstanding New Play | Talley's Folly | nominated |
-| 1979 | Outstanding Set Design | John Lee Beatty | won |
-| 1980 | Best Play | Lanford Wilson | won |
-| 1980 | Outstanding Set Design | John Lee Beatty | won |
-| 1980 | Pulitzer Prize for Drama | Lanford Wilson | won |
+| 1980 | Drama Desk Award | John Lee Beatty | won |
+| 1980 | Drama Desk Award | Marshall W. Mason | nominated |
+| 1980 | Drama Desk Award | Judd Hirsch | nominated |
+| 1980 | Drama Desk Award | Talley's Folly | nominated |
+| 1980 | Drama Desk Award | Dennis Parichy | won |
+| 1979 | Drama Desk Award | Judd Hirsch | nominated |
+| 1979 | Drama Desk Award | Talley's Folly | nominated |
+| 1979 | Drama Desk Award | John Lee Beatty | won |
+| 1980 | New York Drama Critics' Circle | Lanford Wilson | won |
+| 1980 | Outer Critics Circle | John Lee Beatty | won |
+| 1980 | Pulitzer Prize | Lanford Wilson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -511,7 +511,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311690-2003-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -766,7 +766,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2003 | Outstanding Lyrics | Craig Carnelia | nominated |
+| 2003 | Drama Desk Award | Craig Carnelia | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

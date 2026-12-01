@@ -361,7 +361,7 @@ synopsis:
   url: "https://playbill.com/production/the-lifespan-of-a-factstudio-54-2018-2019"
 awards:
   - id: "playbill-332736-2019-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 2019
     category: "John Gassner Award"
     result: "won"
@@ -376,7 +376,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lifespan-of-a-factstudio-54-2018-2019"
   - id: "playbill-332736-2019-john-gassner-award-01"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 2019
     category: "John Gassner Award"
     result: "won"
@@ -391,7 +391,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lifespan-of-a-factstudio-54-2018-2019"
   - id: "playbill-332736-2019-john-gassner-award-02"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 2019
     category: "John Gassner Award"
     result: "won"
@@ -577,9 +577,9 @@ Awards: 3 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2019 | John Gassner Award | Jeremy Kareken | won |
-| 2019 | John Gassner Award | David Murrell | won |
-| 2019 | John Gassner Award | Gordon Farrell | won |
+| 2019 | Outer Critics Circle | Jeremy Kareken | won |
+| 2019 | Outer Critics Circle | David Murrell | won |
+| 2019 | Outer Critics Circle | Gordon Farrell | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

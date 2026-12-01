@@ -362,7 +362,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-311895-2009-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/reasons-to-be-pretty-lyceum-theatre-vault-0000007080"
   - id: "playbill-311895-2009-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -392,7 +392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/reasons-to-be-pretty-lyceum-theatre-vault-0000007080"
   - id: "playbill-311895-2009-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Play"
     result: "nominated"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/reasons-to-be-pretty-lyceum-theatre-vault-0000007080"
   - id: "playbill-311895-2009-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/reasons-to-be-pretty-lyceum-theatre-vault-0000007080"
   - id: "playbill-311895-2009-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -437,7 +437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/reasons-to-be-pretty-lyceum-theatre-vault-0000007080"
   - id: "playbill-311895-2009-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2009
     category: "Theatre World Award"
     result: "won"
@@ -642,12 +642,12 @@ Awards: 1 win, 7 nominations.
 | --- | --- | --- | --- |
 | 2009 | Actress (Featured Role – Play) | Marin Ireland | nominated |
 | 2009 | Play | Reasons to Be Pretty | nominated |
-| 2009 | Outstanding Director of a Play | Terry Kinney | nominated |
-| 2009 | Outstanding Actor in a Play | Thomas Sadoski | nominated |
-| 2009 | Outstanding Play | Neil LaBute | nominated |
-| 2009 | Outstanding Actor in a Play | Thomas Sadoski | nominated |
-| 2009 | Outstanding New Broadway Play | Reasons to Be Pretty | nominated |
-| 2009 | Theatre World Award | Marin Ireland | won |
+| 2009 | Drama Desk Award | Terry Kinney | nominated |
+| 2009 | Drama Desk Award | Thomas Sadoski | nominated |
+| 2009 | Drama Desk Award | Neil LaBute | nominated |
+| 2009 | Outer Critics Circle | Thomas Sadoski | nominated |
+| 2009 | Outer Critics Circle | Reasons to Be Pretty | nominated |
+| 2009 | Theatre World Awards | Marin Ireland | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

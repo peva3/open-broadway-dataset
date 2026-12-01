@@ -625,7 +625,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
   - id: "playbill-6793-1970-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -640,7 +640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-broadway-theatre-vault-0000012271"
   - id: "playbill-6793-1970-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -655,7 +655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purlie-broadway-theatre-vault-0000012271"
   - id: "playbill-6793-1970-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1970
     category: "Theatre World Award"
     result: "won"
@@ -906,9 +906,9 @@ Awards: 5 wins, 3 nominations.
 | 1970 | Choreographer | Louis Johnson | nominated |
 | 1970 | Director (Musical) | Philip Rose | nominated |
 | 1970 | Musical | Purlie | nominated |
-| 1970 | Outstanding Performance | Cleavon Little | won |
-| 1970 | Outstanding Performance | Melba Moore | won |
-| 1970 | Theatre World Award | Melba Moore | won |
+| 1970 | Drama Desk Award | Cleavon Little | won |
+| 1970 | Drama Desk Award | Melba Moore | won |
+| 1970 | Theatre World Awards | Melba Moore | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

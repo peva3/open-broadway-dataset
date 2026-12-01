@@ -298,7 +298,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-331964-2018-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -313,7 +313,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-children-samuel-j-friedman-theatre-2017-2018"
   - id: "playbill-331964-2018-outstanding-new-broadway-play-01"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -513,8 +513,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2018 | Outstanding New Broadway Play | Manhattan Theatre Club | nominated |
-| 2018 | Outstanding New Broadway Play | Lucy Kirkwood | nominated |
+| 2018 | Outer Critics Circle | Manhattan Theatre Club | nominated |
+| 2018 | Outer Critics Circle | Lucy Kirkwood | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

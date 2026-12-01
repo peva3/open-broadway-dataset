@@ -477,7 +477,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-outstanding-adaptation-00"
-    award: "Outstanding Adaptation"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Adaptation"
     result: "won"
@@ -492,7 +492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
   - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -507,7 +507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
   - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
   - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -537,7 +537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
   - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -552,7 +552,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
   - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -567,7 +567,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
   - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -582,7 +582,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
   - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2024
     category: "Theatre World Award"
     result: "won"
@@ -793,14 +793,14 @@ Awards: 3 wins, 10 nominations.
 | 2024 | Best Scenic Design of a Play | dots | nominated |
 | 2024 | Best Costume Design of a Play | David Zinn | nominated |
 | 2024 | Best Lighting Design of a Play | Isabella Byrd | nominated |
-| 2024 | Outstanding Adaptation | Amy Herzog | won |
-| 2024 | Outstanding Revival of a Play | An Enemy of the People | nominated |
-| 2024 | Outstanding Direction of a Play | Sam Gold | nominated |
-| 2024 | Distinguished Performance | Caleb Eberhardt | nominated |
-| 2024 | Distinguished Performance | Jeremy Strong | nominated |
-| 2024 | Outstanding Revival of a Play | An Enemy of the People | nominated |
-| 2024 | Outstanding Lead Performer in a Broadway Play | Jeremy Strong | nominated |
-| 2024 | Theatre World Award | Michael Imperioli | won |
+| 2024 | Drama Desk Award | Amy Herzog | won |
+| 2024 | Drama League | An Enemy of the People | nominated |
+| 2024 | Drama League | Sam Gold | nominated |
+| 2024 | Drama League | Caleb Eberhardt | nominated |
+| 2024 | Drama League | Jeremy Strong | nominated |
+| 2024 | Outer Critics Circle | An Enemy of the People | nominated |
+| 2024 | Outer Critics Circle | Jeremy Strong | nominated |
+| 2024 | Theatre World Awards | Michael Imperioli | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

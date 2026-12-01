@@ -801,7 +801,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-herelieslove-2023-06-18-2024-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -816,7 +816,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/here-lies-love-broadway-broadway-theatre-2023"
   - id: "playbill-pb-herelieslove-2023-06-18-2024-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -831,7 +831,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/here-lies-love-broadway-broadway-theatre-2023"
   - id: "playbill-pb-herelieslove-2023-06-18-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -846,7 +846,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/here-lies-love-broadway-broadway-theatre-2023"
   - id: "playbill-pb-herelieslove-2023-06-18-2024-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -861,7 +861,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/here-lies-love-broadway-broadway-theatre-2023"
   - id: "playbill-pb-herelieslove-2023-06-18-2024-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -876,7 +876,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/here-lies-love-broadway-broadway-theatre-2023"
   - id: "playbill-pb-herelieslove-2023-06-18-2024-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -891,7 +891,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/here-lies-love-broadway-broadway-theatre-2023"
   - id: "playbill-pb-herelieslove-2023-06-18-2024-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -906,7 +906,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/here-lies-love-broadway-broadway-theatre-2023"
   - id: "playbill-pb-herelieslove-2023-06-18-2024-outstanding-sound-design-01"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1161,14 +1161,14 @@ Awards: 0 wins, 12 nominations.
 | 2024 | Best Scenic Design of a Musical | David Korins | nominated |
 | 2024 | Best Sound Design of a Musical | M.L. Dogg and Cody Spencer | nominated |
 | 2024 | Best Choreography | Annie-B Parson | nominated |
-| 2024 | Outstanding Revival of a Musical | Here Lies Love | nominated |
-| 2024 | Outstanding Direction of a Musical | Alex Timbers | nominated |
-| 2024 | Distinguished Performance | Conrad Ricamora | nominated |
-| 2024 | Outstanding Revival of a Musical | Here Lies Love | nominated |
-| 2024 | Outstanding Scenic Design | David Korins | nominated |
-| 2024 | Outstanding Lighting Design | Justin Townsend | nominated |
-| 2024 | Outstanding Sound Design | M.L. Dogg | nominated |
-| 2024 | Outstanding Sound Design | Cody Spencer | nominated |
+| 2024 | Drama League | Here Lies Love | nominated |
+| 2024 | Drama League | Alex Timbers | nominated |
+| 2024 | Drama League | Conrad Ricamora | nominated |
+| 2024 | Outer Critics Circle | Here Lies Love | nominated |
+| 2024 | Outer Critics Circle | David Korins | nominated |
+| 2024 | Outer Critics Circle | Justin Townsend | nominated |
+| 2024 | Outer Critics Circle | M.L. Dogg | nominated |
+| 2024 | Outer Critics Circle | Cody Spencer | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -502,7 +502,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-awonderfulworldthelouisarmstrongmusical-2024-10-20-2025-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -517,7 +517,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-wonderful-world-the-louis-armstrong-musical-broadway-studio-54-2024"
   - id: "playbill-pb-awonderfulworldthelouisarmstrongmusical-2024-10-20-2025-outstanding-choreography-in-a-broadway-show-01"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -532,7 +532,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-wonderful-world-the-louis-armstrong-musical-broadway-studio-54-2024"
   - id: "playbill-pb-awonderfulworldthelouisarmstrongmusical-2024-10-20-2025-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -547,7 +547,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-wonderful-world-the-louis-armstrong-musical-broadway-studio-54-2024"
   - id: "playbill-pb-awonderfulworldthelouisarmstrongmusical-2024-10-20-2025-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -802,10 +802,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Performance by an Actor in a Leading Role in a Musical | James Monroe Iglehart | nominated |
-| 2025 | Outstanding Choreography in a Broadway Show | Rickey Tripp | nominated |
-| 2025 | Outstanding Choreography in a Broadway Show | DeWitt Fleming, Jr. | nominated |
-| 2025 | Outstanding Dancer in a Broadway Show | DeWitt Fleming, Jr. | nominated |
-| 2025 | Outstanding Ensemble in a Broadway Show | A Wonderful World: The Louis Armstrong Musical | nominated |
+| 2025 | Chita Rivera Awards | Rickey Tripp | nominated |
+| 2025 | Chita Rivera Awards | DeWitt Fleming, Jr. | nominated |
+| 2025 | Chita Rivera Awards | DeWitt Fleming, Jr. | nominated |
+| 2025 | Chita Rivera Awards | A Wonderful World: The Louis Armstrong Musical | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1386,7 +1386,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-scenic-design-of-a-play-00"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Scenic Design of a Play"
     result: "won"
@@ -1401,7 +1401,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-scenic-design-of-a-play-01"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Scenic Design of a Play"
     result: "won"
@@ -1416,7 +1416,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-scenic-design-of-a-play-02"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Scenic Design of a Play"
     result: "won"
@@ -1431,7 +1431,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -1446,7 +1446,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-lighting-design-of-a-play-00"
-    award: "Outstanding Lighting Design of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lighting Design of a Play"
     result: "won"
@@ -1461,7 +1461,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -1476,7 +1476,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-direction-of-a-play-01"
-    award: "Outstanding Direction of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -1491,7 +1491,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-lead-performance-in-a-play-00"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Play"
     result: "nominated"
@@ -1506,7 +1506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -1521,7 +1521,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-video-projections-00"
-    award: "Outstanding Video/Projections"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Video/Projections"
     result: "nominated"
@@ -1536,7 +1536,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Sound Design"
     result: "won"
@@ -1551,7 +1551,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1566,7 +1566,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Scenic Design"
     result: "won"
@@ -1581,7 +1581,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-scenic-design-01"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Scenic Design"
     result: "won"
@@ -1596,7 +1596,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-scenic-design-02"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Scenic Design"
     result: "won"
@@ -1611,7 +1611,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-direction-of-a-play-02"
-    award: "Outstanding Direction of a Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -1626,7 +1626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-direction-of-a-play-03"
-    award: "Outstanding Direction of a Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -1641,7 +1641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -1656,7 +1656,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -1671,7 +1671,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
   - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2025
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1979,26 +1979,26 @@ Awards: 14 wins, 11 nominations.
 | 2025 | Best Costume Design of a Play | Brigitte Reiffenstuel | nominated |
 | 2025 | Best Lighting Design of a Play | Jon Clark | won |
 | 2025 | Best Sound Design of a Play | Paul Arditti | won |
-| 2025 | Outstanding Scenic Design of a Play | Miriam Buether | won |
-| 2025 | Outstanding Scenic Design of a Play | Jamie Harrison | won |
-| 2025 | Outstanding Scenic Design of a Play | Chris Fisher | won |
-| 2025 | Outstanding Sound Design of a Play | Paul Arditti | won |
-| 2025 | Outstanding Lighting Design of a Play | Jon Clark | won |
-| 2025 | Outstanding Direction of a Play | Stephen Daldry | nominated |
-| 2025 | Outstanding Direction of a Play | Justin Martin | nominated |
-| 2025 | Outstanding Lead Performance in a Play | Louis McCartney | nominated |
-| 2025 | Outstanding Production of a Play | Kate Trefry | nominated |
-| 2025 | Outstanding Video/Projections | 59 Studio | nominated |
-| 2025 | Outstanding Sound Design | Paul Arditti | won |
-| 2025 | Outstanding Lighting Design | Jon Clark | won |
-| 2025 | Outstanding Scenic Design | Miriam Buether | won |
-| 2025 | Outstanding Scenic Design | Jamie Harrison | won |
-| 2025 | Outstanding Scenic Design | Chris Fisher | won |
-| 2025 | Outstanding Direction of a Play | Stephen Daldry | nominated |
-| 2025 | Outstanding Direction of a Play | Justin Martin | nominated |
-| 2025 | Outstanding Lead Performer in a Broadway Play | Louis McCartney | nominated |
-| 2025 | Outstanding New Broadway Play | Kate Trefry | nominated |
-| 2025 | Outstanding Debut Performance | Louis McCartney | won |
+| 2025 | Drama Desk Award | Miriam Buether | won |
+| 2025 | Drama Desk Award | Jamie Harrison | won |
+| 2025 | Drama Desk Award | Chris Fisher | won |
+| 2025 | Drama Desk Award | Paul Arditti | won |
+| 2025 | Drama Desk Award | Jon Clark | won |
+| 2025 | Drama Desk Award | Stephen Daldry | nominated |
+| 2025 | Drama Desk Award | Justin Martin | nominated |
+| 2025 | Drama Desk Award | Louis McCartney | nominated |
+| 2025 | Drama League | Kate Trefry | nominated |
+| 2025 | Outer Critics Circle | 59 Studio | nominated |
+| 2025 | Outer Critics Circle | Paul Arditti | won |
+| 2025 | Outer Critics Circle | Jon Clark | won |
+| 2025 | Outer Critics Circle | Miriam Buether | won |
+| 2025 | Outer Critics Circle | Jamie Harrison | won |
+| 2025 | Outer Critics Circle | Chris Fisher | won |
+| 2025 | Outer Critics Circle | Stephen Daldry | nominated |
+| 2025 | Outer Critics Circle | Justin Martin | nominated |
+| 2025 | Outer Critics Circle | Louis McCartney | nominated |
+| 2025 | Outer Critics Circle | Kate Trefry | nominated |
+| 2025 | Theatre World Awards | Louis McCartney | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

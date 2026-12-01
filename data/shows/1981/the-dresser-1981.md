@@ -327,7 +327,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-323768-1982-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Set Design"
     result: "nominated"
@@ -342,7 +342,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-dresser-brooks-atkinson-theatre-vault-0000008024"
   - id: "playbill-323768-1982-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -357,7 +357,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-dresser-brooks-atkinson-theatre-vault-0000008024"
   - id: "playbill-323768-1982-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -560,9 +560,9 @@ Awards: 0 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 1982 | Actor (Play) | Tom Courtenay | nominated |
 | 1982 | Play | The Dresser | nominated |
-| 1982 | Outstanding Set Design | Laurie Dennett | nominated |
-| 1982 | Outstanding Lighting Design | Beverly Emmons | nominated |
-| 1982 | Outstanding Actor in a Play | Paul Rogers | nominated |
+| 1982 | Drama Desk Award | Laurie Dennett | nominated |
+| 1982 | Drama Desk Award | Beverly Emmons | nominated |
+| 1982 | Drama Desk Award | Paul Rogers | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

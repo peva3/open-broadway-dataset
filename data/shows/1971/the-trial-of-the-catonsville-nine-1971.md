@@ -293,7 +293,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-321692-1971-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1971
     category: "Best American Play"
     result: "nominated"
@@ -308,7 +308,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-trial-of-the-catonsville-nine-lyceum-theatre-vault-0000007136"
   - id: "playbill-321692-1971-special-achievement-award-00"
-    award: "Special Achievement Award"
+    award: "Outer Critics Circle"
     year: 1971
     category: "Special Achievement Award"
     result: "won"
@@ -480,8 +480,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Director (Play) | Gordon Davidson | nominated |
-| 1971 | Best American Play | The Trial of the Catonsville Nine | nominated |
-| 1971 | Special Achievement Award | The Trial of the Catonsville Nine | won |
+| 1971 | New York Drama Critics' Circle | The Trial of the Catonsville Nine | nominated |
+| 1971 | Outer Critics Circle | The Trial of the Catonsville Nine | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

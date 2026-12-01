@@ -471,7 +471,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-6127-1977-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Choreography"
     result: "nominated"
@@ -486,7 +486,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/music-is-st-james-theatre-vault-0000004191"
   - id: "playbill-6127-1977-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -501,7 +501,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/music-is-st-james-theatre-vault-0000004191"
   - id: "playbill-6127-1977-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -516,7 +516,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/music-is-st-james-theatre-vault-0000004191"
   - id: "playbill-6127-1977-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -767,10 +767,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Choreographer | Patricia Birch | nominated |
-| 1977 | Outstanding Choreography | Patricia Birch | nominated |
-| 1977 | Outstanding Featured Actor in a Musical | Daniel Ben-Zali | nominated |
-| 1977 | Outstanding Featured Actor in a Musical | Christopher Hewett | nominated |
-| 1977 | Outstanding Actress in a Musical | Catherine Cox | nominated |
+| 1977 | Drama Desk Award | Patricia Birch | nominated |
+| 1977 | Drama Desk Award | Daniel Ben-Zali | nominated |
+| 1977 | Drama Desk Award | Christopher Hewett | nominated |
+| 1977 | Drama Desk Award | Catherine Cox | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

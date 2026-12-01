@@ -301,7 +301,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-312474-1984-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Revival"
     result: "nominated"
@@ -316,7 +316,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/heartbreak-house-circle-in-the-square-theatre-vault-0000003266"
   - id: "playbill-312474-1984-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -331,7 +331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/heartbreak-house-circle-in-the-square-theatre-vault-0000003266"
   - id: "playbill-312474-1984-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -346,7 +346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/heartbreak-house-circle-in-the-square-theatre-vault-0000003266"
   - id: "playbill-312474-1984-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -529,10 +529,10 @@ Awards: 0 wins, 10 nominations.
 | 1984 | Actress (Featured Role – Play) | Dana Ivey | nominated |
 | 1984 | Costume Designer | Jane Greenwood | nominated |
 | 1984 | Revival | Heartbreak House | nominated |
-| 1984 | Outstanding Revival | Heartbreak House | nominated |
-| 1984 | Outstanding Actress in a Play | Rosemary Harris | nominated |
-| 1984 | Outstanding Actor in a Play | Rex Harrison | nominated |
-| 1984 | Outstanding Featured Actress in a Play | Amy Irving | nominated |
+| 1984 | Drama Desk Award | Heartbreak House | nominated |
+| 1984 | Drama Desk Award | Rosemary Harris | nominated |
+| 1984 | Drama Desk Award | Rex Harrison | nominated |
+| 1984 | Drama Desk Award | Amy Irving | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

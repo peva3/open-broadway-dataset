@@ -363,7 +363,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-330270-2012-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -378,7 +378,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lyons-cort-theatre-vault-0000013876"
   - id: "playbill-330270-2012-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Play"
     result: "nominated"
@@ -393,7 +393,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lyons-cort-theatre-vault-0000013876"
   - id: "playbill-330270-2012-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -408,7 +408,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lyons-cort-theatre-vault-0000013876"
   - id: "playbill-330270-2012-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -423,7 +423,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lyons-cort-theatre-vault-0000013876"
   - id: "playbill-330270-2012-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -438,7 +438,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lyons-cort-theatre-vault-0000013876"
   - id: "playbill-330270-2012-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -644,12 +644,12 @@ Awards: 0 wins, 7 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actress (Play) | Linda Lavin | nominated |
-| 2012 | Outstanding Actress in a Play | Linda Lavin | nominated |
-| 2012 | Outstanding Play | The Lyons | nominated |
-| 2012 | Distinguished Production of a Play | The Lyons | nominated |
-| 2012 | Outstanding New Broadway Play | The Lyons | nominated |
-| 2012 | Outstanding Actress in a Play | Linda Lavin | nominated |
-| 2012 | Outstanding Director of a Play | Mark Brokaw | nominated |
+| 2012 | Drama Desk Award | Linda Lavin | nominated |
+| 2012 | Drama Desk Award | The Lyons | nominated |
+| 2012 | Drama League | The Lyons | nominated |
+| 2012 | Outer Critics Circle | The Lyons | nominated |
+| 2012 | Outer Critics Circle | Linda Lavin | nominated |
+| 2012 | Outer Critics Circle | Mark Brokaw | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

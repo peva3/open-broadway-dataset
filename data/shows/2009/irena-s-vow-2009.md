@@ -439,7 +439,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-324610-2009-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -660,7 +660,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2009 | Outstanding New Broadway Play | Irena's Vow | nominated |
+| 2009 | Outer Critics Circle | Irena's Vow | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

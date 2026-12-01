@@ -603,7 +603,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-6301-1963-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1963
     category: "Theatre World Award"
     result: "won"
@@ -829,7 +829,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1963 | Theatre World Award | Dorothy Loudon | won |
+| 1963 | Theatre World Awards | Dorothy Loudon | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

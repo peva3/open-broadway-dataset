@@ -311,7 +311,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-321799-1976-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -326,7 +326,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/travesties-ethel-barrymore-theatre-vault-0000004326"
   - id: "playbill-321799-1976-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -341,7 +341,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/travesties-ethel-barrymore-theatre-vault-0000004326"
   - id: "playbill-321799-1976-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1976
     category: "Best Play"
     result: "won"
@@ -524,9 +524,9 @@ Awards: 4 wins, 2 nominations.
 | 1976 | Actor (Play) | John Wood | won |
 | 1976 | Director (Play) | Peter Wood | nominated |
 | 1976 | Play | Travesties | won |
-| 1976 | Outstanding Actor in a Play | John Wood | won |
-| 1976 | Outstanding Lighting Design | Robert Ornbo | nominated |
-| 1976 | Best Play | Tom Stoppard | won |
+| 1976 | Drama Desk Award | John Wood | won |
+| 1976 | Drama Desk Award | Robert Ornbo | nominated |
+| 1976 | New York Drama Critics' Circle | Tom Stoppard | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

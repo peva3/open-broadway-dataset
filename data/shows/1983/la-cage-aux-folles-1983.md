@@ -1533,7 +1533,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-3777-1984-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Music"
     result: "won"
@@ -1548,7 +1548,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
   - id: "playbill-3777-1984-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1563,7 +1563,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
   - id: "playbill-3777-1984-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1578,7 +1578,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
   - id: "playbill-3777-1984-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Costume Design"
     result: "won"
@@ -1593,7 +1593,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
   - id: "playbill-3777-1984-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1608,7 +1608,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
   - id: "playbill-3777-1984-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Musical"
     result: "nominated"
@@ -1623,7 +1623,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
   - id: "playbill-3777-1984-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1638,7 +1638,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
   - id: "playbill-3777-1984-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1653,7 +1653,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
   - id: "playbill-3777-1984-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1668,7 +1668,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
   - id: "playbill-3777-1984-outstanding-actor-in-a-musical-02"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1984
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1683,7 +1683,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
   - id: "playbill-3777-1984-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1984
     category: "Outstanding Costume Design"
     result: "won"
@@ -1698,7 +1698,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
   - id: "playbill-3777-1984-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1984
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -2022,18 +2022,18 @@ Awards: 12 wins, 9 nominations.
 | 1984 | Lighting Designer | Jules Fisher | nominated |
 | 1984 | Musical | La Cage aux Folles | won |
 | 1984 | Original Musical Score | La Cage aux Folles | won |
-| 1984 | Outstanding Music | Jerry Herman | won |
-| 1984 | Outstanding Lyrics | Jerry Herman | nominated |
-| 1984 | Outstanding Lighting Design | Jules Fisher | nominated |
-| 1984 | Outstanding Costume Design | Theoni V. Aldredge | won |
-| 1984 | Outstanding Orchestrations | Jim Tyler | nominated |
-| 1984 | Outstanding Musical | La Cage aux Folles | nominated |
-| 1984 | Outstanding Actor in a Musical | George Hearn | won |
-| 1984 | Outstanding Actor in a Musical | Gene Barry | nominated |
-| 1984 | Outstanding Book of a Musical | Harvey Fierstein | nominated |
-| 1984 | Outstanding Actor in a Musical | George Hearn | won |
-| 1984 | Outstanding Costume Design | Theoni V. Aldredge | won |
-| 1984 | Outstanding New Broadway Musical | La Cage aux Folles | won |
+| 1984 | Drama Desk Award | Jerry Herman | won |
+| 1984 | Drama Desk Award | Jerry Herman | nominated |
+| 1984 | Drama Desk Award | Jules Fisher | nominated |
+| 1984 | Drama Desk Award | Theoni V. Aldredge | won |
+| 1984 | Drama Desk Award | Jim Tyler | nominated |
+| 1984 | Drama Desk Award | La Cage aux Folles | nominated |
+| 1984 | Drama Desk Award | George Hearn | won |
+| 1984 | Drama Desk Award | Gene Barry | nominated |
+| 1984 | Drama Desk Award | Harvey Fierstein | nominated |
+| 1984 | Outer Critics Circle | George Hearn | won |
+| 1984 | Outer Critics Circle | Theoni V. Aldredge | won |
+| 1984 | Outer Critics Circle | La Cage aux Folles | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

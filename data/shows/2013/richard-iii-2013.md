@@ -504,7 +504,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330735-2014-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2014
     category: "Special Citation"
     result: "won"
@@ -744,7 +744,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actor (Play) | Mark Rylance | nominated |
-| 2014 | Special Citation | Richard III | won |
+| 2014 | New York Drama Critics' Circle | Richard III | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

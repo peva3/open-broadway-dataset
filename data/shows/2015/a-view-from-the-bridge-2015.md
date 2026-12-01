@@ -502,7 +502,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331282-2016-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -517,7 +517,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
   - id: "playbill-331282-2016-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -532,7 +532,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
   - id: "playbill-331282-2016-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -547,7 +547,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
   - id: "playbill-331282-2016-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Director of a Play"
     result: "won"
@@ -562,7 +562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
   - id: "playbill-331282-2016-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Revival of a Play"
     result: "won"
@@ -577,7 +577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
   - id: "playbill-331282-2016-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -592,7 +592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
   - id: "playbill-331282-2016-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -607,7 +607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
   - id: "playbill-331282-2016-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Director of a Play"
     result: "won"
@@ -622,7 +622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
   - id: "playbill-331282-2016-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -637,7 +637,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
   - id: "playbill-331282-2016-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2016
     category: "Theatre World Award"
     result: "won"
@@ -847,16 +847,16 @@ Awards: 7 wins, 8 nominations.
 | 2016 | Lighting Design (Play) | Jan Versweyveld | nominated |
 | 2016 | Revival (Play) | Arthur Miller's A View from the Bridge | won |
 | 2016 | Scenic Design (Play) | Jan Versweyveld | nominated |
-| 2016 | Outstanding Revival of a Play | A View from the Bridge | won |
-| 2016 | Outstanding Actor in a Play | Mark Strong | nominated |
-| 2016 | Outstanding Actress in a Play | Nicola Walker | nominated |
-| 2016 | Outstanding Director of a Play | Ivo van Hove | won |
-| 2016 | Distinguished Revival of a Play | A View from the Bridge | won |
-| 2016 | Outstanding Actor in a Play | Mark Strong | nominated |
-| 2016 | Outstanding Actress in a Play | Nicola Walker | nominated |
-| 2016 | Outstanding Director of a Play | Ivo van Hove | won |
-| 2016 | Outstanding Revival of a Play | A View from the Bridge | nominated |
-| 2016 | Theatre World Award | Mark Strong | won |
+| 2016 | Drama Desk Award | A View from the Bridge | won |
+| 2016 | Drama Desk Award | Mark Strong | nominated |
+| 2016 | Drama Desk Award | Nicola Walker | nominated |
+| 2016 | Drama Desk Award | Ivo van Hove | won |
+| 2016 | Drama League | A View from the Bridge | won |
+| 2016 | Outer Critics Circle | Mark Strong | nominated |
+| 2016 | Outer Critics Circle | Nicola Walker | nominated |
+| 2016 | Outer Critics Circle | Ivo van Hove | won |
+| 2016 | Outer Critics Circle | A View from the Bridge | nominated |
+| 2016 | Theatre World Awards | Mark Strong | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

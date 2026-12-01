@@ -373,7 +373,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11460-2005-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -575,7 +575,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2005 | Outstanding Solo Performance | Barry Humphries | nominated |
+| 2005 | Drama Desk Award | Barry Humphries | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -11171,7 +11171,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-5600-1998-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "won"
@@ -11186,7 +11186,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-puppet-design-00"
-    award: "Outstanding Puppet Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Puppet Design"
     result: "won"
@@ -11201,7 +11201,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-puppet-design-01"
-    award: "Outstanding Puppet Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Puppet Design"
     result: "won"
@@ -11216,7 +11216,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -11231,7 +11231,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -11246,7 +11246,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Choreography"
     result: "won"
@@ -11261,7 +11261,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -11276,7 +11276,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -11291,7 +11291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-orchestrations-02"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -11306,7 +11306,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Musical"
     result: "nominated"
@@ -11321,7 +11321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -11336,7 +11336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Sound Design"
     result: "won"
@@ -11351,7 +11351,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -11366,7 +11366,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Costume Design"
     result: "won"
@@ -11381,7 +11381,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -11396,7 +11396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -11411,7 +11411,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1998
     category: "Best Musical"
     result: "won"
@@ -11426,7 +11426,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1998
     category: "Best Musical"
     result: "won"
@@ -11441,7 +11441,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1998
     category: "Best Musical"
     result: "won"
@@ -11456,7 +11456,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-best-musical-03"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1998
     category: "Best Musical"
     result: "won"
@@ -11471,7 +11471,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -11486,7 +11486,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Costume Design"
     result: "won"
@@ -11501,7 +11501,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Choreography"
     result: "won"
@@ -11516,7 +11516,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -11531,7 +11531,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "won"
@@ -11546,7 +11546,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -11561,7 +11561,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Set Design"
     result: "won"
@@ -11576,7 +11576,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
   - id: "playbill-5600-1998-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1998
     category: "Theatre World Award"
     result: "won"
@@ -12459,34 +12459,34 @@ Awards: 26 wins, 13 nominations.
 | 1998 | Orchestrations | Robert Elhai, David Metzger and Bruce Fowler | nominated |
 | 1998 | Original Musical Score | The Lion King | nominated |
 | 1998 | Scenic Designer | Richard Hudson | won |
-| 1998 | Outstanding Lighting Design | Donald Holder | won |
-| 1998 | Outstanding Puppet Design | Michael Curry | won |
-| 1998 | Outstanding Puppet Design | Julie Taymor | won |
-| 1998 | Outstanding Featured Actress in a Musical | Tsidii Le Loka | won |
-| 1998 | Outstanding Director of a Musical | Julie Taymor | won |
-| 1998 | Outstanding Choreography | Garth Fagan | won |
-| 1998 | Outstanding Orchestrations | Robert Elhai | nominated |
-| 1998 | Outstanding Orchestrations | David Metzger | nominated |
-| 1998 | Outstanding Orchestrations | Bruce Fowler | nominated |
-| 1998 | Outstanding Musical | The Lion King | nominated |
-| 1998 | Outstanding Set Design for a Musical | Richard Hudson | won |
-| 1998 | Outstanding Sound Design | Tony Meola | won |
-| 1998 | Outstanding Featured Actor in a Musical | Geoff Hoyle | nominated |
-| 1998 | Outstanding Costume Design | Julie Taymor | won |
-| 1998 | Outstanding Featured Actor in a Musical | Max Casella | nominated |
-| 1998 | Distinguished Production of a Musical | The Lion King | nominated |
-| 1998 | Best Musical | Elton John | won |
-| 1998 | Best Musical | Tim Rice | won |
-| 1998 | Best Musical | Irene Mecchi | won |
-| 1998 | Best Musical | Roger Allers | won |
-| 1998 | Outstanding Director of a Musical | Julie Taymor | won |
-| 1998 | Outstanding Costume Design | Julie Taymor | won |
-| 1998 | Outstanding Choreography | Garth Fagan | won |
-| 1998 | Outstanding New Broadway Musical | The Lion King | nominated |
-| 1998 | Outstanding Lighting Design | Donald Holder | won |
-| 1998 | Outstanding Featured Actress in a Musical | Tsidii Le Loka | won |
-| 1998 | Outstanding Set Design | Richard Hudson | won |
-| 1998 | Theatre World Award | Max Casella | won |
+| 1998 | Drama Desk Award | Donald Holder | won |
+| 1998 | Drama Desk Award | Michael Curry | won |
+| 1998 | Drama Desk Award | Julie Taymor | won |
+| 1998 | Drama Desk Award | Tsidii Le Loka | won |
+| 1998 | Drama Desk Award | Julie Taymor | won |
+| 1998 | Drama Desk Award | Garth Fagan | won |
+| 1998 | Drama Desk Award | Robert Elhai | nominated |
+| 1998 | Drama Desk Award | David Metzger | nominated |
+| 1998 | Drama Desk Award | Bruce Fowler | nominated |
+| 1998 | Drama Desk Award | The Lion King | nominated |
+| 1998 | Drama Desk Award | Richard Hudson | won |
+| 1998 | Drama Desk Award | Tony Meola | won |
+| 1998 | Drama Desk Award | Geoff Hoyle | nominated |
+| 1998 | Drama Desk Award | Julie Taymor | won |
+| 1998 | Drama Desk Award | Max Casella | nominated |
+| 1998 | Drama League | The Lion King | nominated |
+| 1998 | New York Drama Critics' Circle | Elton John | won |
+| 1998 | New York Drama Critics' Circle | Tim Rice | won |
+| 1998 | New York Drama Critics' Circle | Irene Mecchi | won |
+| 1998 | New York Drama Critics' Circle | Roger Allers | won |
+| 1998 | Outer Critics Circle | Julie Taymor | won |
+| 1998 | Outer Critics Circle | Julie Taymor | won |
+| 1998 | Outer Critics Circle | Garth Fagan | won |
+| 1998 | Outer Critics Circle | The Lion King | nominated |
+| 1998 | Outer Critics Circle | Donald Holder | won |
+| 1998 | Outer Critics Circle | Tsidii Le Loka | won |
+| 1998 | Outer Critics Circle | Richard Hudson | won |
+| 1998 | Theatre World Awards | Max Casella | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

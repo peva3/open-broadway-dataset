@@ -302,7 +302,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-primafacie-2023-04-16-2023-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Solo Performance"
     result: "won"
@@ -317,7 +317,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prima-facie-broadway-john-golden-theatre-2023"
   - id: "playbill-pb-primafacie-2023-04-16-2023-outstanding-lighting-design-of-a-play-00"
-    award: "Outstanding Lighting Design of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lighting Design of a Play"
     result: "won"
@@ -332,7 +332,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prima-facie-broadway-john-golden-theatre-2023"
   - id: "playbill-pb-primafacie-2023-04-16-2023-outstanding-lighting-design-of-a-play-01"
-    award: "Outstanding Lighting Design of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lighting Design of a Play"
     result: "won"
@@ -347,7 +347,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prima-facie-broadway-john-golden-theatre-2023"
   - id: "playbill-pb-primafacie-2023-04-16-2023-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Play"
     result: "nominated"
@@ -362,7 +362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prima-facie-broadway-john-golden-theatre-2023"
   - id: "playbill-pb-primafacie-2023-04-16-2023-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prima-facie-broadway-john-golden-theatre-2023"
   - id: "playbill-pb-primafacie-2023-04-16-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -392,7 +392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prima-facie-broadway-john-golden-theatre-2023"
   - id: "playbill-pb-primafacie-2023-04-16-2023-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Solo Performance"
     result: "won"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/prima-facie-broadway-john-golden-theatre-2023"
   - id: "playbill-pb-primafacie-2023-04-16-2023-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2023
     category: "Outstanding Debut Performance"
     result: "won"
@@ -592,14 +592,14 @@ Awards: 6 wins, 6 nominations.
 | 2023 | Best Scenic Design of a Play | Miriam Buether | nominated |
 | 2023 | Best Lighting Design of a Play | Natasha Chivers | nominated |
 | 2023 | Best Sound Design of a Play | Ben & Max Ringham | nominated |
-| 2023 | Outstanding Solo Performance | Jodie Comer | won |
-| 2023 | Outstanding Lighting Design of a Play | Natasha Chivers | won |
-| 2023 | Outstanding Lighting Design of a Play | Willie Williams | won |
-| 2023 | Outstanding Play | Suzie Miller | nominated |
-| 2023 | Outstanding Production of a Play | Suzie Miller | nominated |
-| 2023 | Distinguished Performance | Jodie Comer | nominated |
-| 2023 | Outstanding Solo Performance | Jodie Comer | won |
-| 2023 | Outstanding Debut Performance | Jodie Comer | won |
+| 2023 | Drama Desk Award | Jodie Comer | won |
+| 2023 | Drama Desk Award | Natasha Chivers | won |
+| 2023 | Drama Desk Award | Willie Williams | won |
+| 2023 | Drama Desk Award | Suzie Miller | nominated |
+| 2023 | Drama League | Suzie Miller | nominated |
+| 2023 | Drama League | Jodie Comer | nominated |
+| 2023 | Outer Critics Circle | Jodie Comer | won |
+| 2023 | Theatre World Awards | Jodie Comer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

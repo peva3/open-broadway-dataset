@@ -1519,7 +1519,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-7305-1987-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Musical"
     result: "nominated"
@@ -1534,7 +1534,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/starlight-express-george-gershwin-theatre-vault-0000011045"
   - id: "playbill-7305-1987-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Set Design"
     result: "won"
@@ -1549,7 +1549,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/starlight-express-george-gershwin-theatre-vault-0000011045"
   - id: "playbill-7305-1987-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Music"
     result: "nominated"
@@ -1564,7 +1564,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/starlight-express-george-gershwin-theatre-vault-0000011045"
   - id: "playbill-7305-1987-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Costume Design"
     result: "won"
@@ -1579,7 +1579,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/starlight-express-george-gershwin-theatre-vault-0000011045"
   - id: "playbill-7305-1987-musical-00"
-    award: "Musical"
+    award: "Theatre World Awards"
     year: 1987
     category: "Musical"
     result: "nominated"
@@ -1908,11 +1908,11 @@ Awards: 3 wins, 9 nominations.
 | 1987 | Lighting Designer | David Hersey | nominated |
 | 1987 | Musical | Starlight Express | nominated |
 | 1987 | Original Musical Score | Starlight Express | nominated |
-| 1987 | Outstanding Musical | Starlight Express | nominated |
-| 1987 | Outstanding Set Design | John Napier | won |
-| 1987 | Outstanding Music | Andrew Lloyd Webber | nominated |
-| 1987 | Outstanding Costume Design | John Napier | won |
-| 1987 | Musical | Starlight Express | nominated |
+| 1987 | Drama Desk Award | Starlight Express | nominated |
+| 1987 | Drama Desk Award | John Napier | won |
+| 1987 | Drama Desk Award | Andrew Lloyd Webber | nominated |
+| 1987 | Drama Desk Award | John Napier | won |
+| 1987 | Theatre World Awards | Starlight Express | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

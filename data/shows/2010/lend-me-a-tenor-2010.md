@@ -490,7 +490,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-329649-2010-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -505,7 +505,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-music-box-theatre-vault-0000002561"
   - id: "playbill-329649-2010-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -520,7 +520,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-music-box-theatre-vault-0000002561"
   - id: "playbill-329649-2010-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -535,7 +535,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-music-box-theatre-vault-0000002561"
   - id: "playbill-329649-2010-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -550,7 +550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-music-box-theatre-vault-0000002561"
   - id: "playbill-329649-2010-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -781,11 +781,11 @@ Awards: 1 win, 7 nominations.
 | 2010 | Actress (Featured Role – Play) | Jan Maxwell | nominated |
 | 2010 | Costume Design (Play) | Martin Pakledinaz | nominated |
 | 2010 | Revival (Play) | Lend Me a Tenor | nominated |
-| 2010 | Distinguished Revival of a Play | Lend Me a Tenor | nominated |
-| 2010 | Outstanding Director of a Play | Stanley Tucci | nominated |
-| 2010 | Outstanding Revival of a Play | Lend Me a Tenor | nominated |
-| 2010 | Outstanding Featured Actress in a Play | Jan Maxwell | won |
-| 2010 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 2010 | Drama League | Lend Me a Tenor | nominated |
+| 2010 | Outer Critics Circle | Stanley Tucci | nominated |
+| 2010 | Outer Critics Circle | Lend Me a Tenor | nominated |
+| 2010 | Outer Critics Circle | Jan Maxwell | won |
+| 2010 | Outer Critics Circle | Martin Pakledinaz | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

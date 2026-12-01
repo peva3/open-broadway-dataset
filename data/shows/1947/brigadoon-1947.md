@@ -698,7 +698,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1947/category/any/show/any/"
   - id: "playbill-3687-1947-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1947
     category: "Best Musical"
     result: "won"
@@ -713,7 +713,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brigadoon-ziegfeld-theatre-vault-0000011703"
   - id: "playbill-3687-1947-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1947
     category: "Best Musical"
     result: "won"
@@ -728,7 +728,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brigadoon-ziegfeld-theatre-vault-0000011703"
   - id: "playbill-3687-1947-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1947
     category: "Theatre World Award"
     result: "won"
@@ -743,7 +743,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brigadoon-ziegfeld-theatre-vault-0000011703"
   - id: "playbill-3687-1947-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1947
     category: "Theatre World Award"
     result: "won"
@@ -758,7 +758,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brigadoon-ziegfeld-theatre-vault-0000011703"
   - id: "playbill-3687-1947-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1947
     category: "Theatre World Award"
     result: "won"
@@ -1020,11 +1020,11 @@ Awards: 6 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1947 | Choreographer | Agnes de Mille | won |
-| 1947 | Best Musical | Alan Jay Lerner | won |
-| 1947 | Best Musical | Frederick Loewe | won |
-| 1947 | Theatre World Award | James Mitchell | won |
-| 1947 | Theatre World Award | George Keane | won |
-| 1947 | Theatre World Award | Marion Bell | won |
+| 1947 | New York Drama Critics' Circle | Alan Jay Lerner | won |
+| 1947 | New York Drama Critics' Circle | Frederick Loewe | won |
+| 1947 | Theatre World Awards | James Mitchell | won |
+| 1947 | Theatre World Awards | George Keane | won |
+| 1947 | Theatre World Awards | Marion Bell | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -587,7 +587,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330704-2014-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Music in a Play"
     result: "won"
@@ -602,7 +602,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-glass-menagerie-booth-theatre-vault-0000014009"
   - id: "playbill-330704-2014-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -617,7 +617,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-glass-menagerie-booth-theatre-vault-0000014009"
   - id: "playbill-330704-2014-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -632,7 +632,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-glass-menagerie-booth-theatre-vault-0000014009"
   - id: "playbill-330704-2014-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Revival of a Play"
     result: "won"
@@ -647,7 +647,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-glass-menagerie-booth-theatre-vault-0000014009"
   - id: "playbill-330704-2014-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -662,7 +662,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-glass-menagerie-booth-theatre-vault-0000014009"
   - id: "playbill-330704-2014-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -677,7 +677,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-glass-menagerie-booth-theatre-vault-0000014009"
   - id: "playbill-330704-2014-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -692,7 +692,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-glass-menagerie-booth-theatre-vault-0000014009"
   - id: "playbill-330704-2014-dorothy-loudon-award-for-excellence-in-the-theater-00"
-    award: "Dorothy Loudon Award for Excellence in the Theater"
+    award: "Theatre World Awards"
     year: 2014
     category: "Dorothy Loudon Award for Excellence in the Theater"
     result: "won"
@@ -923,14 +923,14 @@ Awards: 8 wins, 7 nominations.
 | 2014 | Lighting Design (Play) | Natasha Katz | won |
 | 2014 | Revival (Play) | The Glass Menagerie | nominated |
 | 2014 | Scenic Design (Play) | Bob Crowley | nominated |
-| 2014 | Outstanding Music in a Play | Nico Muhly | won |
-| 2014 | Outstanding Featured Actress in a Play | Celia Keenan-Bolger | won |
-| 2014 | Outstanding Featured Actor in a Play | Brian J. Smith | nominated |
-| 2014 | Distinguished Revival of a Play | The Glass Menagerie | won |
-| 2014 | Outstanding Revival of a Play | The Glass Menagerie | won |
-| 2014 | Outstanding Actress in a Play | Cherry Jones | won |
-| 2014 | Outstanding Featured Actor in a Play | Brian J. Smith | won |
-| 2014 | Dorothy Loudon Award for Excellence in the Theater | Celia Keenan-Bolger | won |
+| 2014 | Drama Desk Award | Nico Muhly | won |
+| 2014 | Drama Desk Award | Celia Keenan-Bolger | won |
+| 2014 | Drama Desk Award | Brian J. Smith | nominated |
+| 2014 | Drama League | The Glass Menagerie | won |
+| 2014 | Outer Critics Circle | The Glass Menagerie | won |
+| 2014 | Outer Critics Circle | Cherry Jones | won |
+| 2014 | Outer Critics Circle | Brian J. Smith | won |
+| 2014 | Theatre World Awards | Celia Keenan-Bolger | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

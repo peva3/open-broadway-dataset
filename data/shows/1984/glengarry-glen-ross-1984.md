@@ -290,7 +290,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-11500-1984-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding New Play"
     result: "nominated"
@@ -305,7 +305,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-john-golden-theatre-vault-0000008399"
   - id: "playbill-11500-1984-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -320,7 +320,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-john-golden-theatre-vault-0000008399"
   - id: "playbill-11500-1984-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -335,7 +335,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-john-golden-theatre-vault-0000008399"
   - id: "playbill-11500-1984-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1984
     category: "Best American Play"
     result: "won"
@@ -350,7 +350,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-john-golden-theatre-vault-0000008399"
   - id: "playbill-11500-1984-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1984
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -543,11 +543,11 @@ Awards: 4 wins, 5 nominations.
 | 1984 | Actor (Featured Role – Play) | Robert Prosky | nominated |
 | 1984 | Director (Play) | Gregory Mosher | nominated |
 | 1984 | Play | Glengarry Glen Ross | nominated |
-| 1984 | Outstanding New Play | Glengarry Glen Ross | nominated |
-| 1984 | Outstanding Director of a Play | Gregory Mosher | nominated |
-| 1984 | Outstanding Ensemble Performance | Joe Mantegna | won |
-| 1984 | Best American Play | David Mamet | won |
-| 1984 | Pulitzer Prize for Drama | David Mamet | won |
+| 1984 | Drama Desk Award | Glengarry Glen Ross | nominated |
+| 1984 | Drama Desk Award | Gregory Mosher | nominated |
+| 1984 | Drama Desk Award | Joe Mantegna | won |
+| 1984 | New York Drama Critics' Circle | David Mamet | won |
+| 1984 | Pulitzer Prize | David Mamet | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

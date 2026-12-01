@@ -616,7 +616,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-dogdayafternoon-2026-03-15-2026-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -631,7 +631,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dog-day-afternoon-broadway-august-wilson-theatre-2026"
   - id: "playbill-pb-dogdayafternoon-2026-03-15-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -646,7 +646,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dog-day-afternoon-broadway-august-wilson-theatre-2026"
   - id: "playbill-pb-dogdayafternoon-2026-03-15-2026-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -866,9 +866,9 @@ Awards: 0 wins, 6 nominations.
 | 2026 | Best Scenic Design of a Play | David Korins | nominated |
 | 2026 | Best Costume Design of a Play | Brenda Abbandandolo | nominated |
 | 2026 | Best Lighting Design of a Play | Isabella Byrd | nominated |
-| 2026 | Outstanding Production of a Play | Stephen Adly Guirgis | nominated |
-| 2026 | Distinguished Performance | Jon Bernthal | nominated |
-| 2026 | Outstanding Featured Performer in a Broadway Play | Jessica Hecht | nominated |
+| 2026 | Drama League | Stephen Adly Guirgis | nominated |
+| 2026 | Drama League | Jon Bernthal | nominated |
+| 2026 | Outer Critics Circle | Jessica Hecht | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

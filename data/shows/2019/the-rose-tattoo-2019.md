@@ -518,7 +518,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
   - id: "playbill-333101-2020-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -533,7 +533,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rose-tattooamerican-airlines-theatre-2019-2020"
   - id: "playbill-333101-2020-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -776,8 +776,8 @@ Awards: 0 wins, 4 nominations.
 | --- | --- | --- | --- |
 | 2020 | Best Original Score (Music and/or Lyrics) Written for the Theatre | The Rose Tattoo | nominated |
 | 2020 | Best Costume Design of a Play | Clint Ramos | nominated |
-| 2020 | Outstanding Revival of a Play | The Rose Tattoo | nominated |
-| 2020 | Distinguished Performance | Marisa Tomei | nominated |
+| 2020 | Drama League | The Rose Tattoo | nominated |
+| 2020 | Drama League | Marisa Tomei | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

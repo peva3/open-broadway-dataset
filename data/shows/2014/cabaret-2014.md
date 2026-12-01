@@ -1009,7 +1009,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330703-2014-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1024,7 +1024,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-studio-54-vault-0000014038"
   - id: "playbill-330703-2014-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1039,7 +1039,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-studio-54-vault-0000014038"
   - id: "playbill-330703-2014-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1054,7 +1054,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-studio-54-vault-0000014038"
   - id: "playbill-330703-2014-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1069,7 +1069,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-studio-54-vault-0000014038"
   - id: "playbill-330703-2014-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1084,7 +1084,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-studio-54-vault-0000014038"
   - id: "playbill-330703-2014-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1397,12 +1397,12 @@ Awards: 0 wins, 8 nominations.
 | --- | --- | --- | --- |
 | 2014 | Actor (Featured Role – Musical) | Danny Burstein | nominated |
 | 2014 | Actress (Featured Role – Musical) | Linda Emond | nominated |
-| 2014 | Outstanding Choreographer in a Broadway Show | Rob Marshall | nominated |
-| 2014 | Outstanding Female Dancer in a Broadway Show | Gayle Rankin | nominated |
-| 2014 | Outstanding Featured Actor in a Musical | Danny Burstein | nominated |
-| 2014 | Outstanding Revival of a Musical | Cabaret | nominated |
-| 2014 | Outstanding Featured Actor in a Musical | Danny Burstein | nominated |
-| 2014 | Outstanding Actress in a Musical | Michelle Williams | nominated |
+| 2014 | Astaire Awards | Rob Marshall | nominated |
+| 2014 | Astaire Awards | Gayle Rankin | nominated |
+| 2014 | Drama Desk Award | Danny Burstein | nominated |
+| 2014 | Outer Critics Circle | Cabaret | nominated |
+| 2014 | Outer Critics Circle | Danny Burstein | nominated |
+| 2014 | Outer Critics Circle | Michelle Williams | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

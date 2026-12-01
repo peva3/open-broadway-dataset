@@ -262,7 +262,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322828-1953-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -431,7 +431,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1953 | Theatre World Award | Gloria Marlowe | won |
+| 1953 | Theatre World Awards | Gloria Marlowe | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1285,7 +1285,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-3643-2004-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1300,7 +1300,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
   - id: "playbill-3643-2004-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1315,7 +1315,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
   - id: "playbill-3643-2004-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1330,7 +1330,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
   - id: "playbill-3643-2004-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1345,7 +1345,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
   - id: "playbill-3643-2004-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1360,7 +1360,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
   - id: "playbill-3643-2004-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1375,7 +1375,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
   - id: "playbill-3643-2004-outstanding-choreography-02"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1390,7 +1390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
   - id: "playbill-3643-2004-outstanding-choreography-03"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1405,7 +1405,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
   - id: "playbill-3643-2004-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1420,7 +1420,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
   - id: "playbill-3643-2004-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1435,7 +1435,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
   - id: "playbill-3643-2004-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1810,17 +1810,17 @@ Awards: 0 wins, 14 nominations.
 | 2004 | Choreographer | Anthony Van Laast and Farah Khan | nominated |
 | 2004 | Costume Designer | Mark Thompson | nominated |
 | 2004 | Orchestrations | Paul Bogaev | nominated |
-| 2004 | Outstanding Set Design for a Musical | Mark Thompson | nominated |
-| 2004 | Outstanding Costume Design | Mark Thompson | nominated |
-| 2004 | Outstanding Orchestrations | Paul Bogaev | nominated |
-| 2004 | Outstanding Choreography | Anthony Van Laast | nominated |
-| 2004 | Outstanding Choreography | Farah Khan | nominated |
-| 2004 | Distinguished Production of a Musical | Bombay Dreams | nominated |
-| 2004 | Outstanding Choreography | Anthony Van Laast | nominated |
-| 2004 | Outstanding Choreography | Farah Khan | nominated |
-| 2004 | Outstanding New Broadway Musical | Bombay Dreams | nominated |
-| 2004 | Outstanding Featured Actress in a Musical | Ayesha Dharker | nominated |
-| 2004 | Outstanding Featured Actor in a Musical | Sriram Ganesan | nominated |
+| 2004 | Drama Desk Award | Mark Thompson | nominated |
+| 2004 | Drama Desk Award | Mark Thompson | nominated |
+| 2004 | Drama Desk Award | Paul Bogaev | nominated |
+| 2004 | Drama Desk Award | Anthony Van Laast | nominated |
+| 2004 | Drama Desk Award | Farah Khan | nominated |
+| 2004 | Drama League | Bombay Dreams | nominated |
+| 2004 | Outer Critics Circle | Anthony Van Laast | nominated |
+| 2004 | Outer Critics Circle | Farah Khan | nominated |
+| 2004 | Outer Critics Circle | Bombay Dreams | nominated |
+| 2004 | Outer Critics Circle | Ayesha Dharker | nominated |
+| 2004 | Outer Critics Circle | Sriram Ganesan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

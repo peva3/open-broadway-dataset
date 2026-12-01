@@ -270,7 +270,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
   - id: "playbill-322901-1955-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1955
     category: "Best American Play"
     result: "nominated"
@@ -285,7 +285,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bus-stop-music-box-theatre-vault-0000002641"
   - id: "playbill-322901-1955-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1955
     category: "Special Award"
     result: "won"
@@ -470,8 +470,8 @@ Awards: 1 win, 5 nominations.
 | 1956 | Director [Play or Musical] | Harold Clurman | nominated |
 | 1956 | Play | Bus Stop | nominated |
 | 1956 | Scenic Designer | Boris Aronson | nominated |
-| 1955 | Best American Play | William Inge | nominated |
-| 1955 | Special Award | Crahan Denton | won |
+| 1955 | New York Drama Critics' Circle | William Inge | nominated |
+| 1955 | Outer Critics Circle | Crahan Denton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

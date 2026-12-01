@@ -1054,7 +1054,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
   - id: "playbill-5857-1966-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1966
     category: "Best Musical"
     result: "won"
@@ -1069,7 +1069,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/man-of-la-mancha-anta-washington-square-theatre-vault-0000005795"
   - id: "playbill-5857-1966-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1966
     category: "Best Musical"
     result: "won"
@@ -1084,7 +1084,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/man-of-la-mancha-anta-washington-square-theatre-vault-0000005795"
   - id: "playbill-5857-1966-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1966
     category: "Best Musical"
     result: "won"
@@ -1099,7 +1099,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/man-of-la-mancha-anta-washington-square-theatre-vault-0000005795"
   - id: "playbill-5857-1966-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1966
     category: "Outstanding Musical"
     result: "won"
@@ -1424,10 +1424,10 @@ Awards: 9 wins, 2 nominations.
 | 1966 | Musical | Man of La Mancha | won |
 | 1966 | Original Musical Score | Mitch Leigh and Joe Darion | won |
 | 1966 | Scenic Designer | Howard Bay | won |
-| 1966 | Best Musical | Joe Darion | won |
-| 1966 | Best Musical | Dale Wasserman | won |
-| 1966 | Best Musical | Mitch Leigh | won |
-| 1966 | Outstanding Musical | Man of La Mancha | won |
+| 1966 | New York Drama Critics' Circle | Joe Darion | won |
+| 1966 | New York Drama Critics' Circle | Dale Wasserman | won |
+| 1966 | New York Drama Critics' Circle | Mitch Leigh | won |
+| 1966 | Outer Critics Circle | Man of La Mancha | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1230,7 +1230,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1245,7 +1245,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
   - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lead Performance in a Musical"
     result: "won"
@@ -1260,7 +1260,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
   - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Direction of a Musical"
     result: "won"
@@ -1275,7 +1275,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
   - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-lighting-design-of-a-musical-00"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lighting Design of a Musical"
     result: "won"
@@ -1290,7 +1290,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
   - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1305,7 +1305,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
   - id: "playbill-pb-sweeneytodd-2023-02-26-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -1320,7 +1320,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
   - id: "playbill-pb-sweeneytodd-2023-02-26-2023-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "won"
@@ -1335,7 +1335,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
   - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1350,7 +1350,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
   - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1365,7 +1365,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
   - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -1380,7 +1380,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
   - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-revival-of-a-musical-02"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1672,17 +1672,17 @@ Awards: 6 wins, 13 nominations.
 | 2023 | Best Lighting Design of a Musical | Natasha Katz | won |
 | 2023 | Best Sound Design of a Musical | Nevin Steinberg | won |
 | 2023 | Best Choreography | Steven Hoggett | nominated |
-| 2023 | Outstanding Revival of a Musical | Sweeney Todd | nominated |
-| 2023 | Outstanding Lead Performance in a Musical | Annaleigh Ashford | won |
-| 2023 | Outstanding Direction of a Musical | Thomas Kail | won |
-| 2023 | Outstanding Lighting Design of a Musical | Natasha Katz | won |
-| 2023 | Outstanding Revival of a Musical | Sweeney Todd | nominated |
-| 2023 | Distinguished Performance | Josh Groban | nominated |
-| 2023 | Distinguished Performance | Annaleigh Ashford | won |
-| 2023 | Outstanding Direction of a Musical | Thomas Kail | nominated |
-| 2023 | Outstanding Lighting Design | Natasha Katz | nominated |
-| 2023 | Outstanding Scenic Design | Mimi Lien | nominated |
-| 2023 | Outstanding Revival of a Musical | Sweeney Todd | nominated |
+| 2023 | Drama Desk Award | Sweeney Todd | nominated |
+| 2023 | Drama Desk Award | Annaleigh Ashford | won |
+| 2023 | Drama Desk Award | Thomas Kail | won |
+| 2023 | Drama Desk Award | Natasha Katz | won |
+| 2023 | Drama League | Sweeney Todd | nominated |
+| 2023 | Drama League | Josh Groban | nominated |
+| 2023 | Drama League | Annaleigh Ashford | won |
+| 2023 | Drama League | Thomas Kail | nominated |
+| 2023 | Outer Critics Circle | Natasha Katz | nominated |
+| 2023 | Outer Critics Circle | Mimi Lien | nominated |
+| 2023 | Outer Critics Circle | Sweeney Todd | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

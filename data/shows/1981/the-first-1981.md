@@ -760,7 +760,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-4546-1982-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Set Design"
     result: "nominated"
@@ -775,7 +775,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-first-martin-beck-theatre-vault-0000008226"
   - id: "playbill-4546-1982-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -790,7 +790,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-first-martin-beck-theatre-vault-0000008226"
   - id: "playbill-4546-1982-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1982
     category: "Theatre World Award"
     result: "won"
@@ -1068,9 +1068,9 @@ Awards: 1 win, 5 nominations.
 | 1982 | Actor (Featured Role – Musical) | David Alan Grier | nominated |
 | 1982 | Book (Musical) | The First | nominated |
 | 1982 | Director (Musical) | Martin Charnin | nominated |
-| 1982 | Outstanding Set Design | David Chapman | nominated |
-| 1982 | Outstanding Featured Actress in a Musical | Lonette McKee | nominated |
-| 1982 | Theatre World Award | David Alan Grier | won |
+| 1982 | Drama Desk Award | David Chapman | nominated |
+| 1982 | Drama Desk Award | Lonette McKee | nominated |
+| 1982 | Theatre World Awards | David Alan Grier | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

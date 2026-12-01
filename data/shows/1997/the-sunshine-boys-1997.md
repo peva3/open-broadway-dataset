@@ -398,7 +398,7 @@ synopsis:
   url: "https://playbill.com/production/the-sunshine-boys-lyceum-theatre-vault-0000007098"
 awards:
   - id: "playbill-324463-1998-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -599,7 +599,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1998 | Outstanding Revival of a Play | The Sunshine Boys | nominated |
+| 1998 | Outer Critics Circle | The Sunshine Boys | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

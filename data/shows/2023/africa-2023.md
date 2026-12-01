@@ -380,7 +380,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-743-2024-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Play"
     result: "nominated"
@@ -395,7 +395,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
   - id: "playbill-743-2024-outstanding-featured-performer-in-a-play-00"
-    award: "Outstanding Featured Performer in a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Featured Performer in a Play"
     result: "nominated"
@@ -410,7 +410,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
   - id: "playbill-743-2024-outstanding-wig-and-hair-00"
-    award: "Outstanding Wig and Hair"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Wig and Hair"
     result: "won"
@@ -425,7 +425,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
   - id: "playbill-743-2024-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -440,7 +440,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
   - id: "playbill-743-2024-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -455,7 +455,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
   - id: "playbill-743-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -470,7 +470,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
   - id: "playbill-743-2024-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -485,7 +485,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
   - id: "playbill-743-2024-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -681,14 +681,14 @@ Awards: 2 wins, 11 nominations.
 | 2024 | Best Costume Design of a Play | Dede Ayite | won |
 | 2024 | Best Sound Design of a Play | Justin Ellington and Stefania Bulbarella | nominated |
 | 2024 | Best Direction of a Play | Whitney White | nominated |
-| 2024 | Outstanding Play | Jocelyn Bioh | nominated |
-| 2024 | Outstanding Featured Performer in a Play | Brittany Adebumola | nominated |
-| 2024 | Outstanding Wig and Hair | Nikiya Mathis | won |
-| 2024 | Outstanding Production of a Play | Jocelyn Bioh | nominated |
-| 2024 | Outstanding Direction of a Play | Whitney White | nominated |
-| 2024 | Distinguished Performance | Zenzi Williams | nominated |
-| 2024 | Outstanding New Broadway Play | Jocelyn Bioh | nominated |
-| 2024 | Outstanding Costume Design | Dede Ayite | nominated |
+| 2024 | Drama Desk Award | Jocelyn Bioh | nominated |
+| 2024 | Drama Desk Award | Brittany Adebumola | nominated |
+| 2024 | Drama Desk Award | Nikiya Mathis | won |
+| 2024 | Drama League | Jocelyn Bioh | nominated |
+| 2024 | Drama League | Whitney White | nominated |
+| 2024 | Drama League | Zenzi Williams | nominated |
+| 2024 | Outer Critics Circle | Jocelyn Bioh | nominated |
+| 2024 | Outer Critics Circle | Dede Ayite | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

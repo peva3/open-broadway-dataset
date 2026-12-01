@@ -346,7 +346,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331274-2016-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Set Design"
     result: "nominated"
@@ -559,7 +559,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actress (Play) | Laurie Metcalf | nominated |
-| 2016 | Outstanding Set Design | David Korins | nominated |
+| 2016 | Outer Critics Circle | David Korins | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

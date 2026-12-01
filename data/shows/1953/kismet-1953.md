@@ -1066,7 +1066,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
   - id: "playbill-5455-1954-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1954
     category: "Outstanding Musical"
     result: "won"
@@ -1081,7 +1081,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kismet-ziegfeld-theatre-vault-0000011680"
   - id: "playbill-5455-1954-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1954
     category: "Theatre World Award"
     result: "won"
@@ -1403,8 +1403,8 @@ Awards: 6 wins, 0 nominations.
 | 1954 | Conductor and Musical Director | Louis Adrian | won |
 | 1954 | Musical | Kismet | won |
 | 1954 | Producer (Musical) | Charles Lederer | won |
-| 1954 | Outstanding Musical | Kismet | won |
-| 1954 | Theatre World Award | Joan Diener | won |
+| 1954 | Outer Critics Circle | Kismet | won |
+| 1954 | Theatre World Awards | Joan Diener | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

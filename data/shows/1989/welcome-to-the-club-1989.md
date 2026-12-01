@@ -418,7 +418,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-7784-1989-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1989
     category: "Theatre World Award"
     result: "won"
@@ -656,7 +656,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 1989 | Actor (Featured Role – Musical) | Scott Wentworth | nominated |
 | 1989 | Director (Musical) | Peter Mark Schifter | nominated |
-| 1989 | Theatre World Award | Sally Mayes | won |
+| 1989 | Theatre World Awards | Sally Mayes | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

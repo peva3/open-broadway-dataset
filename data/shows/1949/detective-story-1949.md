@@ -371,7 +371,7 @@ synopsis:
   url: "https://playbill.com/production/detective-story-hudson-theatre-vault-0000005849"
 awards:
   - id: "playbill-322758-1950-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1950
     category: "Theatre World Award"
     result: "won"
@@ -569,7 +569,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1950 | Theatre World Award | Lydia Clarke | won |
+| 1950 | Theatre World Awards | Lydia Clarke | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

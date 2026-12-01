@@ -1308,7 +1308,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-4946-1990-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1323,7 +1323,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
   - id: "playbill-4946-1990-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1338,7 +1338,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
   - id: "playbill-4946-1990-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1353,7 +1353,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
   - id: "playbill-4946-1990-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Revival"
     result: "won"
@@ -1368,7 +1368,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
   - id: "playbill-4946-1990-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1383,7 +1383,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
   - id: "playbill-4946-1990-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1398,7 +1398,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
   - id: "playbill-4946-1990-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1413,7 +1413,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
   - id: "playbill-4946-1990-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1990
     category: "Theatre World Award"
     result: "won"
@@ -1428,7 +1428,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
   - id: "playbill-4946-1990-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1990
     category: "Theatre World Award"
     result: "won"
@@ -1759,15 +1759,15 @@ Awards: 8 wins, 6 nominations.
 | 1990 | Actress (Featured Role – Musical) | Crista Moore | nominated |
 | 1990 | Costume Designer | Theoni V. Aldredge | nominated |
 | 1990 | Revival | Gypsy | won |
-| 1990 | Outstanding Featured Actress in a Musical | Crista Moore | nominated |
-| 1990 | Outstanding Featured Actor in a Musical | Gypsy | nominated |
-| 1990 | Outstanding Actress in a Musical | Tyne Daly | won |
-| 1990 | Outstanding Revival | Gypsy | won |
-| 1990 | Outstanding Revival of a Musical | Gypsy | won |
-| 1990 | Outstanding Actress in a Musical | Tyne Daly | won |
-| 1990 | Outstanding Actor in a Musical | Jonathan Hadary | nominated |
-| 1990 | Theatre World Award | Robert Lambert | won |
-| 1990 | Theatre World Award | Crista Moore | won |
+| 1990 | Drama Desk Award | Crista Moore | nominated |
+| 1990 | Drama Desk Award | Gypsy | nominated |
+| 1990 | Drama Desk Award | Tyne Daly | won |
+| 1990 | Drama Desk Award | Gypsy | won |
+| 1990 | Outer Critics Circle | Gypsy | won |
+| 1990 | Outer Critics Circle | Tyne Daly | won |
+| 1990 | Outer Critics Circle | Jonathan Hadary | nominated |
+| 1990 | Theatre World Awards | Robert Lambert | won |
+| 1990 | Theatre World Awards | Crista Moore | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

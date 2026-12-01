@@ -314,7 +314,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-324017-1993-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -492,7 +492,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Actress (Play) | Lynn Redgrave | nominated |
-| 1993 | Outstanding Solo Performance | Lynn Redgrave | nominated |
+| 1993 | Drama Desk Award | Lynn Redgrave | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

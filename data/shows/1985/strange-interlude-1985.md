@@ -397,7 +397,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
   - id: "playbill-324341-1985-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -605,7 +605,7 @@ Awards: 0 wins, 7 nominations.
 | 1985 | Lighting Designer | Allen Lee Hughes | nominated |
 | 1985 | Revival | Strange Interlude | nominated |
 | 1985 | Scenic Designer | Voytek and Michael Levine | nominated |
-| 1985 | Outstanding Featured Actor in a Play | Edward Petherbridge | nominated |
+| 1985 | Drama Desk Award | Edward Petherbridge | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

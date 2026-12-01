@@ -466,7 +466,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
   - id: "playbill-333112-2020-outstanding-lighting-design-for-a-play-00"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Lighting Design for a Play"
     result: "won"
@@ -668,7 +668,7 @@ Awards: 2 wins, 5 nominations.
 | 2020 | Best Lighting Design of a Play | Heather Gilbert | nominated |
 | 2020 | Best Sound Design of a Play | Daniel Kluger | nominated |
 | 2020 | Best Direction of a Play | David Cromer | nominated |
-| 2020 | Outstanding Lighting Design for a Play | Heather Gilbert | won |
+| 2020 | Drama Desk Award | Heather Gilbert | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

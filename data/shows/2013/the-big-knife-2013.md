@@ -387,7 +387,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330340-2013-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -402,7 +402,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-big-knife-american-airlines-theatre-vault-0000013951"
   - id: "playbill-330340-2013-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -620,8 +620,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actor (Featured Role – Play) | Richard Kind | nominated |
-| 2013 | Outstanding Featured Actor in a Play | Richard Kind | won |
-| 2013 | Outstanding Featured Actor in a Play | Richard Kind | nominated |
+| 2013 | Drama Desk Award | Richard Kind | won |
+| 2013 | Outer Critics Circle | Richard Kind | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

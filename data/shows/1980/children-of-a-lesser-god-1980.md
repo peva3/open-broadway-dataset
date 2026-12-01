@@ -382,7 +382,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-323769-1980-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -397,7 +397,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/children-of-a-lesser-god-longacre-theatre-vault-0000006882"
   - id: "playbill-323769-1980-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -412,7 +412,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/children-of-a-lesser-god-longacre-theatre-vault-0000006882"
   - id: "playbill-323769-1980-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -427,7 +427,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/children-of-a-lesser-god-longacre-theatre-vault-0000006882"
   - id: "playbill-323769-1980-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding New Play"
     result: "won"
@@ -442,7 +442,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/children-of-a-lesser-god-longacre-theatre-vault-0000006882"
   - id: "playbill-323769-1980-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -457,7 +457,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/children-of-a-lesser-god-longacre-theatre-vault-0000006882"
   - id: "playbill-323769-1980-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding Debut Performance"
     result: "won"
@@ -472,7 +472,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/children-of-a-lesser-god-longacre-theatre-vault-0000006882"
   - id: "playbill-323769-1980-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -681,13 +681,13 @@ Awards: 7 wins, 4 nominations.
 | 1980 | Actress (Play) | Phyllis Frelich | won |
 | 1980 | Director (Play) | Gordon Davidson | nominated |
 | 1980 | Play | Children of a Lesser God | won |
-| 1980 | Outstanding Director of a Play | Gordon Davidson | nominated |
-| 1980 | Outstanding Actress in a Play | Phyllis Frelich | nominated |
-| 1980 | Outstanding Actor in a Play | John Rubinstein | won |
-| 1980 | Outstanding New Play | Children of a Lesser God | won |
-| 1980 | Outstanding Lighting Design | Tharon Musser | nominated |
-| 1980 | Outstanding Debut Performance | Phyllis Frelich | won |
-| 1980 | Outstanding New Broadway Play | Children of a Lesser God | won |
+| 1980 | Drama Desk Award | Gordon Davidson | nominated |
+| 1980 | Drama Desk Award | Phyllis Frelich | nominated |
+| 1980 | Drama Desk Award | John Rubinstein | won |
+| 1980 | Drama Desk Award | Children of a Lesser God | won |
+| 1980 | Drama Desk Award | Tharon Musser | nominated |
+| 1980 | Outer Critics Circle | Phyllis Frelich | won |
+| 1980 | Outer Critics Circle | Children of a Lesser God | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

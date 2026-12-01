@@ -498,7 +498,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-311840-2002-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -513,7 +513,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
   - id: "playbill-311840-2002-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -528,7 +528,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
   - id: "playbill-311840-2002-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -543,7 +543,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
   - id: "playbill-311840-2002-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -558,7 +558,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
   - id: "playbill-311840-2002-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -573,7 +573,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
   - id: "playbill-311840-2002-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -805,12 +805,12 @@ Awards: 6 wins, 3 nominations.
 | 2002 | Actor (Play) | Alan Bates | won |
 | 2002 | Actor (Featured Role – Play) | Frank Langella | won |
 | 2002 | Play | Fortune's Fool | nominated |
-| 2002 | Outstanding Featured Actor in a Play | Frank Langella | won |
-| 2002 | Outstanding Actor in a Play | Alan Bates | won |
-| 2002 | Distinguished Production of a Play | Fortune's Fool | nominated |
-| 2002 | Outstanding Actor in a Play | Alan Bates | won |
-| 2002 | Outstanding New Broadway Play | Fortune's Fool | nominated |
-| 2002 | Outstanding Featured Actor in a Play | Frank Langella | won |
+| 2002 | Drama Desk Award | Frank Langella | won |
+| 2002 | Drama Desk Award | Alan Bates | won |
+| 2002 | Drama League | Fortune's Fool | nominated |
+| 2002 | Outer Critics Circle | Alan Bates | won |
+| 2002 | Outer Critics Circle | Fortune's Fool | nominated |
+| 2002 | Outer Critics Circle | Frank Langella | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

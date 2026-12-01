@@ -600,7 +600,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-4285-1983-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Music"
     result: "nominated"
@@ -615,7 +615,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-life-mark-hellinger-theatre-vault-0000005781"
   - id: "playbill-4285-1983-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1983
     category: "Theatre World Award"
     result: "won"
@@ -859,8 +859,8 @@ Awards: 1 win, 4 nominations.
 | 1983 | Actor (Musical) | George Hearn | nominated |
 | 1983 | Book (Musical) | A Doll's Life | nominated |
 | 1983 | Original Musical Score | A Doll's Life | nominated |
-| 1983 | Outstanding Music | Larry Grossman | nominated |
-| 1983 | Theatre World Award | Peter Gallagher | won |
+| 1983 | Drama Desk Award | Larry Grossman | nominated |
+| 1983 | Theatre World Awards | Peter Gallagher | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

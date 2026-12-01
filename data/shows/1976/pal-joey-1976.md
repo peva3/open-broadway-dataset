@@ -466,7 +466,7 @@ synopsis:
   url: "https://playbill.com/production/pal-joey-circle-in-the-square-theatre-vault-0000003291"
 awards:
   - id: "playbill-6508-1977-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -687,7 +687,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1977 | Outstanding Actress in a Musical | Joan Copeland | nominated |
+| 1977 | Drama Desk Award | Joan Copeland | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1054,7 +1054,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-3779-2005-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1069,7 +1069,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
   - id: "playbill-3779-2005-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1084,7 +1084,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
   - id: "playbill-3779-2005-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Choreography"
     result: "won"
@@ -1099,7 +1099,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
   - id: "playbill-3779-2005-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2005
     category: "Distinguished Revival of a Musical"
     result: "won"
@@ -1114,7 +1114,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
   - id: "playbill-3779-2005-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1129,7 +1129,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
   - id: "playbill-3779-2005-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Choreography"
     result: "won"
@@ -1144,7 +1144,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
   - id: "playbill-3779-2005-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1480,13 +1480,13 @@ Awards: 7 wins, 4 nominations.
 | 2005 | Choreographer | Jerry Mitchell | won |
 | 2005 | Costume Design (Musical) | William Ivey Long | nominated |
 | 2005 | Revival (Musical) | La Cage aux Folles | won |
-| 2005 | Outstanding Costume Design | William Ivey Long | nominated |
-| 2005 | Outstanding Revival of a Musical | La Cage aux Folles | won |
-| 2005 | Outstanding Choreography | Jerry Mitchell | won |
-| 2005 | Distinguished Revival of a Musical | La Cage aux Folles | won |
-| 2005 | Outstanding Costume Design | William Ivey Long | nominated |
-| 2005 | Outstanding Choreography | Jerry Mitchell | won |
-| 2005 | Outstanding Revival of a Musical | La Cage aux Folles | won |
+| 2005 | Drama Desk Award | William Ivey Long | nominated |
+| 2005 | Drama Desk Award | La Cage aux Folles | won |
+| 2005 | Drama Desk Award | Jerry Mitchell | won |
+| 2005 | Drama League | La Cage aux Folles | won |
+| 2005 | Outer Critics Circle | William Ivey Long | nominated |
+| 2005 | Outer Critics Circle | Jerry Mitchell | won |
+| 2005 | Outer Critics Circle | La Cage aux Folles | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

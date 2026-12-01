@@ -843,7 +843,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-6160-1983-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -858,7 +858,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
   - id: "playbill-6160-1983-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Orchestrations"
     result: "won"
@@ -873,7 +873,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
   - id: "playbill-6160-1983-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -888,7 +888,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
   - id: "playbill-6160-1983-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Choreography"
     result: "won"
@@ -903,7 +903,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
   - id: "playbill-6160-1983-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Choreography"
     result: "won"
@@ -918,7 +918,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
   - id: "playbill-6160-1983-outstanding-choreography-02"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Choreography"
     result: "won"
@@ -933,7 +933,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
   - id: "playbill-6160-1983-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Musical"
     result: "nominated"
@@ -948,7 +948,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
   - id: "playbill-6160-1983-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -963,7 +963,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
   - id: "playbill-6160-1984-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1984
     category: "Special Award"
     result: "won"
@@ -1270,15 +1270,15 @@ Awards: 9 wins, 9 nominations.
 | 1983 | Costume Designer | Rita Ryack | nominated |
 | 1983 | Director (Musical) | Tommy Tune/Thommie Walsh | nominated |
 | 1983 | Musical | My One and Only | nominated |
-| 1983 | Outstanding Costume Design | Rita Ryack | nominated |
-| 1983 | Outstanding Orchestrations | Michael Gibson | won |
-| 1983 | Outstanding Featured Actor in a Musical | Charles "Honi" Coles | won |
-| 1983 | Outstanding Choreography | Thommie Walsh | won |
-| 1983 | Outstanding Choreography | Tommy Tune | won |
-| 1983 | Outstanding Choreography | Tommy Tune | won |
-| 1983 | Outstanding Musical | My One and Only | nominated |
-| 1983 | Outstanding Actress in a Musical | My One and Only | nominated |
-| 1984 | Special Award | My One and Only | won |
+| 1983 | Drama Desk Award | Rita Ryack | nominated |
+| 1983 | Drama Desk Award | Michael Gibson | won |
+| 1983 | Drama Desk Award | Charles "Honi" Coles | won |
+| 1983 | Drama Desk Award | Thommie Walsh | won |
+| 1983 | Drama Desk Award | Tommy Tune | won |
+| 1983 | Drama Desk Award | Tommy Tune | won |
+| 1983 | Drama Desk Award | My One and Only | nominated |
+| 1983 | Drama Desk Award | My One and Only | nominated |
+| 1984 | Outer Critics Circle | My One and Only | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

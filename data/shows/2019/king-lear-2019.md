@@ -528,7 +528,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332783-2019-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -543,7 +543,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-learcort-theatre-2018-2019"
   - id: "playbill-332783-2019-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -558,7 +558,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-learcort-theatre-2018-2019"
   - id: "playbill-332783-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -573,7 +573,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/king-learcort-theatre-2018-2019"
   - id: "playbill-332783-2019-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -807,10 +807,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Performance by an Actress in a Featured Role in a Play | Ruth Wilson | nominated |
-| 2019 | Outstanding Featured Actress in a Play | Ruth Wilson | nominated |
-| 2019 | Outstanding Revival of a Broadway or Off-Broadway Play | Scott Rudin | nominated |
-| 2019 | Distinguished Performance | Ruth Wilson | nominated |
-| 2019 | Outstanding Actress in a Play | Glenda Jackson | nominated |
+| 2019 | Drama Desk Award | Ruth Wilson | nominated |
+| 2019 | Drama League | Scott Rudin | nominated |
+| 2019 | Drama League | Ruth Wilson | nominated |
+| 2019 | Outer Critics Circle | Glenda Jackson | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1310,7 +1310,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1325,7 +1325,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
   - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -1340,7 +1340,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
   - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-dancer-in-a-broadway-show-01"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -1355,7 +1355,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
   - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-dancer-in-a-broadway-show-02"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -1370,7 +1370,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
   - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-dancer-in-a-broadway-show-03"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -1385,7 +1385,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
   - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Choreography in a Broadway Show"
     result: "won"
@@ -1400,7 +1400,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
   - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-choreography-in-a-broadway-show-01"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Choreography in a Broadway Show"
     result: "won"
@@ -1415,7 +1415,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
   - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1430,7 +1430,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
   - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -1695,15 +1695,15 @@ Awards: 7 wins, 12 nominations.
 | 2025 | Best Direction of a Musical | Saheem Ali | nominated |
 | 2025 | Best Choreography | Patricia Delgado and Justin Peck | won |
 | 2025 | Best Orchestrations | Marco Paguia | won |
-| 2025 | Outstanding Ensemble in a Broadway Show | Buena Vista Social Club | won |
-| 2025 | Outstanding Dancer in a Broadway Show | Ilda Mason | nominated |
-| 2025 | Outstanding Dancer in a Broadway Show | Héctor Juan Maisonet | nominated |
-| 2025 | Outstanding Dancer in a Broadway Show | Carlos Falú | nominated |
-| 2025 | Outstanding Dancer in a Broadway Show | Angélica Beliard | nominated |
-| 2025 | Outstanding Choreography in a Broadway Show | Patricia Delgado | won |
-| 2025 | Outstanding Choreography in a Broadway Show | Justin Peck | won |
-| 2025 | Outstanding Production of a Musical | Marco Ramirez | nominated |
-| 2025 | Distinguished Performance | Natalie Venetia Belcon | nominated |
+| 2025 | Chita Rivera Awards | Buena Vista Social Club | won |
+| 2025 | Chita Rivera Awards | Ilda Mason | nominated |
+| 2025 | Chita Rivera Awards | Héctor Juan Maisonet | nominated |
+| 2025 | Chita Rivera Awards | Carlos Falú | nominated |
+| 2025 | Chita Rivera Awards | Angélica Beliard | nominated |
+| 2025 | Chita Rivera Awards | Patricia Delgado | won |
+| 2025 | Chita Rivera Awards | Justin Peck | won |
+| 2025 | Drama League | Marco Ramirez | nominated |
+| 2025 | Drama League | Natalie Venetia Belcon | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

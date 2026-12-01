@@ -306,7 +306,7 @@ synopsis:
   url: "https://playbill.com/production/the-glass-menagerie-criterion-center-stage-right-vault-0000003820"
 awards:
   - id: "playbill-11536-1995-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -321,7 +321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-glass-menagerie-criterion-center-stage-right-vault-0000003820"
   - id: "playbill-11536-1995-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1995
     category: "Theatre World Award"
     result: "won"
@@ -336,7 +336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-glass-menagerie-criterion-center-stage-right-vault-0000003820"
   - id: "playbill-11536-1995-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1995
     category: "Theatre World Award"
     result: "won"
@@ -542,9 +542,9 @@ Awards: 2 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1995 | Outstanding Featured Actor in a Play | Kevin Kilner | nominated |
-| 1995 | Theatre World Award | Calista Flockhart | won |
-| 1995 | Theatre World Award | Kevin Kilner | won |
+| 1995 | Drama Desk Award | Kevin Kilner | nominated |
+| 1995 | Theatre World Awards | Calista Flockhart | won |
+| 1995 | Theatre World Awards | Kevin Kilner | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

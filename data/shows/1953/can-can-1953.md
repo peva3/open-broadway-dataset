@@ -801,7 +801,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
   - id: "playbill-3809-1953-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -1084,7 +1084,7 @@ Awards: 3 wins, 0 nominations.
 | --- | --- | --- | --- |
 | 1954 | Actress (Featured Role – Musical) | Gwen Verdon | won |
 | 1954 | Choreographer | Michael Kidd | won |
-| 1953 | Theatre World Award | Gwen Verdon | won |
+| 1953 | Theatre World Awards | Gwen Verdon | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

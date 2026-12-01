@@ -1446,7 +1446,7 @@ synopsis:
   url: "https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333"
 awards:
   - id: "playbill-7039-1998-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Music"
     result: "nominated"
@@ -1461,7 +1461,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333"
   - id: "playbill-7039-1998-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1476,7 +1476,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333"
   - id: "playbill-7039-1998-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1491,7 +1491,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333"
   - id: "playbill-7039-1998-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1506,7 +1506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333"
   - id: "playbill-7039-1998-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1521,7 +1521,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333"
   - id: "playbill-7039-1998-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1536,7 +1536,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333"
   - id: "playbill-7039-1998-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1551,7 +1551,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333"
   - id: "playbill-7039-1998-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1998
     category: "Theatre World Award"
     result: "won"
@@ -1930,14 +1930,14 @@ Awards: 1 win, 7 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1998 | Outstanding Music | Frank Wildhorn | nominated |
-| 1998 | Outstanding Actor in a Musical | Douglas Sills | nominated |
-| 1998 | Distinguished Production of a Musical | The Scarlet Pimpernel | nominated |
-| 1998 | Outstanding Costume Design | Jane Greenwood | nominated |
-| 1998 | Outstanding New Broadway Musical | The Scarlet Pimpernel | nominated |
-| 1998 | Outstanding Actor in a Musical | Douglas Sills | nominated |
-| 1998 | Outstanding Lighting Design | Natasha Katz | nominated |
-| 1998 | Theatre World Award | Douglas Sills | won |
+| 1998 | Drama Desk Award | Frank Wildhorn | nominated |
+| 1998 | Drama Desk Award | Douglas Sills | nominated |
+| 1998 | Drama League | The Scarlet Pimpernel | nominated |
+| 1998 | Outer Critics Circle | Jane Greenwood | nominated |
+| 1998 | Outer Critics Circle | The Scarlet Pimpernel | nominated |
+| 1998 | Outer Critics Circle | Douglas Sills | nominated |
+| 1998 | Outer Critics Circle | Natasha Katz | nominated |
+| 1998 | Theatre World Awards | Douglas Sills | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

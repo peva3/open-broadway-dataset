@@ -184,7 +184,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-321748-1974-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -199,7 +199,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/find-your-way-home-brooks-atkinson-theatre-vault-0000008036"
   - id: "playbill-321748-1974-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1974
     category: "Theatre World Award"
     result: "won"
@@ -352,8 +352,8 @@ Awards: 3 wins, 2 nominations.
 | 1974 | Actor (Play) | Michael Moriarty | won |
 | 1974 | Actress (Play) | Jane Alexander | nominated |
 | 1974 | Director (Play) | Edwin Sherin | nominated |
-| 1974 | Outstanding Performance | Michael Moriarty | won |
-| 1974 | Theatre World Award | Michael Moriarty | won |
+| 1974 | Drama Desk Award | Michael Moriarty | won |
+| 1974 | Theatre World Awards | Michael Moriarty | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

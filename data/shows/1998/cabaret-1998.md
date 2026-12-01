@@ -2893,7 +2893,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-3768-1998-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -2908,7 +2908,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -2923,7 +2923,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -2938,7 +2938,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -2953,7 +2953,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2968,7 +2968,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2983,7 +2983,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2998,7 +2998,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -3013,7 +3013,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -3028,7 +3028,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -3043,7 +3043,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -3058,7 +3058,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -3073,7 +3073,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Revival"
     result: "won"
@@ -3088,7 +3088,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1998
     category: "Special Citation"
     result: "won"
@@ -3103,7 +3103,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -3118,7 +3118,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -3133,7 +3133,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-lighting-design-02"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -3148,7 +3148,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-lighting-design-03"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -3163,7 +3163,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -3178,7 +3178,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -3193,7 +3193,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -3208,7 +3208,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -3223,7 +3223,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Choreography"
     result: "nominated"
@@ -3238,7 +3238,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-director-of-a-musical-02"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -3253,7 +3253,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-outstanding-director-of-a-musical-03"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -3268,7 +3268,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
   - id: "playbill-3768-1998-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1998
     category: "Theatre World Award"
     result: "won"
@@ -3682,32 +3682,32 @@ Awards: 12 wins, 24 nominations.
 | 1998 | Lighting Designer | Peggy Eisenhauer and Mike Baldassari | nominated |
 | 1998 | Orchestrations | Michael Gibson | nominated |
 | 1998 | Revival (Musical) | Cabaret | won |
-| 1998 | Outstanding Orchestrations | Michael Gibson | nominated |
-| 1998 | Outstanding Revival of a Musical | Cabaret | nominated |
-| 1998 | Outstanding Actor in a Musical | Alan Cumming | won |
-| 1998 | Outstanding Actress in a Musical | Natasha Richardson | won |
-| 1998 | Outstanding Choreography | Rob Marshall | nominated |
-| 1998 | Outstanding Director of a Musical | Rob Marshall | nominated |
-| 1998 | Outstanding Director of a Musical | Sam Mendes | nominated |
-| 1998 | Outstanding Featured Actress in a Musical | Michele Pawk | nominated |
-| 1998 | Outstanding Lighting Design | Mike Baldassari | nominated |
-| 1998 | Outstanding Lighting Design | Peggy Eisenhauer | nominated |
-| 1998 | Outstanding Set Design for a Musical | Robert Brill | nominated |
-| 1998 | Outstanding Costume Design | William Ivey Long | nominated |
-| 1998 | Distinguished Production of a Revival | Cabaret | won |
-| 1998 | Special Citation | Cabaret | won |
-| 1998 | Outstanding Costume Design | William Ivey Long | nominated |
-| 1998 | Outstanding Featured Actress in a Musical | Michele Pawk | nominated |
-| 1998 | Outstanding Lighting Design | Mike Baldassari | nominated |
-| 1998 | Outstanding Lighting Design | Peggy Eisenhauer | nominated |
-| 1998 | Outstanding Revival of a Musical | Cabaret | won |
-| 1998 | Outstanding Featured Actor in a Musical | Ron Rifkin | nominated |
-| 1998 | Outstanding Actor in a Musical | Alan Cumming | won |
-| 1998 | Outstanding Actress in a Musical | Natasha Richardson | won |
-| 1998 | Outstanding Choreography | Rob Marshall | nominated |
-| 1998 | Outstanding Director of a Musical | Rob Marshall | nominated |
-| 1998 | Outstanding Director of a Musical | Sam Mendes | nominated |
-| 1998 | Theatre World Award | Alan Cumming | won |
+| 1998 | Drama Desk Award | Michael Gibson | nominated |
+| 1998 | Drama Desk Award | Cabaret | nominated |
+| 1998 | Drama Desk Award | Alan Cumming | won |
+| 1998 | Drama Desk Award | Natasha Richardson | won |
+| 1998 | Drama Desk Award | Rob Marshall | nominated |
+| 1998 | Drama Desk Award | Rob Marshall | nominated |
+| 1998 | Drama Desk Award | Sam Mendes | nominated |
+| 1998 | Drama Desk Award | Michele Pawk | nominated |
+| 1998 | Drama Desk Award | Mike Baldassari | nominated |
+| 1998 | Drama Desk Award | Peggy Eisenhauer | nominated |
+| 1998 | Drama Desk Award | Robert Brill | nominated |
+| 1998 | Drama Desk Award | William Ivey Long | nominated |
+| 1998 | Drama League | Cabaret | won |
+| 1998 | New York Drama Critics' Circle | Cabaret | won |
+| 1998 | Outer Critics Circle | William Ivey Long | nominated |
+| 1998 | Outer Critics Circle | Michele Pawk | nominated |
+| 1998 | Outer Critics Circle | Mike Baldassari | nominated |
+| 1998 | Outer Critics Circle | Peggy Eisenhauer | nominated |
+| 1998 | Outer Critics Circle | Cabaret | won |
+| 1998 | Outer Critics Circle | Ron Rifkin | nominated |
+| 1998 | Outer Critics Circle | Alan Cumming | won |
+| 1998 | Outer Critics Circle | Natasha Richardson | won |
+| 1998 | Outer Critics Circle | Rob Marshall | nominated |
+| 1998 | Outer Critics Circle | Rob Marshall | nominated |
+| 1998 | Outer Critics Circle | Sam Mendes | nominated |
+| 1998 | Theatre World Awards | Alan Cumming | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

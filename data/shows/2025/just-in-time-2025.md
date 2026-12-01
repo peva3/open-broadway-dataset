@@ -1174,7 +1174,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1189,7 +1189,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -1204,7 +1204,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1219,7 +1219,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-featured-performance-in-a-musical-00"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Featured Performance in a Musical"
     result: "nominated"
@@ -1234,7 +1234,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -1249,7 +1249,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -1264,7 +1264,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Scenic Design of a Musical"
     result: "nominated"
@@ -1279,7 +1279,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1294,7 +1294,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1309,7 +1309,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1324,7 +1324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1339,7 +1339,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1354,7 +1354,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -1369,7 +1369,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Musical"
     result: "nominated"
@@ -1384,7 +1384,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1399,7 +1399,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1414,7 +1414,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -1429,7 +1429,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -1444,7 +1444,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1459,7 +1459,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1474,7 +1474,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-orchestrations-02"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1489,7 +1489,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
   - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -1751,28 +1751,28 @@ Awards: 4 wins, 24 nominations.
 | 2025 | Best Costume Design of a Musical | Catherine Zuber | nominated |
 | 2025 | Best Sound Design of a Musical | Peter Hylenski | nominated |
 | 2025 | Best Orchestrations | Andrew Resnick and Michael Thurber | nominated |
-| 2025 | Outstanding Ensemble in a Broadway Show | Just in Time | nominated |
-| 2025 | Outstanding Dancer in a Broadway Show | Jonathan Groff | nominated |
-| 2025 | Outstanding Choreography in a Broadway Show | Shannon Lewis | nominated |
-| 2025 | Outstanding Featured Performance in a Musical | Gracie Lawrence | nominated |
-| 2025 | Outstanding Sound Design of a Musical | Peter Hylenski | won |
-| 2025 | Outstanding Costume Design of a Musical | Catherine Zuber | nominated |
-| 2025 | Outstanding Scenic Design of a Musical | Derek McLane | nominated |
-| 2025 | Outstanding Orchestrations | Andrew Resnick | won |
-| 2025 | Outstanding Orchestrations | Michael Thurber | won |
-| 2025 | Outstanding Book of a Musical | Warren Leight | nominated |
-| 2025 | Outstanding Book of a Musical | Isaac Oliver | nominated |
-| 2025 | Outstanding Direction of a Musical | Alex Timbers | nominated |
-| 2025 | Outstanding Lead Performance in a Musical | Jonathan Groff | nominated |
-| 2025 | Outstanding Musical | Just in Time | nominated |
-| 2025 | Outstanding Production of a Musical | Warren Leight | nominated |
-| 2025 | Outstanding Production of a Musical | Isaac Oliver | nominated |
-| 2025 | Distinguished Performance | Gracie Lawrence | nominated |
-| 2025 | Distinguished Performance | Jonathan Groff | nominated |
-| 2025 | Outstanding Direction of a Musical | Alex Timbers | nominated |
-| 2025 | Outstanding Choreography | Shannon Lewis | nominated |
-| 2025 | Outstanding Orchestrations | Andrew Resnick | won |
-| 2025 | Outstanding Featured Performer in a Broadway Musical | Michele Pawk | nominated |
+| 2025 | Chita Rivera Awards | Just in Time | nominated |
+| 2025 | Chita Rivera Awards | Jonathan Groff | nominated |
+| 2025 | Chita Rivera Awards | Shannon Lewis | nominated |
+| 2025 | Drama Desk Award | Gracie Lawrence | nominated |
+| 2025 | Drama Desk Award | Peter Hylenski | won |
+| 2025 | Drama Desk Award | Catherine Zuber | nominated |
+| 2025 | Drama Desk Award | Derek McLane | nominated |
+| 2025 | Drama Desk Award | Andrew Resnick | won |
+| 2025 | Drama Desk Award | Michael Thurber | won |
+| 2025 | Drama Desk Award | Warren Leight | nominated |
+| 2025 | Drama Desk Award | Isaac Oliver | nominated |
+| 2025 | Drama Desk Award | Alex Timbers | nominated |
+| 2025 | Drama Desk Award | Jonathan Groff | nominated |
+| 2025 | Drama Desk Award | Just in Time | nominated |
+| 2025 | Drama League | Warren Leight | nominated |
+| 2025 | Drama League | Isaac Oliver | nominated |
+| 2025 | Drama League | Gracie Lawrence | nominated |
+| 2025 | Drama League | Jonathan Groff | nominated |
+| 2025 | Drama League | Alex Timbers | nominated |
+| 2025 | Outer Critics Circle | Shannon Lewis | nominated |
+| 2025 | Outer Critics Circle | Andrew Resnick | won |
+| 2025 | Outer Critics Circle | Michele Pawk | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

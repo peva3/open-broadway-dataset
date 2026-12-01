@@ -250,7 +250,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
   - id: "playbill-2920-1986-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1986
     category: "Special Award"
     result: "won"
@@ -447,7 +447,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1986 | Actress (Featured Role – Musical) | Elisabeth Welch | nominated |
-| 1986 | Special Award | Elisabeth Welch | won |
+| 1986 | Outer Critics Circle | Elisabeth Welch | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

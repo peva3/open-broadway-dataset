@@ -391,7 +391,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-323649-1981-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding New Play"
     result: "nominated"
@@ -406,7 +406,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
   - id: "playbill-323649-1981-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -421,7 +421,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
   - id: "playbill-323649-1981-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Set Design"
     result: "won"
@@ -436,7 +436,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
   - id: "playbill-323649-1981-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -451,7 +451,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
   - id: "playbill-323649-1981-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -466,7 +466,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
   - id: "playbill-323649-1978-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding New Play"
     result: "nominated"
@@ -481,7 +481,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
   - id: "playbill-323649-1981-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1981
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -695,13 +695,13 @@ Awards: 4 wins, 8 nominations.
 | 1981 | Lighting Designer | Dennis Parichy | nominated |
 | 1981 | Play | Fifth of July | nominated |
 | 1981 | Scenic Designer | John Lee Beatty | nominated |
-| 1981 | Outstanding New Play | Fifth of July | nominated |
-| 1981 | Outstanding Featured Actress in a Play | Swoosie Kurtz | won |
-| 1981 | Outstanding Set Design | John Lee Beatty | won |
-| 1981 | Outstanding Featured Actor in a Play | Jeff Daniels | nominated |
-| 1981 | Outstanding Lighting Design | Dennis Parichy | nominated |
-| 1978 | Outstanding New Play | Fifth of July | nominated |
-| 1981 | Outstanding Actress in a Play | Swoosie Kurtz | won |
+| 1981 | Drama Desk Award | Fifth of July | nominated |
+| 1981 | Drama Desk Award | Swoosie Kurtz | won |
+| 1981 | Drama Desk Award | John Lee Beatty | won |
+| 1981 | Drama Desk Award | Jeff Daniels | nominated |
+| 1981 | Drama Desk Award | Dennis Parichy | nominated |
+| 1978 | Drama Desk Award | Fifth of July | nominated |
+| 1981 | Outer Critics Circle | Swoosie Kurtz | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

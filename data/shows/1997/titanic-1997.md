@@ -1948,7 +1948,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-7575-1997-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1963,7 +1963,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
   - id: "playbill-7575-1997-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1978,7 +1978,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
   - id: "playbill-7575-1997-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1993,7 +1993,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
   - id: "playbill-7575-1997-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Lighting Design"
     result: "won"
@@ -2008,7 +2008,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
   - id: "playbill-7575-1997-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2023,7 +2023,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
   - id: "playbill-7575-1997-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -2038,7 +2038,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
   - id: "playbill-7575-1997-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Set Design"
     result: "won"
@@ -2457,13 +2457,13 @@ Awards: 8 wins, 4 nominations.
 | 1997 | Orchestrations | Jonathan Tunick | won |
 | 1997 | Original Musical Score | Titanic | won |
 | 1997 | Scenic Designer | Stewart Laing | won |
-| 1997 | Outstanding Orchestrations | Jonathan Tunick | won |
-| 1997 | Distinguished Production of a Musical | Titanic | nominated |
-| 1997 | Outstanding New Broadway Musical | Titanic | nominated |
-| 1997 | Outstanding Lighting Design | Paul Gallo | won |
-| 1997 | Outstanding Director of a Musical | Richard Jones | nominated |
-| 1997 | Outstanding Costume Design | Stewart Laing | nominated |
-| 1997 | Outstanding Set Design | Stewart Laing | won |
+| 1997 | Drama Desk Award | Jonathan Tunick | won |
+| 1997 | Drama League | Titanic | nominated |
+| 1997 | Outer Critics Circle | Titanic | nominated |
+| 1997 | Outer Critics Circle | Paul Gallo | won |
+| 1997 | Outer Critics Circle | Richard Jones | nominated |
+| 1997 | Outer Critics Circle | Stewart Laing | nominated |
+| 1997 | Outer Critics Circle | Stewart Laing | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

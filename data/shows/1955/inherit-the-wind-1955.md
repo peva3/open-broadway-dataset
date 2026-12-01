@@ -790,7 +790,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
   - id: "playbill-322904-1955-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1955
     category: "Outstanding Play"
     result: "won"
@@ -1069,7 +1069,7 @@ Awards: 4 wins, 1 nomination.
 | 1956 | Actor (Featured Role – Play) | Ed Begley | won |
 | 1956 | Director [Play or Musical] | Herman Shumlin | nominated |
 | 1956 | Scenic Designer | Peter Larkin | won |
-| 1955 | Outstanding Play | Inherit the Wind | won |
+| 1955 | Outer Critics Circle | Inherit the Wind | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

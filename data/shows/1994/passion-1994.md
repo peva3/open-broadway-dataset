@@ -928,7 +928,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-6538-1994-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -943,7 +943,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
   - id: "playbill-6538-1994-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Lyrics"
     result: "won"
@@ -958,7 +958,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
   - id: "playbill-6538-1994-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Music"
     result: "won"
@@ -973,7 +973,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
   - id: "playbill-6538-1994-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Orchestrations"
     result: "won"
@@ -988,7 +988,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
   - id: "playbill-6538-1994-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1003,7 +1003,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
   - id: "playbill-6538-1994-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Musical"
     result: "won"
@@ -1018,7 +1018,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
   - id: "playbill-6538-1994-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1033,7 +1033,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
   - id: "playbill-6538-1994-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1048,7 +1048,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
   - id: "playbill-6538-1994-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1063,7 +1063,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
   - id: "playbill-6538-1994-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1078,7 +1078,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
   - id: "playbill-6538-1994-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1093,7 +1093,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
   - id: "playbill-6538-1995-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1995
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1108,7 +1108,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
   - id: "playbill-6538-1994-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1994
     category: "Theatre World Award"
     result: "won"
@@ -1398,19 +1398,19 @@ Awards: 11 wins, 12 nominations.
 | 1994 | Lighting Designer | Beverly Emmons | nominated |
 | 1994 | Musical | Passion | won |
 | 1994 | Original Musical Score | Passion | won |
-| 1994 | Outstanding Lighting Design | Beverly Emmons | nominated |
-| 1994 | Outstanding Lyrics | Stephen Sondheim | won |
-| 1994 | Outstanding Music | Stephen Sondheim | won |
-| 1994 | Outstanding Orchestrations | Jonathan Tunick | won |
-| 1994 | Outstanding Set Design | Adrianne Lobel | nominated |
-| 1994 | Outstanding Musical | Passion | won |
-| 1994 | Outstanding Costume Design | Jane Greenwood | nominated |
-| 1994 | Outstanding Actor in a Musical | Jere Shea | nominated |
-| 1994 | Outstanding Actress in a Musical | Donna Murphy | won |
-| 1994 | Outstanding Book of a Musical | James Lapine | won |
-| 1994 | Outstanding Director of a Musical | James Lapine | nominated |
-| 1995 | Outstanding New Broadway Musical | Passion | nominated |
-| 1994 | Theatre World Award | Jere Shea | won |
+| 1994 | Drama Desk Award | Beverly Emmons | nominated |
+| 1994 | Drama Desk Award | Stephen Sondheim | won |
+| 1994 | Drama Desk Award | Stephen Sondheim | won |
+| 1994 | Drama Desk Award | Jonathan Tunick | won |
+| 1994 | Drama Desk Award | Adrianne Lobel | nominated |
+| 1994 | Drama Desk Award | Passion | won |
+| 1994 | Drama Desk Award | Jane Greenwood | nominated |
+| 1994 | Drama Desk Award | Jere Shea | nominated |
+| 1994 | Drama Desk Award | Donna Murphy | won |
+| 1994 | Drama Desk Award | James Lapine | won |
+| 1994 | Drama Desk Award | James Lapine | nominated |
+| 1995 | Outer Critics Circle | Passion | nominated |
+| 1994 | Theatre World Awards | Jere Shea | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

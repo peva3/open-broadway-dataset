@@ -455,7 +455,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-aintnomo-2022-11-13-2023-outstanding-wig-and-hair-00"
-    award: "Outstanding Wig and Hair"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Wig and Hair"
     result: "won"
@@ -470,7 +470,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-no-mo-broadway-belasco-theatre-2022"
   - id: "playbill-pb-aintnomo-2022-11-13-2023-outstanding-costume-design-of-a-play-00"
-    award: "Outstanding Costume Design of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Costume Design of a Play"
     result: "won"
@@ -485,7 +485,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aint-no-mo-broadway-belasco-theatre-2022"
   - id: "playbill-pb-aintnomo-2022-11-13-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -687,9 +687,9 @@ Awards: 2 wins, 7 nominations.
 | 2023 | Best Costume Design of a Play | Emilio Sosa | nominated |
 | 2023 | Best Sound Design of a Play | Jonathan Deans & Taylor Williams | nominated |
 | 2023 | Best Direction of a Play | Stevie Walker-Webb | nominated |
-| 2023 | Outstanding Wig and Hair | Mia Neal | won |
-| 2023 | Outstanding Costume Design of a Play | Emilio Sosa | won |
-| 2023 | Distinguished Performance | Jordan E. Cooper | nominated |
+| 2023 | Drama Desk Award | Mia Neal | won |
+| 2023 | Drama Desk Award | Emilio Sosa | won |
+| 2023 | Drama League | Jordan E. Cooper | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

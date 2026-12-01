@@ -328,7 +328,7 @@ synopsis:
   url: "https://playbill.com/production/cult-of-love-broadway-helen-hayes-theatre-2024"
 awards:
   - id: "playbill-pb-cultoflove-2024-11-24-2025-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -343,7 +343,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cult-of-love-broadway-helen-hayes-theatre-2024"
   - id: "playbill-pb-cultoflove-2024-11-24-2025-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -358,7 +358,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cult-of-love-broadway-helen-hayes-theatre-2024"
   - id: "playbill-pb-cultoflove-2024-11-24-2025-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -373,7 +373,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cult-of-love-broadway-helen-hayes-theatre-2024"
   - id: "playbill-pb-cultoflove-2024-11-24-2025-dorothy-loudon-award-for-excellence-in-the-theater-00"
-    award: "Dorothy Loudon Award for Excellence in the Theater"
+    award: "Theatre World Awards"
     year: 2025
     category: "Dorothy Loudon Award for Excellence in the Theater"
     result: "won"
@@ -573,10 +573,10 @@ Awards: 1 win, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2025 | Outstanding New Broadway Play | Leslye Headland | nominated |
-| 2025 | Outstanding Featured Performer in a Broadway Play | Mare Winningham | nominated |
-| 2025 | Outstanding Direction of a Play | Trip Cullman | nominated |
-| 2025 | Dorothy Loudon Award for Excellence in the Theater | Shailene Woodley | won |
+| 2025 | Outer Critics Circle | Leslye Headland | nominated |
+| 2025 | Outer Critics Circle | Mare Winningham | nominated |
+| 2025 | Outer Critics Circle | Trip Cullman | nominated |
+| 2025 | Theatre World Awards | Shailene Woodley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

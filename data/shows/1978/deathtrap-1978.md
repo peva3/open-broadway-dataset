@@ -340,7 +340,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
   - id: "playbill-323777-1978-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Set Design"
     result: "nominated"
@@ -355,7 +355,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/deathtrap-music-box-theatre-vault-0000002598"
   - id: "playbill-323777-1978-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -370,7 +370,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/deathtrap-music-box-theatre-vault-0000002598"
   - id: "playbill-323777-1978-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1978
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -568,9 +568,9 @@ Awards: 1 win, 6 nominations.
 | 1978 | Actress (Featured Role – Play) | Marian Seldes | nominated |
 | 1978 | Director (Play) | Robert Moore | nominated |
 | 1978 | Play | Deathtrap | nominated |
-| 1978 | Outstanding Set Design | William Ritman | nominated |
-| 1978 | Outstanding Lighting Design | Marc B. Weiss | nominated |
-| 1978 | Outstanding Actor in a Play | John Wood | won |
+| 1978 | Drama Desk Award | William Ritman | nominated |
+| 1978 | Drama Desk Award | Marc B. Weiss | nominated |
+| 1978 | Outer Critics Circle | John Wood | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

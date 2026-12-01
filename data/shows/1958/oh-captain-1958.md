@@ -889,7 +889,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
   - id: "playbill-6327-1958-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1958
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -904,7 +904,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oh-captain-alvin-theatre-vault-0000000913"
   - id: "playbill-6327-1958-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1958
     category: "Theatre World Award"
     result: "won"
@@ -1188,8 +1188,8 @@ Awards: 2 wins, 6 nominations.
 | 1958 | Costume Designer | Miles White | nominated |
 | 1958 | Musical | Oh, Captain! | nominated |
 | 1958 | Scenic Designer | Jo Mielziner | nominated |
-| 1958 | Outstanding Actress in a Musical | Jacquelyn McKeever | won |
-| 1958 | Theatre World Award | Jacquelyn McKeever | won |
+| 1958 | Outer Critics Circle | Jacquelyn McKeever | won |
+| 1958 | Theatre World Awards | Jacquelyn McKeever | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

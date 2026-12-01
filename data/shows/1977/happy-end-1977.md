@@ -425,7 +425,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-2820-1977-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Musical"
     result: "nominated"
@@ -440,7 +440,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/happy-end-martin-beck-theatre-vault-0000008233"
   - id: "playbill-2820-1977-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -652,8 +652,8 @@ Awards: 0 wins, 5 nominations.
 | 1977 | Book (Musical) | Happy End | nominated |
 | 1977 | Musical | Happy End | nominated |
 | 1977 | Original Musical Score | Happy End | nominated |
-| 1977 | Outstanding Musical | Happy End | nominated |
-| 1977 | Outstanding Actress in a Musical | Meryl Streep | nominated |
+| 1977 | Drama Desk Award | Happy End | nominated |
+| 1977 | Drama Desk Award | Meryl Streep | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

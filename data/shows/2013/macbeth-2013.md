@@ -744,7 +744,7 @@ synopsis:
   url: "https://playbill.com/production/macbeth-vivian-beaumont-theater-vault-0000014025"
 awards:
   - id: "playbill-330725-2014-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1027,7 +1027,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2014 | Outstanding Lighting Design | Japhy Weideman | nominated |
+| 2014 | Drama Desk Award | Japhy Weideman | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -533,7 +533,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-3178-2003-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -548,7 +548,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -563,7 +563,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -578,7 +578,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -593,7 +593,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Musical"
     result: "nominated"
@@ -608,7 +608,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -623,7 +623,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -638,7 +638,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -653,7 +653,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Music"
     result: "nominated"
@@ -668,7 +668,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -683,7 +683,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -698,7 +698,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -713,7 +713,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -728,7 +728,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
   - id: "playbill-3178-2003-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -992,20 +992,20 @@ Awards: 0 wins, 19 nominations.
 | 2003 | Book (Musical) | Didier van Cauwelaert & Jeremy Sams | nominated |
 | 2003 | Musical | Amour | nominated |
 | 2003 | Original Musical Score | Amour | nominated |
-| 2003 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | nominated |
-| 2003 | Outstanding Actor in a Musical | Malcolm Gets | nominated |
-| 2003 | Outstanding Book of a Musical | Jeremy Sams | nominated |
-| 2003 | Outstanding Book of a Musical | Didier van Cauwelaert | nominated |
-| 2003 | Outstanding Musical | Amour | nominated |
-| 2003 | Outstanding Director of a Musical | James Lapine | nominated |
-| 2003 | Outstanding Lyrics | Jeremy Sams | nominated |
-| 2003 | Outstanding Lyrics | Didier van Cauwelaert | nominated |
-| 2003 | Outstanding Music | Michel Legrand | nominated |
-| 2003 | Outstanding Orchestrations | Michel Legrand | nominated |
-| 2003 | Outstanding Set Design for a Musical | Scott Pask | nominated |
-| 2003 | Distinguished Production of a Musical | Amour | nominated |
-| 2003 | Outstanding Actress in a Musical | Melissa Errico | nominated |
-| 2003 | Outstanding New Broadway Musical | Amour | nominated |
+| 2003 | Drama Desk Award | Christopher Fitzgerald | nominated |
+| 2003 | Drama Desk Award | Malcolm Gets | nominated |
+| 2003 | Drama Desk Award | Jeremy Sams | nominated |
+| 2003 | Drama Desk Award | Didier van Cauwelaert | nominated |
+| 2003 | Drama Desk Award | Amour | nominated |
+| 2003 | Drama Desk Award | James Lapine | nominated |
+| 2003 | Drama Desk Award | Jeremy Sams | nominated |
+| 2003 | Drama Desk Award | Didier van Cauwelaert | nominated |
+| 2003 | Drama Desk Award | Michel Legrand | nominated |
+| 2003 | Drama Desk Award | Michel Legrand | nominated |
+| 2003 | Drama Desk Award | Scott Pask | nominated |
+| 2003 | Drama League | Amour | nominated |
+| 2003 | Outer Critics Circle | Melissa Errico | nominated |
+| 2003 | Outer Critics Circle | Amour | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

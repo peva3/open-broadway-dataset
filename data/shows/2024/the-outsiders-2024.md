@@ -1817,7 +1817,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1832,7 +1832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Dancer in a Broadway Show"
     result: "won"
@@ -1847,7 +1847,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1862,7 +1862,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-in-a-broadway-show-01"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1877,7 +1877,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -1892,7 +1892,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-lighting-design-of-a-musical-00"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lighting Design of a Musical"
     result: "won"
@@ -1907,7 +1907,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-lighting-design-of-a-musical-01"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lighting Design of a Musical"
     result: "won"
@@ -1922,7 +1922,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Scenic Design of a Musical"
     result: "nominated"
@@ -1937,7 +1937,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-scenic-design-of-a-musical-01"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Scenic Design of a Musical"
     result: "nominated"
@@ -1952,7 +1952,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1967,7 +1967,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1982,7 +1982,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Music"
     result: "nominated"
@@ -1997,7 +1997,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Music"
     result: "nominated"
@@ -2012,7 +2012,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2027,7 +2027,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2042,7 +2042,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -2057,7 +2057,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-lead-performer-in-a-musical-00"
-    award: "Outstanding Lead Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lead Performer in a Musical"
     result: "nominated"
@@ -2072,7 +2072,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Musical"
     result: "nominated"
@@ -2087,7 +2087,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -2102,7 +2102,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -2117,7 +2117,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-production-of-a-musical-02"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -2132,7 +2132,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -2147,7 +2147,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -2162,7 +2162,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lighting Design"
     result: "won"
@@ -2177,7 +2177,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-02"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2192,7 +2192,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-03"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2207,7 +2207,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -2222,7 +2222,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
   - id: "playbill-pb-theoutsiders-2024-03-17-2024-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2024
     category: "Theatre World Award"
     result: "won"
@@ -2546,34 +2546,34 @@ Awards: 10 wins, 30 nominations.
 | 2024 | Best Direction of a Musical | Danya Taymor | won |
 | 2024 | Best Choreography | Rick Kuperman and Jeff Kuperman | nominated |
 | 2024 | Best Orchestrations | Justin Levine, Matt Hinkley and Jamestown Revival (Jonathan Clay and Zach Chance) | nominated |
-| 2024 | Outstanding Ensemble in a Broadway Show | The Outsiders | nominated |
-| 2024 | Outstanding Dancer in a Broadway Show | Tilly Evans-Krueger | won |
-| 2024 | Outstanding Choreography in a Broadway Show | Rick Kuperman | nominated |
-| 2024 | Outstanding Choreography in a Broadway Show | Jeff Kuperman | nominated |
-| 2024 | Outstanding Sound Design of a Musical | Cody Spencer | won |
-| 2024 | Outstanding Lighting Design of a Musical | Brian MacDevitt | won |
-| 2024 | Outstanding Lighting Design of a Musical | Hana S. Kim | won |
-| 2024 | Outstanding Scenic Design of a Musical | AMP Scenography | nominated |
-| 2024 | Outstanding Scenic Design of a Musical | Tatiana Kahvegian | nominated |
-| 2024 | Outstanding Lyrics | Jamestown Revival (Jonathan Clay and Zach Chance) | nominated |
-| 2024 | Outstanding Lyrics | Justin Levine | nominated |
-| 2024 | Outstanding Music | Jamestown Revival (Jonathan Clay and Zach Chance) | nominated |
-| 2024 | Outstanding Music | Justin Levine | nominated |
-| 2024 | Outstanding Choreography | Rick Kuperman | nominated |
-| 2024 | Outstanding Choreography | Jeff Kuperman | nominated |
-| 2024 | Outstanding Direction of a Musical | Danya Taymor | nominated |
-| 2024 | Outstanding Lead Performer in a Musical | Brody Grant | nominated |
-| 2024 | Outstanding Musical | The Outsiders | nominated |
-| 2024 | Outstanding Production of a Musical | Adam Rapp | nominated |
-| 2024 | Outstanding Production of a Musical | Justin Levine | nominated |
-| 2024 | Outstanding Production of a Musical | Jamestown Revival (Jonathan Clay and Zach Chance) | nominated |
-| 2024 | Distinguished Performance | Brody Grant | nominated |
-| 2024 | Distinguished Performance | Joshua Boone | nominated |
-| 2024 | Outstanding Lighting Design | Brian MacDevitt | won |
-| 2024 | Outstanding Choreography | Rick Kuperman | nominated |
-| 2024 | Outstanding Choreography | Jeff Kuperman | nominated |
-| 2024 | Outstanding New Broadway Musical | The Outsiders | nominated |
-| 2024 | Theatre World Award | Brody Grant | won |
+| 2024 | Chita Rivera Awards | The Outsiders | nominated |
+| 2024 | Chita Rivera Awards | Tilly Evans-Krueger | won |
+| 2024 | Chita Rivera Awards | Rick Kuperman | nominated |
+| 2024 | Chita Rivera Awards | Jeff Kuperman | nominated |
+| 2024 | Drama Desk Award | Cody Spencer | won |
+| 2024 | Drama Desk Award | Brian MacDevitt | won |
+| 2024 | Drama Desk Award | Hana S. Kim | won |
+| 2024 | Drama Desk Award | AMP Scenography | nominated |
+| 2024 | Drama Desk Award | Tatiana Kahvegian | nominated |
+| 2024 | Drama Desk Award | Jamestown Revival (Jonathan Clay and Zach Chance) | nominated |
+| 2024 | Drama Desk Award | Justin Levine | nominated |
+| 2024 | Drama Desk Award | Jamestown Revival (Jonathan Clay and Zach Chance) | nominated |
+| 2024 | Drama Desk Award | Justin Levine | nominated |
+| 2024 | Drama Desk Award | Rick Kuperman | nominated |
+| 2024 | Drama Desk Award | Jeff Kuperman | nominated |
+| 2024 | Drama Desk Award | Danya Taymor | nominated |
+| 2024 | Drama Desk Award | Brody Grant | nominated |
+| 2024 | Drama Desk Award | The Outsiders | nominated |
+| 2024 | Drama League | Adam Rapp | nominated |
+| 2024 | Drama League | Justin Levine | nominated |
+| 2024 | Drama League | Jamestown Revival (Jonathan Clay and Zach Chance) | nominated |
+| 2024 | Drama League | Brody Grant | nominated |
+| 2024 | Drama League | Joshua Boone | nominated |
+| 2024 | Outer Critics Circle | Brian MacDevitt | won |
+| 2024 | Outer Critics Circle | Rick Kuperman | nominated |
+| 2024 | Outer Critics Circle | Jeff Kuperman | nominated |
+| 2024 | Outer Critics Circle | The Outsiders | nominated |
+| 2024 | Theatre World Awards | Brody Grant | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -259,7 +259,7 @@ synopsis:
   url: "https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279"
 awards:
   - id: "playbill-318236-1969-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -274,7 +274,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279"
   - id: "playbill-318236-1969-most-promising-playwright-00"
-    award: "Most Promising Playwright"
+    award: "Drama Desk Award"
     year: 1969
     category: "Most Promising Playwright"
     result: "won"
@@ -289,7 +289,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279"
   - id: "playbill-318236-1969-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -304,7 +304,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279"
   - id: "playbill-318236-1970-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1970
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -319,7 +319,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279"
   - id: "playbill-318236-1969-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1969
     category: "Theatre World Award"
     result: "won"
@@ -492,11 +492,11 @@ Awards: 5 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1969 | Outstanding Performance | Nathan George | won |
-| 1969 | Most Promising Playwright | Charles Gordone | won |
-| 1969 | Outstanding Performance | Ron O'Neal | won |
-| 1970 | Pulitzer Prize for Drama | Charles Gordone | won |
-| 1969 | Theatre World Award | Ron O'Neal | won |
+| 1969 | Drama Desk Award | Nathan George | won |
+| 1969 | Drama Desk Award | Charles Gordone | won |
+| 1969 | Drama Desk Award | Ron O'Neal | won |
+| 1970 | Pulitzer Prize | Charles Gordone | won |
+| 1969 | Theatre World Awards | Ron O'Neal | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

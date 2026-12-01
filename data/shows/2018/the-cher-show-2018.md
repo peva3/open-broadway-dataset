@@ -1061,7 +1061,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332373-2019-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "won"
@@ -1076,7 +1076,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
   - id: "playbill-332373-2019-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1091,7 +1091,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
   - id: "playbill-332373-2019-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1106,7 +1106,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
   - id: "playbill-332373-2019-outstanding-costume-design-for-a-musical-00"
-    award: "Outstanding Costume Design for a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Costume Design for a Musical"
     result: "won"
@@ -1121,7 +1121,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
   - id: "playbill-332373-2019-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1136,7 +1136,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
   - id: "playbill-332373-2019-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Wig and Hair Design"
     result: "won"
@@ -1151,7 +1151,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
   - id: "playbill-332373-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1166,7 +1166,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
   - id: "playbill-332373-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -1181,7 +1181,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
   - id: "playbill-332373-2019-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1196,7 +1196,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
   - id: "playbill-332373-2019-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Costume Design"
     result: "won"
@@ -1211,7 +1211,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
   - id: "playbill-332373-2019-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1226,7 +1226,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
   - id: "playbill-332373-2019-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2019
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1542,18 +1542,18 @@ Awards: 9 wins, 6 nominations.
 | 2019 | Best Performance by an Actress in a Leading Role in a Musical | Stephanie J. Block | won |
 | 2019 | Best Costume Design of a Musical | Bob Mackie | won |
 | 2019 | Best Lighting Design of a Musical | Kevin Adams | nominated |
-| 2019 | Outstanding Female Dancer in a Broadway Show | Ashley Blair Fitzgerald | won |
-| 2019 | Outstanding Ensemble in a Broadway Show | Marija Abney | nominated |
-| 2019 | Outstanding Actress in a Musical | Stephanie J. Block | won |
-| 2019 | Outstanding Costume Design for a Musical | Bob Mackie | won |
-| 2019 | Outstanding Orchestrations | Daryl Waters | nominated |
-| 2019 | Outstanding Wig and Hair Design | Charles G. LaPointe | won |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Rick Elice | nominated |
-| 2019 | Distinguished Performance | Stephanie J. Block | nominated |
-| 2019 | Outstanding Choreographer | Christopher Gattelli | nominated |
-| 2019 | Outstanding Costume Design | Bob Mackie | won |
-| 2019 | Outstanding Actress in a Musical | Stephanie J. Block | won |
-| 2019 | Outstanding Debut Performance | Micaela Diamond | won |
+| 2019 | Chita Rivera Awards | Ashley Blair Fitzgerald | won |
+| 2019 | Chita Rivera Awards | Marija Abney | nominated |
+| 2019 | Drama Desk Award | Stephanie J. Block | won |
+| 2019 | Drama Desk Award | Bob Mackie | won |
+| 2019 | Drama Desk Award | Daryl Waters | nominated |
+| 2019 | Drama Desk Award | Charles G. LaPointe | won |
+| 2019 | Drama League | Rick Elice | nominated |
+| 2019 | Drama League | Stephanie J. Block | nominated |
+| 2019 | Outer Critics Circle | Christopher Gattelli | nominated |
+| 2019 | Outer Critics Circle | Bob Mackie | won |
+| 2019 | Outer Critics Circle | Stephanie J. Block | won |
+| 2019 | Theatre World Awards | Micaela Diamond | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

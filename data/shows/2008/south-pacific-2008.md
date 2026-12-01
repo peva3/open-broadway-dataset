@@ -1946,7 +1946,7 @@ synopsis:
   url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
 awards:
   - id: "playbill-10521-2009-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1961,7 +1961,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2009-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1976,7 +1976,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2009-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1991,7 +1991,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2006,7 +2006,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -2021,7 +2021,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -2036,7 +2036,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2051,7 +2051,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Sound Design"
     result: "won"
@@ -2066,7 +2066,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Revival of a Musical"
     result: "won"
@@ -2081,7 +2081,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -2096,7 +2096,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -2111,7 +2111,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -2126,7 +2126,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Set Design"
     result: "nominated"
@@ -2141,7 +2141,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -2156,7 +2156,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -2171,7 +2171,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2186,7 +2186,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -2201,7 +2201,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2008
     category: "Theatre World Award"
     result: "won"
@@ -2216,7 +2216,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212"
   - id: "playbill-10521-2008-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2008
     category: "Theatre World Award"
     result: "won"
@@ -2624,25 +2624,25 @@ Awards: 12 wins, 7 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2009 | Outstanding Revival of a Musical | South Pacific | won |
-| 2009 | Outstanding Actor in a Musical | Paulo Szot | won |
-| 2009 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
-| 2008 | Outstanding Featured Actor in a Musical | Danny Burstein | nominated |
-| 2008 | Outstanding Set Design for a Musical | South Pacific | won |
-| 2008 | Outstanding Director of a Musical | Bartlett Sher | won |
-| 2008 | Outstanding Lighting Design | Donald Holder | nominated |
-| 2008 | Outstanding Sound Design | Scott Lehrer | won |
-| 2008 | Distinguished Revival of a Musical | South Pacific | won |
-| 2008 | Outstanding Revival of a Musical | South Pacific | won |
-| 2008 | Outstanding Director of a Musical | Bartlett Sher | won |
-| 2008 | Outstanding Choreographer | Christopher Gattelli | nominated |
-| 2008 | Outstanding Set Design | Michael Yeargan | nominated |
-| 2008 | Outstanding Costume Design | Catherine Zuber | nominated |
-| 2008 | Outstanding Actor in a Musical | Paulo Szot | won |
-| 2008 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
-| 2008 | Outstanding Featured Actor in a Musical | Danny Burstein | won |
-| 2008 | Theatre World Award | Loretta Ables Sayre | won |
-| 2008 | Theatre World Award | Paulo Szot | won |
+| 2009 | Drama Desk Award | South Pacific | won |
+| 2009 | Drama Desk Award | Paulo Szot | won |
+| 2009 | Drama Desk Award | Kelli O'Hara | nominated |
+| 2008 | Drama Desk Award | Danny Burstein | nominated |
+| 2008 | Drama Desk Award | South Pacific | won |
+| 2008 | Drama Desk Award | Bartlett Sher | won |
+| 2008 | Drama Desk Award | Donald Holder | nominated |
+| 2008 | Drama Desk Award | Scott Lehrer | won |
+| 2008 | Drama League | South Pacific | won |
+| 2008 | Outer Critics Circle | South Pacific | won |
+| 2008 | Outer Critics Circle | Bartlett Sher | won |
+| 2008 | Outer Critics Circle | Christopher Gattelli | nominated |
+| 2008 | Outer Critics Circle | Michael Yeargan | nominated |
+| 2008 | Outer Critics Circle | Catherine Zuber | nominated |
+| 2008 | Outer Critics Circle | Paulo Szot | won |
+| 2008 | Outer Critics Circle | Kelli O'Hara | nominated |
+| 2008 | Outer Critics Circle | Danny Burstein | won |
+| 2008 | Theatre World Awards | Loretta Ables Sayre | won |
+| 2008 | Theatre World Awards | Paulo Szot | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

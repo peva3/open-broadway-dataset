@@ -484,7 +484,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-5979-1982-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Music"
     result: "nominated"
@@ -499,7 +499,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merrily-we-roll-along-alvin-theatre-vault-0000000877"
   - id: "playbill-5979-1982-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Lyrics"
     result: "won"
@@ -514,7 +514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/merrily-we-roll-along-alvin-theatre-vault-0000000877"
   - id: "playbill-5979-1982-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1982
     category: "Theatre World Award"
     result: "won"
@@ -751,9 +751,9 @@ Awards: 2 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1982 | Original Musical Score | Merrily We Roll Along | nominated |
-| 1982 | Outstanding Music | Stephen Sondheim | nominated |
-| 1982 | Outstanding Lyrics | Stephen Sondheim | won |
-| 1982 | Theatre World Award | Ann Morrison | won |
+| 1982 | Drama Desk Award | Stephen Sondheim | nominated |
+| 1982 | Drama Desk Award | Stephen Sondheim | won |
+| 1982 | Theatre World Awards | Ann Morrison | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

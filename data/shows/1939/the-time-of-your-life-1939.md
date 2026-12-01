@@ -357,7 +357,7 @@ synopsis:
   url: "https://playbill.com/production/the-time-of-your-life-booth-theatre-vault-0000001794"
 awards:
   - id: "playbill-320561-1940-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1940
     category: "Best American Play"
     result: "won"
@@ -372,7 +372,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-time-of-your-life-booth-theatre-vault-0000001794"
   - id: "playbill-320561-1940-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1940
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -556,8 +556,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1940 | Best American Play | William Saroyan | won |
-| 1940 | Pulitzer Prize for Drama | William Saroyan | won |
+| 1940 | New York Drama Critics' Circle | William Saroyan | won |
+| 1940 | Pulitzer Prize | William Saroyan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

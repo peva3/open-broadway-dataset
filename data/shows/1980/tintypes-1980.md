@@ -362,7 +362,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-2869-1980-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Musical"
     result: "nominated"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tintypes-john-golden-theatre-vault-0000008403"
   - id: "playbill-2869-1980-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -392,7 +392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tintypes-john-golden-theatre-vault-0000008403"
   - id: "playbill-2869-1980-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Choreography"
     result: "nominated"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tintypes-john-golden-theatre-vault-0000008403"
   - id: "playbill-2869-1980-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tintypes-john-golden-theatre-vault-0000008403"
   - id: "playbill-2869-1980-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -437,7 +437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tintypes-john-golden-theatre-vault-0000008403"
   - id: "playbill-2869-1980-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -658,12 +658,12 @@ Awards: 0 wins, 9 nominations.
 | 1981 | Actress (Featured Role – Musical) | Lynne Thigpen | nominated |
 | 1981 | Book (Musical) | Tintypes | nominated |
 | 1981 | Musical | Tintypes | nominated |
-| 1980 | Outstanding Musical | Tintypes | nominated |
-| 1980 | Outstanding Actor in a Musical | Jerry Zaks | nominated |
-| 1980 | Outstanding Choreography | Mary Kyte | nominated |
-| 1980 | Outstanding Featured Actress in a Musical | Carolyn Mignini | nominated |
-| 1980 | Outstanding Featured Actress in a Musical | Mary Catherine Wright | nominated |
-| 1980 | Outstanding Director of a Musical | Gary Pearle | nominated |
+| 1980 | Drama Desk Award | Tintypes | nominated |
+| 1980 | Drama Desk Award | Jerry Zaks | nominated |
+| 1980 | Drama Desk Award | Mary Kyte | nominated |
+| 1980 | Drama Desk Award | Carolyn Mignini | nominated |
+| 1980 | Drama Desk Award | Mary Catherine Wright | nominated |
+| 1980 | Drama Desk Award | Gary Pearle | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

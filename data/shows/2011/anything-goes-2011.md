@@ -1475,7 +1475,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329805-2011-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1490,7 +1490,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-female-dancer-in-a-broadway-show-01"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "won"
@@ -1505,7 +1505,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1520,7 +1520,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1535,7 +1535,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1550,7 +1550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1565,7 +1565,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1580,7 +1580,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1595,7 +1595,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1610,7 +1610,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1625,7 +1625,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Choreography"
     result: "won"
@@ -1640,7 +1640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Set Design"
     result: "won"
@@ -1655,7 +1655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1670,7 +1670,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -1685,7 +1685,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Performance"
     result: "nominated"
@@ -1700,7 +1700,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Revival of a Musical"
     result: "won"
@@ -1715,7 +1715,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1730,7 +1730,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1745,7 +1745,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1760,7 +1760,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-featured-actor-in-a-musical-03"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1775,7 +1775,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1790,7 +1790,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1805,7 +1805,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1820,7 +1820,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
   - id: "playbill-329805-2011-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Choreographer"
     result: "won"
@@ -2197,30 +2197,30 @@ Awards: 14 wins, 19 nominations.
 | 2011 | Revival (Musical) | Anything Goes | won |
 | 2011 | Scenic Design (Musical) | Derek McLane | nominated |
 | 2011 | Sound Design (Musical) | Brian Ronan | nominated |
-| 2011 | Outstanding Female Dancer in a Broadway Show | Laura Osnes | nominated |
-| 2011 | Outstanding Female Dancer in a Broadway Show | Sutton Foster | won |
-| 2011 | Outstanding Male Dancer in a Broadway Show | Colin Donnell | nominated |
-| 2011 | Outstanding Choreographer in a Broadway Show | Kathleen Marshall | nominated |
-| 2011 | Outstanding Actor in a Musical | Colin Donnell | nominated |
-| 2011 | Outstanding Revival of a Musical | Anything Goes | won |
-| 2011 | Outstanding Actress in a Musical | Sutton Foster | won |
-| 2011 | Outstanding Featured Actor in a Musical | Adam Godley | nominated |
-| 2011 | Outstanding Featured Actress in a Musical | Laura Osnes | nominated |
-| 2011 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
-| 2011 | Outstanding Choreography | Kathleen Marshall | won |
-| 2011 | Outstanding Set Design | Derek McLane | won |
-| 2011 | Outstanding Costume Design | Martin Pakledinaz | nominated |
-| 2011 | Outstanding Sound Design of a Musical | Brian Ronan | won |
-| 2011 | Distinguished Performance | Colin Donnell | nominated |
-| 2011 | Distinguished Revival of a Musical | Anything Goes | won |
-| 2011 | Outstanding Actress in a Musical | Sutton Foster | won |
-| 2011 | Outstanding Featured Actor in a Musical | Colin Donnell | nominated |
-| 2011 | Outstanding Featured Actor in a Musical | Adam Godley | won |
-| 2011 | Outstanding Featured Actor in a Musical | John McMartin | nominated |
-| 2011 | Outstanding Featured Actress in a Musical | Laura Osnes | nominated |
-| 2011 | Outstanding Revival of a Musical | Anything Goes | won |
-| 2011 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
-| 2011 | Outstanding Choreographer | Kathleen Marshall | won |
+| 2011 | Astaire Awards | Laura Osnes | nominated |
+| 2011 | Astaire Awards | Sutton Foster | won |
+| 2011 | Astaire Awards | Colin Donnell | nominated |
+| 2011 | Astaire Awards | Kathleen Marshall | nominated |
+| 2011 | Drama Desk Award | Colin Donnell | nominated |
+| 2011 | Drama Desk Award | Anything Goes | won |
+| 2011 | Drama Desk Award | Sutton Foster | won |
+| 2011 | Drama Desk Award | Adam Godley | nominated |
+| 2011 | Drama Desk Award | Laura Osnes | nominated |
+| 2011 | Drama Desk Award | Kathleen Marshall | nominated |
+| 2011 | Drama Desk Award | Kathleen Marshall | won |
+| 2011 | Drama Desk Award | Derek McLane | won |
+| 2011 | Drama Desk Award | Martin Pakledinaz | nominated |
+| 2011 | Drama Desk Award | Brian Ronan | won |
+| 2011 | Drama League | Colin Donnell | nominated |
+| 2011 | Drama League | Anything Goes | won |
+| 2011 | Outer Critics Circle | Sutton Foster | won |
+| 2011 | Outer Critics Circle | Colin Donnell | nominated |
+| 2011 | Outer Critics Circle | Adam Godley | won |
+| 2011 | Outer Critics Circle | John McMartin | nominated |
+| 2011 | Outer Critics Circle | Laura Osnes | nominated |
+| 2011 | Outer Critics Circle | Anything Goes | won |
+| 2011 | Outer Critics Circle | Kathleen Marshall | nominated |
+| 2011 | Outer Critics Circle | Kathleen Marshall | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

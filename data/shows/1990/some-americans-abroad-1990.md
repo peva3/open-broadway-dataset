@@ -382,7 +382,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-323949-1990-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -397,7 +397,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-americans-abroad-vivian-beaumont-theatre-vault-0000011251"
   - id: "playbill-323949-1990-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding New Play"
     result: "nominated"
@@ -412,7 +412,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-americans-abroad-vivian-beaumont-theatre-vault-0000011251"
   - id: "playbill-323949-1990-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -427,7 +427,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/some-americans-abroad-vivian-beaumont-theatre-vault-0000011251"
   - id: "playbill-323949-1990-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -641,10 +641,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Scenic Designer | Alexandra Byrne | nominated |
-| 1990 | Outstanding Director of a Play | Roger Michell | nominated |
-| 1990 | Outstanding New Play | Some Americans Abroad | nominated |
-| 1990 | Outstanding Actor in a Play | Colin Stinton | nominated |
-| 1990 | Outstanding Featured Actress in a Play | Kate Burton | nominated |
+| 1990 | Drama Desk Award | Roger Michell | nominated |
+| 1990 | Drama Desk Award | Some Americans Abroad | nominated |
+| 1990 | Drama Desk Award | Colin Stinton | nominated |
+| 1990 | Drama Desk Award | Kate Burton | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

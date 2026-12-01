@@ -464,7 +464,7 @@ synopsis:
   url: "https://playbill.com/production/time-and-the-conways-american-airlines-theatre-2017-2018"
 awards:
   - id: "playbill-332075-2018-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -697,7 +697,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2018 | Outstanding Costume Design | Paloma Young | nominated |
+| 2018 | Outer Critics Circle | Paloma Young | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

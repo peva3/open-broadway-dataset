@@ -324,7 +324,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-costofliving-2022-09-18-2023-outstanding-featured-performance-in-a-play-00"
-    award: "Outstanding Featured Performance in a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Featured Performance in a Play"
     result: "nominated"
@@ -339,7 +339,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
   - id: "playbill-pb-costofliving-2022-09-18-2023-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -354,7 +354,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
   - id: "playbill-pb-costofliving-2022-09-18-2023-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -369,7 +369,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
   - id: "playbill-pb-costofliving-2022-09-18-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -384,7 +384,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
   - id: "playbill-pb-costofliving-2022-09-18-2023-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -399,7 +399,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
   - id: "playbill-pb-costofliving-2022-09-18-2023-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -596,12 +596,12 @@ Awards: 0 wins, 11 nominations.
 | 2023 | Best Performance by an Actress in a Featured Role in a Play | Katy Sullivan | nominated |
 | 2023 | Best Performance by an Actress in a Featured Role in a Play | Kara Young | nominated |
 | 2023 | Best Direction of a Play | Jo Bonney | nominated |
-| 2023 | Outstanding Featured Performance in a Play | Kara Young | nominated |
-| 2023 | Outstanding Production of a Play | Martyna Majok | nominated |
-| 2023 | Outstanding Direction of a Play | Jo Bonney | nominated |
-| 2023 | Distinguished Performance | Katy Sullivan | nominated |
-| 2023 | Distinguished Performance | David Zayas | nominated |
-| 2023 | Outstanding Featured Performer in a Broadway Play | David Zayas | nominated |
+| 2023 | Drama Desk Award | Kara Young | nominated |
+| 2023 | Drama League | Martyna Majok | nominated |
+| 2023 | Drama League | Jo Bonney | nominated |
+| 2023 | Drama League | Katy Sullivan | nominated |
+| 2023 | Drama League | David Zayas | nominated |
+| 2023 | Outer Critics Circle | David Zayas | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

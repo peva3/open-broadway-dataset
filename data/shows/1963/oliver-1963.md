@@ -932,7 +932,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
   - id: "playbill-6364-1963-special-citation-00"
-    award: "Special Citation"
+    award: "Outer Critics Circle"
     year: 1963
     category: "Special Citation"
     result: "won"
@@ -1232,7 +1232,7 @@ Awards: 4 wins, 8 nominations.
 | 1963 | Original Musical Score | Lionel Bart | won |
 | 1963 | Producer (Musical) | David Merrick and Donald Albery | nominated |
 | 1963 | Scenic Designer | Sean Kenny | won |
-| 1963 | Special Citation | Oliver! | won |
+| 1963 | Outer Critics Circle | Oliver! | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

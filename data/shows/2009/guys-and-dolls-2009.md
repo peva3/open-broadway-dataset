@@ -1051,7 +1051,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-311742-2009-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1412,7 +1412,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2009 | Revival (Musical) | Guys and Dolls | nominated |
 | 2009 | Scenic Design (Musical) | Robert Brill | nominated |
-| 2009 | Distinguished Revival of a Musical | Guys and Dolls | nominated |
+| 2009 | Drama League | Guys and Dolls | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

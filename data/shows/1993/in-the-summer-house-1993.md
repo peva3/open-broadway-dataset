@@ -400,7 +400,7 @@ synopsis:
   url: "https://playbill.com/production/in-the-summer-house-vivian-beaumont-theatre-vault-0000011245"
 awards:
   - id: "playbill-324405-1994-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -415,7 +415,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/in-the-summer-house-vivian-beaumont-theatre-vault-0000011245"
   - id: "playbill-324405-1994-outstanding-supporting-actress-in-a-play-00"
-    award: "Outstanding Supporting Actress in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Supporting Actress in a Play"
     result: "nominated"
@@ -430,7 +430,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/in-the-summer-house-vivian-beaumont-theatre-vault-0000011245"
   - id: "playbill-324405-1994-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Set Design"
     result: "nominated"
@@ -642,9 +642,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1994 | Outstanding Director of a Play | JoAnne Akalaitis | nominated |
-| 1994 | Outstanding Supporting Actress in a Play | Frances Conroy | nominated |
-| 1994 | Outstanding Set Design | George Tsypin | nominated |
+| 1994 | Drama Desk Award | JoAnne Akalaitis | nominated |
+| 1994 | Drama Desk Award | Frances Conroy | nominated |
+| 1994 | Drama Desk Award | George Tsypin | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

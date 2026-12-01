@@ -456,7 +456,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11468-2005-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -471,7 +471,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-the-fall-american-airlines-theatre-vault-0000010381"
   - id: "playbill-11468-2005-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -486,7 +486,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/after-the-fall-american-airlines-theatre-vault-0000010381"
   - id: "playbill-11468-2005-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2005
     category: "Theatre World Award"
     result: "won"
@@ -722,9 +722,9 @@ Awards: 1 win, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2005 | Outstanding Set Design for a Play | Richard Hoover | nominated |
-| 2005 | Outstanding Featured Actress in a Play | Carla Gugino | nominated |
-| 2005 | Theatre World Award | Carla Gugino | won |
+| 2005 | Drama Desk Award | Richard Hoover | nominated |
+| 2005 | Outer Critics Circle | Carla Gugino | nominated |
+| 2005 | Theatre World Awards | Carla Gugino | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

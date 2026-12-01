@@ -391,7 +391,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-311820-1982-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -406,7 +406,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/medea-cort-theatre-vault-0000003496"
   - id: "playbill-311820-1982-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -612,8 +612,8 @@ Awards: 2 wins, 6 nominations.
 | 1982 | Lighting Designer | Martin Aronstein | nominated |
 | 1982 | Revival | Medea | nominated |
 | 1982 | Scenic Designer | Ben Edwards | nominated |
-| 1982 | Outstanding Actress in a Play | Zoe Caldwell | won |
-| 1982 | Outstanding Featured Actress in a Play | Pauline Flanagan | nominated |
+| 1982 | Drama Desk Award | Zoe Caldwell | won |
+| 1982 | Drama Desk Award | Pauline Flanagan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

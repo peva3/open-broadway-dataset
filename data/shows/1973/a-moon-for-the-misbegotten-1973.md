@@ -285,7 +285,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-323540-1974-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -300,7 +300,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-morosco-theatre-vault-0000002396"
   - id: "playbill-323540-1974-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -315,7 +315,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-morosco-theatre-vault-0000002396"
   - id: "playbill-323540-1974-outstanding-performance-02"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -330,7 +330,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-morosco-theatre-vault-0000002396"
   - id: "playbill-323540-1974-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Director"
     result: "won"
@@ -345,7 +345,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-morosco-theatre-vault-0000002396"
   - id: "playbill-323540-1974-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1974
     category: "Outstanding Play"
     result: "won"
@@ -522,11 +522,11 @@ Awards: 8 wins, 2 nominations.
 | 1974 | Actor (Featured Role – Play) | Ed Flanders | won |
 | 1974 | Director (Play) | José Quintero | won |
 | 1974 | Lighting Designer | Ben Edwards | nominated |
-| 1974 | Outstanding Performance | Jason Robards, Jr. | won |
-| 1974 | Outstanding Performance | Ed Flanders | won |
-| 1974 | Outstanding Performance | Colleen Dewhurst | won |
-| 1974 | Outstanding Director | José Quintero | won |
-| 1974 | Outstanding Play | A Moon for the Misbegotten | won |
+| 1974 | Drama Desk Award | Jason Robards, Jr. | won |
+| 1974 | Drama Desk Award | Ed Flanders | won |
+| 1974 | Drama Desk Award | Colleen Dewhurst | won |
+| 1974 | Drama Desk Award | José Quintero | won |
+| 1974 | Outer Critics Circle | A Moon for the Misbegotten | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

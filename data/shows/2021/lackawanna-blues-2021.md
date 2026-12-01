@@ -249,7 +249,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-lackawannablues-2021-09-19-2022-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -264,7 +264,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-lackawannablues-2021-09-19-2022-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -279,7 +279,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-lackawannablues-2021-09-19-2022-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Music in a Play"
     result: "won"
@@ -294,7 +294,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-lackawannablues-2021-09-19-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -309,7 +309,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-lackawannablues-2021-09-19-2022-special-achievement-award-00"
-    award: "Special Achievement Award"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Special Achievement Award"
     result: "won"
@@ -324,7 +324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022"
   - id: "playbill-pb-lackawannablues-2021-09-19-2022-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -507,12 +507,12 @@ Awards: 3 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Performance by an Actor in a Leading Role in a Play | Ruben Santiago-Hudson | nominated |
-| 2022 | Outstanding Revival of a Play | Lackawanna Blues | nominated |
-| 2022 | Outstanding Actor in a Play | Ruben Santiago-Hudson | won |
-| 2022 | Outstanding Music in a Play | Bill Sims, Jr. | won |
-| 2022 | Distinguished Performance | Ruben Santiago-Hudson | nominated |
-| 2022 | Special Achievement Award | Ruben Santiago-Hudson | won |
-| 2022 | Outstanding Lighting Design | Jen Schriever | nominated |
+| 2022 | Drama Desk Award | Lackawanna Blues | nominated |
+| 2022 | Drama Desk Award | Ruben Santiago-Hudson | won |
+| 2022 | Drama Desk Award | Bill Sims, Jr. | won |
+| 2022 | Drama League | Ruben Santiago-Hudson | nominated |
+| 2022 | Outer Critics Circle | Ruben Santiago-Hudson | won |
+| 2022 | Outer Critics Circle | Jen Schriever | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

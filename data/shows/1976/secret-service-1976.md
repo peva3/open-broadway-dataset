@@ -346,7 +346,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323570-1976-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -361,7 +361,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/secret-service-playhouse-theatre-vault-0000013061"
   - id: "playbill-323570-1976-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1976
     category: "Theatre World Award"
     result: "won"
@@ -548,8 +548,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1976 | Outstanding Actress in a Play | Meryl Streep | nominated |
-| 1976 | Theatre World Award | Meryl Streep | won |
+| 1976 | Drama Desk Award | Meryl Streep | nominated |
+| 1976 | Theatre World Awards | Meryl Streep | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

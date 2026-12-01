@@ -241,7 +241,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
   - id: "playbill-323184-1968-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1968
     category: "Outstanding Play"
     result: "won"
@@ -256,7 +256,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-price-morosco-theatre-vault-0000002405"
   - id: "playbill-323184-1968-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1968
     category: "Outstanding Performance"
     result: "won"
@@ -440,8 +440,8 @@ Awards: 2 wins, 2 nominations.
 | --- | --- | --- | --- |
 | 1968 | Play | The Price | nominated |
 | 1968 | Scenic Designer | Boris Aronson | nominated |
-| 1968 | Outstanding Play | The Price | won |
-| 1968 | Outstanding Performance | Harold Gary | won |
+| 1968 | Outer Critics Circle | The Price | won |
+| 1968 | Outer Critics Circle | Harold Gary | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

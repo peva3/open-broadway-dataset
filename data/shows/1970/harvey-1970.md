@@ -279,7 +279,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
   - id: "playbill-322111-1970-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -456,7 +456,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1970 | Actress (Play) | Helen Hayes | nominated |
-| 1970 | Outstanding Performance | James Stewart | won |
+| 1970 | Drama Desk Award | James Stewart | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

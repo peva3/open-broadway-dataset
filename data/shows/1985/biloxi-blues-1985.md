@@ -732,7 +732,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
   - id: "playbill-323874-1985-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -747,7 +747,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/biloxi-blues-neil-simon-theatre-vault-0000000870"
   - id: "playbill-323874-1985-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -762,7 +762,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/biloxi-blues-neil-simon-theatre-vault-0000000870"
   - id: "playbill-323874-1985-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -777,7 +777,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/biloxi-blues-neil-simon-theatre-vault-0000000870"
   - id: "playbill-323874-1985-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding New Play"
     result: "nominated"
@@ -792,7 +792,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/biloxi-blues-neil-simon-theatre-vault-0000000870"
   - id: "playbill-323874-1985-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1985
     category: "Best Play"
     result: "nominated"
@@ -807,7 +807,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/biloxi-blues-neil-simon-theatre-vault-0000000870"
   - id: "playbill-323874-1985-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1985
     category: "Outstanding Debut Performance"
     result: "won"
@@ -822,7 +822,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/biloxi-blues-neil-simon-theatre-vault-0000000870"
   - id: "playbill-323874-1985-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1985
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -837,7 +837,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/biloxi-blues-neil-simon-theatre-vault-0000000870"
   - id: "playbill-323874-1985-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1985
     category: "Theatre World Award"
     result: "won"
@@ -1073,14 +1073,14 @@ Awards: 7 wins, 4 nominations.
 | 1985 | Actor (Featured Role – Play) | Barry Miller | won |
 | 1985 | Director (Play) | Gene Saks | won |
 | 1985 | Play | Biloxi Blues | won |
-| 1985 | Outstanding Director of a Play | Gene Saks | nominated |
-| 1985 | Outstanding Featured Actor in a Play | Barry Miller | won |
-| 1985 | Outstanding Featured Actor in a Play | William Sadler | nominated |
-| 1985 | Outstanding New Play | Biloxi Blues | nominated |
-| 1985 | Best Play | Neil Simon | nominated |
-| 1985 | Outstanding Debut Performance | Barry Miller | won |
-| 1985 | Outstanding New Broadway Play | Biloxi Blues | won |
-| 1985 | Theatre World Award | Barry Miller | won |
+| 1985 | Drama Desk Award | Gene Saks | nominated |
+| 1985 | Drama Desk Award | Barry Miller | won |
+| 1985 | Drama Desk Award | William Sadler | nominated |
+| 1985 | Drama Desk Award | Biloxi Blues | nominated |
+| 1985 | New York Drama Critics' Circle | Neil Simon | nominated |
+| 1985 | Outer Critics Circle | Barry Miller | won |
+| 1985 | Outer Critics Circle | Biloxi Blues | won |
+| 1985 | Theatre World Awards | Barry Miller | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

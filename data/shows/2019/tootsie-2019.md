@@ -1103,7 +1103,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332166-2019-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1118,7 +1118,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1133,7 +1133,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1148,7 +1148,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1163,7 +1163,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Music"
     result: "won"
@@ -1178,7 +1178,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Lyrics"
     result: "won"
@@ -1193,7 +1193,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1208,7 +1208,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-costume-design-for-a-musical-00"
-    award: "Outstanding Costume Design for a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Costume Design for a Musical"
     result: "nominated"
@@ -1223,7 +1223,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1238,7 +1238,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -1253,7 +1253,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Musical"
     result: "nominated"
@@ -1268,7 +1268,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1283,7 +1283,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -1298,7 +1298,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1313,7 +1313,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2019
     category: "Best Musical"
     result: "won"
@@ -1328,7 +1328,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2019
     category: "Best Musical"
     result: "won"
@@ -1343,7 +1343,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1358,7 +1358,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Score"
     result: "nominated"
@@ -1373,7 +1373,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1388,7 +1388,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1403,7 +1403,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1418,7 +1418,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1433,7 +1433,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1448,7 +1448,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1463,7 +1463,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1478,7 +1478,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
   - id: "playbill-332166-2019-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1776,32 +1776,32 @@ Awards: 10 wins, 27 nominations.
 | 2019 | Best Direction of a Musical | Scott Ellis | nominated |
 | 2019 | Best Choreography | Denis Jones | nominated |
 | 2019 | Best Orchestrations | Simon Hale | nominated |
-| 2019 | Outstanding Choreography in a Broadway Show | Denis Jones | nominated |
-| 2019 | Outstanding Actor in a Musical | Santino Fontana | won |
-| 2019 | Outstanding Director of a Musical | Scott Ellis | nominated |
-| 2019 | Outstanding Choreography | Denis Jones | nominated |
-| 2019 | Outstanding Music | David Yazbek | won |
-| 2019 | Outstanding Lyrics | David Yazbek | won |
-| 2019 | Outstanding Book of a Musical | Robert Horn | won |
-| 2019 | Outstanding Costume Design for a Musical | William Ivey Long | nominated |
-| 2019 | Outstanding Sound Design of a Musical | Brian Ronan | nominated |
-| 2019 | Outstanding Wig and Hair Design | Paul Huntley | nominated |
-| 2019 | Outstanding Musical | Scott Sanders | nominated |
-| 2019 | Outstanding Featured Actress in a Musical | Sarah Stiles | nominated |
-| 2019 | Distinguished Performance | Santino Fontana | nominated |
-| 2019 | Outstanding Production of a Musical | Tootsie | nominated |
-| 2019 | Best Musical | David Yazbek | won |
-| 2019 | Best Musical | Robert Horn | won |
-| 2019 | Outstanding Book of a Musical | Robert Horn | won |
-| 2019 | Outstanding New Score | David Yazbek | nominated |
-| 2019 | Outstanding Director of a Musical | Scott Ellis | nominated |
-| 2019 | Outstanding Choreographer | Denis Jones | nominated |
-| 2019 | Outstanding Costume Design | William Ivey Long | nominated |
-| 2019 | Outstanding Actor in a Musical | Santino Fontana | won |
-| 2019 | Outstanding Featured Actress in a Musical | Sarah Stiles | nominated |
-| 2019 | Outstanding Featured Actor in a Musical | Reg Rogers | nominated |
-| 2019 | Outstanding New Broadway Musical | Tootsie | nominated |
-| 2019 | Outstanding Featured Actor in a Musical | John Behlmann | nominated |
+| 2019 | Chita Rivera Awards | Denis Jones | nominated |
+| 2019 | Drama Desk Award | Santino Fontana | won |
+| 2019 | Drama Desk Award | Scott Ellis | nominated |
+| 2019 | Drama Desk Award | Denis Jones | nominated |
+| 2019 | Drama Desk Award | David Yazbek | won |
+| 2019 | Drama Desk Award | David Yazbek | won |
+| 2019 | Drama Desk Award | Robert Horn | won |
+| 2019 | Drama Desk Award | William Ivey Long | nominated |
+| 2019 | Drama Desk Award | Brian Ronan | nominated |
+| 2019 | Drama Desk Award | Paul Huntley | nominated |
+| 2019 | Drama Desk Award | Scott Sanders | nominated |
+| 2019 | Drama Desk Award | Sarah Stiles | nominated |
+| 2019 | Drama League | Santino Fontana | nominated |
+| 2019 | Drama League | Tootsie | nominated |
+| 2019 | New York Drama Critics' Circle | David Yazbek | won |
+| 2019 | New York Drama Critics' Circle | Robert Horn | won |
+| 2019 | Outer Critics Circle | Robert Horn | won |
+| 2019 | Outer Critics Circle | David Yazbek | nominated |
+| 2019 | Outer Critics Circle | Scott Ellis | nominated |
+| 2019 | Outer Critics Circle | Denis Jones | nominated |
+| 2019 | Outer Critics Circle | William Ivey Long | nominated |
+| 2019 | Outer Critics Circle | Santino Fontana | won |
+| 2019 | Outer Critics Circle | Sarah Stiles | nominated |
+| 2019 | Outer Critics Circle | Reg Rogers | nominated |
+| 2019 | Outer Critics Circle | Tootsie | nominated |
+| 2019 | Outer Critics Circle | John Behlmann | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

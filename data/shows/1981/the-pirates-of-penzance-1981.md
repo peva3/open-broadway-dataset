@@ -907,7 +907,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-6679-1981-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Set Design"
     result: "nominated"
@@ -922,7 +922,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
   - id: "playbill-6679-1981-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Set Design"
     result: "nominated"
@@ -937,7 +937,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
   - id: "playbill-6679-1981-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Costume Design"
     result: "won"
@@ -952,7 +952,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
   - id: "playbill-6679-1981-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -967,7 +967,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
   - id: "playbill-6679-1981-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -982,7 +982,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
   - id: "playbill-6679-1981-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -997,7 +997,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
   - id: "playbill-6679-1981-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1012,7 +1012,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
   - id: "playbill-6679-1981-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Musical"
     result: "won"
@@ -1027,7 +1027,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
   - id: "playbill-6679-1981-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1042,7 +1042,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
   - id: "playbill-6679-1981-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Outer Critics Circle"
     year: 1981
     category: "Outstanding Revival"
     result: "won"
@@ -1057,7 +1057,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
   - id: "playbill-6679-1981-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1981
     category: "Theatre World Award"
     result: "won"
@@ -1373,17 +1373,17 @@ Awards: 10 wins, 8 nominations.
 | 1981 | Choreographer | Graciela Daniele | nominated |
 | 1981 | Director (Musical) | Wilford Leach | won |
 | 1981 | Revival | The Pirates of Penzance | won |
-| 1981 | Outstanding Set Design | Wilford Leach | nominated |
-| 1981 | Outstanding Set Design | Bob Shaw | nominated |
-| 1981 | Outstanding Costume Design | Patricia McGourty | won |
-| 1981 | Outstanding Actor in a Musical | George Rose | nominated |
-| 1981 | Outstanding Featured Actor in a Musical | Tony Azito | won |
-| 1981 | Outstanding Director of a Musical | Wilford Leach | won |
-| 1981 | Outstanding Choreography | Graciela Daniele | nominated |
-| 1981 | Outstanding Musical | The Pirates of Penzance | won |
-| 1981 | Outstanding Actor in a Musical | Kevin Kline | won |
-| 1981 | Outstanding Revival | The Pirates of Penzance | won |
-| 1981 | Theatre World Award | Rex Smith | won |
+| 1981 | Drama Desk Award | Wilford Leach | nominated |
+| 1981 | Drama Desk Award | Bob Shaw | nominated |
+| 1981 | Drama Desk Award | Patricia McGourty | won |
+| 1981 | Drama Desk Award | George Rose | nominated |
+| 1981 | Drama Desk Award | Tony Azito | won |
+| 1981 | Drama Desk Award | Wilford Leach | won |
+| 1981 | Drama Desk Award | Graciela Daniele | nominated |
+| 1981 | Drama Desk Award | The Pirates of Penzance | won |
+| 1981 | Drama Desk Award | Kevin Kline | won |
+| 1981 | Outer Critics Circle | The Pirates of Penzance | won |
+| 1981 | Theatre World Awards | Rex Smith | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

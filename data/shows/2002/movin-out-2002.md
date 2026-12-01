@@ -1931,7 +1931,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-6097-2003-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1946,7 +1946,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
   - id: "playbill-6097-2003-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1961,7 +1961,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
   - id: "playbill-6097-2003-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1976,7 +1976,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
   - id: "playbill-6097-2003-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1991,7 +1991,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
   - id: "playbill-6097-2003-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Choreography"
     result: "won"
@@ -2006,7 +2006,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
   - id: "playbill-6097-2003-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Musical"
     result: "nominated"
@@ -2021,7 +2021,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
   - id: "playbill-6097-2003-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -2036,7 +2036,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
   - id: "playbill-6097-2003-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -2051,7 +2051,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
   - id: "playbill-6097-2003-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Choreography"
     result: "won"
@@ -2066,7 +2066,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
   - id: "playbill-6097-2003-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2003
     category: "Theatre World Award"
     result: "won"
@@ -2433,16 +2433,16 @@ Awards: 5 wins, 15 nominations.
 | 2003 | Lighting Designer | Donald Holder | nominated |
 | 2003 | Musical | Movin' Out | nominated |
 | 2003 | Orchestrations | Billy Joel & Stuart Malina | won |
-| 2003 | Outstanding Lighting Design | Donald Holder | nominated |
-| 2003 | Outstanding Actor in a Musical | John Selya | nominated |
-| 2003 | Outstanding Actress in a Musical | Elizabeth Parkinson | nominated |
-| 2003 | Outstanding Director of a Musical | Twyla Tharp | nominated |
-| 2003 | Outstanding Choreography | Twyla Tharp | won |
-| 2003 | Outstanding Musical | Movin' Out | nominated |
-| 2003 | Distinguished Production of a Musical | Movin' Out | nominated |
-| 2003 | Outstanding New Broadway Musical | Movin' Out | nominated |
-| 2003 | Outstanding Choreography | Twyla Tharp | won |
-| 2003 | Theatre World Award | John Selya | won |
+| 2003 | Drama Desk Award | Donald Holder | nominated |
+| 2003 | Drama Desk Award | John Selya | nominated |
+| 2003 | Drama Desk Award | Elizabeth Parkinson | nominated |
+| 2003 | Drama Desk Award | Twyla Tharp | nominated |
+| 2003 | Drama Desk Award | Twyla Tharp | won |
+| 2003 | Drama Desk Award | Movin' Out | nominated |
+| 2003 | Drama League | Movin' Out | nominated |
+| 2003 | Outer Critics Circle | Movin' Out | nominated |
+| 2003 | Outer Critics Circle | Twyla Tharp | won |
+| 2003 | Theatre World Awards | John Selya | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

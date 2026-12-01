@@ -498,7 +498,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-featured-performance-in-a-play-00"
-    award: "Outstanding Featured Performance in a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Featured Performance in a Play"
     result: "won"
@@ -513,7 +513,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Play"
     result: "won"
@@ -528,7 +528,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -543,7 +543,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-purpose-2025-03-02-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -558,7 +558,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-purpose-2025-03-02-2025-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -573,7 +573,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-purpose-2025-03-02-2025-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2025
     category: "Best Play"
     result: "won"
@@ -588,7 +588,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -603,7 +603,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -618,7 +618,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-featured-performer-in-a-broadway-play-01"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -633,7 +633,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -648,7 +648,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -663,7 +663,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-purpose-2025-03-02-2025-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2025
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -678,7 +678,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
   - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2025
     category: "Outstanding Debut Performance"
     result: "won"
@@ -876,19 +876,19 @@ Awards: 7 wins, 12 nominations.
 | 2025 | Best Performance by an Actress in a Leading Role in a Play | LaTanya Richardson Jackson | nominated |
 | 2025 | Best Performance by an Actor in a Featured Role in a Play | Glenn Davis | nominated |
 | 2025 | Best Performance by an Actress in a Featured Role in a Play | Kara Young | won |
-| 2025 | Outstanding Featured Performance in a Play | Kara Young | won |
-| 2025 | Outstanding Play | Branden Jacobs-Jenkins | won |
-| 2025 | Outstanding Production of a Play | Branden Jacobs-Jenkins | nominated |
-| 2025 | Distinguished Performance | Kara Young | nominated |
-| 2025 | Distinguished Performance | LaTanya Richardson Jackson | nominated |
-| 2025 | Best Play | Branden Jacobs-Jenkins | won |
-| 2025 | Outstanding Direction of a Play | Phylicia Rashad | nominated |
-| 2025 | Outstanding Featured Performer in a Broadway Play | Kara Young | nominated |
-| 2025 | Outstanding Featured Performer in a Broadway Play | LaTanya Richardson Jackson | nominated |
-| 2025 | Outstanding Lead Performer in a Broadway Play | Jon Michael Hill | nominated |
-| 2025 | Outstanding New Broadway Play | Branden Jacobs-Jenkins | nominated |
-| 2025 | Pulitzer Prize for Drama | Branden Jacobs-Jenkins | won |
-| 2025 | Outstanding Debut Performance | Alana Arenas | won |
+| 2025 | Drama Desk Award | Kara Young | won |
+| 2025 | Drama Desk Award | Branden Jacobs-Jenkins | won |
+| 2025 | Drama League | Branden Jacobs-Jenkins | nominated |
+| 2025 | Drama League | Kara Young | nominated |
+| 2025 | Drama League | LaTanya Richardson Jackson | nominated |
+| 2025 | New York Drama Critics' Circle | Branden Jacobs-Jenkins | won |
+| 2025 | Outer Critics Circle | Phylicia Rashad | nominated |
+| 2025 | Outer Critics Circle | Kara Young | nominated |
+| 2025 | Outer Critics Circle | LaTanya Richardson Jackson | nominated |
+| 2025 | Outer Critics Circle | Jon Michael Hill | nominated |
+| 2025 | Outer Critics Circle | Branden Jacobs-Jenkins | nominated |
+| 2025 | Pulitzer Prize | Branden Jacobs-Jenkins | won |
+| 2025 | Theatre World Awards | Alana Arenas | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

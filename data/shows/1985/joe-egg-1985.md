@@ -316,7 +316,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
   - id: "playbill-11507-1985-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -331,7 +331,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
   - id: "playbill-11507-1985-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -346,7 +346,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
   - id: "playbill-11507-1985-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -361,7 +361,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
   - id: "playbill-11507-1985-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Revival"
     result: "won"
@@ -376,7 +376,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
   - id: "playbill-11507-1985-outstanding-revival-01"
-    award: "Outstanding Revival"
+    award: "Outer Critics Circle"
     year: 1985
     category: "Outstanding Revival"
     result: "won"
@@ -391,7 +391,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
   - id: "playbill-11507-1985-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1985
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -579,12 +579,12 @@ Awards: 5 wins, 5 nominations.
 | 1985 | Actress (Play) | Stockard Channing | won |
 | 1985 | Actress (Featured Role – Play) | Joanna Gleason | nominated |
 | 1985 | Revival | Joe Egg | won |
-| 1985 | Outstanding Featured Actress in a Play | Joanna Gleason | nominated |
-| 1985 | Outstanding Actress in a Play | Stockard Channing | nominated |
-| 1985 | Outstanding Actor in a Play | Jim Dale | nominated |
-| 1985 | Outstanding Revival | A Day in the Death of Joe Egg | won |
-| 1985 | Outstanding Revival | A Day in the Death of Joe Egg | won |
-| 1985 | Outstanding Actor in a Play | Jim Dale | won |
+| 1985 | Drama Desk Award | Joanna Gleason | nominated |
+| 1985 | Drama Desk Award | Stockard Channing | nominated |
+| 1985 | Drama Desk Award | Jim Dale | nominated |
+| 1985 | Drama Desk Award | A Day in the Death of Joe Egg | won |
+| 1985 | Outer Critics Circle | A Day in the Death of Joe Egg | won |
+| 1985 | Outer Critics Circle | Jim Dale | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

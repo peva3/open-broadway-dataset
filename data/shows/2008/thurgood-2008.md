@@ -352,7 +352,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11389-2008-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Solo Performance"
     result: "won"
@@ -367,7 +367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thurgood-booth-theatre-vault-0000001655"
   - id: "playbill-11389-2008-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -382,7 +382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thurgood-booth-theatre-vault-0000001655"
   - id: "playbill-11389-2008-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Solo Performance"
     result: "won"
@@ -586,9 +586,9 @@ Awards: 2 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actor (Play) | Laurence Fishburne | nominated |
-| 2008 | Outstanding Solo Performance | Laurence Fishburne | won |
-| 2008 | Distinguished Production of a Play | Thurgood | nominated |
-| 2008 | Outstanding Solo Performance | Laurence Fishburne | won |
+| 2008 | Drama Desk Award | Laurence Fishburne | won |
+| 2008 | Drama League | Thurgood | nominated |
+| 2008 | Outer Critics Circle | Laurence Fishburne | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

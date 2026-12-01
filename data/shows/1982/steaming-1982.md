@@ -212,7 +212,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-323792-1983-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -227,7 +227,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steaming-brooks-atkinson-theatre-vault-0000008021"
   - id: "playbill-323792-1983-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Set Design"
     result: "nominated"
@@ -242,7 +242,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/steaming-brooks-atkinson-theatre-vault-0000008021"
   - id: "playbill-323792-1983-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1983
     category: "Theatre World Award"
     result: "won"
@@ -438,9 +438,9 @@ Awards: 3 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Actress (Featured Role – Play) | Judith Ivey | won |
-| 1983 | Outstanding Featured Actress in a Play | Judith Ivey | won |
-| 1983 | Outstanding Set Design | Marjorie Kellogg | nominated |
-| 1983 | Theatre World Award | Linda Thorson | won |
+| 1983 | Drama Desk Award | Judith Ivey | won |
+| 1983 | Drama Desk Award | Marjorie Kellogg | nominated |
+| 1983 | Theatre World Awards | Linda Thorson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

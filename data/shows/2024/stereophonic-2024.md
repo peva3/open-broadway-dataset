@@ -817,7 +817,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-wig-and-hair-00"
-    award: "Outstanding Wig and Hair"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Wig and Hair"
     result: "nominated"
@@ -832,7 +832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-wig-and-hair-01"
-    award: "Outstanding Wig and Hair"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Wig and Hair"
     result: "nominated"
@@ -847,7 +847,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -862,7 +862,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Play"
     result: "won"
@@ -877,7 +877,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -892,7 +892,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -907,7 +907,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -922,7 +922,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Music in a Play"
     result: "won"
@@ -937,7 +937,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-scenic-design-of-a-play-00"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Scenic Design of a Play"
     result: "won"
@@ -952,7 +952,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-00"
-    award: "Ensemble Award"
+    award: "Drama Desk Award"
     year: 2024
     category: "Ensemble Award"
     result: "won"
@@ -967,7 +967,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-01"
-    award: "Ensemble Award"
+    award: "Drama Desk Award"
     year: 2024
     category: "Ensemble Award"
     result: "won"
@@ -982,7 +982,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-02"
-    award: "Ensemble Award"
+    award: "Drama Desk Award"
     year: 2024
     category: "Ensemble Award"
     result: "won"
@@ -997,7 +997,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-03"
-    award: "Ensemble Award"
+    award: "Drama Desk Award"
     year: 2024
     category: "Ensemble Award"
     result: "won"
@@ -1012,7 +1012,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-04"
-    award: "Ensemble Award"
+    award: "Drama Desk Award"
     year: 2024
     category: "Ensemble Award"
     result: "won"
@@ -1027,7 +1027,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-05"
-    award: "Ensemble Award"
+    award: "Drama Desk Award"
     year: 2024
     category: "Ensemble Award"
     result: "won"
@@ -1042,7 +1042,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-06"
-    award: "Ensemble Award"
+    award: "Drama Desk Award"
     year: 2024
     category: "Ensemble Award"
     result: "won"
@@ -1057,7 +1057,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-costume-design-of-a-play-00"
-    award: "Outstanding Costume Design of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Costume Design of a Play"
     result: "won"
@@ -1072,7 +1072,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-direction-of-a-play-01"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -1087,7 +1087,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1102,7 +1102,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1117,7 +1117,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Play"
     result: "won"
@@ -1132,7 +1132,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2024
     category: "Best Play"
     result: "won"
@@ -1147,7 +1147,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1162,7 +1162,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -1177,7 +1177,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -1192,7 +1192,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-score-00"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Score"
     result: "nominated"
@@ -1207,7 +1207,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-direction-of-a-play-02"
-    award: "Outstanding Direction of a Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -1222,7 +1222,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Scenic Design"
     result: "won"
@@ -1237,7 +1237,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Sound Design"
     result: "won"
@@ -1252,7 +1252,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2024
     category: "Theatre World Award"
     result: "won"
@@ -1267,7 +1267,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2024
     category: "Theatre World Award"
     result: "won"
@@ -1282,7 +1282,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
   - id: "playbill-pb-stereophonic-2024-04-07-2024-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2024
     category: "Theatre World Award"
     result: "won"
@@ -1501,38 +1501,38 @@ Awards: 28 wins, 17 nominations.
 | 2024 | Best Sound Design of a Play | Ryan Rumery | won |
 | 2024 | Best Direction of a Play | Daniel Aukin | won |
 | 2024 | Best Orchestrations | Will Butler and Justin Craig | nominated |
-| 2024 | Outstanding Wig and Hair | Robert Pickens | nominated |
-| 2024 | Outstanding Wig and Hair | Katie Gell | nominated |
-| 2024 | Outstanding Sound Design of a Play | Ryan Rumery | won |
-| 2024 | Outstanding Play | David Adjmi | won |
-| 2024 | Outstanding Direction of a Play | Daniel Aukin | won |
-| 2024 | Outstanding Orchestrations | Will Butler | nominated |
-| 2024 | Outstanding Orchestrations | Justin Craig | nominated |
-| 2024 | Outstanding Music in a Play | Will Butler | won |
-| 2024 | Outstanding Scenic Design of a Play | David Zinn | won |
-| 2024 | Ensemble Award | Will Brill | won |
-| 2024 | Ensemble Award | Andrew R. Butler | won |
-| 2024 | Ensemble Award | Juliana Canfield | won |
-| 2024 | Ensemble Award | Eli Gelb | won |
-| 2024 | Ensemble Award | Tom Pecinka | won |
-| 2024 | Ensemble Award | Sarah Pidgeon | won |
-| 2024 | Ensemble Award | Chris Stack | won |
-| 2024 | Outstanding Costume Design of a Play | Enver Chakartash | won |
-| 2024 | Outstanding Direction of a Play | Daniel Aukin | won |
-| 2024 | Distinguished Performance | Eli Gelb | nominated |
-| 2024 | Distinguished Performance | Sarah Pidgeon | nominated |
-| 2024 | Outstanding Production of a Play | David Adjmi | won |
-| 2024 | Best Play | David Adjmi | won |
-| 2024 | Outstanding Costume Design | Enver Chakartash | nominated |
-| 2024 | Outstanding New Broadway Play | David Adjmi | won |
-| 2024 | Outstanding Featured Performer in a Broadway Play | Sarah Pidgeon | nominated |
-| 2024 | Outstanding Score | Will Butler | nominated |
-| 2024 | Outstanding Direction of a Play | Daniel Aukin | won |
-| 2024 | Outstanding Scenic Design | David Zinn | won |
-| 2024 | Outstanding Sound Design | Ryan Rumery | won |
-| 2024 | Theatre World Award | Tom Pecinka | won |
-| 2024 | Theatre World Award | Sarah Pidgeon | won |
-| 2024 | Theatre World Award | Chris Stack | won |
+| 2024 | Drama Desk Award | Robert Pickens | nominated |
+| 2024 | Drama Desk Award | Katie Gell | nominated |
+| 2024 | Drama Desk Award | Ryan Rumery | won |
+| 2024 | Drama Desk Award | David Adjmi | won |
+| 2024 | Drama Desk Award | Daniel Aukin | won |
+| 2024 | Drama Desk Award | Will Butler | nominated |
+| 2024 | Drama Desk Award | Justin Craig | nominated |
+| 2024 | Drama Desk Award | Will Butler | won |
+| 2024 | Drama Desk Award | David Zinn | won |
+| 2024 | Drama Desk Award | Will Brill | won |
+| 2024 | Drama Desk Award | Andrew R. Butler | won |
+| 2024 | Drama Desk Award | Juliana Canfield | won |
+| 2024 | Drama Desk Award | Eli Gelb | won |
+| 2024 | Drama Desk Award | Tom Pecinka | won |
+| 2024 | Drama Desk Award | Sarah Pidgeon | won |
+| 2024 | Drama Desk Award | Chris Stack | won |
+| 2024 | Drama Desk Award | Enver Chakartash | won |
+| 2024 | Drama League | Daniel Aukin | won |
+| 2024 | Drama League | Eli Gelb | nominated |
+| 2024 | Drama League | Sarah Pidgeon | nominated |
+| 2024 | Drama League | David Adjmi | won |
+| 2024 | New York Drama Critics' Circle | David Adjmi | won |
+| 2024 | Outer Critics Circle | Enver Chakartash | nominated |
+| 2024 | Outer Critics Circle | David Adjmi | won |
+| 2024 | Outer Critics Circle | Sarah Pidgeon | nominated |
+| 2024 | Outer Critics Circle | Will Butler | nominated |
+| 2024 | Outer Critics Circle | Daniel Aukin | won |
+| 2024 | Outer Critics Circle | David Zinn | won |
+| 2024 | Outer Critics Circle | Ryan Rumery | won |
+| 2024 | Theatre World Awards | Tom Pecinka | won |
+| 2024 | Theatre World Awards | Sarah Pidgeon | won |
+| 2024 | Theatre World Awards | Chris Stack | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

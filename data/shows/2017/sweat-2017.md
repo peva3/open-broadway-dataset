@@ -519,7 +519,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331748-2017-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Play"
     result: "nominated"
@@ -534,7 +534,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweat-studio-54-2016-2017"
   - id: "playbill-331748-2017-outstanding-fight-choreography-00"
-    award: "Outstanding Fight Choreography"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Fight Choreography"
     result: "won"
@@ -549,7 +549,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweat-studio-54-2016-2017"
   - id: "playbill-331748-2017-outstanding-play-01"
-    award: "Outstanding Play"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Play"
     result: "nominated"
@@ -564,7 +564,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweat-studio-54-2016-2017"
   - id: "playbill-331748-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -579,7 +579,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweat-studio-54-2016-2017"
   - id: "playbill-331748-2017-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -594,7 +594,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweat-studio-54-2016-2017"
   - id: "playbill-331748-2017-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -609,7 +609,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweat-studio-54-2016-2017"
   - id: "playbill-331748-2017-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -624,7 +624,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweat-studio-54-2016-2017"
   - id: "playbill-331748-2017-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -639,7 +639,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweat-studio-54-2016-2017"
   - id: "playbill-331748-2017-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2017
     category: "Outstanding Debut Performance"
     result: "won"
@@ -865,15 +865,15 @@ Awards: 2 wins, 10 nominations.
 | 2017 | Actress (Featured Role – Play) | Johanna Day | nominated |
 | 2017 | Actress (Featured Role – Play) | Michelle Wilson | nominated |
 | 2017 | Play | Sweat | nominated |
-| 2017 | Outstanding Play | Lynn Nottage | nominated |
-| 2017 | Outstanding Fight Choreography | U. Jonathan Toppo | won |
-| 2017 | Outstanding Play | Sweat | nominated |
-| 2017 | Distinguished Performance | Michelle Wilson | nominated |
-| 2017 | Distinguished Performance | Johanna Day | nominated |
-| 2017 | Outstanding New Broadway Play | Sweat | nominated |
-| 2017 | Outstanding Director of a Play | Kate Whoriskey | nominated |
-| 2017 | Outstanding Featured Actress in a Play | Johanna Day | nominated |
-| 2017 | Outstanding Debut Performance | Carlo Albán | won |
+| 2017 | Drama Desk Award | Lynn Nottage | nominated |
+| 2017 | Drama Desk Award | U. Jonathan Toppo | won |
+| 2017 | Drama League | Sweat | nominated |
+| 2017 | Drama League | Michelle Wilson | nominated |
+| 2017 | Drama League | Johanna Day | nominated |
+| 2017 | Outer Critics Circle | Sweat | nominated |
+| 2017 | Outer Critics Circle | Kate Whoriskey | nominated |
+| 2017 | Outer Critics Circle | Johanna Day | nominated |
+| 2017 | Theatre World Awards | Carlo Albán | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

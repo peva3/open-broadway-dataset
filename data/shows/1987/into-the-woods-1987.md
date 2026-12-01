@@ -1464,7 +1464,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-5223-1988-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1479,7 +1479,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Lyrics"
     result: "won"
@@ -1494,7 +1494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Music"
     result: "nominated"
@@ -1509,7 +1509,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1524,7 +1524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1539,7 +1539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1554,7 +1554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1569,7 +1569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1584,7 +1584,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1599,7 +1599,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Musical"
     result: "won"
@@ -1614,7 +1614,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1629,7 +1629,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1644,7 +1644,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1659,7 +1659,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1988
     category: "Best Musical"
     result: "won"
@@ -1674,7 +1674,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1988
     category: "Best Musical"
     result: "won"
@@ -1689,7 +1689,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1988
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1704,7 +1704,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
   - id: "playbill-5223-1988-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1988
     category: "Theatre World Award"
     result: "won"
@@ -2033,23 +2033,23 @@ Awards: 12 wins, 15 nominations.
 | 1988 | Musical | Into the Woods | nominated |
 | 1988 | Original Musical Score | Into the Woods | won |
 | 1988 | Scenic Designer | Tony Straiges | nominated |
-| 1988 | Outstanding Actress in a Musical | Bernadette Peters | nominated |
-| 1988 | Outstanding Lyrics | Stephen Sondheim | won |
-| 1988 | Outstanding Music | Stephen Sondheim | nominated |
-| 1988 | Outstanding Set Design | Tony Straiges | nominated |
-| 1988 | Outstanding Featured Actress in a Musical | Danielle Ferland | nominated |
-| 1988 | Outstanding Lighting Design | Richard Nelson | nominated |
-| 1988 | Outstanding Orchestrations | Jonathan Tunick | nominated |
-| 1988 | Outstanding Costume Design | Ann Hould-Ward | nominated |
-| 1988 | Outstanding Featured Actress in a Musical | Joanna Gleason | won |
-| 1988 | Outstanding Musical | Into the Woods | won |
-| 1988 | Outstanding Featured Actor in a Musical | Robert Westenberg | won |
-| 1988 | Outstanding Director of a Musical | James Lapine | nominated |
-| 1988 | Outstanding Book of a Musical | James Lapine | won |
-| 1988 | Best Musical | Stephen Sondheim | won |
-| 1988 | Best Musical | James Lapine | won |
-| 1988 | Outstanding Actress in a Musical | Joanna Gleason | won |
-| 1988 | Theatre World Award | Danielle Ferland | won |
+| 1988 | Drama Desk Award | Bernadette Peters | nominated |
+| 1988 | Drama Desk Award | Stephen Sondheim | won |
+| 1988 | Drama Desk Award | Stephen Sondheim | nominated |
+| 1988 | Drama Desk Award | Tony Straiges | nominated |
+| 1988 | Drama Desk Award | Danielle Ferland | nominated |
+| 1988 | Drama Desk Award | Richard Nelson | nominated |
+| 1988 | Drama Desk Award | Jonathan Tunick | nominated |
+| 1988 | Drama Desk Award | Ann Hould-Ward | nominated |
+| 1988 | Drama Desk Award | Joanna Gleason | won |
+| 1988 | Drama Desk Award | Into the Woods | won |
+| 1988 | Drama Desk Award | Robert Westenberg | won |
+| 1988 | Drama Desk Award | James Lapine | nominated |
+| 1988 | Drama Desk Award | James Lapine | won |
+| 1988 | New York Drama Critics' Circle | Stephen Sondheim | won |
+| 1988 | New York Drama Critics' Circle | James Lapine | won |
+| 1988 | Outer Critics Circle | Joanna Gleason | won |
+| 1988 | Theatre World Awards | Danielle Ferland | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

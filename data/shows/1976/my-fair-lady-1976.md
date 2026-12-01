@@ -819,7 +819,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-6143-1976-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -834,7 +834,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-lady-st-james-theatre-vault-0000004192"
   - id: "playbill-6143-1976-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Revival"
     result: "nominated"
@@ -849,7 +849,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-lady-st-james-theatre-vault-0000004192"
   - id: "playbill-6143-1976-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -864,7 +864,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-lady-st-james-theatre-vault-0000004192"
   - id: "playbill-6143-1976-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -879,7 +879,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-lady-st-james-theatre-vault-0000004192"
   - id: "playbill-6143-1976-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1976
     category: "Theatre World Award"
     result: "won"
@@ -1169,11 +1169,11 @@ Awards: 4 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1976 | Actor (Musical) | George Rose | won |
 | 1976 | Actor (Musical) | Ian Richardson | nominated |
-| 1976 | Outstanding Actor in a Musical | Ian Richardson | won |
-| 1976 | Outstanding Revival | My Fair Lady | nominated |
-| 1976 | Outstanding Featured Actor in a Musical | George Rose | won |
-| 1976 | Outstanding Director of a Musical | Jerry Adler | nominated |
-| 1976 | Theatre World Award | Christine Andreas | won |
+| 1976 | Drama Desk Award | Ian Richardson | won |
+| 1976 | Drama Desk Award | My Fair Lady | nominated |
+| 1976 | Drama Desk Award | George Rose | won |
+| 1976 | Drama Desk Award | Jerry Adler | nominated |
+| 1976 | Theatre World Awards | Christine Andreas | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

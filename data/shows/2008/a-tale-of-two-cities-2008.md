@@ -1014,7 +1014,7 @@ synopsis:
   url: "https://playbill.com/production/a-tale-of-two-cities-al-hirschfeld-theatre-vault-0000008202"
 awards:
   - id: "playbill-311605-2009-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1029,7 +1029,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-tale-of-two-cities-al-hirschfeld-theatre-vault-0000008202"
   - id: "playbill-311605-2009-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -1044,7 +1044,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-tale-of-two-cities-al-hirschfeld-theatre-vault-0000008202"
   - id: "playbill-311605-2009-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1059,7 +1059,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-tale-of-two-cities-al-hirschfeld-theatre-vault-0000008202"
   - id: "playbill-311605-2009-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1074,7 +1074,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-tale-of-two-cities-al-hirschfeld-theatre-vault-0000008202"
   - id: "playbill-311605-2009-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1430,11 +1430,11 @@ Awards: 0 wins, 5 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2009 | Outstanding Orchestrations | Edward B. Kessel | nominated |
-| 2009 | Outstanding Lighting Design for a Musical | Richard Pilbrow | nominated |
-| 2009 | Outstanding Actor in a Musical | James Barbour | nominated |
-| 2009 | Outstanding Actor in a Musical | James Barbour | nominated |
-| 2009 | Outstanding New Broadway Musical | A Tale of Two Cities | nominated |
+| 2009 | Drama Desk Award | Edward B. Kessel | nominated |
+| 2009 | Drama Desk Award | Richard Pilbrow | nominated |
+| 2009 | Drama Desk Award | James Barbour | nominated |
+| 2009 | Outer Critics Circle | James Barbour | nominated |
+| 2009 | Outer Critics Circle | A Tale of Two Cities | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

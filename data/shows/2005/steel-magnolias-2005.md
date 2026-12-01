@@ -409,7 +409,7 @@ synopsis:
   url: "https://playbill.com/production/steel-magnolias-lyceum-theatre-vault-0000007087"
 awards:
   - id: "playbill-11447-2005-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -625,7 +625,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2005 | Outstanding Featured Actress in a Play | Lily Rabe | nominated |
+| 2005 | Drama Desk Award | Lily Rabe | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

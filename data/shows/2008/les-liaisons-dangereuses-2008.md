@@ -521,7 +521,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11386-2008-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Costume Design"
     result: "won"
@@ -536,7 +536,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
   - id: "playbill-11386-2008-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -551,7 +551,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
   - id: "playbill-11386-2008-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -566,7 +566,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
   - id: "playbill-11386-2008-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -581,7 +581,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
   - id: "playbill-11386-2008-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -596,7 +596,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
   - id: "playbill-11386-2008-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -611,7 +611,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
   - id: "playbill-11386-2008-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Set Design"
     result: "nominated"
@@ -626,7 +626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
   - id: "playbill-11386-2008-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Costume Design"
     result: "won"
@@ -641,7 +641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
   - id: "playbill-11386-2008-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -656,7 +656,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
   - id: "playbill-11386-2008-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -671,7 +671,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
   - id: "playbill-11386-2008-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -686,7 +686,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
   - id: "playbill-11386-2008-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2008
     category: "Theatre World Award"
     result: "won"
@@ -935,18 +935,18 @@ Awards: 5 wins, 12 nominations.
 | 2008 | Lighting Design (Play) | Donald Holder | nominated |
 | 2008 | Revival (Play) | Les Liaisons Dangereuses | nominated |
 | 2008 | Scenic Design (Play) | Scott Pask, Les | nominated |
-| 2008 | Outstanding Costume Design | Katrina Lindsay | won |
-| 2008 | Outstanding Set Design for a Play | Scott Pask | won |
-| 2008 | Distinguished Revival of a Play | Les Liaisons Dangereuses | nominated |
-| 2008 | Outstanding Featured Actress in a Play | Siån Phillips | nominated |
-| 2008 | Outstanding Revival of a Play | Les Liaisons Dangereuses | nominated |
-| 2008 | Outstanding Director of a Play | Rufus Norris | nominated |
-| 2008 | Outstanding Set Design | Scott Pask | nominated |
-| 2008 | Outstanding Costume Design | Katrina Lindsay | won |
-| 2008 | Outstanding Lighting Design | Donald Holder | nominated |
-| 2008 | Outstanding Actor in a Play | Ben Daniels | nominated |
-| 2008 | Outstanding Actress in a Play | Laura Linney | nominated |
-| 2008 | Theatre World Award | Ben Daniels | won |
+| 2008 | Drama Desk Award | Katrina Lindsay | won |
+| 2008 | Drama Desk Award | Scott Pask | won |
+| 2008 | Drama League | Les Liaisons Dangereuses | nominated |
+| 2008 | Outer Critics Circle | Siån Phillips | nominated |
+| 2008 | Outer Critics Circle | Les Liaisons Dangereuses | nominated |
+| 2008 | Outer Critics Circle | Rufus Norris | nominated |
+| 2008 | Outer Critics Circle | Scott Pask | nominated |
+| 2008 | Outer Critics Circle | Katrina Lindsay | won |
+| 2008 | Outer Critics Circle | Donald Holder | nominated |
+| 2008 | Outer Critics Circle | Ben Daniels | nominated |
+| 2008 | Outer Critics Circle | Laura Linney | nominated |
+| 2008 | Theatre World Awards | Ben Daniels | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

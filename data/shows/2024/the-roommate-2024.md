@@ -369,7 +369,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-theroommate-2024-09-01-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -384,7 +384,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-roommate-broadway-booth-theatre-2024"
   - id: "playbill-pb-theroommate-2024-09-01-2025-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -566,8 +566,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Performance by an Actress in a Leading Role in a Play | Mia Farrow | nominated |
-| 2025 | Distinguished Performance | Mia Farrow | nominated |
-| 2025 | Outstanding Lead Performer in a Broadway Play | The Roommate | nominated |
+| 2025 | Drama League | Mia Farrow | nominated |
+| 2025 | Outer Critics Circle | The Roommate | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

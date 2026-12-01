@@ -169,14 +169,17 @@ same public id as the file's `id` field. A record whose production or person
 could not be resolved keeps the printed text with no id rather than guessing.
 
 
-`award` names the awarding body (`tony`, `playbill`, and later others); `source`
-records where the record came from (`tonyawards`, `playbill`). A Playbill record
-uses its production page as `url` and sets `production_ids` to the single
-production it was read from:
+`award` names the awarding body — `tony` for the official Tony records, or the
+table heading Playbill prints (for example `Drama Desk Award`, `Outer Critics
+Circle`, `Pulitzer Prize`, `Theatre World Award`). `category` is the award
+itself, so a Playbill row keeps both: body in `award`, prize in `category`.
+`source` records where the record came from (`tonyawards`, `playbill`). A
+Playbill record uses its production page as `url` and sets `production_ids` to
+the single production it was read from:
 
 ```yaml
   - id: "playbill-2605-1933-pulitzer-prize-00"
-    award: "playbill"
+    award: "Pulitzer Prize"
     year: 1933
     category: "Pulitzer Prize for Drama"
     result: "won"

@@ -248,7 +248,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323736-1981-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -438,7 +438,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1981 | Outstanding Costume Design | Patricia Zipprodt | nominated |
+| 1981 | Drama Desk Award | Patricia Zipprodt | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

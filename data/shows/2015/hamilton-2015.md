@@ -4547,7 +4547,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331238-2016-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Choreographer in a Broadway Show"
     result: "won"
@@ -4562,7 +4562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -4577,7 +4577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -4592,7 +4592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-outstanding-ensemble-in-a-broadway-show-01"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -4607,7 +4607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-outstanding-ensemble-in-a-broadway-show-02"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -4622,7 +4622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-outstanding-ensemble-in-a-broadway-show-03"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -4637,7 +4637,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-outstanding-ensemble-in-a-broadway-show-04"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -4652,7 +4652,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-outstanding-ensemble-in-a-broadway-show-05"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -4667,7 +4667,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-outstanding-ensemble-in-a-broadway-show-06"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -4682,7 +4682,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-outstanding-ensemble-in-a-broadway-show-07"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -4697,7 +4697,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-outstanding-ensemble-in-a-broadway-show-08"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -4712,7 +4712,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-outstanding-ensemble-in-a-broadway-show-09"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -4727,7 +4727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-outstanding-ensemble-in-a-broadway-show-10"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -4742,7 +4742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Music"
     result: "won"
@@ -4757,7 +4757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -4772,7 +4772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Musical"
     result: "won"
@@ -4787,7 +4787,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -4802,7 +4802,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -4817,7 +4817,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -4832,7 +4832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Set Design"
     result: "nominated"
@@ -4847,7 +4847,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -4862,7 +4862,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -4877,7 +4877,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Lyrics"
     result: "won"
@@ -4892,7 +4892,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -4907,7 +4907,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -4922,7 +4922,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -4937,7 +4937,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-special-award-00"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2015
     category: "Special Award"
     result: "won"
@@ -4952,7 +4952,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Performance"
     result: "nominated"
@@ -4967,7 +4967,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -4982,7 +4982,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Performance"
     result: "won"
@@ -4997,7 +4997,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -5012,7 +5012,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -5027,7 +5027,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -5042,7 +5042,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2015
     category: "Best Musical"
     result: "won"
@@ -5057,7 +5057,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -5072,7 +5072,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding New Score"
     result: "won"
@@ -5087,7 +5087,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-new-off-broadway-musical-00"
-    award: "Outstanding New Off-Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding New Off-Broadway Musical"
     result: "won"
@@ -5102,7 +5102,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -5117,7 +5117,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2015-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -5132,7 +5132,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
   - id: "playbill-331238-2016-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2016
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -5636,46 +5636,46 @@ Awards: 27 wins, 29 nominations.
 | 2016 | Orchestrations | Alex Lacamoire | won |
 | 2016 | Original Musical Score | Hamilton | won |
 | 2016 | Scenic Design (Musical) | David Korins | nominated |
-| 2016 | Outstanding Choreographer in a Broadway Show | Andy Blankenbuehler | won |
-| 2016 | Outstanding Male Dancer in a Broadway Show | Daveed Diggs | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Ephraim Sykes | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Seth Stewart | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Jon Rua | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Betsy Struxness | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Sydney James Harcourt | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Emmy Raver-Lampman | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Sasha Hutchings | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Thayne Jasperson | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Ariana DeBose | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Austin Smith | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Carleigh Bettiol | nominated |
-| 2015 | Outstanding Music | Lin-Manuel Miranda | won |
-| 2015 | Outstanding Actor in a Musical | Lin-Manuel Miranda | nominated |
-| 2015 | Outstanding Musical | Hamilton | won |
-| 2015 | Outstanding Sound Design of a Musical | Nevin Steinberg | won |
-| 2015 | Outstanding Lighting Design | Howell Binkley | nominated |
-| 2015 | Outstanding Costume Design | Paul Tazewell | nominated |
-| 2015 | Outstanding Set Design | David Korins | nominated |
-| 2015 | Outstanding Orchestrations | Alex Lacamoire | nominated |
-| 2015 | Outstanding Book of a Musical | Lin-Manuel Miranda | won |
-| 2015 | Outstanding Lyrics | Lin-Manuel Miranda | won |
-| 2015 | Outstanding Director of a Musical | Thomas Kail | won |
-| 2015 | Outstanding Featured Actress in a Musical | Renée Elise Goldsberry | won |
-| 2015 | Outstanding Featured Actor in a Musical | Leslie Odom, Jr. | nominated |
-| 2015 | Special Award | Andy Blankenbuehler | won |
-| 2016 | Distinguished Performance | Daveed Diggs | nominated |
-| 2016 | Distinguished Production of a Musical | Hamilton | won |
-| 2016 | Distinguished Performance | Lin-Manuel Miranda | won |
-| 2015 | Distinguished Performance | Lin-Manuel Miranda | nominated |
-| 2015 | Distinguished Performance | Daveed Diggs | nominated |
-| 2015 | Distinguished Production of a Musical | Hamilton | nominated |
-| 2015 | Best Musical | Lin-Manuel Miranda | won |
-| 2015 | Outstanding Choreographer | Andy Blankenbuehler | nominated |
-| 2015 | Outstanding New Score | Lin-Manuel Miranda | won |
-| 2015 | Outstanding New Off-Broadway Musical | Hamilton | won |
-| 2015 | Outstanding Director of a Musical | Thomas Kail | nominated |
-| 2015 | Outstanding Book of a Musical | Lin-Manuel Miranda | won |
-| 2016 | Pulitzer Prize for Drama | Lin-Manuel Miranda | won |
+| 2016 | Astaire Awards | Andy Blankenbuehler | won |
+| 2016 | Astaire Awards | Daveed Diggs | nominated |
+| 2016 | Astaire Awards | Ephraim Sykes | nominated |
+| 2016 | Astaire Awards | Seth Stewart | nominated |
+| 2016 | Astaire Awards | Jon Rua | nominated |
+| 2016 | Astaire Awards | Betsy Struxness | nominated |
+| 2016 | Astaire Awards | Sydney James Harcourt | nominated |
+| 2016 | Astaire Awards | Emmy Raver-Lampman | nominated |
+| 2016 | Astaire Awards | Sasha Hutchings | nominated |
+| 2016 | Astaire Awards | Thayne Jasperson | nominated |
+| 2016 | Astaire Awards | Ariana DeBose | nominated |
+| 2016 | Astaire Awards | Austin Smith | nominated |
+| 2016 | Astaire Awards | Carleigh Bettiol | nominated |
+| 2015 | Drama Desk Award | Lin-Manuel Miranda | won |
+| 2015 | Drama Desk Award | Lin-Manuel Miranda | nominated |
+| 2015 | Drama Desk Award | Hamilton | won |
+| 2015 | Drama Desk Award | Nevin Steinberg | won |
+| 2015 | Drama Desk Award | Howell Binkley | nominated |
+| 2015 | Drama Desk Award | Paul Tazewell | nominated |
+| 2015 | Drama Desk Award | David Korins | nominated |
+| 2015 | Drama Desk Award | Alex Lacamoire | nominated |
+| 2015 | Drama Desk Award | Lin-Manuel Miranda | won |
+| 2015 | Drama Desk Award | Lin-Manuel Miranda | won |
+| 2015 | Drama Desk Award | Thomas Kail | won |
+| 2015 | Drama Desk Award | Renée Elise Goldsberry | won |
+| 2015 | Drama Desk Award | Leslie Odom, Jr. | nominated |
+| 2015 | Drama Desk Award | Andy Blankenbuehler | won |
+| 2016 | Drama League | Daveed Diggs | nominated |
+| 2016 | Drama League | Hamilton | won |
+| 2016 | Drama League | Lin-Manuel Miranda | won |
+| 2015 | Drama League | Lin-Manuel Miranda | nominated |
+| 2015 | Drama League | Daveed Diggs | nominated |
+| 2015 | Drama League | Hamilton | nominated |
+| 2015 | New York Drama Critics' Circle | Lin-Manuel Miranda | won |
+| 2015 | Outer Critics Circle | Andy Blankenbuehler | nominated |
+| 2015 | Outer Critics Circle | Lin-Manuel Miranda | won |
+| 2015 | Outer Critics Circle | Hamilton | won |
+| 2015 | Outer Critics Circle | Thomas Kail | nominated |
+| 2015 | Outer Critics Circle | Lin-Manuel Miranda | won |
+| 2016 | Pulitzer Prize | Lin-Manuel Miranda | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

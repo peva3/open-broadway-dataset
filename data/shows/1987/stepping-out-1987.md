@@ -406,7 +406,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-323886-1987-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -621,7 +621,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Actress (Featured Role – Play) | Carole Shelley | nominated |
-| 1987 | Outstanding Featured Actress in a Play | Janet Eilber | nominated |
+| 1987 | Drama Desk Award | Janet Eilber | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

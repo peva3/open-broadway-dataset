@@ -256,7 +256,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2908-1986-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Music"
     result: "nominated"
@@ -271,7 +271,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mayor-latin-quarter-vault-0000013336"
   - id: "playbill-2908-1986-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -286,7 +286,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mayor-latin-quarter-vault-0000013336"
   - id: "playbill-2908-1986-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -301,7 +301,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mayor-latin-quarter-vault-0000013336"
   - id: "playbill-2908-1985-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1985
     category: "Theatre World Award"
     result: "won"
@@ -479,10 +479,10 @@ Awards: 1 win, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1986 | Outstanding Music | Charles Strouse | nominated |
-| 1986 | Outstanding Featured Actress in a Musical | Kathryn McAteer | nominated |
-| 1986 | Outstanding Book of a Musical | Warren Leight | nominated |
-| 1985 | Theatre World Award | Nancy Giles | won |
+| 1986 | Drama Desk Award | Charles Strouse | nominated |
+| 1986 | Drama Desk Award | Kathryn McAteer | nominated |
+| 1986 | Drama Desk Award | Warren Leight | nominated |
+| 1985 | Theatre World Awards | Nancy Giles | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

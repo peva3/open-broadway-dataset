@@ -1159,7 +1159,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-3839-1998-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1174,7 +1174,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-capeman-marquis-theatre-vault-0000008189"
   - id: "playbill-3839-1998-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Music"
     result: "nominated"
@@ -1189,7 +1189,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-capeman-marquis-theatre-vault-0000008189"
   - id: "playbill-3839-1998-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1204,7 +1204,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-capeman-marquis-theatre-vault-0000008189"
   - id: "playbill-3839-1998-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1219,7 +1219,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-capeman-marquis-theatre-vault-0000008189"
   - id: "playbill-3839-1998-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1998
     category: "Theatre World Award"
     result: "won"
@@ -1585,11 +1585,11 @@ Awards: 1 win, 7 nominations.
 | 1998 | Orchestrations | Stanley Silverman | nominated |
 | 1998 | Original Musical Score | The Capeman | nominated |
 | 1998 | Scenic Designer | Bob Crowley | nominated |
-| 1998 | Outstanding Featured Actor in a Musical | Renoly Santiago | nominated |
-| 1998 | Outstanding Music | Paul Simon | nominated |
-| 1998 | Outstanding Featured Actress in a Musical | Ednita Nazario | nominated |
-| 1998 | Outstanding Orchestrations | Stanley Silverman | nominated |
-| 1998 | Theatre World Award | Ednita Nazario | won |
+| 1998 | Drama Desk Award | Renoly Santiago | nominated |
+| 1998 | Drama Desk Award | Paul Simon | nominated |
+| 1998 | Drama Desk Award | Ednita Nazario | nominated |
+| 1998 | Drama Desk Award | Stanley Silverman | nominated |
+| 1998 | Theatre World Awards | Ednita Nazario | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -413,7 +413,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11372-2007-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -428,7 +428,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467"
   - id: "playbill-11372-2007-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Play"
     result: "nominated"
@@ -443,7 +443,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467"
   - id: "playbill-11372-2007-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -458,7 +458,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467"
   - id: "playbill-11372-2007-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -473,7 +473,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467"
   - id: "playbill-11372-2007-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 2007
     category: "Best American Play"
     result: "won"
@@ -488,7 +488,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467"
   - id: "playbill-11372-2007-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -711,12 +711,12 @@ Awards: 1 win, 9 nominations.
 | 2007 | Actor (Featured Role – Play) | John Earl Jelks | nominated |
 | 2007 | Play | Radio Golf | nominated |
 | 2007 | Scenic Design (Play) | David Gallo | nominated |
-| 2007 | Outstanding Featured Actor in a Play | Anthony Chisholm | nominated |
-| 2007 | Outstanding Play | August Wilson | nominated |
-| 2007 | Outstanding Set Design for a Play | David Gallo | nominated |
-| 2007 | Distinguished Production of a Play | Radio Golf | nominated |
-| 2007 | Best American Play | August Wilson | won |
-| 2007 | Outstanding New Broadway Play | Radio Golf | nominated |
+| 2007 | Drama Desk Award | Anthony Chisholm | nominated |
+| 2007 | Drama Desk Award | August Wilson | nominated |
+| 2007 | Drama Desk Award | David Gallo | nominated |
+| 2007 | Drama League | Radio Golf | nominated |
+| 2007 | New York Drama Critics' Circle | August Wilson | won |
+| 2007 | Outer Critics Circle | Radio Golf | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

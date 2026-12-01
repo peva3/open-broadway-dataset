@@ -501,7 +501,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-324458-1998-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -516,7 +516,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
   - id: "playbill-324458-1998-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -531,7 +531,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
   - id: "playbill-324458-1998-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -546,7 +546,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
   - id: "playbill-324458-1998-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -561,7 +561,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
   - id: "playbill-324458-1998-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -576,7 +576,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
   - id: "playbill-324458-1998-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -810,12 +810,12 @@ Awards: 1 win, 6 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actor (Featured Role – Play) | Max Wright | nominated |
-| 1998 | Outstanding Costume Design | Catherine Zuber | nominated |
-| 1998 | Outstanding Set Design for a Play | John Lee Beatty | nominated |
-| 1998 | Outstanding Featured Actress in a Play | Marian Seldes | nominated |
-| 1998 | Outstanding Featured Actor in a Play | Max Wright | nominated |
-| 1998 | Outstanding Featured Actor in a Play | Alfred Molina | won |
-| 1998 | Outstanding Revival of a Play | Anton Chekhov | nominated |
+| 1998 | Drama Desk Award | Catherine Zuber | nominated |
+| 1998 | Drama Desk Award | John Lee Beatty | nominated |
+| 1998 | Drama Desk Award | Marian Seldes | nominated |
+| 1998 | Drama Desk Award | Max Wright | nominated |
+| 1998 | Drama Desk Award | Alfred Molina | won |
+| 1998 | Drama Desk Award | Anton Chekhov | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

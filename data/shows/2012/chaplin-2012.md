@@ -742,7 +742,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330249-2013-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -772,7 +772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -787,7 +787,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -802,7 +802,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -817,7 +817,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -832,7 +832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -847,7 +847,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-sound-design-of-a-musical-01"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -862,7 +862,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -877,7 +877,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -892,7 +892,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -907,7 +907,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -922,7 +922,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -937,7 +937,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -952,13 +952,13 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Book of a Musical"
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18052"
+    person_id: "18051"
     productions:
       - "Chaplin"
     production_ids:
@@ -967,13 +967,13 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Score"
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18052"
+    person_id: "18051"
     productions:
       - "Chaplin"
     production_ids:
@@ -982,7 +982,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -997,7 +997,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1012,7 +1012,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-costume-design-02"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1027,7 +1027,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-outstanding-costume-design-03"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1042,7 +1042,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
   - id: "playbill-330249-2013-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2013
     category: "Theatre World Award"
     result: "won"
@@ -1324,27 +1324,27 @@ Awards: 3 wins, 19 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actor (Musical) | Rob McClure | nominated |
-| 2013 | Outstanding Choreographer in a Broadway Show | Warren Carlyle | nominated |
-| 2013 | Outstanding Male Dancer in a Broadway Show | Rob McClure | nominated |
-| 2013 | Outstanding Costume Design | Amy Clark | nominated |
-| 2013 | Outstanding Costume Design | Martin Pakledinaz | nominated |
-| 2013 | Outstanding Lighting Design | Ken Billington | nominated |
-| 2013 | Outstanding Projection and Video Design | Jon Driscoll | nominated |
-| 2013 | Outstanding Sound Design of a Musical | Drew Levy | won |
-| 2013 | Outstanding Sound Design of a Musical | Scott Lehrer | won |
-| 2013 | Outstanding Orchestrations | Larry Hochman | nominated |
-| 2013 | Outstanding Featured Actress in a Musical | Christiane Noll | nominated |
-| 2013 | Outstanding Lighting Design | Ken Billington | nominated |
-| 2013 | Outstanding Actor in a Musical | Rob McClure | nominated |
-| 2013 | Outstanding New Broadway Musical | Chaplin | nominated |
-| 2013 | Outstanding Book of a Musical | Thomas Meehan | nominated |
-| 2013 | Outstanding Book of a Musical | Christopher Curtis | nominated |
-| 2013 | Outstanding New Score | Christopher Curtis | nominated |
-| 2013 | Outstanding Director of a Musical | Warren Carlyle | nominated |
-| 2013 | Outstanding Choreographer | Warren Carlyle | nominated |
-| 2013 | Outstanding Costume Design | Amy Clark | nominated |
-| 2013 | Outstanding Costume Design | Martin Pakledinaz | nominated |
-| 2013 | Theatre World Award | Rob McClure | won |
+| 2013 | Astaire Awards | Warren Carlyle | nominated |
+| 2013 | Astaire Awards | Rob McClure | nominated |
+| 2013 | Drama Desk Award | Amy Clark | nominated |
+| 2013 | Drama Desk Award | Martin Pakledinaz | nominated |
+| 2013 | Drama Desk Award | Ken Billington | nominated |
+| 2013 | Drama Desk Award | Jon Driscoll | nominated |
+| 2013 | Drama Desk Award | Drew Levy | won |
+| 2013 | Drama Desk Award | Scott Lehrer | won |
+| 2013 | Drama Desk Award | Larry Hochman | nominated |
+| 2013 | Drama Desk Award | Christiane Noll | nominated |
+| 2013 | Outer Critics Circle | Ken Billington | nominated |
+| 2013 | Outer Critics Circle | Rob McClure | nominated |
+| 2013 | Outer Critics Circle | Chaplin | nominated |
+| 2013 | Outer Critics Circle | Thomas Meehan | nominated |
+| 2013 | Outer Critics Circle | Christopher Curtis | nominated |
+| 2013 | Outer Critics Circle | Christopher Curtis | nominated |
+| 2013 | Outer Critics Circle | Warren Carlyle | nominated |
+| 2013 | Outer Critics Circle | Warren Carlyle | nominated |
+| 2013 | Outer Critics Circle | Amy Clark | nominated |
+| 2013 | Outer Critics Circle | Martin Pakledinaz | nominated |
+| 2013 | Theatre World Awards | Rob McClure | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

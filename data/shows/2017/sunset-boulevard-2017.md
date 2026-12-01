@@ -862,7 +862,7 @@ synopsis:
   url: "https://playbill.com/production/sunset-boulevard-palace-theatre-2016-2017"
 awards:
   - id: "playbill-331692-2017-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -877,7 +877,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-palace-theatre-2016-2017"
   - id: "playbill-331692-2017-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -892,7 +892,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-palace-theatre-2016-2017"
   - id: "playbill-331692-2017-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -907,7 +907,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-palace-theatre-2016-2017"
   - id: "playbill-331692-2017-john-willis-award-for-lifetime-achievement-00"
-    award: "John Willis Award for Lifetime Achievement"
+    award: "Theatre World Awards"
     year: 2017
     category: "John Willis Award for Lifetime Achievement"
     result: "won"
@@ -1198,10 +1198,10 @@ Awards: 1 win, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2017 | Outstanding Lighting Design for a Musical | Mark Henderson | nominated |
-| 2017 | Outstanding Revival of a Musical | Sunset Boulevard | nominated |
-| 2017 | Outstanding Revival of a Musical | Sunset Boulevard | nominated |
-| 2017 | John Willis Award for Lifetime Achievement | Glenn Close | won |
+| 2017 | Drama Desk Award | Mark Henderson | nominated |
+| 2017 | Drama League | Sunset Boulevard | nominated |
+| 2017 | Outer Critics Circle | Sunset Boulevard | nominated |
+| 2017 | Theatre World Awards | Glenn Close | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

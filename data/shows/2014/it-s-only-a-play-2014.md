@@ -588,7 +588,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331029-2015-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -603,7 +603,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/its-only-a-play-gerald-schoenfeld-theatre-vault-0000014066"
   - id: "playbill-331029-2015-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -618,7 +618,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/its-only-a-play-gerald-schoenfeld-theatre-vault-0000014066"
   - id: "playbill-331029-2015-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2015
     category: "Theatre World Award"
     result: "won"
@@ -833,9 +833,9 @@ Awards: 1 win, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Actor (Featured Role – Play) | Micah Stock | nominated |
-| 2015 | Outstanding Featured Actor in a Play | F. Murray Abraham | nominated |
-| 2015 | Distinguished Revival of a Play | It's Only a Play | nominated |
-| 2015 | Theatre World Award | Micah Stock | won |
+| 2015 | Drama Desk Award | F. Murray Abraham | nominated |
+| 2015 | Drama League | It's Only a Play | nominated |
+| 2015 | Theatre World Awards | Micah Stock | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

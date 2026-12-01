@@ -779,7 +779,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-astrangeloop-2022-04-17-2022-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -794,7 +794,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
   - id: "playbill-pb-astrangeloop-2022-04-17-2022-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Production of a Musical"
     result: "won"
@@ -809,7 +809,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
   - id: "playbill-pb-astrangeloop-2022-04-17-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -824,7 +824,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
   - id: "playbill-pb-astrangeloop-2022-04-17-2022-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -839,7 +839,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
   - id: "playbill-pb-astrangeloop-2022-04-17-2022-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -854,7 +854,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
   - id: "playbill-pb-astrangeloop-2022-04-17-2022-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2022
     category: "Theatre World Award"
     result: "won"
@@ -1081,12 +1081,12 @@ Awards: 6 wins, 11 nominations.
 | 2022 | Best Sound Design of a Musical | Drew Levy | nominated |
 | 2022 | Best Direction of a Musical | Stephen Brackett | nominated |
 | 2022 | Best Orchestrations | Charlie Rosen | nominated |
-| 2022 | Outstanding Actor in a Musical | Jaquel Spivey | won |
-| 2022 | Outstanding Production of a Musical | A Strange Loop | won |
-| 2022 | Distinguished Performance | Jaquel Spivey | nominated |
-| 2022 | Distinguished Performance | L Morgan Lee | nominated |
-| 2022 | Outstanding Actor in a Musical | Jaquel Spivey | won |
-| 2022 | Theatre World Award | Jaquel Spivey | won |
+| 2022 | Drama Desk Award | Jaquel Spivey | won |
+| 2022 | Drama League | A Strange Loop | won |
+| 2022 | Drama League | Jaquel Spivey | nominated |
+| 2022 | Drama League | L Morgan Lee | nominated |
+| 2022 | Outer Critics Circle | Jaquel Spivey | won |
+| 2022 | Theatre World Awards | Jaquel Spivey | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

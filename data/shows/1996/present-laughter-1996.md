@@ -438,7 +438,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-324448-1997-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -453,7 +453,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
   - id: "playbill-324448-1997-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -468,7 +468,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
   - id: "playbill-324448-1997-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -483,7 +483,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
   - id: "playbill-324448-1997-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -498,7 +498,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
   - id: "playbill-324448-1997-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -513,7 +513,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
   - id: "playbill-324448-1997-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -528,7 +528,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
   - id: "playbill-324448-1997-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -543,7 +543,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
   - id: "playbill-324448-1997-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -558,7 +558,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
   - id: "playbill-324448-1997-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1997
     category: "Theatre World Award"
     result: "won"
@@ -773,15 +773,15 @@ Awards: 2 wins, 8 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Revival (Play) | Present Laughter | nominated |
-| 1997 | Outstanding Set Design for a Play | Derek McLane | nominated |
-| 1997 | Outstanding Featured Actress in a Play | Allison Janney | nominated |
-| 1997 | Outstanding Costume Design | Ann Roth | nominated |
-| 1997 | Outstanding Actor in a Play | Frank Langella | nominated |
-| 1997 | Outstanding Revival of a Play | Present Laughter | nominated |
-| 1997 | Outstanding Actor in a Play | Frank Langella | nominated |
-| 1997 | Outstanding Featured Actress in a Play | Allison Janney | won |
-| 1997 | Outstanding Revival of a Play | Present Laughter | nominated |
-| 1997 | Theatre World Award | Allison Janney | won |
+| 1997 | Drama Desk Award | Derek McLane | nominated |
+| 1997 | Drama Desk Award | Allison Janney | nominated |
+| 1997 | Drama Desk Award | Ann Roth | nominated |
+| 1997 | Drama Desk Award | Frank Langella | nominated |
+| 1997 | Drama Desk Award | Present Laughter | nominated |
+| 1997 | Outer Critics Circle | Frank Langella | nominated |
+| 1997 | Outer Critics Circle | Allison Janney | won |
+| 1997 | Outer Critics Circle | Present Laughter | nominated |
+| 1997 | Theatre World Awards | Allison Janney | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

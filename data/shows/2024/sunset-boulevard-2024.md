@@ -950,7 +950,7 @@ synopsis:
   url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
 awards:
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-lighting-design-of-a-musical-00"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lighting Design of a Musical"
     result: "won"
@@ -965,7 +965,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -980,7 +980,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-projection-and-video-design-01"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -995,7 +995,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1010,7 +1010,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1025,7 +1025,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -1040,7 +1040,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-lead-performance-in-a-musical-01"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -1055,7 +1055,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1070,7 +1070,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1085,7 +1085,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "won"
@@ -1100,7 +1100,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -1115,7 +1115,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1130,7 +1130,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-video-projections-00"
-    award: "Outstanding Video/Projections"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Video/Projections"
     result: "nominated"
@@ -1145,7 +1145,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-video-projections-01"
-    award: "Outstanding Video/Projections"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Video/Projections"
     result: "nominated"
@@ -1160,7 +1160,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1175,7 +1175,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1190,7 +1190,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-revival-of-a-musical-02"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1205,7 +1205,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2025
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1220,7 +1220,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
   - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-debut-performance-01"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2025
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1493,25 +1493,25 @@ Awards: 5 wins, 14 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2025 | Outstanding Lighting Design of a Musical | Jack Knowles | won |
-| 2025 | Outstanding Projection and Video Design | Nathan Amzi | nominated |
-| 2025 | Outstanding Projection and Video Design | Joe Ransom | nominated |
-| 2025 | Outstanding Sound Design of a Musical | Adam Fisher | nominated |
-| 2025 | Outstanding Direction of a Musical | Jamie Lloyd | nominated |
-| 2025 | Outstanding Lead Performance in a Musical | Nicole Scherzinger | nominated |
-| 2025 | Outstanding Lead Performance in a Musical | Tom Francis | nominated |
-| 2025 | Outstanding Revival of a Musical | Sunset Boulevard | nominated |
-| 2025 | Outstanding Revival of a Musical | Sunset Boulevard | won |
-| 2025 | Distinguished Performance | Nicole Scherzinger | won |
-| 2025 | Distinguished Performance | Tom Francis | nominated |
-| 2025 | Outstanding Direction of a Musical | Jamie Lloyd | nominated |
-| 2025 | Outstanding Video/Projections | Nathan Amzi | nominated |
-| 2025 | Outstanding Video/Projections | Joe Ransom | nominated |
-| 2025 | Outstanding Sound Design | Adam Fisher | nominated |
-| 2025 | Outstanding Lead Performer in a Broadway Musical | Nicole Scherzinger | nominated |
-| 2025 | Outstanding Revival of a Musical | Sunset Boulevard | nominated |
-| 2025 | Outstanding Debut Performance | Nicole Scherzinger | won |
-| 2025 | Outstanding Debut Performance | Tom Francis | won |
+| 2025 | Drama Desk Award | Jack Knowles | won |
+| 2025 | Drama Desk Award | Nathan Amzi | nominated |
+| 2025 | Drama Desk Award | Joe Ransom | nominated |
+| 2025 | Drama Desk Award | Adam Fisher | nominated |
+| 2025 | Drama Desk Award | Jamie Lloyd | nominated |
+| 2025 | Drama Desk Award | Nicole Scherzinger | nominated |
+| 2025 | Drama Desk Award | Tom Francis | nominated |
+| 2025 | Drama Desk Award | Sunset Boulevard | nominated |
+| 2025 | Drama League | Sunset Boulevard | won |
+| 2025 | Drama League | Nicole Scherzinger | won |
+| 2025 | Drama League | Tom Francis | nominated |
+| 2025 | Drama League | Jamie Lloyd | nominated |
+| 2025 | Outer Critics Circle | Nathan Amzi | nominated |
+| 2025 | Outer Critics Circle | Joe Ransom | nominated |
+| 2025 | Outer Critics Circle | Adam Fisher | nominated |
+| 2025 | Outer Critics Circle | Nicole Scherzinger | nominated |
+| 2025 | Outer Critics Circle | Sunset Boulevard | nominated |
+| 2025 | Theatre World Awards | Nicole Scherzinger | won |
+| 2025 | Theatre World Awards | Tom Francis | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

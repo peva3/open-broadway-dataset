@@ -232,7 +232,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311764-1985-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -413,7 +413,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1985 | Outstanding Actor in a Play | Jonathan Pryce | nominated |
+| 1985 | Drama Desk Award | Jonathan Pryce | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

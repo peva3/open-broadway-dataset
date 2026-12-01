@@ -842,7 +842,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-311785-1994-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -857,7 +857,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/abe-lincoln-in-illinois-vivian-beaumont-theatre-vault-0000011244"
   - id: "playbill-311785-1994-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -872,7 +872,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/abe-lincoln-in-illinois-vivian-beaumont-theatre-vault-0000011244"
   - id: "playbill-311785-1994-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -1159,9 +1159,9 @@ Awards: 1 win, 5 nominations.
 | 1994 | Actor (Play) | Sam Waterston | nominated |
 | 1994 | Director (Play) | Gerald Gutierrez | nominated |
 | 1994 | Revival (Play) | Abe Lincoln in Illinois | nominated |
-| 1994 | Outstanding Actor in a Play | Sam Waterston | nominated |
-| 1994 | Outstanding Revival of a Play | Abe Lincoln in Illinois | nominated |
-| 1994 | Outstanding Actor in a Play | Sam Waterston | won |
+| 1994 | Drama Desk Award | Sam Waterston | nominated |
+| 1994 | Drama Desk Award | Abe Lincoln in Illinois | nominated |
+| 1994 | Outer Critics Circle | Sam Waterston | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

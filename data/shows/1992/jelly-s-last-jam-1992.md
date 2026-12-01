@@ -1244,7 +1244,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-5305-1992-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1259,7 +1259,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1274,7 +1274,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1289,7 +1289,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1304,7 +1304,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1319,7 +1319,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Lyrics"
     result: "won"
@@ -1334,7 +1334,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1349,7 +1349,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1364,7 +1364,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Musical"
     result: "nominated"
@@ -1379,7 +1379,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1394,7 +1394,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1409,7 +1409,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-choreography-02"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1424,7 +1424,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-choreography-03"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1439,7 +1439,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-choreography-04"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1454,7 +1454,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1992-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1469,7 +1469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1993-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1484,7 +1484,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1993-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1499,7 +1499,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1993-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1514,7 +1514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1993-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Choreography"
     result: "won"
@@ -1529,7 +1529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1993-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Choreography"
     result: "won"
@@ -1544,7 +1544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
   - id: "playbill-5305-1993-outstanding-choreography-02"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Choreography"
     result: "won"
@@ -1850,27 +1850,27 @@ Awards: 13 wins, 19 nominations.
 | 1992 | Musical | Jelly's Last Jam | nominated |
 | 1992 | Original Musical Score | Jelly's Last Jam | nominated |
 | 1992 | Scenic Designer | Robin Wagner | nominated |
-| 1992 | Outstanding Choreography | Gregory Hines | nominated |
-| 1992 | Outstanding Director of a Musical | George C. Wolfe | nominated |
-| 1992 | Outstanding Featured Actor in a Musical | Savion Glover | nominated |
-| 1992 | Outstanding Lighting Design | Jules Fisher | won |
-| 1992 | Outstanding Orchestrations | Luther Henderson | won |
-| 1992 | Outstanding Lyrics | Susan Birkenhead | won |
-| 1992 | Outstanding Costume Design | Toni-Leslie James | nominated |
-| 1992 | Outstanding Book of a Musical | George C. Wolfe | won |
-| 1992 | Outstanding Musical | Margo Lion | nominated |
-| 1992 | Outstanding Featured Actress in a Musical | Tonya Pinkins | won |
-| 1992 | Outstanding Choreography | Hope Clarke | nominated |
-| 1992 | Outstanding Choreography | Hope Clarke | nominated |
-| 1992 | Outstanding Choreography | Gregory Hines | nominated |
-| 1992 | Outstanding Choreography | Ted L. Levy | nominated |
-| 1992 | Outstanding Actor in a Musical | Gregory Hines | won |
-| 1993 | Outstanding Actor in a Musical | Gregory Hines | nominated |
-| 1993 | Outstanding Actress in a Musical | Tonya Pinkins | won |
-| 1993 | Outstanding New Broadway Musical | Jelly's Last Jam | nominated |
-| 1993 | Outstanding Choreography | Hope Clarke | won |
-| 1993 | Outstanding Choreography | Gregory Hines | won |
-| 1993 | Outstanding Choreography | Ted L. Levy | won |
+| 1992 | Drama Desk Award | Gregory Hines | nominated |
+| 1992 | Drama Desk Award | George C. Wolfe | nominated |
+| 1992 | Drama Desk Award | Savion Glover | nominated |
+| 1992 | Drama Desk Award | Jules Fisher | won |
+| 1992 | Drama Desk Award | Luther Henderson | won |
+| 1992 | Drama Desk Award | Susan Birkenhead | won |
+| 1992 | Drama Desk Award | Toni-Leslie James | nominated |
+| 1992 | Drama Desk Award | George C. Wolfe | won |
+| 1992 | Drama Desk Award | Margo Lion | nominated |
+| 1992 | Drama Desk Award | Tonya Pinkins | won |
+| 1992 | Drama Desk Award | Hope Clarke | nominated |
+| 1992 | Drama Desk Award | Hope Clarke | nominated |
+| 1992 | Drama Desk Award | Gregory Hines | nominated |
+| 1992 | Drama Desk Award | Ted L. Levy | nominated |
+| 1992 | Drama Desk Award | Gregory Hines | won |
+| 1993 | Outer Critics Circle | Gregory Hines | nominated |
+| 1993 | Outer Critics Circle | Tonya Pinkins | won |
+| 1993 | Outer Critics Circle | Jelly's Last Jam | nominated |
+| 1993 | Outer Critics Circle | Hope Clarke | won |
+| 1993 | Outer Critics Circle | Gregory Hines | won |
+| 1993 | Outer Critics Circle | Ted L. Levy | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

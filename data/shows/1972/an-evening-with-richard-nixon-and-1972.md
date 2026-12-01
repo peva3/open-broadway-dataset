@@ -335,7 +335,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321713-1972-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -528,7 +528,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1972 | Outstanding Performance | George S. Irving | won |
+| 1972 | Drama Desk Award | George S. Irving | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

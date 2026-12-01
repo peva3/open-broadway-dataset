@@ -379,7 +379,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11453-2005-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -394,7 +394,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/brooklyn-boy-biltmore-theatre-vault-0000001521"
   - id: "playbill-11453-2005-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -623,8 +623,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2005 | Outstanding Actor in a Play | Adam Arkin | nominated |
-| 2005 | Outstanding New Broadway Play | Brooklyn Boy | nominated |
+| 2005 | Drama Desk Award | Adam Arkin | nominated |
+| 2005 | Outer Critics Circle | Brooklyn Boy | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

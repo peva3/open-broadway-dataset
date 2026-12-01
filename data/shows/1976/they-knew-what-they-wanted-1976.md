@@ -263,7 +263,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-323565-1976-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Revival"
     result: "nominated"
@@ -278,7 +278,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/they-knew-what-they-wantedbroadway-playhouse-theatre-1976"
   - id: "playbill-323565-1976-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -293,7 +293,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/they-knew-what-they-wantedbroadway-playhouse-theatre-1976"
   - id: "playbill-323565-1976-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -308,7 +308,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/they-knew-what-they-wantedbroadway-playhouse-theatre-1976"
   - id: "playbill-323565-1976-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Set Design"
     result: "nominated"
@@ -323,7 +323,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/they-knew-what-they-wantedbroadway-playhouse-theatre-1976"
   - id: "playbill-323565-1976-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -338,7 +338,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/they-knew-what-they-wantedbroadway-playhouse-theatre-1976"
   - id: "playbill-323565-1976-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -353,7 +353,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/they-knew-what-they-wantedbroadway-playhouse-theatre-1976"
   - id: "playbill-323565-1976-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -536,13 +536,13 @@ Awards: 0 wins, 9 nominations.
 | --- | --- | --- | --- |
 | 1976 | Actor (Featured Role – Play) | Barry Bostwick | nominated |
 | 1976 | Actress (Featured Role – Play) | Lois Nettleton | nominated |
-| 1976 | Outstanding Revival | They Knew What They Wanted | nominated |
-| 1976 | Outstanding Actress in a Play | Lois Nettleton | nominated |
-| 1976 | Outstanding Actor in a Play | Louis Zorich | nominated |
-| 1976 | Outstanding Set Design | James Tilton | nominated |
-| 1976 | Outstanding Lighting Design | James Tilton | nominated |
-| 1976 | Outstanding Director of a Play | Stephen Porter | nominated |
-| 1976 | Outstanding Costume Design | Albert Wolsky | nominated |
+| 1976 | Drama Desk Award | They Knew What They Wanted | nominated |
+| 1976 | Drama Desk Award | Lois Nettleton | nominated |
+| 1976 | Drama Desk Award | Louis Zorich | nominated |
+| 1976 | Drama Desk Award | James Tilton | nominated |
+| 1976 | Drama Desk Award | James Tilton | nominated |
+| 1976 | Drama Desk Award | Stephen Porter | nominated |
+| 1976 | Drama Desk Award | Albert Wolsky | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

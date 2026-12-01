@@ -609,7 +609,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-8005-1984-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -624,7 +624,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/zorba-broadway-theatre-vault-0000012262"
   - id: "playbill-8005-1984-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1984
     category: "Theatre World Award"
     result: "won"
@@ -887,8 +887,8 @@ Awards: 3 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actress (Featured Role – Musical) | Lila Kedrova | won |
-| 1984 | Outstanding Featured Actress in a Musical | Lila Kedrova | won |
-| 1984 | Theatre World Award | Robert Westenberg | won |
+| 1984 | Drama Desk Award | Lila Kedrova | won |
+| 1984 | Theatre World Awards | Robert Westenberg | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -589,7 +589,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-323669-1979-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -604,7 +604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
   - id: "playbill-323669-1979-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -619,7 +619,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
   - id: "playbill-323669-1979-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -634,7 +634,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
   - id: "playbill-323669-1979-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Director of a Play"
     result: "won"
@@ -649,7 +649,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
   - id: "playbill-323669-1979-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding New Play"
     result: "won"
@@ -664,7 +664,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
   - id: "playbill-323669-1979-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -679,7 +679,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
   - id: "playbill-323669-1979-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -694,7 +694,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
   - id: "playbill-323669-1979-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1979
     category: "Best Play"
     result: "won"
@@ -709,7 +709,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
   - id: "playbill-323669-1979-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1979
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -724,7 +724,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
   - id: "playbill-323669-1979-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1979
     category: "Outstanding Performance"
     result: "won"
@@ -739,7 +739,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
   - id: "playbill-323669-1979-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1979
     category: "Outstanding Director of a Play"
     result: "won"
@@ -754,7 +754,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
   - id: "playbill-323669-1979-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1979
     category: "Special Award"
     result: "won"
@@ -769,7 +769,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
   - id: "playbill-323669-1979-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1979
     category: "Theatre World Award"
     result: "won"
@@ -1010,19 +1010,19 @@ Awards: 12 wins, 8 nominations.
 | 1979 | Lighting Designer | Beverly Emmons | nominated |
 | 1979 | Play | The Elephant Man | won |
 | 1979 | Scenic Designer | David Jenkins | nominated |
-| 1979 | Outstanding Costume Design | Julie Weiss | nominated |
-| 1979 | Outstanding Featured Actor in a Play | I. M. Hobson | nominated |
-| 1979 | Outstanding Lighting Design | Beverly Emmons | nominated |
-| 1979 | Outstanding Director of a Play | Jack Hofsiss | won |
-| 1979 | Outstanding New Play | Bernard Pomerance | won |
-| 1979 | Outstanding Actor in a Play | Philip Anglim | won |
-| 1979 | Outstanding Actress in a Play | Carole Shelley | nominated |
-| 1979 | Best Play | Bernard Pomerance | won |
-| 1979 | Outstanding New Broadway Play | The Elephant Man | won |
-| 1979 | Outstanding Performance | Carole Shelley | won |
-| 1979 | Outstanding Director of a Play | Jack Hofsiss | won |
-| 1979 | Special Award | Philip Anglim | won |
-| 1979 | Theatre World Award | Philip Anglim | won |
+| 1979 | Drama Desk Award | Julie Weiss | nominated |
+| 1979 | Drama Desk Award | I. M. Hobson | nominated |
+| 1979 | Drama Desk Award | Beverly Emmons | nominated |
+| 1979 | Drama Desk Award | Jack Hofsiss | won |
+| 1979 | Drama Desk Award | Bernard Pomerance | won |
+| 1979 | Drama Desk Award | Philip Anglim | won |
+| 1979 | Drama Desk Award | Carole Shelley | nominated |
+| 1979 | New York Drama Critics' Circle | Bernard Pomerance | won |
+| 1979 | Outer Critics Circle | The Elephant Man | won |
+| 1979 | Outer Critics Circle | Carole Shelley | won |
+| 1979 | Outer Critics Circle | Jack Hofsiss | won |
+| 1979 | Outer Critics Circle | Philip Anglim | won |
+| 1979 | Theatre World Awards | Philip Anglim | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -377,7 +377,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-323536-1974-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Director"
     result: "won"
@@ -589,7 +589,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1974 | Lighting Designer | Ken Billington | nominated |
-| 1974 | Outstanding Director | Harold Prince | won |
+| 1974 | Drama Desk Award | Harold Prince | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

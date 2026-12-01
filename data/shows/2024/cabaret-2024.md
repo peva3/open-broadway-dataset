@@ -1537,7 +1537,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1552,7 +1552,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1567,7 +1567,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -1582,7 +1582,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-sound-design-of-a-musical-01"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Sound Design of a Musical"
     result: "won"
@@ -1597,7 +1597,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1612,7 +1612,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-featured-performer-in-a-musical-00"
-    award: "Outstanding Featured Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Featured Performer in a Musical"
     result: "won"
@@ -1627,7 +1627,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-lead-performer-in-a-musical-00"
-    award: "Outstanding Lead Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lead Performer in a Musical"
     result: "nominated"
@@ -1642,7 +1642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1657,7 +1657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1672,7 +1672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1687,7 +1687,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1702,7 +1702,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1717,7 +1717,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -1732,7 +1732,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
   - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-revival-of-a-musical-02"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -2077,20 +2077,20 @@ Awards: 4 wins, 19 nominations.
 | 2024 | Best Costume Design of a Musical | Tom Scutt | nominated |
 | 2024 | Best Lighting Design of a Musical | Isabella Byrd | nominated |
 | 2024 | Best Sound Design of a Musical | Nick Lidster for Autograph | nominated |
-| 2024 | Outstanding Ensemble in a Broadway Show | Cabaret | nominated |
-| 2024 | Outstanding Choreography in a Broadway Show | Julia Cheng | nominated |
-| 2024 | Outstanding Sound Design of a Musical | Nick Lidster | won |
-| 2024 | Outstanding Sound Design of a Musical | Autograph | won |
-| 2024 | Outstanding Direction of a Musical | Rebecca Frecknall | nominated |
-| 2024 | Outstanding Featured Performer in a Musical | Bebe Neuwirth | won |
-| 2024 | Outstanding Lead Performer in a Musical | Gayle Rankin | nominated |
-| 2024 | Outstanding Revival of a Musical | Cabaret | nominated |
-| 2024 | Outstanding Revival of a Musical | Cabaret | nominated |
-| 2024 | Distinguished Performance | Eddie Redmayne | nominated |
-| 2024 | Distinguished Performance | Gayle Rankin | nominated |
-| 2024 | Outstanding Direction of a Musical | Rebecca Frecknall | nominated |
-| 2024 | Outstanding Featured Performer in a Broadway Musical | Bebe Neuwirth | nominated |
-| 2024 | Outstanding Revival of a Musical | Cabaret | nominated |
+| 2024 | Chita Rivera Awards | Cabaret | nominated |
+| 2024 | Chita Rivera Awards | Julia Cheng | nominated |
+| 2024 | Drama Desk Award | Nick Lidster | won |
+| 2024 | Drama Desk Award | Autograph | won |
+| 2024 | Drama Desk Award | Rebecca Frecknall | nominated |
+| 2024 | Drama Desk Award | Bebe Neuwirth | won |
+| 2024 | Drama Desk Award | Gayle Rankin | nominated |
+| 2024 | Drama Desk Award | Cabaret | nominated |
+| 2024 | Drama League | Cabaret | nominated |
+| 2024 | Drama League | Eddie Redmayne | nominated |
+| 2024 | Drama League | Gayle Rankin | nominated |
+| 2024 | Drama League | Rebecca Frecknall | nominated |
+| 2024 | Outer Critics Circle | Bebe Neuwirth | nominated |
+| 2024 | Outer Critics Circle | Cabaret | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

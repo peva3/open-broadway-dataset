@@ -754,7 +754,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-7480-1984-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -769,7 +769,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-tap-dance-kid-broadhurst-theatre-vault-0000002017"
   - id: "playbill-7480-1984-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1984
     category: "Theatre World Award"
     result: "won"
@@ -1052,8 +1052,8 @@ Awards: 3 wins, 6 nominations.
 | 1984 | Choreographer | Danny Daniels | won |
 | 1984 | Director (Musical) | Vivian Matalon | nominated |
 | 1984 | Musical | The Tap Dance Kid | nominated |
-| 1984 | Outstanding Featured Actor in a Musical | Hinton Battle | nominated |
-| 1984 | Theatre World Award | Martine Allard | won |
+| 1984 | Drama Desk Award | Hinton Battle | nominated |
+| 1984 | Theatre World Awards | Martine Allard | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

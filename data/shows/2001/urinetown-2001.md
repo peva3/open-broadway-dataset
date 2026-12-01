@@ -1326,7 +1326,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-7686-2001-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Musical"
     result: "nominated"
@@ -1341,7 +1341,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2001-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1356,7 +1356,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2001-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1371,7 +1371,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2001-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1386,7 +1386,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2001-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1401,7 +1401,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2001-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1416,7 +1416,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2001-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Music"
     result: "nominated"
@@ -1431,7 +1431,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2001-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1446,7 +1446,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2001-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1461,7 +1461,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2001-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1476,7 +1476,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2002-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -1491,7 +1491,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2002-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Drama League"
     year: 2002
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1506,7 +1506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2002-outstanding-new-broadway-musical-01"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1521,7 +1521,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2002-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1536,7 +1536,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2002-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1551,7 +1551,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2002-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1566,7 +1566,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2002-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1581,7 +1581,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2002-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1596,7 +1596,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
   - id: "playbill-7686-2002-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2002
     category: "Theatre World Award"
     result: "won"
@@ -1904,25 +1904,25 @@ Awards: 9 wins, 20 nominations.
 | 2002 | Musical | Urinetown The Musical | nominated |
 | 2002 | Orchestrations | Bruce Coughlin | nominated |
 | 2002 | Original Musical Score | Urinetown The Musical | won |
-| 2001 | Outstanding Musical | Urinetown The Musical | nominated |
-| 2001 | Outstanding Featured Actor in a Musical | Jeff McCarthy | nominated |
-| 2001 | Outstanding Featured Actress in a Musical | Spencer Kayden | nominated |
-| 2001 | Outstanding Director of a Musical | John Rando | nominated |
-| 2001 | Outstanding Choreography | John Carrafa | nominated |
-| 2001 | Outstanding Book of a Musical | Greg Kotis | nominated |
-| 2001 | Outstanding Music | Mark Hollmann | nominated |
-| 2001 | Outstanding Lyrics | Greg Kotis | nominated |
-| 2001 | Outstanding Lyrics | Mark Hollmann | nominated |
-| 2001 | Outstanding Orchestrations | Bruce Coughlin | nominated |
-| 2002 | Distinguished Production of a Musical | Urinetown The Musical | won |
-| 2002 | Outstanding New Broadway Musical | Urinetown The Musical | won |
-| 2002 | Outstanding New Broadway Musical | Urinetown The Musical | won |
-| 2002 | Outstanding Director of a Musical | John Rando | won |
-| 2002 | Outstanding Featured Actress in a Musical | Spencer Kayden | won |
-| 2002 | Outstanding Choreography | John Carrafa | nominated |
-| 2002 | Outstanding Actor in a Musical | John Cullum | nominated |
-| 2002 | Outstanding Actor in a Musical | Hunter Foster | nominated |
-| 2002 | Theatre World Award | Spencer Kayden | won |
+| 2001 | Drama Desk Award | Urinetown The Musical | nominated |
+| 2001 | Drama Desk Award | Jeff McCarthy | nominated |
+| 2001 | Drama Desk Award | Spencer Kayden | nominated |
+| 2001 | Drama Desk Award | John Rando | nominated |
+| 2001 | Drama Desk Award | John Carrafa | nominated |
+| 2001 | Drama Desk Award | Greg Kotis | nominated |
+| 2001 | Drama Desk Award | Mark Hollmann | nominated |
+| 2001 | Drama Desk Award | Greg Kotis | nominated |
+| 2001 | Drama Desk Award | Mark Hollmann | nominated |
+| 2001 | Drama Desk Award | Bruce Coughlin | nominated |
+| 2002 | Drama League | Urinetown The Musical | won |
+| 2002 | Drama League | Urinetown The Musical | won |
+| 2002 | Outer Critics Circle | Urinetown The Musical | won |
+| 2002 | Outer Critics Circle | John Rando | won |
+| 2002 | Outer Critics Circle | Spencer Kayden | won |
+| 2002 | Outer Critics Circle | John Carrafa | nominated |
+| 2002 | Outer Critics Circle | John Cullum | nominated |
+| 2002 | Outer Critics Circle | Hunter Foster | nominated |
+| 2002 | Theatre World Awards | Spencer Kayden | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

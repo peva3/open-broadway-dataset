@@ -1016,7 +1016,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11272-2008-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1031,7 +1031,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/xanadu-helen-hayes-theatre-vault-0000006696"
   - id: "playbill-11272-2008-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1046,7 +1046,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/xanadu-helen-hayes-theatre-vault-0000006696"
   - id: "playbill-11272-2008-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1061,7 +1061,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/xanadu-helen-hayes-theatre-vault-0000006696"
   - id: "playbill-11272-2008-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Musical"
     result: "nominated"
@@ -1076,7 +1076,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/xanadu-helen-hayes-theatre-vault-0000006696"
   - id: "playbill-11272-2008-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1091,7 +1091,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/xanadu-helen-hayes-theatre-vault-0000006696"
   - id: "playbill-11272-2008-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1106,7 +1106,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/xanadu-helen-hayes-theatre-vault-0000006696"
   - id: "playbill-11272-2008-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1121,7 +1121,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/xanadu-helen-hayes-theatre-vault-0000006696"
   - id: "playbill-11272-2008-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1415,14 +1415,14 @@ Awards: 2 wins, 10 nominations.
 | 2008 | Book (Musical) | Douglas Carter Beane | nominated |
 | 2008 | Choreographer | Dan Knechtges | nominated |
 | 2008 | Musical | Xanadu | nominated |
-| 2008 | Outstanding Featured Actress in a Musical | Mary Testa | nominated |
-| 2008 | Outstanding Director of a Musical | Christopher Ashley | nominated |
-| 2008 | Outstanding Actor in a Musical | Cheyenne Jackson | nominated |
-| 2008 | Outstanding Musical | Xanadu | nominated |
-| 2008 | Outstanding Book of a Musical | Douglas Carter Beane | won |
-| 2008 | Outstanding Choreography | Dan Knechtges | nominated |
-| 2008 | Distinguished Production of a Musical | Xanadu | nominated |
-| 2008 | Outstanding New Broadway Musical | Xanadu | won |
+| 2008 | Drama Desk Award | Mary Testa | nominated |
+| 2008 | Drama Desk Award | Christopher Ashley | nominated |
+| 2008 | Drama Desk Award | Cheyenne Jackson | nominated |
+| 2008 | Drama Desk Award | Xanadu | nominated |
+| 2008 | Drama Desk Award | Douglas Carter Beane | won |
+| 2008 | Drama Desk Award | Dan Knechtges | nominated |
+| 2008 | Drama League | Xanadu | nominated |
+| 2008 | Outer Critics Circle | Xanadu | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

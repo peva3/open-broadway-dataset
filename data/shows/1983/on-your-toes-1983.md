@@ -812,7 +812,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
   - id: "playbill-6396-1983-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -827,7 +827,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
   - id: "playbill-6396-1983-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Choreography"
     result: "nominated"
@@ -842,7 +842,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
   - id: "playbill-6396-1983-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Choreography"
     result: "nominated"
@@ -857,7 +857,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
   - id: "playbill-6396-1983-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Orchestrations"
     result: "won"
@@ -872,7 +872,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
   - id: "playbill-6396-1983-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -887,7 +887,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
   - id: "playbill-6396-1983-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Revival"
     result: "won"
@@ -902,7 +902,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
   - id: "playbill-6396-1983-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -917,7 +917,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
   - id: "playbill-6396-1983-outstanding-revival-01"
-    award: "Outstanding Revival"
+    award: "Outer Critics Circle"
     year: 1983
     category: "Outstanding Revival"
     result: "won"
@@ -932,7 +932,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
   - id: "playbill-6396-1983-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1983
     category: "Outstanding Debut Performance"
     result: "won"
@@ -947,7 +947,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
   - id: "playbill-6396-1983-outstanding-debut-performance-01"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1983
     category: "Outstanding Debut Performance"
     result: "won"
@@ -962,7 +962,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
   - id: "playbill-6396-1983-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1983
     category: "Theatre World Award"
     result: "won"
@@ -1244,17 +1244,17 @@ Awards: 10 wins, 6 nominations.
 | 1983 | Actress (Featured Role – Musical) | Christine Andreas | nominated |
 | 1983 | Choreographer | Donald Saddler | nominated |
 | 1983 | Revival | On Your Toes | won |
-| 1983 | Outstanding Actress in a Musical | Natalia Makarova | won |
-| 1983 | Outstanding Choreography | Donald Saddler | nominated |
-| 1983 | Outstanding Choreography | Peter Martins | nominated |
-| 1983 | Outstanding Orchestrations | Hans Spialek | won |
-| 1983 | Outstanding Costume Design | Zack Brown | nominated |
-| 1983 | Outstanding Revival | On Your Toes | won |
-| 1983 | Outstanding Director of a Musical | George Abbott | won |
-| 1983 | Outstanding Revival | On Your Toes | won |
-| 1983 | Outstanding Debut Performance | Lara Teeter | won |
-| 1983 | Outstanding Debut Performance | Natalia Makarova | won |
-| 1983 | Theatre World Award | Natalia Makarova | won |
+| 1983 | Drama Desk Award | Natalia Makarova | won |
+| 1983 | Drama Desk Award | Donald Saddler | nominated |
+| 1983 | Drama Desk Award | Peter Martins | nominated |
+| 1983 | Drama Desk Award | Hans Spialek | won |
+| 1983 | Drama Desk Award | Zack Brown | nominated |
+| 1983 | Drama Desk Award | On Your Toes | won |
+| 1983 | Drama Desk Award | George Abbott | won |
+| 1983 | Outer Critics Circle | On Your Toes | won |
+| 1983 | Outer Critics Circle | Lara Teeter | won |
+| 1983 | Outer Critics Circle | Natalia Makarova | won |
+| 1983 | Theatre World Awards | Natalia Makarova | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

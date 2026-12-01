@@ -396,7 +396,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11396-2008-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -411,7 +411,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-country-girl-bernard-b-jacobs-theatre-vault-0000010171"
   - id: "playbill-11396-2008-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -629,8 +629,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2008 | Outstanding Actress in a Play | Frances McDormand | nominated |
-| 2008 | Outstanding Revival of a Play | The Country Girl | nominated |
+| 2008 | Drama Desk Award | Frances McDormand | nominated |
+| 2008 | Drama Desk Award | The Country Girl | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -289,7 +289,7 @@ synopsis:
   url: "https://playbill.com/production/the-persecution-and-assassination-of-jean-paul-marat-as-performed-by-the-inmates-of-the-asylum-of-charenton-under-the-direction-of-the-marquis-de-sade-majestic-theatre-vault-0000007837"
 awards:
   - id: "playbill-2708-1966-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1966
     category: "Best Play"
     result: "won"
@@ -457,7 +457,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1966 | Best Play | Peter Weiss | won |
+| 1966 | New York Drama Critics' Circle | Peter Weiss | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

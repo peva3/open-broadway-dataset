@@ -798,7 +798,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-7525-2002-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -813,7 +813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thou-shalt-not-plymouth-theatre-vault-0000009549"
   - id: "playbill-7525-2002-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1122,8 +1122,8 @@ Awards: 0 wins, 4 nominations.
 | --- | --- | --- | --- |
 | 2002 | Actor (Featured Role – Musical) | Norbert Leo Butz | nominated |
 | 2002 | Original Musical Score | Thou Shalt Not | nominated |
-| 2002 | Outstanding Featured Actor in a Musical | Norbert Leo Butz | nominated |
-| 2002 | Outstanding Featured Actor in a Musical | Norbert Leo Butz | nominated |
+| 2002 | Drama Desk Award | Norbert Leo Butz | nominated |
+| 2002 | Outer Critics Circle | Norbert Leo Butz | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

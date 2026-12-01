@@ -312,7 +312,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-324299-1981-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1981
     category: "Theatre World Award"
     result: "won"
@@ -508,7 +508,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1981 | Theatre World Award | Cynthia Nixon | won |
+| 1981 | Theatre World Awards | Cynthia Nixon | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

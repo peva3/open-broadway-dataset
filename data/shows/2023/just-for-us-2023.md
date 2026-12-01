@@ -216,7 +216,7 @@ synopsis:
   url: "https://playbill.com/production/just-for-us-broadway-hudson-theatre-2023"
 awards:
   - id: "playbill-pb-justforus-2023-06-25-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -382,7 +382,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2024 | Distinguished Performance | Alex Edelman | nominated |
+| 2024 | Drama League | Alex Edelman | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

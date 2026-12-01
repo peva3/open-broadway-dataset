@@ -241,7 +241,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323845-1985-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -256,7 +256,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-octette-bridge-club-music-box-theatre-vault-0000002592"
   - id: "playbill-323845-1985-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -271,7 +271,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-octette-bridge-club-music-box-theatre-vault-0000002592"
   - id: "playbill-323845-1985-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Set Design"
     result: "nominated"
@@ -286,7 +286,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-octette-bridge-club-music-box-theatre-vault-0000002592"
   - id: "playbill-323845-1985-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -476,10 +476,10 @@ Awards: 0 wins, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1985 | Outstanding Costume Design | Carrie F. Robbins | nominated |
-| 1985 | Outstanding Featured Actress in a Play | Anne Pitoniak | nominated |
-| 1985 | Outstanding Set Design | John Lee Beatty | nominated |
-| 1985 | Outstanding Featured Actress in a Play | Nancy Marchand | nominated |
+| 1985 | Drama Desk Award | Carrie F. Robbins | nominated |
+| 1985 | Drama Desk Award | Anne Pitoniak | nominated |
+| 1985 | Drama Desk Award | John Lee Beatty | nominated |
+| 1985 | Drama Desk Award | Nancy Marchand | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

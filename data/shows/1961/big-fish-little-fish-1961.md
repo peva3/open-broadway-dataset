@@ -291,7 +291,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
   - id: "playbill-323041-1961-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Outer Critics Circle"
     year: 1961
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -480,7 +480,7 @@ Awards: 3 wins, 2 nominations.
 | 1961 | Actor (Featured Role – Play) | Martin Gable | won |
 | 1961 | Actor (Featured Role – Play) | George Grizzard | nominated |
 | 1961 | Director (Play) | Sir John Gielgud | won |
-| 1961 | Outstanding Ensemble Performance | Big Fish, Little Fish | won |
+| 1961 | Outer Critics Circle | Big Fish, Little Fish | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

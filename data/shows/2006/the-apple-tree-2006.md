@@ -712,7 +712,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11126-2007-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -727,7 +727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921"
   - id: "playbill-11126-2007-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -742,7 +742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921"
   - id: "playbill-11126-2007-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921"
   - id: "playbill-11126-2007-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -772,7 +772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921"
   - id: "playbill-11126-2007-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1076,11 +1076,11 @@ Awards: 0 wins, 6 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Revival (Musical) | The Apple Tree | nominated |
-| 2007 | Outstanding Orchestrations | Jonathan Tunick | nominated |
-| 2007 | Outstanding Actress in a Musical | Kristin Chenoweth | nominated |
-| 2007 | Outstanding Revival of a Musical | The Apple Tree | nominated |
-| 2007 | Outstanding Revival of a Musical | The Apple Tree | nominated |
-| 2007 | Outstanding Actress in a Musical | Kristin Chenoweth | nominated |
+| 2007 | Drama Desk Award | Jonathan Tunick | nominated |
+| 2007 | Drama Desk Award | Kristin Chenoweth | nominated |
+| 2007 | Drama Desk Award | The Apple Tree | nominated |
+| 2007 | Outer Critics Circle | The Apple Tree | nominated |
+| 2007 | Outer Critics Circle | Kristin Chenoweth | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

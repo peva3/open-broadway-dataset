@@ -903,7 +903,7 @@ synopsis:
   url: "https://playbill.com/production/the-king-and-i-uris-theatre-vault-0000011062"
 awards:
   - id: "playbill-5435-1978-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -918,7 +918,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-uris-theatre-vault-0000011062"
   - id: "playbill-5435-1977-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Musical"
     result: "nominated"
@@ -933,7 +933,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-king-and-i-uris-theatre-vault-0000011062"
   - id: "playbill-5435-1977-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1226,9 +1226,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1978 | Outstanding Actress in a Musical | Angela Lansbury | nominated |
-| 1977 | Outstanding Musical | The King and I | nominated |
-| 1977 | Outstanding Actor in a Musical | Yul Brynner | nominated |
+| 1978 | Drama Desk Award | Angela Lansbury | nominated |
+| 1977 | Drama Desk Award | The King and I | nominated |
+| 1977 | Drama Desk Award | Yul Brynner | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

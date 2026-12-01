@@ -174,7 +174,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323392-1979-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -347,7 +347,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1979 | Outstanding Actor in a Play | Donal Donnelly | nominated |
+| 1979 | Drama Desk Award | Donal Donnelly | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

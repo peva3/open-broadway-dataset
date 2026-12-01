@@ -278,7 +278,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
   - id: "playbill-322719-1948-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1948
     category: "Theatre World Award"
     result: "won"
@@ -464,7 +464,7 @@ Awards: 2 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1948 | Actor (Play) | Paul Kelly | won |
-| 1948 | Theatre World Award | James Whitmore | won |
+| 1948 | Theatre World Awards | James Whitmore | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

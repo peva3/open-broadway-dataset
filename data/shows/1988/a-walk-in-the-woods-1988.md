@@ -320,7 +320,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-311773-1987-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Drama Desk Award"
     year: 1987
     category: "Pulitzer Prize for Drama"
     result: "nominated"
@@ -335,7 +335,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-walk-in-the-woods-booth-theatre-vault-0000001685"
   - id: "playbill-311773-1988-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1988
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -540,8 +540,8 @@ Awards: 1 win, 3 nominations.
 | --- | --- | --- | --- |
 | 1988 | Actor (Play) | Robert Prosky | nominated |
 | 1988 | Play | A Walk in the Woods | nominated |
-| 1987 | Pulitzer Prize for Drama | Lee Blessing | nominated |
-| 1988 | Outstanding Actor in a Play | Robert Prosky | won |
+| 1987 | Drama Desk Award | Lee Blessing | nominated |
+| 1988 | Outer Critics Circle | Robert Prosky | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

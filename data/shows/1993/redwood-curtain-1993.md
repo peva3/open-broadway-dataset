@@ -296,7 +296,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-324005-1993-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -311,7 +311,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/redwood-curtain-brooks-atkinson-theatre-vault-0000008007"
   - id: "playbill-324005-1993-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -326,7 +326,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/redwood-curtain-brooks-atkinson-theatre-vault-0000008007"
   - id: "playbill-324005-1993-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -522,9 +522,9 @@ Awards: 1 win, 5 nominations.
 | 1993 | Actress (Featured Role – Play) | Debra Monk | won |
 | 1993 | Lighting Designer | Dennis Parichy | nominated |
 | 1993 | Scenic Designer | John Lee Beatty | nominated |
-| 1993 | Outstanding Actress in a Play | Debra Monk | nominated |
-| 1993 | Outstanding New Broadway Play | Redwood Curtain | nominated |
-| 1993 | Outstanding Actress in a Play | Debra Monk | nominated |
+| 1993 | Drama Desk Award | Debra Monk | nominated |
+| 1993 | Outer Critics Circle | Redwood Curtain | nominated |
+| 1993 | Outer Critics Circle | Debra Monk | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

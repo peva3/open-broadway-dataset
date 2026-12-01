@@ -195,7 +195,7 @@ synopsis:
   url: "https://playbill.com/production/the-price-playhouse-theatre-vault-0000013703"
 awards:
   - id: "playbill-323603-1980-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -370,7 +370,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1980 | Outstanding Featured Actor in a Play | Fritz Weaver | nominated |
+| 1980 | Drama Desk Award | Fritz Weaver | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

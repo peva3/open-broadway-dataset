@@ -476,7 +476,7 @@ synopsis:
   url: "https://playbill.com/production/the-school-for-scandal-lyceum-theatre-vault-0000007102"
 awards:
   - id: "playbill-324428-1996-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1996
     category: "Theatre World Award"
     result: "won"
@@ -710,7 +710,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1996 | Theatre World Award | Kate Forbes | won |
+| 1996 | Theatre World Awards | Kate Forbes | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

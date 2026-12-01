@@ -447,7 +447,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-5012-1980-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Costume Design"
     result: "won"
@@ -462,7 +462,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/happy-new-year-morosco-theatre-vault-0000002381"
   - id: "playbill-5012-1980-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1980
     category: "Theatre World Award"
     result: "won"
@@ -705,8 +705,8 @@ Awards: 2 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1980 | Costume Designer | Pierre Balmain | nominated |
-| 1980 | Outstanding Costume Design | Pierre Balmain | won |
-| 1980 | Theatre World Award | Leslie Denniston | won |
+| 1980 | Drama Desk Award | Pierre Balmain | won |
+| 1980 | Theatre World Awards | Leslie Denniston | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

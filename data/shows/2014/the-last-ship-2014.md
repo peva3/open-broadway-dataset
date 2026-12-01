@@ -775,7 +775,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-330716-2015-best-choreographer-00"
-    award: "Best Choreographer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Choreographer"
     result: "nominated"
@@ -790,7 +790,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-ship-neil-simon-theatre-vault-0000014056"
   - id: "playbill-330716-2015-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -805,7 +805,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-ship-neil-simon-theatre-vault-0000014056"
   - id: "playbill-330716-2015-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -820,7 +820,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-ship-neil-simon-theatre-vault-0000014056"
   - id: "playbill-330716-2015-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Music"
     result: "nominated"
@@ -835,7 +835,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-ship-neil-simon-theatre-vault-0000014056"
   - id: "playbill-330716-2015-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Choreography"
     result: "nominated"
@@ -850,7 +850,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-ship-neil-simon-theatre-vault-0000014056"
   - id: "playbill-330716-2015-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding New Score"
     result: "nominated"
@@ -865,7 +865,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-ship-neil-simon-theatre-vault-0000014056"
   - id: "playbill-330716-2015-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -880,7 +880,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-ship-neil-simon-theatre-vault-0000014056"
   - id: "playbill-330716-2015-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -895,7 +895,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-ship-neil-simon-theatre-vault-0000014056"
   - id: "playbill-330716-2015-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2015
     category: "Theatre World Award"
     result: "won"
@@ -1184,15 +1184,15 @@ Awards: 1 win, 10 nominations.
 | --- | --- | --- | --- |
 | 2015 | Orchestrations | Rob Mathes | nominated |
 | 2015 | Original Musical Score | The Last Ship | nominated |
-| 2015 | Best Choreographer | Steven Hoggett | nominated |
-| 2015 | Outstanding Sound Design of a Musical | Brian Ronan | nominated |
-| 2015 | Outstanding Orchestrations | Rob Mathes | nominated |
-| 2015 | Outstanding Music | Sting | nominated |
-| 2015 | Outstanding Choreography | Steven Hoggett | nominated |
-| 2015 | Outstanding New Score | The Last Ship | nominated |
-| 2015 | Outstanding Book of a Musical | The Last Ship | nominated |
-| 2015 | Outstanding New Broadway Musical | The Last Ship | nominated |
-| 2015 | Theatre World Award | Collin Kelly-Sordelet | won |
+| 2015 | Astaire Awards | Steven Hoggett | nominated |
+| 2015 | Drama Desk Award | Brian Ronan | nominated |
+| 2015 | Drama Desk Award | Rob Mathes | nominated |
+| 2015 | Drama Desk Award | Sting | nominated |
+| 2015 | Drama Desk Award | Steven Hoggett | nominated |
+| 2015 | Outer Critics Circle | The Last Ship | nominated |
+| 2015 | Outer Critics Circle | The Last Ship | nominated |
+| 2015 | Outer Critics Circle | The Last Ship | nominated |
+| 2015 | Theatre World Awards | Collin Kelly-Sordelet | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

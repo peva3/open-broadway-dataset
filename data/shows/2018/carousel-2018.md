@@ -1081,7 +1081,7 @@ synopsis:
   url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
 awards:
   - id: "playbill-332028-2018-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1096,7 +1096,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1111,7 +1111,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1126,7 +1126,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1141,7 +1141,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1156,7 +1156,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-female-dancer-in-a-broadway-show-01"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1171,7 +1171,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-female-dancer-in-a-broadway-show-02"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1186,7 +1186,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-fight-choreography-00"
-    award: "Outstanding Fight Choreography"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Fight Choreography"
     result: "won"
@@ -1201,7 +1201,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1216,7 +1216,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1231,7 +1231,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1246,7 +1246,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1261,7 +1261,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1276,7 +1276,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1291,7 +1291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1306,7 +1306,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Choreography"
     result: "won"
@@ -1321,7 +1321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1336,7 +1336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1351,7 +1351,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -1366,7 +1366,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1381,7 +1381,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1396,7 +1396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1411,7 +1411,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-revival-of-a-broadway-or-off-broadway-musical-01"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1426,7 +1426,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1441,7 +1441,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Choreographer"
     result: "won"
@@ -1456,7 +1456,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1471,7 +1471,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1486,7 +1486,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1501,7 +1501,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-imperial-theatre-2017-2018"
   - id: "playbill-332028-2018-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1816,35 +1816,35 @@ Awards: 9 wins, 20 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2018 | Outstanding Choreography in a Broadway Show | Justin Peck | nominated |
-| 2018 | Outstanding Ensemble in a Broadway Show | Yesenia Ayala | won |
-| 2018 | Outstanding Female Dancer in a Broadway Show | Yesenia Ayala | nominated |
-| 2018 | Outstanding Male Dancer in a Broadway Show | Andrei Chagas | nominated |
-| 2018 | Outstanding Male Dancer in a Broadway Show | Amar Ramasar | nominated |
-| 2018 | Outstanding Female Dancer in a Broadway Show | Skye Mattox | nominated |
-| 2018 | Outstanding Female Dancer in a Broadway Show | Brittany Pollack | nominated |
-| 2018 | Outstanding Fight Choreography | Steve Rankin | won |
-| 2018 | Outstanding Sound Design of a Musical | Scott Lehrer | nominated |
-| 2018 | Outstanding Actor in a Musical | Joshua Henry | nominated |
-| 2018 | Outstanding Revival of a Musical | Roy Furman | nominated |
-| 2018 | Outstanding Actress in a Musical | Jessie Mueller | won |
-| 2018 | Outstanding Featured Actor in a Musical | Alexander Gemignani | nominated |
-| 2018 | Outstanding Featured Actress in a Musical | Lindsay Mendez | won |
-| 2018 | Outstanding Director of a Musical | Jack O'Brien | nominated |
-| 2018 | Outstanding Choreography | Justin Peck | won |
-| 2018 | Outstanding Orchestrations | Jonathan Tunick | won |
-| 2018 | Outstanding Set Design for a Musical | Santo Loquasto | nominated |
-| 2018 | Outstanding Lighting Design for a Musical | Brian MacDevitt | nominated |
-| 2018 | Distinguished Performance | Joshua Henry | nominated |
-| 2018 | Distinguished Performance | Jessie Mueller | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Musical | Jack O'Brien | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Musical | Roy Furman | nominated |
-| 2018 | Outstanding Revival of a Musical | Roy Furman | nominated |
-| 2018 | Outstanding Choreographer | Justin Peck | won |
-| 2018 | Outstanding Orchestrations | Jonathan Tunick | won |
-| 2018 | Outstanding Actor in a Musical | Joshua Henry | nominated |
-| 2018 | Outstanding Featured Actor in a Musical | Alexander Gemignani | nominated |
-| 2018 | Outstanding Featured Actress in a Musical | Lindsay Mendez | won |
+| 2018 | Chita Rivera Awards | Justin Peck | nominated |
+| 2018 | Chita Rivera Awards | Yesenia Ayala | won |
+| 2018 | Chita Rivera Awards | Yesenia Ayala | nominated |
+| 2018 | Chita Rivera Awards | Andrei Chagas | nominated |
+| 2018 | Chita Rivera Awards | Amar Ramasar | nominated |
+| 2018 | Chita Rivera Awards | Skye Mattox | nominated |
+| 2018 | Chita Rivera Awards | Brittany Pollack | nominated |
+| 2018 | Drama Desk Award | Steve Rankin | won |
+| 2018 | Drama Desk Award | Scott Lehrer | nominated |
+| 2018 | Drama Desk Award | Joshua Henry | nominated |
+| 2018 | Drama Desk Award | Roy Furman | nominated |
+| 2018 | Drama Desk Award | Jessie Mueller | won |
+| 2018 | Drama Desk Award | Alexander Gemignani | nominated |
+| 2018 | Drama Desk Award | Lindsay Mendez | won |
+| 2018 | Drama Desk Award | Jack O'Brien | nominated |
+| 2018 | Drama Desk Award | Justin Peck | won |
+| 2018 | Drama Desk Award | Jonathan Tunick | won |
+| 2018 | Drama Desk Award | Santo Loquasto | nominated |
+| 2018 | Drama Desk Award | Brian MacDevitt | nominated |
+| 2018 | Drama League | Joshua Henry | nominated |
+| 2018 | Drama League | Jessie Mueller | nominated |
+| 2018 | Drama League | Jack O'Brien | nominated |
+| 2018 | Drama League | Roy Furman | nominated |
+| 2018 | Outer Critics Circle | Roy Furman | nominated |
+| 2018 | Outer Critics Circle | Justin Peck | won |
+| 2018 | Outer Critics Circle | Jonathan Tunick | won |
+| 2018 | Outer Critics Circle | Joshua Henry | nominated |
+| 2018 | Outer Critics Circle | Alexander Gemignani | nominated |
+| 2018 | Outer Critics Circle | Lindsay Mendez | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

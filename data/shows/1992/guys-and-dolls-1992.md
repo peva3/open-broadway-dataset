@@ -1991,7 +1991,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-4938-1992-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -2006,7 +2006,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Set Design"
     result: "won"
@@ -2021,7 +2021,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -2036,7 +2036,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Costume Design"
     result: "won"
@@ -2051,7 +2051,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2066,7 +2066,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Lighting Design"
     result: "won"
@@ -2081,7 +2081,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2096,7 +2096,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Revival"
     result: "won"
@@ -2111,7 +2111,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -2126,7 +2126,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -2141,7 +2141,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2156,7 +2156,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -2171,7 +2171,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-actor-in-a-musical-02"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -2186,7 +2186,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
   - id: "playbill-4938-1992-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -2572,20 +2572,20 @@ Awards: 14 wins, 8 nominations.
 | 1992 | Lighting Designer | Paul Gallo | nominated |
 | 1992 | Revival | Guys and Dolls | won |
 | 1992 | Scenic Designer | Tony Walton | won |
-| 1992 | Outstanding Director of a Musical | Jerry Zaks | won |
-| 1992 | Outstanding Set Design | Tony Walton | won |
-| 1992 | Outstanding Actor in a Musical | Peter Gallagher | nominated |
-| 1992 | Outstanding Costume Design | William Ivey Long | won |
-| 1992 | Outstanding Featured Actor in a Musical | Walter Bobbie | nominated |
-| 1992 | Outstanding Lighting Design | Paul Gallo | won |
-| 1992 | Outstanding Choreography | Christopher Chadman | nominated |
-| 1992 | Outstanding Revival | Guys and Dolls | won |
-| 1992 | Outstanding Actor in a Musical | Nathan Lane | won |
-| 1992 | Outstanding Actress in a Musical | Faith Prince | won |
-| 1992 | Outstanding Choreography | Christopher Chadman | nominated |
-| 1992 | Outstanding Revival of a Musical | Guys and Dolls | won |
-| 1992 | Outstanding Actor in a Musical | Nathan Lane | won |
-| 1992 | Outstanding Actress in a Musical | Faith Prince | won |
+| 1992 | Drama Desk Award | Jerry Zaks | won |
+| 1992 | Drama Desk Award | Tony Walton | won |
+| 1992 | Drama Desk Award | Peter Gallagher | nominated |
+| 1992 | Drama Desk Award | William Ivey Long | won |
+| 1992 | Drama Desk Award | Walter Bobbie | nominated |
+| 1992 | Drama Desk Award | Paul Gallo | won |
+| 1992 | Drama Desk Award | Christopher Chadman | nominated |
+| 1992 | Drama Desk Award | Guys and Dolls | won |
+| 1992 | Drama Desk Award | Nathan Lane | won |
+| 1992 | Drama Desk Award | Faith Prince | won |
+| 1992 | Outer Critics Circle | Christopher Chadman | nominated |
+| 1992 | Outer Critics Circle | Guys and Dolls | won |
+| 1992 | Outer Critics Circle | Nathan Lane | won |
+| 1992 | Outer Critics Circle | Faith Prince | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -674,7 +674,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11352-2008-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -689,7 +689,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-farnsworth-invention-music-box-theatre-vault-0000002563"
   - id: "playbill-11352-2008-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2008
     category: "Theatre World Award"
     result: "won"
@@ -965,8 +965,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2008 | Distinguished Production of a Play | The Farnsworth Invention | nominated |
-| 2008 | Theatre World Award | Jimmi Simpson | won |
+| 2008 | Drama League | The Farnsworth Invention | nominated |
+| 2008 | Theatre World Awards | Jimmi Simpson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -232,7 +232,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311776-1990-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1990
     category: "Theatre World Award"
     result: "won"
@@ -421,7 +421,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1990 | Theatre World Award | Michael McKean | won |
+| 1990 | Theatre World Awards | Michael McKean | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

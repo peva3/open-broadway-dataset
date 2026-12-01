@@ -263,7 +263,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
   - id: "playbill-323022-1961-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1961
     category: "Best Foreign Play"
     result: "won"
@@ -457,7 +457,7 @@ Awards: 2 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1961 | Actress (Play) | Joan Plowright | won |
-| 1961 | Best Foreign Play | Shelagh Delaney | won |
+| 1961 | New York Drama Critics' Circle | Shelagh Delaney | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

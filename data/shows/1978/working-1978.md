@@ -591,7 +591,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
   - id: "playbill-2837-1978-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Musical"
     result: "nominated"
@@ -606,7 +606,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
   - id: "playbill-2837-1978-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -621,7 +621,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
   - id: "playbill-2837-1978-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
   - id: "playbill-2837-1978-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
   - id: "playbill-2837-1978-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
   - id: "playbill-2837-1978-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -917,12 +917,12 @@ Awards: 2 wins, 10 nominations.
 | 1978 | Lighting Designer | Ken Billington | nominated |
 | 1978 | Original Musical Score | Working | nominated |
 | 1978 | Scenic Designer | David Mitchell | nominated |
-| 1978 | Outstanding Musical | Working | nominated |
-| 1978 | Outstanding Featured Actress in a Musical | Lenora Nemetz | nominated |
-| 1978 | Outstanding Featured Actress in a Musical | Bobo Lewis | won |
-| 1978 | Outstanding Featured Actor in a Musical | Brad Sullivan | nominated |
-| 1978 | Outstanding Featured Actor in a Musical | Matt Landers | nominated |
-| 1978 | Outstanding Director of a Musical | Stephen Schwartz | won |
+| 1978 | Drama Desk Award | Working | nominated |
+| 1978 | Drama Desk Award | Lenora Nemetz | nominated |
+| 1978 | Drama Desk Award | Bobo Lewis | won |
+| 1978 | Drama Desk Award | Brad Sullivan | nominated |
+| 1978 | Drama Desk Award | Matt Landers | nominated |
+| 1978 | Drama Desk Award | Stephen Schwartz | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

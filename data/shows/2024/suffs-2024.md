@@ -944,7 +944,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -959,7 +959,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -974,7 +974,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-orchestrations-02"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -989,7 +989,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-wig-and-hair-00"
-    award: "Outstanding Wig and Hair"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Wig and Hair"
     result: "nominated"
@@ -1004,7 +1004,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1019,7 +1019,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-lighting-design-of-a-musical-00"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lighting Design of a Musical"
     result: "nominated"
@@ -1034,7 +1034,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Costume Design of a Musical"
     result: "won"
@@ -1049,7 +1049,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Scenic Design of a Musical"
     result: "nominated"
@@ -1064,7 +1064,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Music"
     result: "won"
@@ -1079,7 +1079,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-featured-performer-in-a-musical-00"
-    award: "Outstanding Featured Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Featured Performer in a Musical"
     result: "nominated"
@@ -1094,7 +1094,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1109,7 +1109,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1124,7 +1124,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1139,7 +1139,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1154,7 +1154,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -1169,7 +1169,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-orchestrations-03"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1184,7 +1184,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-score-00"
-    award: "Outstanding Score"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Score"
     result: "won"
@@ -1199,7 +1199,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1214,7 +1214,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
   - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1470,25 +1470,25 @@ Awards: 7 wins, 18 nominations.
 | 2024 | Best Performance by an Actress in a Featured Role in a Musical | Nikki M. James | nominated |
 | 2024 | Best Costume Design of a Musical | Paul Tazewell | nominated |
 | 2024 | Best Direction of a Musical | Leigh Silverman | nominated |
-| 2024 | Outstanding Orchestrations | Michael Starobin | nominated |
-| 2024 | Outstanding Orchestrations | Shaina Taub | nominated |
-| 2024 | Outstanding Orchestrations | Andrea Grody | nominated |
-| 2024 | Outstanding Wig and Hair | Charles G. LaPointe | nominated |
-| 2024 | Outstanding Sound Design of a Musical | Jason Crystal | nominated |
-| 2024 | Outstanding Lighting Design of a Musical | Lap Chi Chu | nominated |
-| 2024 | Outstanding Costume Design of a Musical | Paul Tazewell | won |
-| 2024 | Outstanding Scenic Design of a Musical | Riccardo Hernández | nominated |
-| 2024 | Outstanding Music | Shaina Taub | won |
-| 2024 | Outstanding Featured Performer in a Musical | Emily Skinner | nominated |
-| 2024 | Outstanding Production of a Musical | Shaina Taub | nominated |
-| 2024 | Distinguished Performance | Nikki M. James | nominated |
-| 2024 | Distinguished Performance | Jenn Colella | nominated |
-| 2024 | Outstanding Direction of a Musical | Leigh Silverman | nominated |
-| 2024 | Outstanding Direction of a Musical | Leigh Silverman | nominated |
-| 2024 | Outstanding Orchestrations | Michael Starobin | nominated |
-| 2024 | Outstanding Score | Shaina Taub | won |
-| 2024 | Outstanding Book of a Musical | Shaina Taub | won |
-| 2024 | Outstanding New Broadway Musical | Suffs | won |
+| 2024 | Drama Desk Award | Michael Starobin | nominated |
+| 2024 | Drama Desk Award | Shaina Taub | nominated |
+| 2024 | Drama Desk Award | Andrea Grody | nominated |
+| 2024 | Drama Desk Award | Charles G. LaPointe | nominated |
+| 2024 | Drama Desk Award | Jason Crystal | nominated |
+| 2024 | Drama Desk Award | Lap Chi Chu | nominated |
+| 2024 | Drama Desk Award | Paul Tazewell | won |
+| 2024 | Drama Desk Award | Riccardo Hernández | nominated |
+| 2024 | Drama Desk Award | Shaina Taub | won |
+| 2024 | Drama Desk Award | Emily Skinner | nominated |
+| 2024 | Drama League | Shaina Taub | nominated |
+| 2024 | Drama League | Nikki M. James | nominated |
+| 2024 | Drama League | Jenn Colella | nominated |
+| 2024 | Drama League | Leigh Silverman | nominated |
+| 2024 | Outer Critics Circle | Leigh Silverman | nominated |
+| 2024 | Outer Critics Circle | Michael Starobin | nominated |
+| 2024 | Outer Critics Circle | Shaina Taub | won |
+| 2024 | Outer Critics Circle | Shaina Taub | won |
+| 2024 | Outer Critics Circle | Suffs | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

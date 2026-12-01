@@ -393,7 +393,7 @@ synopsis:
   url: "https://playbill.com/production/the-robber-bridegroom-harkness-theatre-vault-0000011911"
 awards:
   - id: "playbill-6901-1976-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Choreography"
     result: "nominated"
@@ -408,7 +408,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-robber-bridegroom-harkness-theatre-vault-0000011911"
   - id: "playbill-6901-1976-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -423,7 +423,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-robber-bridegroom-harkness-theatre-vault-0000011911"
   - id: "playbill-6901-1976-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -438,7 +438,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-robber-bridegroom-harkness-theatre-vault-0000011911"
   - id: "playbill-6901-1976-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -652,10 +652,10 @@ Awards: 0 wins, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1976 | Outstanding Choreography | Donald Saddler | nominated |
-| 1976 | Outstanding Actress in a Musical | Patti LuPone | nominated |
-| 1976 | Outstanding Featured Actress in a Musical | Mary Lou Rosato | nominated |
-| 1976 | Outstanding Director of a Musical | Gerald Freedman | nominated |
+| 1976 | Drama Desk Award | Donald Saddler | nominated |
+| 1976 | Drama Desk Award | Patti LuPone | nominated |
+| 1976 | Drama Desk Award | Mary Lou Rosato | nominated |
+| 1976 | Drama Desk Award | Gerald Freedman | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -394,7 +394,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-11446-2005-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -614,7 +614,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2005 | Actor (Play) | James Earl Jones | nominated |
 | 2005 | Revival (Play) | On Golden Pond | nominated |
-| 2005 | Outstanding Actor in a Play | James Earl Jones | nominated |
+| 2005 | Outer Critics Circle | James Earl Jones | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

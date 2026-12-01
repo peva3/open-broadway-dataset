@@ -1119,7 +1119,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332566-2019-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -1134,7 +1134,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1149,7 +1149,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -1164,7 +1164,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Play"
     result: "won"
@@ -1179,7 +1179,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-outstanding-production-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Broadway or Off-Broadway Play"
     result: "won"
@@ -1194,7 +1194,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -1209,7 +1209,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2019
     category: "Best Play"
     result: "won"
@@ -1224,7 +1224,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -1239,7 +1239,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1254,7 +1254,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -1269,7 +1269,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1284,7 +1284,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -1299,7 +1299,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2019
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1314,7 +1314,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
   - id: "playbill-332566-2019-outstanding-debut-performance-01"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2019
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1607,20 +1607,20 @@ Awards: 14 wins, 9 nominations.
 | 2019 | Best Lighting Design of a Play | Peter Mumford | nominated |
 | 2019 | Best Sound Design of a Play | Nick Powell | nominated |
 | 2019 | Best Direction of a Play | Sam Mendes | won |
-| 2019 | Outstanding Sound Design of a Play | Nick Powell | won |
-| 2019 | Outstanding Director of a Play | Sam Mendes | won |
-| 2019 | Outstanding Featured Actor in a Play | Tom Glynn-Carney | won |
-| 2019 | Outstanding Play | Jez Butterworth | won |
-| 2019 | Outstanding Production of a Broadway or Off-Broadway Play | Jez Butterworth | won |
-| 2019 | Distinguished Performance | Paddy Considine | nominated |
-| 2019 | Best Play | Jez Butterworth | won |
-| 2019 | Outstanding Featured Actress in a Play | Fionnula Flanagan | nominated |
-| 2019 | Outstanding Costume Design | Rob Howell | nominated |
-| 2019 | Outstanding Scenic Design | Rob Howell | nominated |
-| 2019 | Outstanding Director of a Play | Sam Mendes | won |
-| 2019 | Outstanding New Broadway Play | Jez Butterworth | won |
-| 2019 | Outstanding Debut Performance | Paddy Considine | won |
-| 2019 | Outstanding Debut Performance | Tom Glynn-Carney | won |
+| 2019 | Drama Desk Award | Nick Powell | won |
+| 2019 | Drama Desk Award | Sam Mendes | won |
+| 2019 | Drama Desk Award | Tom Glynn-Carney | won |
+| 2019 | Drama Desk Award | Jez Butterworth | won |
+| 2019 | Drama League | Jez Butterworth | won |
+| 2019 | Drama League | Paddy Considine | nominated |
+| 2019 | New York Drama Critics' Circle | Jez Butterworth | won |
+| 2019 | Outer Critics Circle | Fionnula Flanagan | nominated |
+| 2019 | Outer Critics Circle | Rob Howell | nominated |
+| 2019 | Outer Critics Circle | Rob Howell | nominated |
+| 2019 | Outer Critics Circle | Sam Mendes | won |
+| 2019 | Outer Critics Circle | Jez Butterworth | won |
+| 2019 | Theatre World Awards | Paddy Considine | won |
+| 2019 | Theatre World Awards | Tom Glynn-Carney | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -322,7 +322,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-323396-1979-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -337,7 +337,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/whose-life-is-it-anyway-trafalgar-theatre-vault-0000002726"
   - id: "playbill-323396-1979-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1979
     category: "Outstanding Performance"
     result: "won"
@@ -545,8 +545,8 @@ Awards: 1 win, 3 nominations.
 | --- | --- | --- | --- |
 | 1979 | Director (Play) | Michael Lindsay-Hogg | nominated |
 | 1979 | Play | Whose Life Is It Anyway? | nominated |
-| 1979 | Outstanding Actor in a Play | Tom Conti | nominated |
-| 1979 | Outstanding Performance | Tom Conti | won |
+| 1979 | Drama Desk Award | Tom Conti | nominated |
+| 1979 | Outer Critics Circle | Tom Conti | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -677,7 +677,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-6087-1980-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -935,7 +935,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1980 | Actor (Musical) | Giorgio Tozzi | nominated |
-| 1980 | Outstanding Actor in a Musical | Giorgio Tozzi | nominated |
+| 1980 | Drama Desk Award | Giorgio Tozzi | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

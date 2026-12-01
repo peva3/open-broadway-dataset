@@ -276,7 +276,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-11501-1984-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -462,7 +462,7 @@ Awards: 0 wins, 5 nominations.
 | 1984 | Director (Play) | David Leveaux | nominated |
 | 1984 | Lighting Designer | Marc B. Weiss | nominated |
 | 1984 | Revival | A Moon for the Misbegotten | nominated |
-| 1984 | Outstanding Actress in a Play | Kate Nelligan | nominated |
+| 1984 | Drama Desk Award | Kate Nelligan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

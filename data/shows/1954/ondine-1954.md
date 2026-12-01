@@ -381,7 +381,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
   - id: "playbill-322870-1954-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1954
     category: "Best Foreign Play"
     result: "won"
@@ -396,7 +396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ondine-46th-street-theatre-vault-0000003121"
   - id: "playbill-322870-1954-best-foreign-play-01"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1954
     category: "Best Foreign Play"
     result: "won"
@@ -602,8 +602,8 @@ Awards: 6 wins, 0 nominations.
 | 1954 | Costume Designer | Richard Whorf | won |
 | 1954 | Director [Play or Musical] | Alfred Lunt | won |
 | 1954 | Scenic Designer | Peter Larkin | won |
-| 1954 | Best Foreign Play | Jean Giraudoux | won |
-| 1954 | Best Foreign Play | Maurice Valency | won |
+| 1954 | New York Drama Critics' Circle | Jean Giraudoux | won |
+| 1954 | New York Drama Critics' Circle | Maurice Valency | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

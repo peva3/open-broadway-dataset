@@ -710,7 +710,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-311726-1996-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1996
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -725,7 +725,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/inherit-the-wind-royale-theatre-vault-0000010193"
   - id: "playbill-311726-1996-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -740,7 +740,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/inherit-the-wind-royale-theatre-vault-0000010193"
   - id: "playbill-311726-1996-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -1001,9 +1001,9 @@ Awards: 2 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1996 | Actor (Play) | George C. Scott | nominated |
 | 1996 | Revival (Play) | Inherit the Wind | nominated |
-| 1996 | Distinguished Production of a Revival | Inherit the Wind | nominated |
-| 1996 | Outstanding Revival of a Play | Inherit the Wind | won |
-| 1996 | Outstanding Actor in a Play | George C. Scott | won |
+| 1996 | Drama League | Inherit the Wind | nominated |
+| 1996 | Outer Critics Circle | Inherit the Wind | won |
+| 1996 | Outer Critics Circle | George C. Scott | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

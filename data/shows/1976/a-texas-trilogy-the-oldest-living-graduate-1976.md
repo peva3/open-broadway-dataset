@@ -278,7 +278,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311920-1977-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -293,7 +293,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-texas-trilogy-the-oldest-living-graduate-broadhurst-theatre-vault-0000002021"
   - id: "playbill-311920-1977-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -308,7 +308,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-texas-trilogy-the-oldest-living-graduate-broadhurst-theatre-vault-0000002021"
   - id: "playbill-311920-1977-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Director of a Play"
     result: "won"
@@ -489,9 +489,9 @@ Awards: 1 win, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1977 | Outstanding Featured Actress in a Play | Patricia Roe | nominated |
-| 1977 | Outstanding Featured Actor in a Play | Ralph Roberts | nominated |
-| 1977 | Outstanding Director of a Play | Alan Schneider | won |
+| 1977 | Drama Desk Award | Patricia Roe | nominated |
+| 1977 | Drama Desk Award | Ralph Roberts | nominated |
+| 1977 | Drama Desk Award | Alan Schneider | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

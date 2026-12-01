@@ -467,7 +467,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11383-2008-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -482,7 +482,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/november-ethel-barrymore-theatre-vault-0000004290"
   - id: "playbill-11383-2008-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -698,8 +698,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actress (Featured Role – Play) | Laurie Metcalf | nominated |
-| 2008 | Distinguished Production of a Play | November | nominated |
-| 2008 | Outstanding Featured Actress in a Play | Laurie Metcalf | won |
+| 2008 | Drama League | November | nominated |
+| 2008 | Outer Critics Circle | Laurie Metcalf | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

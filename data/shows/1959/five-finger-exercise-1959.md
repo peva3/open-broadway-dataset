@@ -194,7 +194,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
   - id: "playbill-323002-1960-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1960
     category: "Best Foreign Play"
     result: "won"
@@ -374,7 +374,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1960 | Actress (Featured Role – Play) | Juliet Mills | nominated |
-| 1960 | Best Foreign Play | Peter Shaffer | won |
+| 1960 | New York Drama Critics' Circle | Peter Shaffer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -261,7 +261,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
   - id: "playbill-322915-1956-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1956
     category: "Theatre World Award"
     result: "won"
@@ -435,7 +435,7 @@ Awards: 1 win, 5 nominations.
 | 1956 | Actor (Featured Role – Play) | Fritz Weaver | nominated |
 | 1956 | Director [Play or Musical] | Albert Marre | nominated |
 | 1956 | Play | The Chalk Garden | nominated |
-| 1956 | Theatre World Award | Fritz Weaver | won |
+| 1956 | Theatre World Awards | Fritz Weaver | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

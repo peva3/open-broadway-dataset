@@ -358,7 +358,7 @@ synopsis:
   url: "https://playbill.com/production/the-old-neighborhood-booth-theatre-vault-0000001672"
 awards:
   - id: "playbill-324084-1998-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -559,7 +559,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1998 | Outstanding Featured Actress in a Play | Patti LuPone | nominated |
+| 1998 | Drama Desk Award | Patti LuPone | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

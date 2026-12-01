@@ -281,7 +281,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321108-1951-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1951
     category: "Theatre World Award"
     result: "won"
@@ -463,7 +463,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1951 | Theatre World Award | Pat Crowley | won |
+| 1951 | Theatre World Awards | Pat Crowley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

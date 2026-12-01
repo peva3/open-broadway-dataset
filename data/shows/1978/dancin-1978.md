@@ -696,7 +696,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
   - id: "playbill-4173-1978-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Choreography"
     result: "won"
@@ -711,7 +711,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019"
   - id: "playbill-4173-1978-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Musical"
     result: "nominated"
@@ -726,7 +726,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019"
   - id: "playbill-4173-1978-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Lighting Design"
     result: "won"
@@ -741,7 +741,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019"
   - id: "playbill-4173-1978-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -756,7 +756,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019"
   - id: "playbill-4173-1978-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1978
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -1044,11 +1044,11 @@ Awards: 5 wins, 7 nominations.
 | 1978 | Director (Musical) | Bob Fosse | nominated |
 | 1978 | Lighting Designer | Jules Fisher | won |
 | 1978 | Musical | Dancin' | nominated |
-| 1978 | Outstanding Choreography | Bob Fosse | won |
-| 1978 | Outstanding Musical | Dancin' | nominated |
-| 1978 | Outstanding Lighting Design | Jules Fisher | won |
-| 1978 | Outstanding Featured Actor in a Musical | Charles Ward | nominated |
-| 1978 | Outstanding Actress in a Play | Vicki Frederick | won |
+| 1978 | Drama Desk Award | Bob Fosse | won |
+| 1978 | Drama Desk Award | Dancin' | nominated |
+| 1978 | Drama Desk Award | Jules Fisher | won |
+| 1978 | Drama Desk Award | Charles Ward | nominated |
+| 1978 | Outer Critics Circle | Vicki Frederick | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

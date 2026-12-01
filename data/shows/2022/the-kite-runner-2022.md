@@ -498,7 +498,7 @@ synopsis:
   url: "https://playbill.com/production/the-kite-runner-broadway-helen-hayes-theatre-2022"
 awards:
   - id: "playbill-pb-thekiterunner-2022-07-10-2023-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2023
     category: "Outstanding Debut Performance"
     result: "won"
@@ -710,7 +710,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2023 | Outstanding Debut Performance | Amir Arison | won |
+| 2023 | Theatre World Awards | Amir Arison | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

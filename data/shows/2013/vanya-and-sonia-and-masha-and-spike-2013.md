@@ -595,7 +595,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330639-2013-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Play"
     result: "won"
@@ -610,7 +610,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
   - id: "playbill-330639-2013-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Production of a Play"
     result: "won"
@@ -625,7 +625,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
   - id: "playbill-330639-2013-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2013
     category: "Best Play"
     result: "won"
@@ -640,7 +640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
   - id: "playbill-330639-2013-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -655,7 +655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
   - id: "playbill-330639-2013-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -670,7 +670,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
   - id: "playbill-330639-2013-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -685,7 +685,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
   - id: "playbill-330639-2013-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -700,7 +700,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
   - id: "playbill-330639-2013-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2013
     category: "Theatre World Award"
     result: "won"
@@ -918,14 +918,14 @@ Awards: 7 wins, 7 nominations.
 | 2013 | Actress (Featured Role – Play) | Shalita Grant | nominated |
 | 2013 | Director (Play) | Nicholas Martin | nominated |
 | 2013 | Play | Vanya and Sonia and Masha and Spike | won |
-| 2013 | Outstanding Play | Vanya and Sonia and Masha and Spike | won |
-| 2013 | Distinguished Production of a Play | Vanya and Sonia and Masha and Spike | won |
-| 2013 | Best Play | Vanya and Sonia and Masha and Spike | won |
-| 2013 | Outstanding Director of a Play | Nicholas Martin | nominated |
-| 2013 | Outstanding New Broadway Play | Vanya and Sonia and Masha and Spike | won |
-| 2013 | Outstanding Featured Actress in a Play | Kristine Nielsen | won |
-| 2013 | Outstanding Actor in a Play | David Hyde Pierce | nominated |
-| 2013 | Theatre World Award | Shalita Grant | won |
+| 2013 | Drama Desk Award | Vanya and Sonia and Masha and Spike | won |
+| 2013 | Drama League | Vanya and Sonia and Masha and Spike | won |
+| 2013 | New York Drama Critics' Circle | Vanya and Sonia and Masha and Spike | won |
+| 2013 | Outer Critics Circle | Nicholas Martin | nominated |
+| 2013 | Outer Critics Circle | Vanya and Sonia and Masha and Spike | won |
+| 2013 | Outer Critics Circle | Kristine Nielsen | won |
+| 2013 | Outer Critics Circle | David Hyde Pierce | nominated |
+| 2013 | Theatre World Awards | Shalita Grant | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

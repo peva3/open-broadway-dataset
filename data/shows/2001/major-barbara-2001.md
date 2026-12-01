@@ -473,7 +473,7 @@ synopsis:
   url: "https://playbill.com/production/major-barbara-american-airlines-theatre-vault-0000010393"
 awards:
   - id: "playbill-311850-2002-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -488,7 +488,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/major-barbara-american-airlines-theatre-vault-0000010393"
   - id: "playbill-311850-2002-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -503,7 +503,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/major-barbara-american-airlines-theatre-vault-0000010393"
   - id: "playbill-311850-2002-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -518,7 +518,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/major-barbara-american-airlines-theatre-vault-0000010393"
   - id: "playbill-311850-2002-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -533,7 +533,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/major-barbara-american-airlines-theatre-vault-0000010393"
   - id: "playbill-311850-2002-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2002
     category: "Theatre World Award"
     result: "won"
@@ -764,11 +764,11 @@ Awards: 1 win, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2002 | Outstanding Featured Actor in a Play | David Warner | nominated |
-| 2002 | Distinguished Production of a Revival | Major Barbara | nominated |
-| 2002 | Outstanding Featured Actress in a Play | Dana Ivey | nominated |
-| 2002 | Outstanding Featured Actor in a Play | David Warner | nominated |
-| 2002 | Theatre World Award | David Warner | won |
+| 2002 | Drama Desk Award | David Warner | nominated |
+| 2002 | Drama League | Major Barbara | nominated |
+| 2002 | Outer Critics Circle | Dana Ivey | nominated |
+| 2002 | Outer Critics Circle | David Warner | nominated |
+| 2002 | Theatre World Awards | David Warner | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

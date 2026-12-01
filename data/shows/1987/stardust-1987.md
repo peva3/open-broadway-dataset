@@ -362,7 +362,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2930-1987-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -576,7 +576,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1987 | Outstanding Featured Actress in a Musical | Michele Bautier | nominated |
+| 1987 | Drama Desk Award | Michele Bautier | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

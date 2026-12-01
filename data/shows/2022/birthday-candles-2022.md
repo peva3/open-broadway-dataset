@@ -342,7 +342,7 @@ synopsis:
   url: "https://playbill.com/production/birthday-candlesamerican-airlines-theatre-2021-2022"
 awards:
   - id: "playbill-333148-2022-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -357,7 +357,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/birthday-candlesamerican-airlines-theatre-2021-2022"
   - id: "playbill-333148-2022-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -372,7 +372,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/birthday-candlesamerican-airlines-theatre-2021-2022"
   - id: "playbill-333148-2022-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2022
     category: "Theatre World Award"
     result: "won"
@@ -387,7 +387,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/birthday-candlesamerican-airlines-theatre-2021-2022"
   - id: "playbill-333148-2022-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2022
     category: "Theatre World Award"
     result: "won"
@@ -598,10 +598,10 @@ Awards: 2 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2022 | Outstanding New Broadway Play | Birthday Candles | nominated |
-| 2022 | Outstanding Actress in a Play | Debra Messing | nominated |
-| 2022 | Theatre World Award | Enrico Colantoni | won |
-| 2022 | Theatre World Award | Crystal Finn | won |
+| 2022 | Outer Critics Circle | Birthday Candles | nominated |
+| 2022 | Outer Critics Circle | Debra Messing | nominated |
+| 2022 | Theatre World Awards | Enrico Colantoni | won |
+| 2022 | Theatre World Awards | Crystal Finn | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -418,7 +418,7 @@ synopsis:
   url: "https://playbill.com/production/the-skin-of-our-teeth-plymouth-theatre-vault-0000009656"
 awards:
   - id: "playbill-322643-1943-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1943
     category: "Best American Play"
     result: "nominated"
@@ -433,7 +433,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-skin-of-our-teeth-plymouth-theatre-vault-0000009656"
   - id: "playbill-322643-1943-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1943
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -634,8 +634,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1943 | Best American Play | Thornton Wilder | nominated |
-| 1943 | Pulitzer Prize for Drama | Thornton Wilder | won |
+| 1943 | New York Drama Critics' Circle | Thornton Wilder | nominated |
+| 1943 | Pulitzer Prize | Thornton Wilder | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

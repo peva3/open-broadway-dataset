@@ -288,7 +288,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-323728-1981-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -477,7 +477,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1981 | Actress (Play) | Eva Le Gallienne | nominated |
 | 1981 | Actor (Featured Role – Play) | Shepperd Strudwick | nominated |
-| 1981 | Outstanding Actress in a Play | Eva Le Gallienne | nominated |
+| 1981 | Drama Desk Award | Eva Le Gallienne | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

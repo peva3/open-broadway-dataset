@@ -192,7 +192,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321781-1975-outstanding-new-play-foreign-00"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -207,7 +207,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/in-praise-of-love-morosco-theatre-vault-0000002395"
   - id: "playbill-321781-1975-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1975
     category: "Theatre World Award"
     result: "won"
@@ -384,8 +384,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Outstanding New Play (Foreign) | In Praise of Love | nominated |
-| 1975 | Theatre World Award | Peter Burnell | won |
+| 1975 | Drama Desk Award | In Praise of Love | nominated |
+| 1975 | Theatre World Awards | Peter Burnell | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

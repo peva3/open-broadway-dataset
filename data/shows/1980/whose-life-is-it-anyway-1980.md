@@ -300,7 +300,7 @@ synopsis:
   url: "https://playbill.com/production/whose-life-is-it-anyway-royale-theatre-vault-0000010212"
 awards:
   - id: "playbill-323623-1980-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -500,7 +500,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1980 | Outstanding Actress in a Play | Mary Tyler Moore | nominated |
+| 1980 | Drama Desk Award | Mary Tyler Moore | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

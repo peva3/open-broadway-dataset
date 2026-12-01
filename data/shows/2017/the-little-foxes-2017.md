@@ -425,7 +425,7 @@ synopsis:
   url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
 awards:
   - id: "playbill-331695-2017-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -440,7 +440,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -455,7 +455,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-lighting-design-for-a-play-00"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Lighting Design for a Play"
     result: "nominated"
@@ -470,7 +470,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-costume-design-of-a-play-00"
-    award: "Outstanding Costume Design of a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Costume Design of a Play"
     result: "won"
@@ -485,7 +485,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -500,7 +500,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -515,7 +515,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -530,7 +530,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -545,7 +545,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -560,7 +560,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -575,7 +575,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-revival-of-a-play-02"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -590,7 +590,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -605,7 +605,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -620,7 +620,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -635,7 +635,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Set Design"
     result: "nominated"
@@ -650,7 +650,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331695-2017-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -872,22 +872,22 @@ Awards: 5 wins, 11 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2017 | Outstanding Featured Actress in a Play | Cynthia Nixon | won |
-| 2017 | Outstanding Wig and Hair Design | Tom Watson | nominated |
-| 2017 | Outstanding Lighting Design for a Play | Justin Townsend | nominated |
-| 2017 | Outstanding Costume Design of a Play | Jane Greenwood | won |
-| 2017 | Outstanding Director of a Play | Daniel Sullivan | nominated |
-| 2017 | Outstanding Actress in a Play | Laura Linney | won |
-| 2017 | Outstanding Revival of a Play | Manhattan Theatre Club | nominated |
-| 2017 | Distinguished Performance | Cynthia Nixon | nominated |
-| 2017 | Distinguished Performance | Laura Linney | nominated |
-| 2017 | Outstanding Revival of a Play | The Little Foxes | nominated |
-| 2017 | Outstanding Revival of a Play | The Little Foxes | nominated |
-| 2017 | Outstanding Featured Actress in a Play | Cynthia Nixon | won |
-| 2017 | Outstanding Featured Actor in a Play | Richard Thomas | nominated |
-| 2017 | Outstanding Actress in a Play | Laura Linney | won |
-| 2017 | Outstanding Set Design | Scott Pask | nominated |
-| 2017 | Outstanding Director of a Play | Daniel Sullivan | nominated |
+| 2017 | Drama Desk Award | Cynthia Nixon | won |
+| 2017 | Drama Desk Award | Tom Watson | nominated |
+| 2017 | Drama Desk Award | Justin Townsend | nominated |
+| 2017 | Drama Desk Award | Jane Greenwood | won |
+| 2017 | Drama Desk Award | Daniel Sullivan | nominated |
+| 2017 | Drama Desk Award | Laura Linney | won |
+| 2017 | Drama Desk Award | Manhattan Theatre Club | nominated |
+| 2017 | Drama League | Cynthia Nixon | nominated |
+| 2017 | Drama League | Laura Linney | nominated |
+| 2017 | Drama League | The Little Foxes | nominated |
+| 2017 | Outer Critics Circle | The Little Foxes | nominated |
+| 2017 | Outer Critics Circle | Cynthia Nixon | won |
+| 2017 | Outer Critics Circle | Richard Thomas | nominated |
+| 2017 | Outer Critics Circle | Laura Linney | won |
+| 2017 | Outer Critics Circle | Scott Pask | nominated |
+| 2017 | Outer Critics Circle | Daniel Sullivan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

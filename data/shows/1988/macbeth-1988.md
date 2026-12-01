@@ -552,7 +552,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-311730-1988-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -789,7 +789,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Actress (Play) | Glenda Jackson | nominated |
-| 1988 | Outstanding Actress in a Play | Glenda Jackson | nominated |
+| 1988 | Drama Desk Award | Glenda Jackson | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

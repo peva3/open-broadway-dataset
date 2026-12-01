@@ -917,7 +917,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-4577-2003-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Choreography"
     result: "nominated"
@@ -932,7 +932,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/flower-drum-song-virginia-theatre-vault-0000005230"
   - id: "playbill-4577-2003-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1263,8 +1263,8 @@ Awards: 1 win, 4 nominations.
 | 2003 | Book (Musical) | David Henry Hwang | nominated |
 | 2003 | Choreographer | Robert Longbottom | nominated |
 | 2003 | Costume Designer | Gregg Barnes | nominated |
-| 2003 | Outstanding Choreography | Robert Longbottom | nominated |
-| 2003 | Outstanding Featured Actor in a Musical | Randall Duk Kim | won |
+| 2003 | Outer Critics Circle | Robert Longbottom | nominated |
+| 2003 | Outer Critics Circle | Randall Duk Kim | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -322,7 +322,7 @@ synopsis:
   url: "https://playbill.com/production/the-thanksgiving-play-broadway-helen-hayes-theatre-2023"
 awards:
   - id: "playbill-pb-thethanksgivingplay-2023-03-26-2023-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -337,7 +337,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-thanksgiving-play-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-thethanksgivingplay-2023-03-26-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -352,7 +352,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-thanksgiving-play-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-thethanksgivingplay-2023-03-26-2023-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2023
     category: "Outstanding Debut Performance"
     result: "won"
@@ -548,9 +548,9 @@ Awards: 1 win, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2023 | Outstanding Revival of a Play | The Thanksgiving Play | nominated |
-| 2023 | Distinguished Performance | D'Arcy Carden | nominated |
-| 2023 | Outstanding Debut Performance | D'Arcy Carden | won |
+| 2023 | Drama League | The Thanksgiving Play | nominated |
+| 2023 | Drama League | D'Arcy Carden | nominated |
+| 2023 | Theatre World Awards | D'Arcy Carden | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

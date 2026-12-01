@@ -586,7 +586,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11357-2009-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -601,7 +601,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rock-n-roll-bernard-b-jacobs-theatre-vault-0000010172"
   - id: "playbill-11357-2008-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -616,7 +616,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rock-n-roll-bernard-b-jacobs-theatre-vault-0000010172"
   - id: "playbill-11357-2008-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Play"
     result: "nominated"
@@ -631,7 +631,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rock-n-roll-bernard-b-jacobs-theatre-vault-0000010172"
   - id: "playbill-11357-2008-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -646,7 +646,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rock-n-roll-bernard-b-jacobs-theatre-vault-0000010172"
   - id: "playbill-11357-2008-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -898,11 +898,11 @@ Awards: 0 wins, 9 nominations.
 | 2008 | Actress (Featured Role – Play) | Sinead Cusack | nominated |
 | 2008 | Play | Rock 'n' Roll | nominated |
 | 2008 | Sound Design (Play) | Ian Dickinson | nominated |
-| 2009 | Outstanding Actor in a Play | Rufus Sewell | nominated |
-| 2008 | Outstanding Actress in a Play | Sinéad Cusack | nominated |
-| 2008 | Outstanding Play | Tom Stoppard | nominated |
-| 2008 | Distinguished Production of a Play | Rock 'n' Roll | nominated |
-| 2008 | Outstanding New Broadway Play | Rock 'n' Roll | nominated |
+| 2009 | Drama Desk Award | Rufus Sewell | nominated |
+| 2008 | Drama Desk Award | Sinéad Cusack | nominated |
+| 2008 | Drama Desk Award | Tom Stoppard | nominated |
+| 2008 | Drama League | Rock 'n' Roll | nominated |
+| 2008 | Outer Critics Circle | Rock 'n' Roll | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

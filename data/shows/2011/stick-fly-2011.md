@@ -388,7 +388,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-329988-2012-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -593,7 +593,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actress (Featured Role – Play) | Condola Rashad | nominated |
-| 2012 | Outstanding New Broadway Play | Stick Fly | nominated |
+| 2012 | Outer Critics Circle | Stick Fly | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

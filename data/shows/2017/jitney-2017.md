@@ -402,7 +402,7 @@ synopsis:
   url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
 awards:
   - id: "playbill-331693-2017-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -417,7 +417,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -432,7 +432,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Director of a Play"
     result: "won"
@@ -447,7 +447,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Music in a Play"
     result: "won"
@@ -462,7 +462,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -477,7 +477,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-outstanding-costume-design-of-a-play-00"
-    award: "Outstanding Costume Design of a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Costume Design of a Play"
     result: "nominated"
@@ -492,7 +492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -507,7 +507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2017
     category: "Special Citation"
     result: "won"
@@ -537,7 +537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-special-citation-01"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2017
     category: "Special Citation"
     result: "won"
@@ -552,7 +552,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-special-citation-02"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2017
     category: "Special Citation"
     result: "won"
@@ -567,7 +567,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-special-citation-03"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2017
     category: "Special Citation"
     result: "won"
@@ -582,7 +582,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-special-citation-04"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2017
     category: "Special Citation"
     result: "won"
@@ -597,7 +597,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-special-citation-05"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2017
     category: "Special Citation"
     result: "won"
@@ -612,7 +612,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-special-citation-06"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2017
     category: "Special Citation"
     result: "won"
@@ -627,7 +627,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-special-citation-07"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2017
     category: "Special Citation"
     result: "won"
@@ -642,7 +642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-special-citation-08"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2017
     category: "Special Citation"
     result: "won"
@@ -657,7 +657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-special-citation-09"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2017
     category: "Special Citation"
     result: "won"
@@ -672,7 +672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
   - id: "playbill-331693-2017-outstanding-revival-of-a-play-02"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -893,25 +893,25 @@ Awards: 15 wins, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2017 | Outstanding Revival of a Play | Manhattan Theatre Club | won |
-| 2017 | Outstanding Actor in a Play | John Douglas Thompson | nominated |
-| 2017 | Outstanding Director of a Play | Ruben Santiago-Hudson | won |
-| 2017 | Outstanding Music in a Play | Bill Sims, Jr. | won |
-| 2017 | Outstanding Set Design for a Play | David Gallo | nominated |
-| 2017 | Outstanding Costume Design of a Play | Toni-Leslie James | nominated |
-| 2017 | Outstanding Revival of a Play | Jitney | won |
-| 2017 | Distinguished Performance | John Douglas Thompson | nominated |
-| 2017 | Special Citation | Anthony Chisholm | won |
-| 2017 | Special Citation | André Holland | won |
-| 2017 | Special Citation | John Douglas Thompson | won |
-| 2017 | Special Citation | Ray Anthony Thomas | won |
-| 2017 | Special Citation | Keith Randolph Smith | won |
-| 2017 | Special Citation | Michael Potts | won |
-| 2017 | Special Citation | Ruben Santiago-Hudson | won |
-| 2017 | Special Citation | Brandon J. Dirden | won |
-| 2017 | Special Citation | Carra Patterson | won |
-| 2017 | Special Citation | Harvy Blanks | won |
-| 2017 | Outstanding Revival of a Play | Jitney | won |
+| 2017 | Drama Desk Award | Manhattan Theatre Club | won |
+| 2017 | Drama Desk Award | John Douglas Thompson | nominated |
+| 2017 | Drama Desk Award | Ruben Santiago-Hudson | won |
+| 2017 | Drama Desk Award | Bill Sims, Jr. | won |
+| 2017 | Drama Desk Award | David Gallo | nominated |
+| 2017 | Drama Desk Award | Toni-Leslie James | nominated |
+| 2017 | Drama League | Jitney | won |
+| 2017 | Drama League | John Douglas Thompson | nominated |
+| 2017 | New York Drama Critics' Circle | Anthony Chisholm | won |
+| 2017 | New York Drama Critics' Circle | André Holland | won |
+| 2017 | New York Drama Critics' Circle | John Douglas Thompson | won |
+| 2017 | New York Drama Critics' Circle | Ray Anthony Thomas | won |
+| 2017 | New York Drama Critics' Circle | Keith Randolph Smith | won |
+| 2017 | New York Drama Critics' Circle | Michael Potts | won |
+| 2017 | New York Drama Critics' Circle | Ruben Santiago-Hudson | won |
+| 2017 | New York Drama Critics' Circle | Brandon J. Dirden | won |
+| 2017 | New York Drama Critics' Circle | Carra Patterson | won |
+| 2017 | New York Drama Critics' Circle | Harvy Blanks | won |
+| 2017 | Outer Critics Circle | Jitney | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

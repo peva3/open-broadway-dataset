@@ -788,7 +788,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-7112-1975-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -803,7 +803,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
   - id: "playbill-7112-1975-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -818,7 +818,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
   - id: "playbill-7112-1975-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -833,7 +833,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
   - id: "playbill-7112-1975-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Special Award"
     result: "won"
@@ -848,7 +848,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
   - id: "playbill-7112-1975-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Outstanding Performance"
     result: "won"
@@ -863,7 +863,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
   - id: "playbill-7112-1975-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Outstanding Performance"
     result: "won"
@@ -878,7 +878,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
   - id: "playbill-7112-1975-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1975
     category: "Theatre World Award"
     result: "won"
@@ -893,7 +893,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
   - id: "playbill-7112-1975-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1975
     category: "Theatre World Award"
     result: "won"
@@ -1174,14 +1174,14 @@ Awards: 9 wins, 5 nominations.
 | 1975 | Choreographer | Robert Tucker | nominated |
 | 1975 | Musical | Shenandoah | nominated |
 | 1975 | Original Musical Score | Shenandoah | nominated |
-| 1975 | Outstanding Featured Actress in a Musical | Penelope Milford | nominated |
-| 1975 | Outstanding Featured Actress in a Musical | Donna Theodore | won |
-| 1975 | Outstanding Actor in a Musical | John Cullum | won |
-| 1975 | Special Award | Chip Ford | won |
-| 1975 | Outstanding Performance | Chip Ford | won |
-| 1975 | Outstanding Performance | John Cullum | won |
-| 1975 | Theatre World Award | Shenandoah | won |
-| 1975 | Theatre World Award | Donna Theodore | won |
+| 1975 | Drama Desk Award | Penelope Milford | nominated |
+| 1975 | Drama Desk Award | Donna Theodore | won |
+| 1975 | Drama Desk Award | John Cullum | won |
+| 1975 | Outer Critics Circle | Chip Ford | won |
+| 1975 | Outer Critics Circle | Chip Ford | won |
+| 1975 | Outer Critics Circle | John Cullum | won |
+| 1975 | Theatre World Awards | Shenandoah | won |
+| 1975 | Theatre World Awards | Donna Theodore | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

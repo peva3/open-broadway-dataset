@@ -7535,7 +7535,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-6031-1987-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -7550,7 +7550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Music"
     result: "won"
@@ -7565,7 +7565,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Orchestrations"
     result: "won"
@@ -7580,7 +7580,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Set Design"
     result: "won"
@@ -7595,7 +7595,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Musical"
     result: "won"
@@ -7610,7 +7610,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -7625,7 +7625,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Drama Desk Award"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -7640,7 +7640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Drama Desk Award"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -7655,7 +7655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -7670,7 +7670,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -7685,7 +7685,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1987
     category: "Best Musical"
     result: "won"
@@ -7700,7 +7700,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1987
     category: "Best Musical"
     result: "won"
@@ -7715,7 +7715,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1987
     category: "Best Musical"
     result: "won"
@@ -7730,7 +7730,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1987
     category: "Outstanding Director"
     result: "won"
@@ -7745,7 +7745,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-director-01"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1987
     category: "Outstanding Director"
     result: "won"
@@ -7760,7 +7760,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1987
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -7775,7 +7775,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1987
     category: "Outstanding Debut Performance"
     result: "won"
@@ -7790,7 +7790,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-debut-performance-01"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1987
     category: "Outstanding Debut Performance"
     result: "won"
@@ -7805,7 +7805,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1987
     category: "Outstanding Set Design"
     result: "won"
@@ -7820,7 +7820,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -7835,7 +7835,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-theatre-world-award-03"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -7850,7 +7850,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
   - id: "playbill-6031-1987-theatre-world-award-04"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -8648,28 +8648,28 @@ Awards: 27 wins, 7 nominations.
 | 1987 | Musical | Les Misérables | won |
 | 1987 | Original Musical Score | Les Misérables | won |
 | 1987 | Scenic Designer | John Napier | won |
-| 1987 | Outstanding Lighting Design | David Hersey | nominated |
-| 1987 | Outstanding Music | Claude-Michel Schönberg | won |
-| 1987 | Outstanding Orchestrations | John Cameron | won |
-| 1987 | Outstanding Set Design | John Napier | won |
-| 1987 | Outstanding Musical | Les Misérables | won |
-| 1987 | Outstanding Actor in a Musical | Colm Wilkinson | nominated |
-| 1987 | Theatre World Award | Michael Maguire | won |
-| 1987 | Theatre World Award | Frances Ruffelle | won |
-| 1987 | Outstanding Featured Actor in a Musical | Michael Maguire | won |
-| 1987 | Outstanding Featured Actress in a Musical | Judy Kuhn | nominated |
-| 1987 | Best Musical | Alain Boublil | won |
-| 1987 | Best Musical | Herbert Kretzmer | won |
-| 1987 | Best Musical | Claude-Michel Schönberg | won |
-| 1987 | Outstanding Director | John Caird | won |
-| 1987 | Outstanding Director | Trevor Nunn | won |
-| 1987 | Outstanding New Broadway Musical | Les Misérables | won |
-| 1987 | Outstanding Debut Performance | Frances Ruffelle | won |
-| 1987 | Outstanding Debut Performance | Colm Wilkinson | won |
-| 1987 | Outstanding Set Design | John Napier | won |
-| 1987 | Theatre World Award | Frances Ruffelle | won |
-| 1987 | Theatre World Award | Michael Maguire | won |
-| 1987 | Theatre World Award | Colm Wilkinson | won |
+| 1987 | Drama Desk Award | David Hersey | nominated |
+| 1987 | Drama Desk Award | Claude-Michel Schönberg | won |
+| 1987 | Drama Desk Award | John Cameron | won |
+| 1987 | Drama Desk Award | John Napier | won |
+| 1987 | Drama Desk Award | Les Misérables | won |
+| 1987 | Drama Desk Award | Colm Wilkinson | nominated |
+| 1987 | Drama Desk Award | Michael Maguire | won |
+| 1987 | Drama Desk Award | Frances Ruffelle | won |
+| 1987 | Drama Desk Award | Michael Maguire | won |
+| 1987 | Drama Desk Award | Judy Kuhn | nominated |
+| 1987 | New York Drama Critics' Circle | Alain Boublil | won |
+| 1987 | New York Drama Critics' Circle | Herbert Kretzmer | won |
+| 1987 | New York Drama Critics' Circle | Claude-Michel Schönberg | won |
+| 1987 | Outer Critics Circle | John Caird | won |
+| 1987 | Outer Critics Circle | Trevor Nunn | won |
+| 1987 | Outer Critics Circle | Les Misérables | won |
+| 1987 | Outer Critics Circle | Frances Ruffelle | won |
+| 1987 | Outer Critics Circle | Colm Wilkinson | won |
+| 1987 | Outer Critics Circle | John Napier | won |
+| 1987 | Theatre World Awards | Frances Ruffelle | won |
+| 1987 | Theatre World Awards | Michael Maguire | won |
+| 1987 | Theatre World Awards | Colm Wilkinson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

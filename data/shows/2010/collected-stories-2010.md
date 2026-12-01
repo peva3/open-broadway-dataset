@@ -336,7 +336,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324660-2010-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -555,7 +555,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actress (Play) | Linda Lavin | nominated |
-| 2010 | Distinguished Revival of a Play | Collected Stories | nominated |
+| 2010 | Drama League | Collected Stories | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

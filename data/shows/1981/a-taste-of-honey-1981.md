@@ -205,7 +205,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-311817-1981-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -220,7 +220,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-taste-of-honey-century-theatre-vault-0000013072"
   - id: "playbill-311817-1982-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1982
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -235,7 +235,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-taste-of-honey-century-theatre-vault-0000013072"
   - id: "playbill-311817-1981-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1981
     category: "Theatre World Award"
     result: "won"
@@ -410,9 +410,9 @@ Awards: 2 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1982 | Actress (Play) | Amanda Plummer | nominated |
 | 1982 | Revival | A Taste of Honey | nominated |
-| 1981 | Outstanding Actress in a Play | Amanda Plummer | nominated |
-| 1982 | Outstanding Actress in a Play | Amanda Plummer | won |
-| 1981 | Theatre World Award | Amanda Plummer | won |
+| 1981 | Drama Desk Award | Amanda Plummer | nominated |
+| 1982 | Outer Critics Circle | Amanda Plummer | won |
+| 1981 | Theatre World Awards | Amanda Plummer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

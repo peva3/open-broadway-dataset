@@ -396,7 +396,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311682-2003-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 2003
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -603,7 +603,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2003 | Unique Theatrical Experience | Russell Simmons Def Poetry Jam | nominated |
+| 2003 | Drama Desk Award | Russell Simmons Def Poetry Jam | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1002,7 +1002,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-324661-2011-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1017,7 +1017,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "won"
@@ -1032,7 +1032,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1047,7 +1047,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1062,7 +1062,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-female-dancer-in-a-broadway-show-01"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1077,7 +1077,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-female-dancer-in-a-broadway-show-02"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1092,7 +1092,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1107,7 +1107,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1122,7 +1122,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1137,7 +1137,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Music"
     result: "nominated"
@@ -1152,7 +1152,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1167,7 +1167,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1182,7 +1182,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1197,7 +1197,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1212,7 +1212,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1227,7 +1227,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1242,7 +1242,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding New Score"
     result: "nominated"
@@ -1257,7 +1257,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
   - id: "playbill-324661-2011-outstanding-actor-in-a-musical-02"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1578,24 +1578,24 @@ Awards: 3 wins, 19 nominations.
 | 2011 | Musical | Catch Me If You Can | nominated |
 | 2011 | Orchestrations | Marc Shaiman & Larry Blank | nominated |
 | 2011 | Sound Design (Musical) | Steve Canyon Kennedy | nominated |
-| 2011 | Outstanding Choreographer in a Broadway Show | Jerry Mitchell | nominated |
-| 2011 | Outstanding Male Dancer in a Broadway Show | Norbert Leo Butz | won |
-| 2011 | Outstanding Male Dancer in a Broadway Show | Aaron Tveit | nominated |
-| 2011 | Outstanding Female Dancer in a Broadway Show | Rachel de Benedet | nominated |
-| 2011 | Outstanding Female Dancer in a Broadway Show | Jennifer Frankel | nominated |
-| 2011 | Outstanding Female Dancer in a Broadway Show | Angie Schworer | nominated |
-| 2011 | Outstanding Actor in a Musical | Norbert Leo Butz | won |
-| 2011 | Outstanding Featured Actor in a Musical | Tom Wopat | nominated |
-| 2011 | Outstanding Featured Actress in a Musical | Kerry Butler | nominated |
-| 2011 | Outstanding Music | Marc Shaiman | nominated |
-| 2011 | Outstanding Lyrics | Scott Wittman | nominated |
-| 2011 | Outstanding Lyrics | Marc Shaiman | nominated |
-| 2011 | Outstanding Orchestrations | Marc Shaiman | nominated |
-| 2011 | Outstanding Orchestrations | Larry Blank | nominated |
-| 2011 | Distinguished Production of a Musical | Catch Me If You Can | nominated |
-| 2011 | Outstanding Actor in a Musical | Aaron Tveit | nominated |
-| 2011 | Outstanding New Score | Catch Me If You Can | nominated |
-| 2011 | Outstanding Actor in a Musical | Norbert Leo Butz | nominated |
+| 2011 | Astaire Awards | Jerry Mitchell | nominated |
+| 2011 | Astaire Awards | Norbert Leo Butz | won |
+| 2011 | Astaire Awards | Aaron Tveit | nominated |
+| 2011 | Astaire Awards | Rachel de Benedet | nominated |
+| 2011 | Astaire Awards | Jennifer Frankel | nominated |
+| 2011 | Astaire Awards | Angie Schworer | nominated |
+| 2011 | Drama Desk Award | Norbert Leo Butz | won |
+| 2011 | Drama Desk Award | Tom Wopat | nominated |
+| 2011 | Drama Desk Award | Kerry Butler | nominated |
+| 2011 | Drama Desk Award | Marc Shaiman | nominated |
+| 2011 | Drama Desk Award | Scott Wittman | nominated |
+| 2011 | Drama Desk Award | Marc Shaiman | nominated |
+| 2011 | Drama Desk Award | Marc Shaiman | nominated |
+| 2011 | Drama Desk Award | Larry Blank | nominated |
+| 2011 | Drama League | Catch Me If You Can | nominated |
+| 2011 | Outer Critics Circle | Aaron Tveit | nominated |
+| 2011 | Outer Critics Circle | Catch Me If You Can | nominated |
+| 2011 | Outer Critics Circle | Norbert Leo Butz | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

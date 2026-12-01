@@ -404,7 +404,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-323906-1988-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -419,7 +419,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/breaking-the-code-neil-simon-theatre-vault-0000000866"
   - id: "playbill-323906-1988-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -625,8 +625,8 @@ Awards: 0 wins, 5 nominations.
 | 1988 | Actor (Play) | Derek Jacobi | nominated |
 | 1988 | Actor (Featured Role – Play) | Michael Gough | nominated |
 | 1988 | Director (Play) | Clifford Williams | nominated |
-| 1988 | Outstanding Featured Actor in a Play | Michael Gough | nominated |
-| 1988 | Outstanding Actor in a Play | Derek Jacobi | nominated |
+| 1988 | Drama Desk Award | Michael Gough | nominated |
+| 1988 | Drama Desk Award | Derek Jacobi | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

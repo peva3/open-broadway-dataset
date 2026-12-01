@@ -1180,7 +1180,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11348-2009-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -1195,7 +1195,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
   - id: "playbill-11348-2009-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -1210,7 +1210,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
   - id: "playbill-11348-2008-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -1225,7 +1225,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
   - id: "playbill-11348-2008-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -1240,7 +1240,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
   - id: "playbill-11348-2008-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Play"
     result: "won"
@@ -1255,7 +1255,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
   - id: "playbill-11348-2008-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1270,7 +1270,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
   - id: "playbill-11348-2008-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Drama League"
     year: 2008
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -1285,7 +1285,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
   - id: "playbill-11348-2008-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Production of a Play"
     result: "won"
@@ -1300,7 +1300,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
   - id: "playbill-11348-2008-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2008
     category: "Best Play"
     result: "won"
@@ -1315,7 +1315,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
   - id: "playbill-11348-2008-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Director of a Play"
     result: "won"
@@ -1330,7 +1330,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
   - id: "playbill-11348-2008-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -1345,7 +1345,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
   - id: "playbill-11348-2008-outstanding-new-broadway-play-01"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -1360,7 +1360,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
   - id: "playbill-11348-2008-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2008
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1644,19 +1644,19 @@ Awards: 15 wins, 7 nominations.
 | 2008 | Lighting Design (Play) | Ann G. Wrightson | nominated |
 | 2008 | Play | August: Osage County | won |
 | 2008 | Scenic Design (Play) | Todd Rosenthal | won |
-| 2009 | Outstanding Actress in a Play | Deanna Dunagan | won |
-| 2009 | Outstanding Actress in a Play | Amy Morton | nominated |
-| 2008 | Outstanding Featured Actress in a Play | Rondi Reed | nominated |
-| 2008 | Outstanding Featured Actor in a Play | Jeff Perry | nominated |
-| 2008 | Outstanding Play | Tracy Letts | won |
-| 2008 | Outstanding Director of a Play | Anna D. Shapiro | won |
-| 2008 | Outstanding New Broadway Play | August: Osage County | won |
-| 2008 | Distinguished Production of a Play | August: Osage County | won |
-| 2008 | Best Play | Tracy Letts | won |
-| 2008 | Outstanding Director of a Play | Anna D. Shapiro | won |
-| 2008 | Outstanding Actress in a Play | Deanna Dunagan | won |
-| 2008 | Outstanding New Broadway Play | August: Osage County | won |
-| 2008 | Pulitzer Prize for Drama | Tracy Letts | won |
+| 2009 | Drama Desk Award | Deanna Dunagan | won |
+| 2009 | Drama Desk Award | Amy Morton | nominated |
+| 2008 | Drama Desk Award | Rondi Reed | nominated |
+| 2008 | Drama Desk Award | Jeff Perry | nominated |
+| 2008 | Drama Desk Award | Tracy Letts | won |
+| 2008 | Drama Desk Award | Anna D. Shapiro | won |
+| 2008 | Drama League | August: Osage County | won |
+| 2008 | Drama League | August: Osage County | won |
+| 2008 | New York Drama Critics' Circle | Tracy Letts | won |
+| 2008 | Outer Critics Circle | Anna D. Shapiro | won |
+| 2008 | Outer Critics Circle | Deanna Dunagan | won |
+| 2008 | Outer Critics Circle | August: Osage County | won |
+| 2008 | Pulitzer Prize | Tracy Letts | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

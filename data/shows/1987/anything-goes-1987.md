@@ -1471,7 +1471,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-3240-1988-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1486,7 +1486,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1501,7 +1501,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1516,7 +1516,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1531,7 +1531,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Choreography"
     result: "won"
@@ -1546,7 +1546,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Revival"
     result: "won"
@@ -1561,7 +1561,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1576,7 +1576,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1591,7 +1591,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1606,7 +1606,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1621,7 +1621,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1636,7 +1636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1988
     category: "Outstanding Director"
     result: "won"
@@ -1651,7 +1651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-outstanding-revival-01"
-    award: "Outstanding Revival"
+    award: "Outer Critics Circle"
     year: 1988
     category: "Outstanding Revival"
     result: "won"
@@ -1666,7 +1666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
   - id: "playbill-3240-1988-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1988
     category: "Theatre World Award"
     result: "won"
@@ -1980,20 +1980,20 @@ Awards: 9 wins, 15 nominations.
 | 1988 | Lighting Designer | Paul Gallo | nominated |
 | 1988 | Revival | Anything Goes | won |
 | 1988 | Scenic Designer | Tony Walton | nominated |
-| 1988 | Outstanding Costume Design | Tony Walton | nominated |
-| 1988 | Outstanding Set Design | Tony Walton | nominated |
-| 1988 | Outstanding Orchestrations | Michael Gibson | nominated |
-| 1988 | Outstanding Lighting Design | Paul Gallo | nominated |
-| 1988 | Outstanding Choreography | Michael Smuin | won |
-| 1988 | Outstanding Revival | Anything Goes | won |
-| 1988 | Outstanding Actor in a Musical | Howard McGillin | nominated |
-| 1988 | Outstanding Actress in a Musical | Patti LuPone | won |
-| 1988 | Outstanding Featured Actor in a Musical | Bill McCutcheon | nominated |
-| 1988 | Outstanding Featured Actor in a Musical | Anthony Heald | nominated |
-| 1988 | Outstanding Director of a Musical | Jerry Zaks | nominated |
-| 1988 | Outstanding Director | Jerry Zaks | won |
-| 1988 | Outstanding Revival | Anything Goes | won |
-| 1988 | Theatre World Award | Linda Hart | won |
+| 1988 | Drama Desk Award | Tony Walton | nominated |
+| 1988 | Drama Desk Award | Tony Walton | nominated |
+| 1988 | Drama Desk Award | Michael Gibson | nominated |
+| 1988 | Drama Desk Award | Paul Gallo | nominated |
+| 1988 | Drama Desk Award | Michael Smuin | won |
+| 1988 | Drama Desk Award | Anything Goes | won |
+| 1988 | Drama Desk Award | Howard McGillin | nominated |
+| 1988 | Drama Desk Award | Patti LuPone | won |
+| 1988 | Drama Desk Award | Bill McCutcheon | nominated |
+| 1988 | Drama Desk Award | Anthony Heald | nominated |
+| 1988 | Drama Desk Award | Jerry Zaks | nominated |
+| 1988 | Outer Critics Circle | Jerry Zaks | won |
+| 1988 | Outer Critics Circle | Anything Goes | won |
+| 1988 | Theatre World Awards | Linda Hart | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

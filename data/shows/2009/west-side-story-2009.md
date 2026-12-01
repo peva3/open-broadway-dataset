@@ -1854,7 +1854,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-7795-2009-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1869,7 +1869,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-story-palace-theatre-vault-0000009137"
   - id: "playbill-7795-2009-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1884,7 +1884,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-story-palace-theatre-vault-0000009137"
   - id: "playbill-7795-2009-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1899,7 +1899,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-story-palace-theatre-vault-0000009137"
   - id: "playbill-7795-2009-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1914,7 +1914,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-story-palace-theatre-vault-0000009137"
   - id: "playbill-7795-2009-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1929,7 +1929,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-story-palace-theatre-vault-0000009137"
   - id: "playbill-7795-2009-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1944,7 +1944,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-story-palace-theatre-vault-0000009137"
   - id: "playbill-7795-2009-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1959,7 +1959,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-story-palace-theatre-vault-0000009137"
   - id: "playbill-7795-2009-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1974,7 +1974,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-story-palace-theatre-vault-0000009137"
   - id: "playbill-7795-2009-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2009
     category: "Theatre World Award"
     result: "won"
@@ -2405,15 +2405,15 @@ Awards: 3 wins, 10 nominations.
 | 2009 | Actress (Featured Role – Musical) | Karen Olivo | won |
 | 2009 | Lighting Design (Musical) | Howell Binkley | nominated |
 | 2009 | Revival (Musical) | West Side Story | nominated |
-| 2009 | Outstanding Featured Actress in a Musical | KO | nominated |
-| 2009 | Outstanding Revival of a Musical | West Side Story | nominated |
-| 2009 | Distinguished Revival of a Musical | West Side Story | nominated |
-| 2009 | Outstanding Actress in a Musical | Josefina Scaglione | won |
-| 2009 | Outstanding Actor in a Musical | Matt Cavenaugh | nominated |
-| 2009 | Outstanding Revival of a Musical | West Side Story | nominated |
-| 2009 | Outstanding Featured Actress in a Musical | KO | nominated |
-| 2009 | Outstanding Director of a Musical | Arthur Laurents | nominated |
-| 2009 | Theatre World Award | Josefina Scaglione | won |
+| 2009 | Drama Desk Award | KO | nominated |
+| 2009 | Drama Desk Award | West Side Story | nominated |
+| 2009 | Drama League | West Side Story | nominated |
+| 2009 | Outer Critics Circle | Josefina Scaglione | won |
+| 2009 | Outer Critics Circle | Matt Cavenaugh | nominated |
+| 2009 | Outer Critics Circle | West Side Story | nominated |
+| 2009 | Outer Critics Circle | KO | nominated |
+| 2009 | Outer Critics Circle | Arthur Laurents | nominated |
+| 2009 | Theatre World Awards | Josefina Scaglione | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

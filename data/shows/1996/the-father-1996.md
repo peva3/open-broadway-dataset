@@ -331,7 +331,7 @@ synopsis:
   url: "https://playbill.com/production/the-father-criterion-center-stage-right-vault-0000003813"
 awards:
   - id: "playbill-324434-1996-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1996
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -536,7 +536,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1996 | Outstanding Actor in a Play | Frank Langella | won |
+| 1996 | Drama Desk Award | Frank Langella | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

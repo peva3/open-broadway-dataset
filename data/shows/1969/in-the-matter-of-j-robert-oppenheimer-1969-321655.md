@@ -455,7 +455,7 @@ synopsis:
   url: "https://playbill.com/production/in-the-matter-of-j-robert-oppenheimer-vivian-beaumont-theater-vault-0000011295"
 awards:
   - id: "playbill-321655-1969-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -470,7 +470,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/in-the-matter-of-j-robert-oppenheimer-vivian-beaumont-theater-vault-0000011295"
   - id: "playbill-321655-1969-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Director"
     result: "won"
@@ -663,8 +663,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1969 | Outstanding Performance | Joseph Wiseman | won |
-| 1969 | Outstanding Director | Gordon Davidson | won |
+| 1969 | Drama Desk Award | Joseph Wiseman | won |
+| 1969 | Drama Desk Award | Gordon Davidson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

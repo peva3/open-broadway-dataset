@@ -1879,7 +1879,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331483-2017-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1894,7 +1894,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1909,7 +1909,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1924,7 +1924,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1939,7 +1939,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Music"
     result: "nominated"
@@ -1954,7 +1954,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Music"
     result: "nominated"
@@ -1969,7 +1969,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -1984,7 +1984,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1999,7 +1999,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -2014,7 +2014,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -2029,7 +2029,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2044,7 +2044,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2059,7 +2059,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -2074,7 +2074,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Musical"
     result: "won"
@@ -2089,7 +2089,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-musical-01"
-    award: "Outstanding Musical"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Musical"
     result: "nominated"
@@ -2104,7 +2104,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -2119,7 +2119,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -2134,7 +2134,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Sound Design"
     result: "won"
@@ -2149,7 +2149,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -2164,7 +2164,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -2179,7 +2179,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Score"
     result: "nominated"
@@ -2194,7 +2194,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Score"
     result: "nominated"
@@ -2209,7 +2209,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-book-of-a-musical-02"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -2224,7 +2224,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
   - id: "playbill-331483-2017-outstanding-book-of-a-musical-03"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -2506,30 +2506,30 @@ Awards: 11 wins, 20 nominations.
 | 2017 | Lighting Design (Musical) | Howell Binkley | nominated |
 | 2017 | Musical | Come From Away | nominated |
 | 2017 | Original Musical Score | Come From Away | nominated |
-| 2017 | Outstanding Ensemble in a Broadway Show | Petrina Bromley | nominated |
-| 2017 | Outstanding Choreography in a Broadway Show | Kelly Devine | nominated |
-| 2017 | Outstanding Book of a Musical | David Hein | won |
-| 2017 | Outstanding Book of a Musical | Irene Sankoff | won |
-| 2017 | Outstanding Music | David Hein | nominated |
-| 2017 | Outstanding Music | Irene Sankoff | nominated |
-| 2017 | Outstanding Costume Design of a Musical | Toni-Leslie James | nominated |
-| 2017 | Outstanding Orchestrations | August Eriksmoen | nominated |
-| 2017 | Outstanding Lyrics | David Hein | nominated |
-| 2017 | Outstanding Lyrics | Irene Sankoff | nominated |
-| 2017 | Outstanding Choreography | Kelly Devine | nominated |
-| 2017 | Outstanding Director of a Musical | Christopher Ashley | nominated |
-| 2017 | Outstanding Featured Actress in a Musical | Jenn Colella | won |
-| 2017 | Outstanding Musical | Junkyard Dog Productions | won |
-| 2017 | Outstanding Musical | Come From Away | nominated |
-| 2017 | Outstanding New Broadway Musical | Come From Away | won |
-| 2017 | Outstanding Featured Actress in a Musical | Jenn Colella | won |
-| 2017 | Outstanding Sound Design | Gareth Owen | won |
-| 2017 | Outstanding Choreographer | Kelly Devine | nominated |
-| 2017 | Outstanding Director of a Musical | Christopher Ashley | won |
-| 2017 | Outstanding New Score | David Hein | nominated |
-| 2017 | Outstanding New Score | Irene Sankoff | nominated |
-| 2017 | Outstanding Book of a Musical | David Hein | won |
-| 2017 | Outstanding Book of a Musical | Irene Sankoff | won |
+| 2017 | Chita Rivera Awards | Petrina Bromley | nominated |
+| 2017 | Chita Rivera Awards | Kelly Devine | nominated |
+| 2017 | Drama Desk Award | David Hein | won |
+| 2017 | Drama Desk Award | Irene Sankoff | won |
+| 2017 | Drama Desk Award | David Hein | nominated |
+| 2017 | Drama Desk Award | Irene Sankoff | nominated |
+| 2017 | Drama Desk Award | Toni-Leslie James | nominated |
+| 2017 | Drama Desk Award | August Eriksmoen | nominated |
+| 2017 | Drama Desk Award | David Hein | nominated |
+| 2017 | Drama Desk Award | Irene Sankoff | nominated |
+| 2017 | Drama Desk Award | Kelly Devine | nominated |
+| 2017 | Drama Desk Award | Christopher Ashley | nominated |
+| 2017 | Drama Desk Award | Jenn Colella | won |
+| 2017 | Drama Desk Award | Junkyard Dog Productions | won |
+| 2017 | Drama League | Come From Away | nominated |
+| 2017 | Outer Critics Circle | Come From Away | won |
+| 2017 | Outer Critics Circle | Jenn Colella | won |
+| 2017 | Outer Critics Circle | Gareth Owen | won |
+| 2017 | Outer Critics Circle | Kelly Devine | nominated |
+| 2017 | Outer Critics Circle | Christopher Ashley | won |
+| 2017 | Outer Critics Circle | David Hein | nominated |
+| 2017 | Outer Critics Circle | Irene Sankoff | nominated |
+| 2017 | Outer Critics Circle | David Hein | won |
+| 2017 | Outer Critics Circle | Irene Sankoff | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

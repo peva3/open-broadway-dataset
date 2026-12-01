@@ -737,7 +737,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
   - id: "playbill-8004-1969-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Set Design"
     result: "won"
@@ -752,7 +752,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/zorba-imperial-theatre-vault-0000006050"
   - id: "playbill-8004-1969-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Lyrics"
     result: "won"
@@ -767,7 +767,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/zorba-imperial-theatre-vault-0000006050"
   - id: "playbill-8004-1969-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Costume Design"
     result: "won"
@@ -782,7 +782,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/zorba-imperial-theatre-vault-0000006050"
   - id: "playbill-8004-1969-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -1048,10 +1048,10 @@ Awards: 5 wins, 7 nominations.
 | 1969 | Director (Musical) | Harold Prince | nominated |
 | 1969 | Musical | Zorba | nominated |
 | 1969 | Scenic Designer | Boris Aronson | won |
-| 1969 | Outstanding Set Design | Boris Aronson | won |
-| 1969 | Outstanding Lyrics | Fred Ebb | won |
-| 1969 | Outstanding Costume Design | Patricia Zipprodt | won |
-| 1969 | Outstanding Performance | Lorraine Serabian | won |
+| 1969 | Drama Desk Award | Boris Aronson | won |
+| 1969 | Drama Desk Award | Fred Ebb | won |
+| 1969 | Drama Desk Award | Patricia Zipprodt | won |
+| 1969 | Outer Critics Circle | Lorraine Serabian | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

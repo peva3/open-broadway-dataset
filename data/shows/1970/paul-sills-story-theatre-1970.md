@@ -355,7 +355,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
   - id: "playbill-8317-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -370,7 +370,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paul-sills-story-theatre-ambassador-theatre-vault-0000001007"
   - id: "playbill-8317-1971-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Director"
     result: "won"
@@ -385,7 +385,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/paul-sills-story-theatre-ambassador-theatre-vault-0000001007"
   - id: "playbill-8317-1971-special-achievement-award-00"
-    award: "Special Achievement Award"
+    award: "Outer Critics Circle"
     year: 1971
     category: "Special Achievement Award"
     result: "won"
@@ -588,9 +588,9 @@ Awards: 5 wins, 2 nominations.
 | 1971 | Lighting Designer | R.H. Poindexter | won |
 | 1971 | Play | Story Theatre | nominated |
 | 1971 | Producer (Play) | Zev Bufman | nominated |
-| 1971 | Outstanding Performance | Paul Sand | won |
-| 1971 | Outstanding Director | Paul Sills | won |
-| 1971 | Special Achievement Award | Paul Sills' Story Theatre | won |
+| 1971 | Drama Desk Award | Paul Sand | won |
+| 1971 | Drama Desk Award | Paul Sills | won |
+| 1971 | Outer Critics Circle | Paul Sills' Story Theatre | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

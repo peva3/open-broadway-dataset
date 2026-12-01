@@ -311,7 +311,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-321739-1973-most-promising-playwright-00"
-    award: "Most Promising Playwright"
+    award: "Drama Desk Award"
     year: 1973
     category: "Most Promising Playwright"
     result: "won"
@@ -496,7 +496,7 @@ Awards: 2 wins, 2 nominations.
 | 1974 | Actor (Featured Role – Play) | Douglas Turner Ward | nominated |
 | 1974 | Actress (Featured Role – Play) | Roxie Roker | nominated |
 | 1974 | Play | The River Niger | won |
-| 1973 | Most Promising Playwright | Joseph A. Walker | won |
+| 1973 | Drama Desk Award | Joseph A. Walker | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

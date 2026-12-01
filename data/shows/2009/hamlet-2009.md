@@ -491,7 +491,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324665-2010-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -506,7 +506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamlet-broadhurst-theatre-vault-0000001987"
   - id: "playbill-324665-2010-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -521,7 +521,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamlet-broadhurst-theatre-vault-0000001987"
   - id: "playbill-324665-2010-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -536,7 +536,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamlet-broadhurst-theatre-vault-0000001987"
   - id: "playbill-324665-2010-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -551,7 +551,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hamlet-broadhurst-theatre-vault-0000001987"
   - id: "playbill-324665-2010-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -785,11 +785,11 @@ Awards: 0 wins, 7 nominations.
 | --- | --- | --- | --- |
 | 2010 | Actor (Play) | Jude Law | nominated |
 | 2010 | Lighting Design (Play) | Neil Austin | nominated |
-| 2010 | Outstanding Lighting Design | Neil Austin | nominated |
-| 2010 | Outstanding Director of a Play | Michael Grandage | nominated |
-| 2010 | Outstanding Actor in a Play | Jude Law | nominated |
-| 2010 | Outstanding Revival of a Play | Hamlet | nominated |
-| 2010 | Outstanding Actor in a Play | Jude Law | nominated |
+| 2010 | Drama Desk Award | Neil Austin | nominated |
+| 2010 | Drama Desk Award | Michael Grandage | nominated |
+| 2010 | Drama Desk Award | Jude Law | nominated |
+| 2010 | Drama Desk Award | Hamlet | nominated |
+| 2010 | Outer Critics Circle | Jude Law | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

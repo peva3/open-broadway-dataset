@@ -555,7 +555,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-330031-2012-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Lighting Design"
     result: "won"
@@ -570,7 +570,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
   - id: "playbill-330031-2012-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -585,7 +585,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
   - id: "playbill-330031-2012-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Director of a Play"
     result: "won"
@@ -600,7 +600,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
   - id: "playbill-330031-2012-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -615,7 +615,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
   - id: "playbill-330031-2012-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -630,7 +630,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
   - id: "playbill-330031-2012-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Revival of a Play"
     result: "won"
@@ -645,7 +645,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
   - id: "playbill-330031-2012-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -660,7 +660,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
   - id: "playbill-330031-2012-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -675,7 +675,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
   - id: "playbill-330031-2012-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -690,7 +690,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
   - id: "playbill-330031-2012-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -705,7 +705,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
   - id: "playbill-330031-2012-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -720,7 +720,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
   - id: "playbill-330031-2012-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2012
     category: "Theatre World Award"
     result: "won"
@@ -940,18 +940,18 @@ Awards: 8 wins, 11 nominations.
 | 2012 | Lighting Design (Play) | Brian MacDevitt | nominated |
 | 2012 | Revival (Play) | Arthur Miller's Death of a Salesman | won |
 | 2012 | Sound Design (Play) | Scott Lehrer | nominated |
-| 2012 | Outstanding Lighting Design | Brian MacDevitt | won |
-| 2012 | Outstanding Featured Actor in a Play | Bill Camp | nominated |
-| 2012 | Outstanding Director of a Play | Mike Nichols | won |
-| 2012 | Outstanding Revival of a Play | Death of a Salesman | won |
-| 2012 | Outstanding Actor in a Play | Philip Seymour Hoffman | nominated |
-| 2012 | Distinguished Revival of a Play | Death of a Salesman | won |
-| 2012 | Outstanding Actor in a Play | Philip Seymour Hoffman | nominated |
-| 2012 | Outstanding Revival of a Play | Death of a Salesman | won |
-| 2012 | Outstanding Director of a Play | Mike Nichols | nominated |
-| 2012 | Outstanding Lighting Design | Brian MacDevitt | nominated |
-| 2012 | Outstanding Featured Actor in a Play | Andrew Garfield | nominated |
-| 2012 | Theatre World Award | Finn Wittrock | won |
+| 2012 | Drama Desk Award | Brian MacDevitt | won |
+| 2012 | Drama Desk Award | Bill Camp | nominated |
+| 2012 | Drama Desk Award | Mike Nichols | won |
+| 2012 | Drama Desk Award | Death of a Salesman | won |
+| 2012 | Drama Desk Award | Philip Seymour Hoffman | nominated |
+| 2012 | Drama League | Death of a Salesman | won |
+| 2012 | Outer Critics Circle | Philip Seymour Hoffman | nominated |
+| 2012 | Outer Critics Circle | Death of a Salesman | won |
+| 2012 | Outer Critics Circle | Mike Nichols | nominated |
+| 2012 | Outer Critics Circle | Brian MacDevitt | nominated |
+| 2012 | Outer Critics Circle | Andrew Garfield | nominated |
+| 2012 | Theatre World Awards | Finn Wittrock | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

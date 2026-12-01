@@ -602,7 +602,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
   - id: "playbill-323647-1986-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Director of a Play"
     result: "won"
@@ -617,7 +617,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-house-of-blue-leaves-vivian-beaumont-theatre-vault-0000011257"
   - id: "playbill-323647-1986-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Revival"
     result: "won"
@@ -632,7 +632,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-house-of-blue-leaves-vivian-beaumont-theatre-vault-0000011257"
   - id: "playbill-323647-1986-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Set Design"
     result: "won"
@@ -647,7 +647,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-house-of-blue-leaves-vivian-beaumont-theatre-vault-0000011257"
   - id: "playbill-323647-1986-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -662,7 +662,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-house-of-blue-leaves-vivian-beaumont-theatre-vault-0000011257"
   - id: "playbill-323647-1986-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -677,7 +677,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-house-of-blue-leaves-vivian-beaumont-theatre-vault-0000011257"
   - id: "playbill-323647-1986-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -692,7 +692,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-house-of-blue-leaves-vivian-beaumont-theatre-vault-0000011257"
   - id: "playbill-323647-1986-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1986
     category: "Theatre World Award"
     result: "won"
@@ -921,13 +921,13 @@ Awards: 8 wins, 7 nominations.
 | 1986 | Lighting Designer | Paul Gallo | nominated |
 | 1986 | Play | The House of Blue Leaves | nominated |
 | 1986 | Scenic Designer | Tony Walton | won |
-| 1986 | Outstanding Director of a Play | Jerry Zaks | won |
-| 1986 | Outstanding Revival | The House of Blue Leaves | won |
-| 1986 | Outstanding Set Design | Tony Walton | won |
-| 1986 | Outstanding Actress in a Play | Stockard Channing | nominated |
-| 1986 | Outstanding Actor in a Play | John Mahoney | nominated |
-| 1986 | Outstanding Actress in a Play | Swoosie Kurtz | nominated |
-| 1986 | Theatre World Award | Julie Hagerty | won |
+| 1986 | Drama Desk Award | Jerry Zaks | won |
+| 1986 | Drama Desk Award | The House of Blue Leaves | won |
+| 1986 | Drama Desk Award | Tony Walton | won |
+| 1986 | Drama Desk Award | Stockard Channing | nominated |
+| 1986 | Drama Desk Award | John Mahoney | nominated |
+| 1986 | Drama Desk Award | Swoosie Kurtz | nominated |
+| 1986 | Theatre World Awards | Julie Hagerty | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

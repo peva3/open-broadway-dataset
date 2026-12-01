@@ -297,7 +297,7 @@ synopsis:
   url: "https://playbill.com/production/call-me-izzy-broadway-studio-54-2025"
 awards:
   - id: "playbill-pb-callmeizzy-2025-05-25-2026-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 2026
     category: "John Gassner Award"
     result: "nominated"
@@ -312,7 +312,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/call-me-izzy-broadway-studio-54-2025"
   - id: "playbill-pb-callmeizzy-2025-05-25-2026-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -493,8 +493,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2026 | John Gassner Award | Jamie Wax | nominated |
-| 2026 | Outstanding Solo Performance | Jean Smart | nominated |
+| 2026 | Outer Critics Circle | Jamie Wax | nominated |
+| 2026 | Outer Critics Circle | Jean Smart | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

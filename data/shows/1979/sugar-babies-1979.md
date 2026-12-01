@@ -771,7 +771,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-7360-1980-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -786,7 +786,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sugar-babies-mark-hellinger-theatre-vault-0000005782"
   - id: "playbill-7360-1980-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1059,8 +1059,8 @@ Awards: 0 wins, 10 nominations.
 | 1980 | Director (Musical) | Ernest Flatt and Rudy Tronto | nominated |
 | 1980 | Musical | Sugar Babies | nominated |
 | 1980 | Original Musical Score | Sugar Babies | nominated |
-| 1980 | Outstanding Actress in a Musical | Ann Miller | nominated |
-| 1980 | Outstanding Actor in a Musical | Mickey Rooney | nominated |
+| 1980 | Drama Desk Award | Ann Miller | nominated |
+| 1980 | Drama Desk Award | Mickey Rooney | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

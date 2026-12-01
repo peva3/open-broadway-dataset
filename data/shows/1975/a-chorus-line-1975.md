@@ -2972,7 +2972,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-3991-1984-special-award-00"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 1984
     category: "Special Award"
     result: "won"
@@ -2987,7 +2987,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1984-special-award-01"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 1984
     category: "Special Award"
     result: "won"
@@ -3002,7 +3002,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1984-special-award-02"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 1984
     category: "Special Award"
     result: "won"
@@ -3017,7 +3017,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Musical"
     result: "won"
@@ -3032,7 +3032,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -3047,7 +3047,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -3062,7 +3062,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -3077,7 +3077,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Choreography"
     result: "won"
@@ -3092,7 +3092,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Choreography"
     result: "won"
@@ -3107,7 +3107,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-outstanding-music-and-lyrics-00"
-    award: "Outstanding Music and Lyrics"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Music and Lyrics"
     result: "won"
@@ -3122,7 +3122,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-outstanding-music-and-lyrics-01"
-    award: "Outstanding Music and Lyrics"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Music and Lyrics"
     result: "won"
@@ -3137,7 +3137,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1975-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1975
     category: "Best Musical"
     result: "won"
@@ -3152,7 +3152,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1975-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1975
     category: "Best Musical"
     result: "won"
@@ -3167,7 +3167,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1975-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1975
     category: "Best Musical"
     result: "won"
@@ -3182,7 +3182,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1975-best-musical-03"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1975
     category: "Best Musical"
     result: "won"
@@ -3197,7 +3197,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1976
     category: "Special Award"
     result: "won"
@@ -3212,7 +3212,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1976
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -3227,7 +3227,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-pulitzer-prize-for-drama-01"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1976
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -3242,7 +3242,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-pulitzer-prize-for-drama-02"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1976
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -3257,7 +3257,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-pulitzer-prize-for-drama-03"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1976
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -3272,7 +3272,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-pulitzer-prize-for-drama-04"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1976
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -3287,7 +3287,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975"
   - id: "playbill-3991-1976-theatre-world-special-award-00"
-    award: "Theatre World Special Award"
+    award: "Theatre World Awards"
     year: 1976
     category: "Theatre World Special Award"
     result: "won"
@@ -3808,28 +3808,28 @@ Awards: 31 wins, 3 nominations.
 | 1976 | Lighting Designer | Tharon Musser | won |
 | 1976 | Musical | A Chorus Line | won |
 | 1976 | Original Musical Score | A Chorus Line | won |
-| 1984 | Special Award | Joseph Papp | won |
-| 1984 | Special Award | Michael Bennett | won |
-| 1984 | Special Award | The Shubert Organization | won |
-| 1976 | Outstanding Musical | A Chorus Line | won |
-| 1976 | Outstanding Actress in a Musical | Kelly Bishop | won |
-| 1976 | Outstanding Actress in a Musical | Donna McKechnie | won |
-| 1976 | Outstanding Director of a Musical | Michael Bennett | won |
-| 1976 | Outstanding Choreography | Michael Bennett | won |
-| 1976 | Outstanding Choreography | Bob Avian | won |
-| 1976 | Outstanding Music and Lyrics | Marvin Hamlisch | won |
-| 1976 | Outstanding Music and Lyrics | Edward Kleban | won |
-| 1975 | Best Musical | Marvin Hamlisch | won |
-| 1975 | Best Musical | Edward Kleban | won |
-| 1975 | Best Musical | James Kirkwood | won |
-| 1975 | Best Musical | Nicholas Dante | won |
-| 1976 | Special Award | Michael Bennett | won |
-| 1976 | Pulitzer Prize for Drama | Michael Bennett | won |
-| 1976 | Pulitzer Prize for Drama | Marvin Hamlisch | won |
-| 1976 | Pulitzer Prize for Drama | Edward Kleban | won |
-| 1976 | Pulitzer Prize for Drama | James Kirkwood | won |
-| 1976 | Pulitzer Prize for Drama | Nicholas Dante | won |
-| 1976 | Theatre World Special Award | A Chorus Line | won |
+| 1984 | Drama Desk Award | Joseph Papp | won |
+| 1984 | Drama Desk Award | Michael Bennett | won |
+| 1984 | Drama Desk Award | The Shubert Organization | won |
+| 1976 | Drama Desk Award | A Chorus Line | won |
+| 1976 | Drama Desk Award | Kelly Bishop | won |
+| 1976 | Drama Desk Award | Donna McKechnie | won |
+| 1976 | Drama Desk Award | Michael Bennett | won |
+| 1976 | Drama Desk Award | Michael Bennett | won |
+| 1976 | Drama Desk Award | Bob Avian | won |
+| 1976 | Drama Desk Award | Marvin Hamlisch | won |
+| 1976 | Drama Desk Award | Edward Kleban | won |
+| 1975 | New York Drama Critics' Circle | Marvin Hamlisch | won |
+| 1975 | New York Drama Critics' Circle | Edward Kleban | won |
+| 1975 | New York Drama Critics' Circle | James Kirkwood | won |
+| 1975 | New York Drama Critics' Circle | Nicholas Dante | won |
+| 1976 | Outer Critics Circle | Michael Bennett | won |
+| 1976 | Pulitzer Prize | Michael Bennett | won |
+| 1976 | Pulitzer Prize | Marvin Hamlisch | won |
+| 1976 | Pulitzer Prize | Edward Kleban | won |
+| 1976 | Pulitzer Prize | James Kirkwood | won |
+| 1976 | Pulitzer Prize | Nicholas Dante | won |
+| 1976 | Theatre World Awards | A Chorus Line | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

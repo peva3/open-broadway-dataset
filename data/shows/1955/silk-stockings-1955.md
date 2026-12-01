@@ -619,7 +619,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-7165-1955-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1955
     category: "Special Award"
     result: "won"
@@ -880,7 +880,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1955 | Special Award | Gretchen Wyler | won |
+| 1955 | Outer Critics Circle | Gretchen Wyler | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

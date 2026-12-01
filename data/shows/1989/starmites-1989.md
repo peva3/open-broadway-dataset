@@ -581,7 +581,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-2955-1989-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1989
     category: "Theatre World Award"
     result: "won"
@@ -833,7 +833,7 @@ Awards: 1 win, 6 nominations.
 | 1989 | Choreographer | Michele Assaf | nominated |
 | 1989 | Director (Musical) | Larry Carpenter | nominated |
 | 1989 | Musical | Starmites | nominated |
-| 1989 | Theatre World Award | Sharon McNight | won |
+| 1989 | Theatre World Awards | Sharon McNight | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

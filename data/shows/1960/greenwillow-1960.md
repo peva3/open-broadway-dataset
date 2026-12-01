@@ -765,7 +765,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
   - id: "playbill-4922-1960-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1960
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1039,7 +1039,7 @@ Awards: 1 win, 6 nominations.
 | 1960 | Costume Designer | Alvin Colt | nominated |
 | 1960 | Scenic Design (Musical) | Peter Larkin | nominated |
 | 1960 | Stage Technician | James Orr, chief electrician | nominated |
-| 1960 | Outstanding Actor in a Musical | Cecil Kellaway | won |
+| 1960 | Outer Critics Circle | Cecil Kellaway | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

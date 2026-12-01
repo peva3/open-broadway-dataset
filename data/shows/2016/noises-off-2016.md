@@ -456,7 +456,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-330909-2016-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -471,7 +471,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/noises-off-american-airlines-theatre-vault-0000014090"
   - id: "playbill-330909-2016-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -486,7 +486,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/noises-off-american-airlines-theatre-vault-0000014090"
   - id: "playbill-330909-2016-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -714,9 +714,9 @@ Awards: 0 wins, 8 nominations.
 | 2016 | Actress (Featured Role – Play) | Andrea Martin | nominated |
 | 2016 | Costume Design (Play) | Michael Krass | nominated |
 | 2016 | Revival (Play) | Noises Off | nominated |
-| 2016 | Outstanding Featured Actor in a Play | David Furr | nominated |
-| 2016 | Outstanding Featured Actress in a Play | Megan Hilty | nominated |
-| 2016 | Distinguished Revival of a Play | Noises Off | nominated |
+| 2016 | Drama Desk Award | David Furr | nominated |
+| 2016 | Drama Desk Award | Megan Hilty | nominated |
+| 2016 | Drama League | Noises Off | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

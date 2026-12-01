@@ -288,7 +288,7 @@ synopsis:
   url: "https://playbill.com/production/mike-birbiglia-the-old-man---the-pool-broadway-vivian-beaumont-theater-2022"
 awards:
   - id: "playbill-pb-mikebirbigliatheoldmanthepool-2022-10-30-2023-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -463,7 +463,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2023 | Outstanding Solo Performance | Mike Birbiglia | nominated |
+| 2023 | Outer Critics Circle | Mike Birbiglia | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

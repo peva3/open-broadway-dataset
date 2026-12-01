@@ -307,7 +307,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-11499-1984-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -322,7 +322,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
   - id: "playbill-11499-1984-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Revival"
     result: "won"
@@ -337,7 +337,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
   - id: "playbill-11499-1984-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -352,7 +352,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
   - id: "playbill-11499-1984-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -367,7 +367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
   - id: "playbill-11499-1984-outstanding-revival-01"
-    award: "Outstanding Revival"
+    award: "Outer Critics Circle"
     year: 1984
     category: "Outstanding Revival"
     result: "won"
@@ -382,7 +382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
   - id: "playbill-11499-1984-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1984
     category: "Outstanding Debut Performance"
     result: "won"
@@ -579,12 +579,12 @@ Awards: 6 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Revival | Death of a Salesman | won |
-| 1984 | Outstanding Featured Actor in a Play | John Malkovich | won |
-| 1984 | Outstanding Revival | Death of a Salesman | won |
-| 1984 | Outstanding Featured Actor in a Play | David Huddleston | nominated |
-| 1984 | Outstanding Actor in a Play | Dustin Hoffman | won |
-| 1984 | Outstanding Revival | Death of a Salesman | won |
-| 1984 | Outstanding Debut Performance | John Malkovich | won |
+| 1984 | Drama Desk Award | John Malkovich | won |
+| 1984 | Drama Desk Award | Death of a Salesman | won |
+| 1984 | Drama Desk Award | David Huddleston | nominated |
+| 1984 | Drama Desk Award | Dustin Hoffman | won |
+| 1984 | Outer Critics Circle | Death of a Salesman | won |
+| 1984 | Outer Critics Circle | John Malkovich | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

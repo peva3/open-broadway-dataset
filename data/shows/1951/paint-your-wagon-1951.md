@@ -752,7 +752,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-6491-1952-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1952
     category: "Theatre World Award"
     result: "won"
@@ -1018,7 +1018,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1952 | Theatre World Award | Tony Bavaar | won |
+| 1952 | Theatre World Awards | Tony Bavaar | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

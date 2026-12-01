@@ -417,7 +417,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-311584-2002-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -432,7 +432,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dance-of-death-broadhurst-theatre-vault-0000001998"
   - id: "playbill-311584-2002-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -447,7 +447,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dance-of-death-broadhurst-theatre-vault-0000001998"
   - id: "playbill-311584-2002-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -665,9 +665,9 @@ Awards: 0 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actress (Play) | Helen Mirren | nominated |
-| 2002 | Distinguished Production of a Revival | Dance of Death | nominated |
-| 2002 | Outstanding Actor in a Play | Ian McKellen | nominated |
-| 2002 | Outstanding Actress in a Play | Helen Mirren | nominated |
+| 2002 | Drama League | Dance of Death | nominated |
+| 2002 | Outer Critics Circle | Ian McKellen | nominated |
+| 2002 | Outer Critics Circle | Helen Mirren | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -709,7 +709,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331407-2017-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -724,7 +724,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
   - id: "playbill-331407-2017-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -739,7 +739,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
   - id: "playbill-331407-2017-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "won"
@@ -754,7 +754,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
   - id: "playbill-331407-2017-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -769,7 +769,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
   - id: "playbill-331407-2017-outstanding-female-dancer-in-a-broadway-show-01"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "won"
@@ -784,7 +784,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
   - id: "playbill-331407-2017-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Choreography"
     result: "nominated"
@@ -799,7 +799,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
   - id: "playbill-331407-2017-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -814,7 +814,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
   - id: "playbill-331407-2017-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -829,7 +829,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
   - id: "playbill-331407-2017-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1121,15 +1121,15 @@ Awards: 2 wins, 8 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Choreographer | Denis Jones | nominated |
-| 2017 | Outstanding Choreography in a Broadway Show | Denis Jones | nominated |
-| 2017 | Outstanding Ensemble in a Broadway Show | Darien Crago | nominated |
-| 2017 | Outstanding Male Dancer in a Broadway Show | Corbin Bleu | won |
-| 2017 | Outstanding Female Dancer in a Broadway Show | Lora Lee Gayer | nominated |
-| 2017 | Outstanding Female Dancer in a Broadway Show | Megan Sikora | won |
-| 2017 | Outstanding Choreography | Denis Jones | nominated |
-| 2017 | Outstanding New Broadway Musical | Holiday Inn, The New Irving Berlin Musical | nominated |
-| 2017 | Outstanding Choreographer | Denis Jones | nominated |
-| 2017 | Outstanding Orchestrations | Larry Blank | nominated |
+| 2017 | Chita Rivera Awards | Denis Jones | nominated |
+| 2017 | Chita Rivera Awards | Darien Crago | nominated |
+| 2017 | Chita Rivera Awards | Corbin Bleu | won |
+| 2017 | Chita Rivera Awards | Lora Lee Gayer | nominated |
+| 2017 | Chita Rivera Awards | Megan Sikora | won |
+| 2017 | Drama Desk Award | Denis Jones | nominated |
+| 2017 | Outer Critics Circle | Holiday Inn, The New Irving Berlin Musical | nominated |
+| 2017 | Outer Critics Circle | Denis Jones | nominated |
+| 2017 | Outer Critics Circle | Larry Blank | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

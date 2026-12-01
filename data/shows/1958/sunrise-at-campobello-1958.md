@@ -535,7 +535,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
   - id: "playbill-322957-1958-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1958
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -757,7 +757,7 @@ Awards: 6 wins, 1 nomination.
 | 1958 | Director [Play or Musical] | Vincent J. Donehue | won |
 | 1958 | Play | Sunrise At Campobello | won |
 | 1958 | Producer (Play) | Lawrence Langer, Theresa Helburn, Armina Marshall, and Dore Schary | won |
-| 1958 | Outstanding Actor in a Play | Henry Jones | won |
+| 1958 | Outer Critics Circle | Henry Jones | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

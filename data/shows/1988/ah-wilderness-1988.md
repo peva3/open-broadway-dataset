@@ -327,7 +327,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-311586-1989-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1989
     category: "Theatre World Award"
     result: "won"
@@ -529,7 +529,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Revival | Ah, Wilderness! | nominated |
-| 1989 | Theatre World Award | Kyra Sedgwick | won |
+| 1989 | Theatre World Awards | Kyra Sedgwick | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

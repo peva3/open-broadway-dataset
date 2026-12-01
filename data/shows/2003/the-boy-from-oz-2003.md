@@ -1218,7 +1218,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-3670-2004-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1233,7 +1233,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
   - id: "playbill-3670-2004-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1248,7 +1248,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
   - id: "playbill-3670-2004-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1263,7 +1263,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
   - id: "playbill-3670-2004-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama League"
     year: 2004
     category: "Outstanding Performance"
     result: "won"
@@ -1278,7 +1278,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
   - id: "playbill-3670-2004-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1293,7 +1293,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
   - id: "playbill-3670-2004-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1308,7 +1308,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
   - id: "playbill-3670-2004-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1323,7 +1323,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
   - id: "playbill-3670-2004-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1338,7 +1338,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
   - id: "playbill-3670-2004-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1353,7 +1353,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
   - id: "playbill-3670-2004-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2004
     category: "Theatre World Award"
     result: "won"
@@ -1368,7 +1368,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
   - id: "playbill-3670-2004-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2004
     category: "Theatre World Award"
     result: "won"
@@ -1383,7 +1383,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
   - id: "playbill-3670-2004-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2004
     category: "Theatre World Award"
     result: "won"
@@ -1735,18 +1735,18 @@ Awards: 8 wins, 9 nominations.
 | 2004 | Actress (Featured Role – Musical) | Isabel Keating | nominated |
 | 2004 | Book (Musical) | Martin Sherman/Nick Enright | nominated |
 | 2004 | Musical | The Boy from Oz | nominated |
-| 2004 | Outstanding Featured Actor in a Musical | Mitchel Federan | nominated |
-| 2004 | Outstanding Actor in a Musical | Hugh Jackman | won |
-| 2004 | Outstanding Featured Actress in a Musical | Isabel Keating | won |
-| 2004 | Outstanding Performance | Hugh Jackman | won |
-| 2004 | Outstanding Choreography | Joey McKneely | nominated |
-| 2004 | Outstanding Featured Actor in a Musical | Mitchel Federan | nominated |
-| 2004 | Outstanding Featured Actress in a Musical | Isabel Keating | nominated |
-| 2004 | Outstanding Actor in a Musical | Hugh Jackman | won |
-| 2004 | Outstanding New Broadway Musical | The Boy from Oz | nominated |
-| 2004 | Theatre World Award | Mitchel Federan | won |
-| 2004 | Theatre World Award | Hugh Jackman | won |
-| 2004 | Theatre World Award | Isabel Keating | won |
+| 2004 | Drama Desk Award | Mitchel Federan | nominated |
+| 2004 | Drama Desk Award | Hugh Jackman | won |
+| 2004 | Drama Desk Award | Isabel Keating | won |
+| 2004 | Drama League | Hugh Jackman | won |
+| 2004 | Outer Critics Circle | Joey McKneely | nominated |
+| 2004 | Outer Critics Circle | Mitchel Federan | nominated |
+| 2004 | Outer Critics Circle | Isabel Keating | nominated |
+| 2004 | Outer Critics Circle | Hugh Jackman | won |
+| 2004 | Outer Critics Circle | The Boy from Oz | nominated |
+| 2004 | Theatre World Awards | Mitchel Federan | won |
+| 2004 | Theatre World Awards | Hugh Jackman | won |
+| 2004 | Theatre World Awards | Isabel Keating | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

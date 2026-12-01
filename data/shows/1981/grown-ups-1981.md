@@ -236,7 +236,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323761-1982-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding New Play"
     result: "nominated"
@@ -251,7 +251,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grown-ups-lyceum-theatre-vault-0000007120"
   - id: "playbill-323761-1982-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -428,8 +428,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1982 | Outstanding New Play | Grown Ups | nominated |
-| 1982 | Outstanding Featured Actress in a Play | Cheryl Giannini | nominated |
+| 1982 | Drama Desk Award | Grown Ups | nominated |
+| 1982 | Drama Desk Award | Cheryl Giannini | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

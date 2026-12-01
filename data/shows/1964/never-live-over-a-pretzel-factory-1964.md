@@ -281,7 +281,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321487-1964-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1964
     category: "Theatre World Award"
     result: "won"
@@ -296,7 +296,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/never-live-over-a-pretzel-factory-eugene-oneill-theatre-vault-0000004734"
   - id: "playbill-321487-1964-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1964
     category: "Theatre World Award"
     result: "won"
@@ -464,8 +464,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1964 | Theatre World Award | Lawrence Pressman | won |
-| 1964 | Theatre World Award | Gloria Bleezarde | won |
+| 1964 | Theatre World Awards | Lawrence Pressman | won |
+| 1964 | Theatre World Awards | Gloria Bleezarde | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

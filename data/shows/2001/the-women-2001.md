@@ -621,7 +621,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311846-2002-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-women-american-airlines-theatre-vault-0000010392"
   - id: "playbill-311846-2002-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Costume Design"
     result: "won"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-women-american-airlines-theatre-vault-0000010392"
   - id: "playbill-311846-2002-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-women-american-airlines-theatre-vault-0000010392"
   - id: "playbill-311846-2002-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Costume Design"
     result: "won"
@@ -913,10 +913,10 @@ Awards: 2 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2002 | Outstanding Featured Actress in a Play | Jennifer Coolidge | nominated |
-| 2002 | Outstanding Costume Design | Isaac Mizrahi | won |
-| 2002 | Outstanding Set Design for a Play | Derek McLane | nominated |
-| 2002 | Outstanding Costume Design | Isaac Mizrahi | won |
+| 2002 | Drama Desk Award | Jennifer Coolidge | nominated |
+| 2002 | Drama Desk Award | Isaac Mizrahi | won |
+| 2002 | Drama Desk Award | Derek McLane | nominated |
+| 2002 | Outer Critics Circle | Isaac Mizrahi | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

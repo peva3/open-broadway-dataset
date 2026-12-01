@@ -321,7 +321,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-324023-1994-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -533,7 +533,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1994 | Actress (Play) | Joan Rivers | nominated |
-| 1994 | Outstanding Actress in a Play | Joan Rivers | nominated |
+| 1994 | Drama Desk Award | Joan Rivers | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

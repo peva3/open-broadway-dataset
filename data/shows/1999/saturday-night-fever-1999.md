@@ -1446,7 +1446,7 @@ synopsis:
   url: "https://playbill.com/production/saturday-night-fever-minskoff-theatre-vault-0000002332"
 awards:
   - id: "playbill-7026-2000-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1461,7 +1461,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/saturday-night-fever-minskoff-theatre-vault-0000002332"
   - id: "playbill-7026-2000-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1845,8 +1845,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2000 | Outstanding New Broadway Musical | Saturday Night Fever | nominated |
-| 2000 | Outstanding Actor in a Musical | James Carpinello | nominated |
+| 2000 | Outer Critics Circle | Saturday Night Fever | nominated |
+| 2000 | Outer Critics Circle | James Carpinello | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

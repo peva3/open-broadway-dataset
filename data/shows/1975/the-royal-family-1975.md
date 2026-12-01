@@ -410,7 +410,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-323564-1976-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Director of a Play"
     result: "won"
@@ -425,7 +425,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-royal-family-helen-hayes-theatre-vault-0000004474"
   - id: "playbill-323564-1976-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -440,7 +440,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-royal-family-helen-hayes-theatre-vault-0000004474"
   - id: "playbill-323564-1976-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Revival"
     result: "won"
@@ -455,7 +455,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-royal-family-helen-hayes-theatre-vault-0000004474"
   - id: "playbill-323564-1976-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -470,7 +470,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-royal-family-helen-hayes-theatre-vault-0000004474"
   - id: "playbill-323564-1976-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1976
     category: "Outstanding Performance"
     result: "won"
@@ -678,11 +678,11 @@ Awards: 5 wins, 3 nominations.
 | 1976 | Actress (Play) | Rosemary Harris | nominated |
 | 1976 | Costume Designer | Ann Roth | nominated |
 | 1976 | Director (Play) | Ellis Rabb | won |
-| 1976 | Outstanding Director of a Play | Ellis Rabb | won |
-| 1976 | Outstanding Actress in a Play | Rosemary Harris | won |
-| 1976 | Outstanding Revival | The Royal Family | won |
-| 1976 | Outstanding Costume Design | Ann Roth | nominated |
-| 1976 | Outstanding Performance | Eva Le Gallienne | won |
+| 1976 | Drama Desk Award | Ellis Rabb | won |
+| 1976 | Drama Desk Award | Rosemary Harris | won |
+| 1976 | Drama Desk Award | The Royal Family | won |
+| 1976 | Drama Desk Award | Ann Roth | nominated |
+| 1976 | Outer Critics Circle | Eva Le Gallienne | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

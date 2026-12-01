@@ -491,7 +491,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
   - id: "playbill-7036-1958-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1958
     category: "Theatre World Award"
     result: "won"
@@ -719,7 +719,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1959 | Actor (Featured Role – Play) | Robert Morse | nominated |
-| 1958 | Theatre World Award | Robert Morse | won |
+| 1958 | Theatre World Awards | Robert Morse | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

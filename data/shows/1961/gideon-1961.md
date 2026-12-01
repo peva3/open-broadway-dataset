@@ -481,7 +481,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
   - id: "playbill-323056-1962-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1962
     category: "Best American Play"
     result: "nominated"
@@ -695,7 +695,7 @@ Awards: 0 wins, 5 nominations.
 | 1962 | Director (Play) | Tyrone Guthrie | nominated |
 | 1962 | Play | Gideon | nominated |
 | 1962 | Producer (Play) | Fred Coe and Arthur Cantor | nominated |
-| 1962 | Best American Play | Paddy Chayefsky | nominated |
+| 1962 | New York Drama Critics' Circle | Paddy Chayefsky | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

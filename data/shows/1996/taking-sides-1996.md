@@ -307,7 +307,7 @@ synopsis:
   url: "https://playbill.com/productions/taking-sides-brooks-atkinson-theatre-vault-0000008002"
 awards:
   - id: "playbill-324063-1997-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -322,7 +322,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/taking-sides-brooks-atkinson-theatre-vault-0000008002"
   - id: "playbill-324063-1997-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 1997
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -337,7 +337,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/taking-sides-brooks-atkinson-theatre-vault-0000008002"
   - id: "playbill-324063-1997-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1997
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -534,9 +534,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1997 | Outstanding Actor in a Play | Daniel Massey | nominated |
-| 1997 | Distinguished Production of a Play | Taking Sides | nominated |
-| 1997 | Outstanding New Broadway Play | Taking Sides | nominated |
+| 1997 | Drama Desk Award | Daniel Massey | nominated |
+| 1997 | Drama League | Taking Sides | nominated |
+| 1997 | Outer Critics Circle | Taking Sides | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -274,7 +274,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-3488-1975-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1975
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -453,7 +453,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Unique Theatrical Experience | Bette Midler's Clams on the Half Shell Revue | nominated |
+| 1975 | Drama Desk Award | Bette Midler's Clams on the Half Shell Revue | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

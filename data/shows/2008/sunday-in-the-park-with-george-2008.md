@@ -912,7 +912,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11250-2009-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -927,7 +927,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2009-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -942,7 +942,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2009-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -957,7 +957,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Orchestrations"
     result: "won"
@@ -972,7 +972,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -987,7 +987,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1002,7 +1002,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Projection and Video Design"
     result: "won"
@@ -1017,7 +1017,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-outstanding-projection-and-video-design-01"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Projection and Video Design"
     result: "won"
@@ -1032,7 +1032,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1047,7 +1047,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1062,7 +1062,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Set Design"
     result: "won"
@@ -1077,7 +1077,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Set Design"
     result: "won"
@@ -1092,7 +1092,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1107,7 +1107,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1122,7 +1122,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1137,7 +1137,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918"
   - id: "playbill-11250-2008-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2008
     category: "Theatre World Award"
     result: "won"
@@ -1456,22 +1456,22 @@ Awards: 7 wins, 18 nominations.
 | 2008 | Revival (Musical) | Sunday in the Park with George | nominated |
 | 2008 | Scenic Design (Musical) | David Farley and Timothy Bird & The Knifedge Creative Network | nominated |
 | 2008 | Sound Design (Musical) | Sebastian Frost | nominated |
-| 2009 | Outstanding Revival of a Musical | Sunday in the Park with George | nominated |
-| 2009 | Outstanding Actor in a Musical | Daniel Evans | nominated |
-| 2009 | Outstanding Actress in a Musical | Jenna Russell | nominated |
-| 2008 | Outstanding Orchestrations | Jason Carr | won |
-| 2008 | Outstanding Director of a Musical | Sam Buntrock | nominated |
-| 2008 | Outstanding Lighting Design | Ken Billington | nominated |
-| 2008 | Outstanding Projection and Video Design | Timothy Bird | won |
-| 2008 | Outstanding Projection and Video Design | The Knifedge Creative Network | won |
-| 2008 | Distinguished Revival of a Musical | Sunday in the Park with George | nominated |
-| 2008 | Outstanding Revival of a Musical | Sunday in the Park with George | nominated |
-| 2008 | Outstanding Set Design | David Farley | won |
-| 2008 | Outstanding Set Design | Timothy Bird | won |
-| 2008 | Outstanding Costume Design | David Farley | nominated |
-| 2008 | Outstanding Lighting Design | Ken Billington | won |
-| 2008 | Outstanding Actor in a Musical | Daniel Evans | nominated |
-| 2008 | Theatre World Award | Jenna Russell | won |
+| 2009 | Drama Desk Award | Sunday in the Park with George | nominated |
+| 2009 | Drama Desk Award | Daniel Evans | nominated |
+| 2009 | Drama Desk Award | Jenna Russell | nominated |
+| 2008 | Drama Desk Award | Jason Carr | won |
+| 2008 | Drama Desk Award | Sam Buntrock | nominated |
+| 2008 | Drama Desk Award | Ken Billington | nominated |
+| 2008 | Drama Desk Award | Timothy Bird | won |
+| 2008 | Drama Desk Award | The Knifedge Creative Network | won |
+| 2008 | Drama League | Sunday in the Park with George | nominated |
+| 2008 | Outer Critics Circle | Sunday in the Park with George | nominated |
+| 2008 | Outer Critics Circle | David Farley | won |
+| 2008 | Outer Critics Circle | Timothy Bird | won |
+| 2008 | Outer Critics Circle | David Farley | nominated |
+| 2008 | Outer Critics Circle | Ken Billington | won |
+| 2008 | Outer Critics Circle | Daniel Evans | nominated |
+| 2008 | Theatre World Awards | Jenna Russell | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

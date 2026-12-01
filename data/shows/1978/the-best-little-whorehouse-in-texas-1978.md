@@ -986,7 +986,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-3480-1978-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1001,7 +1001,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
   - id: "playbill-3480-1978-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1016,7 +1016,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
   - id: "playbill-3480-1978-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1031,7 +1031,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
   - id: "playbill-3480-1978-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1046,7 +1046,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
   - id: "playbill-3480-1978-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1061,7 +1061,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
   - id: "playbill-3480-1978-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Lyrics"
     result: "won"
@@ -1076,7 +1076,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
   - id: "playbill-3480-1978-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Music"
     result: "won"
@@ -1091,7 +1091,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
   - id: "playbill-3480-1978-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Musical"
     result: "nominated"
@@ -1106,7 +1106,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
   - id: "playbill-3480-1978-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1121,7 +1121,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
   - id: "playbill-3480-1978-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1978
     category: "Theatre World Award"
     result: "won"
@@ -1438,16 +1438,16 @@ Awards: 7 wins, 10 nominations.
 | 1979 | Choreographer | Tommy Tune | nominated |
 | 1979 | Director (Musical) | Peter Masterson and Tommy Tune | nominated |
 | 1979 | Musical | The Best Little Whorehouse in Texas | nominated |
-| 1978 | Outstanding Actor in a Musical | Henderson Forsythe | nominated |
-| 1978 | Outstanding Director of a Musical | Peter Masterson | won |
-| 1978 | Outstanding Actress in a Musical | Carlin Glynn | nominated |
-| 1978 | Outstanding Choreography | Tommy Tune | nominated |
-| 1978 | Outstanding Featured Actress in a Musical | Pamela Blair | nominated |
-| 1978 | Outstanding Lyrics | Carol Hall | won |
-| 1978 | Outstanding Music | Carol Hall | won |
-| 1978 | Outstanding Musical | The Best Little Whorehouse in Texas | nominated |
-| 1978 | Outstanding Director of a Musical | Tommy Tune | won |
-| 1978 | Theatre World Award | Carlin Glynn | won |
+| 1978 | Drama Desk Award | Henderson Forsythe | nominated |
+| 1978 | Drama Desk Award | Peter Masterson | won |
+| 1978 | Drama Desk Award | Carlin Glynn | nominated |
+| 1978 | Drama Desk Award | Tommy Tune | nominated |
+| 1978 | Drama Desk Award | Pamela Blair | nominated |
+| 1978 | Drama Desk Award | Carol Hall | won |
+| 1978 | Drama Desk Award | Carol Hall | won |
+| 1978 | Drama Desk Award | The Best Little Whorehouse in Texas | nominated |
+| 1978 | Drama Desk Award | Tommy Tune | won |
+| 1978 | Theatre World Awards | Carlin Glynn | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1637,7 +1637,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330618-2013-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "won"
@@ -1652,7 +1652,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-female-dancer-in-a-broadway-show-01"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1667,7 +1667,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-female-dancer-in-a-broadway-show-02"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1682,7 +1682,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-female-dancer-in-a-broadway-show-03"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1697,7 +1697,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2013
     category: "Outstanding Choreographer in a Broadway Show"
     result: "won"
@@ -1712,7 +1712,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1727,7 +1727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1742,7 +1742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1757,7 +1757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1772,7 +1772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1787,7 +1787,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Choreography"
     result: "won"
@@ -1802,7 +1802,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Choreography"
     result: "won"
@@ -1817,7 +1817,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Revival of a Musical"
     result: "won"
@@ -1832,7 +1832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1847,7 +1847,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1862,7 +1862,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1877,7 +1877,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1892,7 +1892,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1907,7 +1907,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-featured-actress-in-a-musical-02"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1922,7 +1922,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1937,7 +1937,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1952,7 +1952,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Choreographer"
     result: "won"
@@ -1967,7 +1967,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1982,7 +1982,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
   - id: "playbill-330618-2013-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -2352,30 +2352,30 @@ Awards: 19 wins, 15 nominations.
 | 2013 | Revival (Musical) | Pippin | won |
 | 2013 | Scenic Design (Musical) | Scott Pask | nominated |
 | 2013 | Sound Design (Musical) | Jonathan Deans & Garth Helm | nominated |
-| 2013 | Outstanding Female Dancer in a Broadway Show | Charlotte d'Amboise | won |
-| 2013 | Outstanding Female Dancer in a Broadway Show | Stephanie Pope | nominated |
-| 2013 | Outstanding Female Dancer in a Broadway Show | Andrea Martin | nominated |
-| 2013 | Outstanding Female Dancer in a Broadway Show | Patina Miller | nominated |
-| 2013 | Outstanding Choreographer in a Broadway Show | Chet Walker | won |
-| 2013 | Outstanding Lighting Design | Kenneth Posner | nominated |
-| 2013 | Outstanding Costume Design | Dominique Lemieux | nominated |
-| 2013 | Outstanding Revival of a Musical | Pippin | won |
-| 2013 | Outstanding Featured Actress in a Musical | Andrea Martin | won |
-| 2013 | Outstanding Director of a Musical | Diane Paulus | won |
-| 2013 | Outstanding Choreography | Chet Walker | won |
-| 2013 | Outstanding Choreography | Gypsy Snider | won |
-| 2013 | Distinguished Revival of a Musical | Pippin | won |
-| 2013 | Outstanding Lighting Design | Kenneth Posner | won |
-| 2013 | Outstanding Actor in a Musical | Matthew James Thomas | nominated |
-| 2013 | Outstanding Actress in a Musical | Patina Miller | won |
-| 2013 | Outstanding Featured Actor in a Musical | Terrence Mann | won |
-| 2013 | Outstanding Featured Actress in a Musical | Charlotte d'Amboise | nominated |
-| 2013 | Outstanding Featured Actress in a Musical | Andrea Martin | won |
-| 2013 | Outstanding Revival of a Musical | Pippin | won |
-| 2013 | Outstanding Director of a Musical | Diane Paulus | won |
-| 2013 | Outstanding Choreographer | Chet Walker | won |
-| 2013 | Outstanding Set Design | Scott Pask | nominated |
-| 2013 | Outstanding Costume Design | Dominique Lemieux | nominated |
+| 2013 | Astaire Awards | Charlotte d'Amboise | won |
+| 2013 | Astaire Awards | Stephanie Pope | nominated |
+| 2013 | Astaire Awards | Andrea Martin | nominated |
+| 2013 | Astaire Awards | Patina Miller | nominated |
+| 2013 | Astaire Awards | Chet Walker | won |
+| 2013 | Drama Desk Award | Kenneth Posner | nominated |
+| 2013 | Drama Desk Award | Dominique Lemieux | nominated |
+| 2013 | Drama Desk Award | Pippin | won |
+| 2013 | Drama Desk Award | Andrea Martin | won |
+| 2013 | Drama Desk Award | Diane Paulus | won |
+| 2013 | Drama Desk Award | Chet Walker | won |
+| 2013 | Drama Desk Award | Gypsy Snider | won |
+| 2013 | Drama League | Pippin | won |
+| 2013 | Outer Critics Circle | Kenneth Posner | won |
+| 2013 | Outer Critics Circle | Matthew James Thomas | nominated |
+| 2013 | Outer Critics Circle | Patina Miller | won |
+| 2013 | Outer Critics Circle | Terrence Mann | won |
+| 2013 | Outer Critics Circle | Charlotte d'Amboise | nominated |
+| 2013 | Outer Critics Circle | Andrea Martin | won |
+| 2013 | Outer Critics Circle | Pippin | won |
+| 2013 | Outer Critics Circle | Diane Paulus | won |
+| 2013 | Outer Critics Circle | Chet Walker | won |
+| 2013 | Outer Critics Circle | Scott Pask | nominated |
+| 2013 | Outer Critics Circle | Dominique Lemieux | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

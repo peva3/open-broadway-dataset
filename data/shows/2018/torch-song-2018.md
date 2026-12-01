@@ -460,7 +460,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332582-2019-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -675,7 +675,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2019 | Best Revival of a Play | Torch Song | nominated |
 | 2019 | Best Costume Design of a Play | Clint Ramos | nominated |
-| 2019 | Outstanding Revival of a Broadway or Off-Broadway Play | Richie Jackson | nominated |
+| 2019 | Drama League | Richie Jackson | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

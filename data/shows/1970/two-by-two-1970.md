@@ -318,7 +318,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
   - id: "playbill-7654-1971-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1971
     category: "Theatre World Award"
     result: "won"
@@ -333,7 +333,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-by-two-imperial-theatre-vault-0000006047"
   - id: "playbill-7654-1971-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1971
     category: "Theatre World Award"
     result: "won"
@@ -554,8 +554,8 @@ Awards: 2 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1971 | Actor (Featured Role – Musical) | Walter Willison | nominated |
-| 1971 | Theatre World Award | Tricia O'Neil | won |
-| 1971 | Theatre World Award | Walter Willison | won |
+| 1971 | Theatre World Awards | Tricia O'Neil | won |
+| 1971 | Theatre World Awards | Walter Willison | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

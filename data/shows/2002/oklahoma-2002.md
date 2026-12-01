@@ -1302,7 +1302,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-6358-2002-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1317,7 +1317,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1332,7 +1332,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1347,7 +1347,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1362,7 +1362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1377,7 +1377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Choreography"
     result: "won"
@@ -1392,7 +1392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1407,7 +1407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1422,7 +1422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1437,7 +1437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Choreography"
     result: "won"
@@ -1452,7 +1452,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1467,7 +1467,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1482,7 +1482,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-featured-actor-in-a-musical-03"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1497,7 +1497,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1512,7 +1512,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1527,7 +1527,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1542,7 +1542,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Set Design"
     result: "won"
@@ -1557,7 +1557,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1572,7 +1572,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1587,7 +1587,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
   - id: "playbill-6358-2002-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2002
     category: "Theatre World Award"
     result: "won"
@@ -1956,26 +1956,26 @@ Awards: 9 wins, 18 nominations.
 | 2002 | Director (Musical) | Trevor Nunn | nominated |
 | 2002 | Lighting Designer | David Hersey | nominated |
 | 2002 | Revival (Musical) | Oklahoma! | nominated |
-| 2002 | Outstanding Revival of a Musical | Oklahoma! | nominated |
-| 2002 | Outstanding Actor in a Musical | Patrick Wilson | nominated |
-| 2002 | Outstanding Featured Actor in a Musical | Shuler Hensley | won |
-| 2002 | Outstanding Featured Actress in a Musical | Andrea Martin | nominated |
-| 2002 | Outstanding Director of a Musical | Trevor Nunn | nominated |
-| 2002 | Outstanding Choreography | Susan Stroman | won |
-| 2002 | Outstanding Set Design for a Musical | Anthony Ward | nominated |
-| 2002 | Outstanding Featured Actor in a Musical | Justin Bohon | nominated |
-| 2002 | Outstanding Lighting Design | David Hersey | nominated |
-| 2002 | Outstanding Choreography | Susan Stroman | won |
-| 2002 | Outstanding Director of a Musical | Trevor Nunn | nominated |
-| 2002 | Outstanding Featured Actor in a Musical | Justin Bohon | nominated |
-| 2002 | Outstanding Featured Actor in a Musical | Shuler Hensley | won |
-| 2002 | Outstanding Featured Actress in a Musical | Andrea Martin | nominated |
-| 2002 | Outstanding Lighting Design | David Hersey | won |
-| 2002 | Outstanding Revival of a Musical | Oklahoma! | won |
-| 2002 | Outstanding Set Design | Anthony Ward | won |
-| 2002 | Outstanding Costume Design | Anthony Ward | nominated |
-| 2002 | Outstanding Actress in a Musical | Josefina Gabrielle | nominated |
-| 2002 | Theatre World Award | Justin Bohon | won |
+| 2002 | Drama Desk Award | Oklahoma! | nominated |
+| 2002 | Drama Desk Award | Patrick Wilson | nominated |
+| 2002 | Drama Desk Award | Shuler Hensley | won |
+| 2002 | Drama Desk Award | Andrea Martin | nominated |
+| 2002 | Drama Desk Award | Trevor Nunn | nominated |
+| 2002 | Drama Desk Award | Susan Stroman | won |
+| 2002 | Drama Desk Award | Anthony Ward | nominated |
+| 2002 | Drama Desk Award | Justin Bohon | nominated |
+| 2002 | Drama Desk Award | David Hersey | nominated |
+| 2002 | Outer Critics Circle | Susan Stroman | won |
+| 2002 | Outer Critics Circle | Trevor Nunn | nominated |
+| 2002 | Outer Critics Circle | Justin Bohon | nominated |
+| 2002 | Outer Critics Circle | Shuler Hensley | won |
+| 2002 | Outer Critics Circle | Andrea Martin | nominated |
+| 2002 | Outer Critics Circle | David Hersey | won |
+| 2002 | Outer Critics Circle | Oklahoma! | won |
+| 2002 | Outer Critics Circle | Anthony Ward | won |
+| 2002 | Outer Critics Circle | Anthony Ward | nominated |
+| 2002 | Outer Critics Circle | Josefina Gabrielle | nominated |
+| 2002 | Theatre World Awards | Justin Bohon | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

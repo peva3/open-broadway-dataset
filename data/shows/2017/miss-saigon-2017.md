@@ -1235,7 +1235,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331633-2017-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1250,7 +1250,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-2016-2017"
   - id: "playbill-331633-2017-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1265,7 +1265,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-2016-2017"
   - id: "playbill-331633-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -1280,7 +1280,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-2016-2017"
   - id: "playbill-331633-2017-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1295,7 +1295,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-2016-2017"
   - id: "playbill-331633-2017-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2017
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1310,7 +1310,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-2016-2017"
   - id: "playbill-331633-2017-outstanding-debut-performance-01"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2017
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1655,12 +1655,12 @@ Awards: 2 wins, 6 nominations.
 | --- | --- | --- | --- |
 | 2017 | Actress (Musical) | Eva Noblezada | nominated |
 | 2017 | Revival (Musical) | Miss Saigon | nominated |
-| 2017 | Outstanding Actor in a Musical | Jon Jon Briones | nominated |
-| 2017 | Outstanding Revival of a Musical | Miss Saigon | nominated |
-| 2017 | Distinguished Performance | Eva Noblezada | nominated |
-| 2017 | Outstanding Revival of a Musical | Miss Saigon | nominated |
-| 2017 | Outstanding Debut Performance | Jon Jon Briones | won |
-| 2017 | Outstanding Debut Performance | Eva Noblezada | won |
+| 2017 | Drama Desk Award | Jon Jon Briones | nominated |
+| 2017 | Drama League | Miss Saigon | nominated |
+| 2017 | Drama League | Eva Noblezada | nominated |
+| 2017 | Outer Critics Circle | Miss Saigon | nominated |
+| 2017 | Theatre World Awards | Jon Jon Briones | won |
+| 2017 | Theatre World Awards | Eva Noblezada | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

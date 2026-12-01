@@ -596,7 +596,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-sweptaway-2024-11-03-2025-douglas-and-ethel-watt-critics-choice-award-00"
-    award: "Douglas and Ethel Watt Critics' Choice Award"
+    award: "Chita Rivera Awards"
     year: 2025
     category: "Douglas and Ethel Watt Critics' Choice Award"
     result: "won"
@@ -611,7 +611,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swept-away-broadway-longacre-theatre-2024"
   - id: "playbill-pb-sweptaway-2024-11-03-2025-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Scenic Design of a Musical"
     result: "nominated"
@@ -626,7 +626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swept-away-broadway-longacre-theatre-2024"
   - id: "playbill-pb-sweptaway-2024-11-03-2025-outstanding-lighting-design-of-a-musical-00"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lighting Design of a Musical"
     result: "nominated"
@@ -641,7 +641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swept-away-broadway-longacre-theatre-2024"
   - id: "playbill-pb-sweptaway-2024-11-03-2025-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -656,7 +656,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swept-away-broadway-longacre-theatre-2024"
   - id: "playbill-pb-sweptaway-2024-11-03-2025-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -671,7 +671,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/swept-away-broadway-longacre-theatre-2024"
   - id: "playbill-pb-sweptaway-2024-11-03-2025-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -904,12 +904,12 @@ Awards: 1 win, 6 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Scenic Design of a Musical | Rachel Hauck | nominated |
-| 2025 | Douglas and Ethel Watt Critics' Choice Award | David Neumann | won |
-| 2025 | Outstanding Scenic Design of a Musical | Rachel Hauck | nominated |
-| 2025 | Outstanding Lighting Design of a Musical | Kevin Adams | nominated |
-| 2025 | Outstanding Scenic Design | Rachel Hauck | nominated |
-| 2025 | Outstanding Lighting Design | Kevin Adams | nominated |
-| 2025 | Outstanding Sound Design | John Shivers | nominated |
+| 2025 | Chita Rivera Awards | David Neumann | won |
+| 2025 | Drama Desk Award | Rachel Hauck | nominated |
+| 2025 | Drama Desk Award | Kevin Adams | nominated |
+| 2025 | Outer Critics Circle | Rachel Hauck | nominated |
+| 2025 | Outer Critics Circle | Kevin Adams | nominated |
+| 2025 | Outer Critics Circle | John Shivers | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

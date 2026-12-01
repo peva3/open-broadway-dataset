@@ -249,7 +249,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-littlebearridgeroad-2025-10-12-2026-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -264,7 +264,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-bear-ridge-road-broadway-booth-theatre-2025"
   - id: "playbill-pb-littlebearridgeroad-2025-10-12-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -279,7 +279,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-bear-ridge-road-broadway-booth-theatre-2025"
   - id: "playbill-pb-littlebearridgeroad-2025-10-12-2026-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2026
     category: "Best Play"
     result: "won"
@@ -294,7 +294,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-bear-ridge-road-broadway-booth-theatre-2025"
   - id: "playbill-pb-littlebearridgeroad-2025-10-12-2026-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -475,10 +475,10 @@ Awards: 2 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Play | Little Bear Ridge Road | nominated |
-| 2026 | Outstanding Direction of a Play | Joe Mantello | won |
-| 2026 | Distinguished Performance | Laurie Metcalf | nominated |
-| 2026 | Best Play | Samuel D. Hunter | won |
-| 2026 | Outstanding New Broadway Play | Samuel D. Hunter | nominated |
+| 2026 | Drama League | Joe Mantello | won |
+| 2026 | Drama League | Laurie Metcalf | nominated |
+| 2026 | New York Drama Critics' Circle | Samuel D. Hunter | won |
+| 2026 | Outer Critics Circle | Samuel D. Hunter | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

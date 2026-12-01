@@ -979,7 +979,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-4426-1980-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Lyrics"
     result: "won"
@@ -994,7 +994,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1009,7 +1009,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1024,7 +1024,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1039,7 +1039,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Music"
     result: "won"
@@ -1054,7 +1054,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1069,7 +1069,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1084,7 +1084,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Musical"
     result: "won"
@@ -1099,7 +1099,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1114,7 +1114,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1129,7 +1129,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1144,7 +1144,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1980
     category: "Best Musical"
     result: "won"
@@ -1159,7 +1159,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1980
     category: "Best Musical"
     result: "won"
@@ -1174,7 +1174,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
   - id: "playbill-4426-1980-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding Lyrics"
     result: "won"
@@ -1489,20 +1489,20 @@ Awards: 16 wins, 9 nominations.
 | 1980 | Musical | Evita | won |
 | 1980 | Original Musical Score | Evita | won |
 | 1980 | Scenic Designer | Timothy O'Brien and Tazeena Firth | nominated |
-| 1980 | Outstanding Lyrics | Tim Rice | won |
-| 1980 | Outstanding Costume Design | Timothy O'Brien | nominated |
-| 1980 | Outstanding Costume Design | Tazeena Firth | nominated |
-| 1980 | Outstanding Actor in a Musical | Mandy Patinkin | nominated |
-| 1980 | Outstanding Music | Andrew Lloyd Webber | won |
-| 1980 | Outstanding Lighting Design | David Hersey | nominated |
-| 1980 | Outstanding Choreography | Larry Fuller | nominated |
-| 1980 | Outstanding Musical | Evita | won |
-| 1980 | Outstanding Actress in a Musical | Patti LuPone | won |
-| 1980 | Outstanding Featured Actor in a Musical | Bob Gunton | won |
-| 1980 | Outstanding Director of a Musical | Harold Prince | won |
-| 1980 | Best Musical | Andrew Lloyd Webber | won |
-| 1980 | Best Musical | Tim Rice | won |
-| 1980 | Outstanding Lyrics | Tim Rice | won |
+| 1980 | Drama Desk Award | Tim Rice | won |
+| 1980 | Drama Desk Award | Timothy O'Brien | nominated |
+| 1980 | Drama Desk Award | Tazeena Firth | nominated |
+| 1980 | Drama Desk Award | Mandy Patinkin | nominated |
+| 1980 | Drama Desk Award | Andrew Lloyd Webber | won |
+| 1980 | Drama Desk Award | David Hersey | nominated |
+| 1980 | Drama Desk Award | Larry Fuller | nominated |
+| 1980 | Drama Desk Award | Evita | won |
+| 1980 | Drama Desk Award | Patti LuPone | won |
+| 1980 | Drama Desk Award | Bob Gunton | won |
+| 1980 | Drama Desk Award | Harold Prince | won |
+| 1980 | New York Drama Critics' Circle | Andrew Lloyd Webber | won |
+| 1980 | New York Drama Critics' Circle | Tim Rice | won |
+| 1980 | Outer Critics Circle | Tim Rice | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

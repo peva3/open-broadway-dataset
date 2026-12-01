@@ -680,7 +680,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-311877-1999-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Sound Design"
     result: "won"
@@ -695,7 +695,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
   - id: "playbill-311877-1999-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding New Play"
     result: "nominated"
@@ -710,7 +710,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
   - id: "playbill-311877-1999-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -725,7 +725,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
   - id: "playbill-311877-1999-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -740,7 +740,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
   - id: "playbill-311877-1999-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Director of a Play"
     result: "won"
@@ -755,7 +755,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
   - id: "playbill-311877-1999-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -770,7 +770,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
   - id: "playbill-311877-1999-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Lighting Design"
     result: "won"
@@ -785,7 +785,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
   - id: "playbill-311877-1999-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -800,7 +800,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
   - id: "playbill-311877-1999-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Music in a Play"
     result: "nominated"
@@ -815,7 +815,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
   - id: "playbill-311877-1999-outstanding-actor-in-a-play-02"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -830,7 +830,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
   - id: "playbill-311877-1999-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -845,7 +845,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
   - id: "playbill-311877-1999-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -860,7 +860,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
   - id: "playbill-311877-1999-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Set Design"
     result: "won"
@@ -1114,19 +1114,19 @@ Awards: 7 wins, 12 nominations.
 | 1999 | Lighting Designer | Chris Parry | nominated |
 | 1999 | Play | Not About Nightingales | nominated |
 | 1999 | Scenic Designer | Richard Hoover | won |
-| 1999 | Outstanding Sound Design | Christopher Shutt | won |
-| 1999 | Outstanding New Play | Tennessee Williams | nominated |
-| 1999 | Outstanding Actor in a Play | Corin Redgrave | nominated |
-| 1999 | Outstanding Actor in a Play | Finbar Lynch | nominated |
-| 1999 | Outstanding Director of a Play | Trevor Nunn | won |
-| 1999 | Outstanding Featured Actor in a Play | James Black | nominated |
-| 1999 | Outstanding Lighting Design | Chris Parry | won |
-| 1999 | Outstanding Set Design for a Play | Richard Hoover | won |
-| 1999 | Outstanding Music in a Play | Steven Edis | nominated |
-| 1999 | Outstanding Actor in a Play | Corin Redgrave | nominated |
-| 1999 | Outstanding Director of a Play | Trevor Nunn | nominated |
-| 1999 | Outstanding New Broadway Play | Not About Nightingales | won |
-| 1999 | Outstanding Set Design | Richard Hoover | won |
+| 1999 | Drama Desk Award | Christopher Shutt | won |
+| 1999 | Drama Desk Award | Tennessee Williams | nominated |
+| 1999 | Drama Desk Award | Corin Redgrave | nominated |
+| 1999 | Drama Desk Award | Finbar Lynch | nominated |
+| 1999 | Drama Desk Award | Trevor Nunn | won |
+| 1999 | Drama Desk Award | James Black | nominated |
+| 1999 | Drama Desk Award | Chris Parry | won |
+| 1999 | Drama Desk Award | Richard Hoover | won |
+| 1999 | Drama Desk Award | Steven Edis | nominated |
+| 1999 | Outer Critics Circle | Corin Redgrave | nominated |
+| 1999 | Outer Critics Circle | Trevor Nunn | nominated |
+| 1999 | Outer Critics Circle | Not About Nightingales | won |
+| 1999 | Outer Critics Circle | Richard Hoover | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

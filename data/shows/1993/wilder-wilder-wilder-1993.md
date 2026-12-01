@@ -126,7 +126,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-329653-1993-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -271,7 +271,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Revival | Wilder, Wilder, Wilder | nominated |
-| 1993 | Outstanding Revival of a Play | Wilder, Wilder, Wilder | nominated |
+| 1993 | Drama Desk Award | Wilder, Wilder, Wilder | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

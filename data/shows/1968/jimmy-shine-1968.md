@@ -327,7 +327,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323198-1969-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -520,7 +520,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1969 | Outstanding Performance | Dustin Hoffman | won |
+| 1969 | Drama Desk Award | Dustin Hoffman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

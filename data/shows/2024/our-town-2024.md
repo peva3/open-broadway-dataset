@@ -418,7 +418,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-ourtown-2024-09-22-2025-outstanding-costume-design-of-a-play-00"
-    award: "Outstanding Costume Design of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Costume Design of a Play"
     result: "won"
@@ -433,7 +433,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/our-town-broadway-ethel-barrymore-theatre-2024"
   - id: "playbill-pb-ourtown-2024-09-22-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -622,8 +622,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Revival of a Play | Thornton Wilder's Our Town | nominated |
-| 2025 | Outstanding Costume Design of a Play | Dede Ayite | won |
-| 2025 | Distinguished Performance | Ephraim Sykes | nominated |
+| 2025 | Drama Desk Award | Dede Ayite | won |
+| 2025 | Drama League | Ephraim Sykes | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

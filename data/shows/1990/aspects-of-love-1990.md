@@ -1068,7 +1068,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-3304-1990-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Musical"
     result: "nominated"
@@ -1083,7 +1083,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
   - id: "playbill-3304-1990-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Music"
     result: "nominated"
@@ -1098,7 +1098,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
   - id: "playbill-3304-1990-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1113,7 +1113,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
   - id: "playbill-3304-1990-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1128,7 +1128,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
   - id: "playbill-3304-1990-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1143,7 +1143,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
   - id: "playbill-3304-1990-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1158,7 +1158,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
   - id: "playbill-3304-1990-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1173,7 +1173,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
   - id: "playbill-3304-1990-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1990
     category: "Theatre World Award"
     result: "won"
@@ -1487,14 +1487,14 @@ Awards: 1 win, 13 nominations.
 | 1990 | Director (Musical) | Trevor Nunn | nominated |
 | 1990 | Musical | Aspects of Love | nominated |
 | 1990 | Original Musical Score | Aspects of Love | nominated |
-| 1990 | Outstanding Musical | Aspects of Love | nominated |
-| 1990 | Outstanding Music | Andrew Lloyd Webber | nominated |
-| 1990 | Outstanding Orchestrations | Andrew Lloyd Webber | nominated |
-| 1990 | Outstanding Orchestrations | David Cullen | nominated |
-| 1990 | Outstanding Lighting Design | Andrew Bridge | nominated |
-| 1990 | Outstanding Featured Actress in a Musical | Danielle DuClos | nominated |
-| 1990 | Outstanding New Broadway Musical | Aspects of Love | nominated |
-| 1990 | Theatre World Award | Kathleen Rowe McAllen | won |
+| 1990 | Drama Desk Award | Aspects of Love | nominated |
+| 1990 | Drama Desk Award | Andrew Lloyd Webber | nominated |
+| 1990 | Drama Desk Award | Andrew Lloyd Webber | nominated |
+| 1990 | Drama Desk Award | David Cullen | nominated |
+| 1990 | Drama Desk Award | Andrew Bridge | nominated |
+| 1990 | Drama Desk Award | Danielle DuClos | nominated |
+| 1990 | Outer Critics Circle | Aspects of Love | nominated |
+| 1990 | Theatre World Awards | Kathleen Rowe McAllen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -333,7 +333,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-4291-1972-most-promising-lyricist-00"
-    award: "Most Promising Lyricist"
+    award: "Drama Desk Award"
     year: 1972
     category: "Most Promising Lyricist"
     result: "won"
@@ -348,7 +348,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dont-bother-me-i-cant-cope-playhouse-theatre-vault-0000013632"
   - id: "playbill-4291-1972-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -548,8 +548,8 @@ Awards: 2 wins, 4 nominations.
 | 1973 | Director (Musical) | Vinnette Carroll | nominated |
 | 1973 | Musical | Don't Bother Me, I Can't Cope | nominated |
 | 1973 | Original Musical Score | Don't Bother Me, I Can't Cope | nominated |
-| 1972 | Most Promising Lyricist | Micki Grant | won |
-| 1972 | Outstanding Performance | Micki Grant | won |
+| 1972 | Drama Desk Award | Micki Grant | won |
+| 1972 | Drama Desk Award | Micki Grant | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -302,7 +302,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
   - id: "playbill-323086-1963-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1963
     category: "Theatre World Award"
     result: "won"
@@ -501,7 +501,7 @@ Awards: 2 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1963 | Actor (Featured Role – Play) | Alan Arkin | won |
-| 1963 | Theatre World Award | Alan Arkin | won |
+| 1963 | Theatre World Awards | Alan Arkin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

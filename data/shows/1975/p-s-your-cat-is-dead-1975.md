@@ -215,7 +215,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323292-1975-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -230,7 +230,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/p-s-your-cat-is-dead-john-golden-theatre-vault-0000008415"
   - id: "playbill-323292-1975-outstanding-new-play-american-00"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -403,8 +403,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Outstanding Actor in a Play | Tony Musante | nominated |
-| 1975 | Outstanding New Play (American) | P. S. Your Cat Is Dead! | nominated |
+| 1975 | Drama Desk Award | Tony Musante | nominated |
+| 1975 | Drama Desk Award | P. S. Your Cat Is Dead! | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

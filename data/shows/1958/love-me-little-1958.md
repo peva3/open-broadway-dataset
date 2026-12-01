@@ -227,7 +227,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321323-1958-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1958
     category: "Theatre World Award"
     result: "won"
@@ -391,7 +391,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1958 | Theatre World Award | Love Me Little | won |
+| 1958 | Theatre World Awards | Love Me Little | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

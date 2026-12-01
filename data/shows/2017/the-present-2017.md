@@ -416,7 +416,7 @@ synopsis:
   url: "https://playbill.com/production/the-present-ethel-barrymore-theatre-2016-2017"
 awards:
   - id: "playbill-331470-2017-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -431,7 +431,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-present-ethel-barrymore-theatre-2016-2017"
   - id: "playbill-331470-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -637,8 +637,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2017 | Outstanding Actress in a Play | Cate Blanchett | nominated |
-| 2017 | Distinguished Performance | Cate Blanchett | nominated |
+| 2017 | Drama Desk Award | Cate Blanchett | nominated |
+| 2017 | Drama League | Cate Blanchett | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

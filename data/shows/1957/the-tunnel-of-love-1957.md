@@ -254,7 +254,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322938-1957-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1957
     category: "Theatre World Award"
     result: "won"
@@ -438,7 +438,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1957 | Theatre World Award | Sylvia Daneel | won |
+| 1957 | Theatre World Awards | Sylvia Daneel | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

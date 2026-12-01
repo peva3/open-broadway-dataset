@@ -219,7 +219,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
   - id: "playbill-322857-1954-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1954
     category: "Special Award"
     result: "won"
@@ -397,7 +397,7 @@ Awards: 2 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1954 | Actress (Featured Role – Play) | Jo Van Fleet | won |
-| 1954 | Special Award | Eva Marie Saint | won |
+| 1954 | Outer Critics Circle | Eva Marie Saint | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

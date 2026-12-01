@@ -574,7 +574,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-4867-1975-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Choreography"
     result: "nominated"
@@ -589,7 +589,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-news-st-james-theatre-vault-0000004195"
   - id: "playbill-4867-1975-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1975
     category: "Theatre World Award"
     result: "won"
@@ -604,7 +604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/good-news-st-james-theatre-vault-0000004195"
   - id: "playbill-4867-1975-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1975
     category: "Theatre World Award"
     result: "won"
@@ -833,9 +833,9 @@ Awards: 2 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Outstanding Choreography | Donald Saddler | nominated |
-| 1975 | Theatre World Award | Scott Stevensen | won |
-| 1975 | Theatre World Award | Marti Rolph | won |
+| 1975 | Drama Desk Award | Donald Saddler | nominated |
+| 1975 | Theatre World Awards | Scott Stevensen | won |
+| 1975 | Theatre World Awards | Marti Rolph | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

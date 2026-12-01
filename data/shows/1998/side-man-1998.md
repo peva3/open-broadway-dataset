@@ -763,7 +763,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-311884-1998-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -778,7 +778,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/side-man-criterion-center-stage-right-vault-0000003802"
   - id: "playbill-311884-1998-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Play"
     result: "nominated"
@@ -793,7 +793,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/side-man-criterion-center-stage-right-vault-0000003802"
   - id: "playbill-311884-1999-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 1999
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -808,7 +808,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/side-man-criterion-center-stage-right-vault-0000003802"
   - id: "playbill-311884-1998-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1998
     category: "Theatre World Award"
     result: "won"
@@ -1049,10 +1049,10 @@ Awards: 3 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1999 | Actor (Featured Role – Play) | Frank Wood | won |
 | 1999 | Play | Side Man | won |
-| 1998 | Outstanding Actress in a Play | Edie Falco | nominated |
-| 1998 | Outstanding Play | Warren Leight | nominated |
-| 1999 | Distinguished Production of a Play | Side Man | nominated |
-| 1998 | Theatre World Award | Edie Falco | won |
+| 1998 | Drama Desk Award | Edie Falco | nominated |
+| 1998 | Drama Desk Award | Warren Leight | nominated |
+| 1999 | Drama League | Side Man | nominated |
+| 1998 | Theatre World Awards | Edie Falco | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -708,7 +708,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-3514-2004-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -723,7 +723,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384"
   - id: "playbill-3514-2004-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -738,7 +738,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384"
   - id: "playbill-3514-2004-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -753,7 +753,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384"
   - id: "playbill-3514-2004-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -768,7 +768,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384"
   - id: "playbill-3514-2004-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1060,11 +1060,11 @@ Awards: 0 wins, 7 nominations.
 | --- | --- | --- | --- |
 | 2004 | Actor (Featured Role – Musical) | Michael McElroy | nominated |
 | 2004 | Revival (Musical) | Big River | nominated |
-| 2004 | Outstanding Director of a Musical | Jeff Calhoun | nominated |
-| 2004 | Outstanding Actor in a Musical | Michael McElroy | nominated |
-| 2004 | Outstanding Actor in a Musical | Tyrone Giordano | nominated |
-| 2004 | Outstanding Revival of a Musical | Big River | nominated |
-| 2004 | Distinguished Revival of a Musical | Big River | nominated |
+| 2004 | Drama Desk Award | Jeff Calhoun | nominated |
+| 2004 | Drama Desk Award | Michael McElroy | nominated |
+| 2004 | Drama Desk Award | Tyrone Giordano | nominated |
+| 2004 | Drama Desk Award | Big River | nominated |
+| 2004 | Drama League | Big River | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -697,7 +697,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
   - id: "playbill-6495-1954-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1954
     category: "Theatre World Award"
     result: "won"
@@ -964,7 +964,7 @@ Awards: 5 wins, 0 nominations.
 | 1955 | Choreographer | Bob Fosse | won |
 | 1955 | Musical | The Pajama Game | won |
 | 1955 | Producer (Musical) | Frederick Brisson, Robert Griffith, and Harold S. Prince (Harold Prince) | won |
-| 1954 | Theatre World Award | Carol Haney | won |
+| 1954 | Theatre World Awards | Carol Haney | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

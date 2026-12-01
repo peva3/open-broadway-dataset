@@ -507,7 +507,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-323934-1989-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1989
     category: "Unique Theatrical Experience"
     result: "won"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/largely-new-york-st-james-theatre-vault-0000004179"
   - id: "playbill-323934-1989-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 1989
     category: "Special Citation"
     result: "won"
@@ -537,7 +537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/largely-new-york-st-james-theatre-vault-0000004179"
   - id: "playbill-323934-1990-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Special Award"
     result: "won"
@@ -753,9 +753,9 @@ Awards: 3 wins, 5 nominations.
 | 1989 | Director (Play) | Bill Irwin | nominated |
 | 1989 | Lighting Designer | Nancy Schertler | nominated |
 | 1989 | Play | Largely New York | nominated |
-| 1989 | Unique Theatrical Experience | Bill Irwin | won |
-| 1989 | Special Citation | Bill Irwin | won |
-| 1990 | Special Award | Bill Irwin | won |
+| 1989 | Drama Desk Award | Bill Irwin | won |
+| 1989 | New York Drama Critics' Circle | Bill Irwin | won |
+| 1990 | Outer Critics Circle | Bill Irwin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

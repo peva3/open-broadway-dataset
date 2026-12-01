@@ -671,7 +671,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-lead-performance-in-a-play-00"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lead Performance in a Play"
     result: "nominated"
@@ -686,7 +686,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -701,7 +701,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-scenic-design-of-a-play-00"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Scenic Design of a Play"
     result: "won"
@@ -716,7 +716,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Projection and Video Design"
     result: "won"
@@ -731,7 +731,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-puppetry-00"
-    award: "Outstanding Puppetry"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Puppetry"
     result: "won"
@@ -746,7 +746,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-puppetry-01"
-    award: "Outstanding Puppetry"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Puppetry"
     result: "won"
@@ -761,7 +761,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -776,7 +776,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -791,7 +791,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -806,7 +806,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -821,7 +821,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-projection-and-video-design-01"
-    award: "Outstanding Projection and Video Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Projection and Video Design"
     result: "won"
@@ -836,7 +836,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lighting Design"
     result: "won"
@@ -851,7 +851,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -866,7 +866,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
   - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2023
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1104,20 +1104,20 @@ Awards: 11 wins, 8 nominations.
 | 2023 | Best Lighting Design of a Play | Tim Lutkin | won |
 | 2023 | Best Sound Design of a Play | Carolyn Downing | won |
 | 2023 | Best Direction of a Play | Max Webster | nominated |
-| 2023 | Outstanding Lead Performance in a Play | Hiran Abeysekera | nominated |
-| 2023 | Outstanding Direction of a Play | Max Webster | won |
-| 2023 | Outstanding Scenic Design of a Play | Tim Hatley | won |
-| 2023 | Outstanding Projection and Video Design | Andrzej Goulding | won |
-| 2023 | Outstanding Puppetry | Nick Barnes | won |
-| 2023 | Outstanding Puppetry | Finn Caldwell | won |
-| 2023 | Outstanding Production of a Play | Lolita Chakrabarti | nominated |
-| 2023 | Distinguished Performance | Hiran Abeysekera | nominated |
-| 2023 | Outstanding Lead Performer in a Broadway Play | Hiran Abeysekera | nominated |
-| 2023 | Outstanding Director of a Play | Max Webster | nominated |
-| 2023 | Outstanding Projection and Video Design | Andrzej Goulding | won |
-| 2023 | Outstanding Lighting Design | Tim Lutkin | won |
-| 2023 | Outstanding New Broadway Play | Life of Pi | nominated |
-| 2023 | Outstanding Debut Performance | Hiran Abeysekera | won |
+| 2023 | Drama Desk Award | Hiran Abeysekera | nominated |
+| 2023 | Drama Desk Award | Max Webster | won |
+| 2023 | Drama Desk Award | Tim Hatley | won |
+| 2023 | Drama Desk Award | Andrzej Goulding | won |
+| 2023 | Drama Desk Award | Nick Barnes | won |
+| 2023 | Drama Desk Award | Finn Caldwell | won |
+| 2023 | Drama League | Lolita Chakrabarti | nominated |
+| 2023 | Drama League | Hiran Abeysekera | nominated |
+| 2023 | Outer Critics Circle | Hiran Abeysekera | nominated |
+| 2023 | Outer Critics Circle | Max Webster | nominated |
+| 2023 | Outer Critics Circle | Andrzej Goulding | won |
+| 2023 | Outer Critics Circle | Tim Lutkin | won |
+| 2023 | Outer Critics Circle | Life of Pi | nominated |
+| 2023 | Theatre World Awards | Hiran Abeysekera | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

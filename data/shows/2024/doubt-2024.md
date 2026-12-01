@@ -276,7 +276,7 @@ synopsis:
   url: "https://playbill.com/production/doubt-broadway-todd-haimes-theatre-2024"
 awards:
   - id: "playbill-pb-doubt-2024-02-04-2024-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -291,7 +291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-broadway-todd-haimes-theatre-2024"
   - id: "playbill-pb-doubt-2024-02-04-2024-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -306,7 +306,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-broadway-todd-haimes-theatre-2024"
   - id: "playbill-pb-doubt-2024-02-04-2024-outstanding-revival-of-a-play-02"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -490,9 +490,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2024 | Outstanding Revival of a Play | Doubt | nominated |
-| 2024 | Outstanding Revival of a Play | Doubt | nominated |
-| 2024 | Outstanding Revival of a Play | Doubt | nominated |
+| 2024 | Drama Desk Award | Doubt | nominated |
+| 2024 | Drama League | Doubt | nominated |
+| 2024 | Outer Critics Circle | Doubt | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -469,7 +469,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-324354-1987-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Set Design"
     result: "nominated"
@@ -698,7 +698,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1987 | Revival | The Front Page | nominated |
 | 1987 | Scenic Designer | Tony Walton | nominated |
-| 1987 | Outstanding Set Design | Tony Walton | nominated |
+| 1987 | Drama Desk Award | Tony Walton | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

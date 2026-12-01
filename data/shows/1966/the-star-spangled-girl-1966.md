@@ -185,7 +185,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323163-1967-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1967
     category: "Theatre World Award"
     result: "won"
@@ -200,7 +200,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-star-spangled-girl-plymouth-theatre-vault-0000009598"
   - id: "playbill-323163-1967-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1967
     category: "Theatre World Award"
     result: "won"
@@ -376,8 +376,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1967 | Theatre World Award | Richard Benjamin | won |
-| 1967 | Theatre World Award | Connie Stevens | won |
+| 1967 | Theatre World Awards | Richard Benjamin | won |
+| 1967 | Theatre World Awards | Connie Stevens | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

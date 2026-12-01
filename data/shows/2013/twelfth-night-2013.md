@@ -524,7 +524,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330734-2014-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -539,7 +539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
   - id: "playbill-330734-2014-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Director of a Play"
     result: "won"
@@ -554,7 +554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
   - id: "playbill-330734-2014-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -569,7 +569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
   - id: "playbill-330734-2014-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -584,7 +584,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
   - id: "playbill-330734-2014-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2014
     category: "Special Citation"
     result: "won"
@@ -599,7 +599,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
   - id: "playbill-330734-2014-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -614,7 +614,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
   - id: "playbill-330734-2014-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Director of a Play"
     result: "won"
@@ -629,7 +629,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
   - id: "playbill-330734-2014-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -644,7 +644,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
   - id: "playbill-330734-2014-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -659,7 +659,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
   - id: "playbill-330734-2014-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -674,7 +674,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
   - id: "playbill-330734-2014-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2014
     category: "Theatre World Award"
     result: "won"
@@ -909,17 +909,17 @@ Awards: 7 wins, 11 nominations.
 | 2014 | Costume Design (Play) | Jenny Tiramani | won |
 | 2014 | Director (Play) | Tim Carroll | nominated |
 | 2014 | Revival (Play) | Twelfth Night | nominated |
-| 2014 | Outstanding Revival of a Play | Twelfth Night | won |
-| 2014 | Outstanding Director of a Play | Tim Carroll | won |
-| 2014 | Outstanding Costume Design | Jenny Tiramani | nominated |
-| 2014 | Distinguished Revival of a Play | Twelfth Night | nominated |
-| 2014 | Special Citation | Twelfth Night | won |
-| 2014 | Outstanding Featured Actor in a Play | Paul Chahidi | nominated |
-| 2014 | Outstanding Director of a Play | Tim Carroll | won |
-| 2014 | Outstanding Actor in a Play | Mark Rylance | nominated |
-| 2014 | Outstanding Costume Design | Jenny Tiramani | nominated |
-| 2014 | Outstanding Revival of a Play | Twelfth Night | nominated |
-| 2014 | Theatre World Award | Paul Chahidi | won |
+| 2014 | Drama Desk Award | Twelfth Night | won |
+| 2014 | Drama Desk Award | Tim Carroll | won |
+| 2014 | Drama Desk Award | Jenny Tiramani | nominated |
+| 2014 | Drama League | Twelfth Night | nominated |
+| 2014 | New York Drama Critics' Circle | Twelfth Night | won |
+| 2014 | Outer Critics Circle | Paul Chahidi | nominated |
+| 2014 | Outer Critics Circle | Tim Carroll | won |
+| 2014 | Outer Critics Circle | Mark Rylance | nominated |
+| 2014 | Outer Critics Circle | Jenny Tiramani | nominated |
+| 2014 | Outer Critics Circle | Twelfth Night | nominated |
+| 2014 | Theatre World Awards | Paul Chahidi | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

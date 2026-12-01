@@ -303,7 +303,7 @@ synopsis:
   url: "https://playbill.com/production/a-bronx-tale-walter-kerr-theatre-vault-0000010035"
 awards:
   - id: "playbill-11349-2008-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -318,7 +318,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-bronx-tale-walter-kerr-theatre-vault-0000010035"
   - id: "playbill-11349-2008-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -516,8 +516,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2008 | Distinguished Revival of a Play | A Bronx Tale | nominated |
-| 2008 | Outstanding Solo Performance | Chazz Palminteri | nominated |
+| 2008 | Drama League | A Bronx Tale | nominated |
+| 2008 | Outer Critics Circle | Chazz Palminteri | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1105,7 +1105,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-4594-2001-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1120,7 +1120,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-belasco-theatre-vault-0000010759"
   - id: "playbill-4594-2001-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1135,7 +1135,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-belasco-theatre-vault-0000010759"
   - id: "playbill-4594-2001-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1150,7 +1150,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-belasco-theatre-vault-0000010759"
   - id: "playbill-4594-2001-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1165,7 +1165,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-belasco-theatre-vault-0000010759"
   - id: "playbill-4594-2001-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1180,7 +1180,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/follies-belasco-theatre-vault-0000010759"
   - id: "playbill-4594-2001-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1531,12 +1531,12 @@ Awards: 0 wins, 11 nominations.
 | 2001 | Costume Designer | Theoni V. Aldredge | nominated |
 | 2001 | Orchestrations | Jonathan Tunick | nominated |
 | 2001 | Revival (Musical) | Follies | nominated |
-| 2001 | Outstanding Orchestrations | Jonathan Tunick | nominated |
-| 2001 | Outstanding Featured Actress in a Musical | Polly Bergen | nominated |
-| 2001 | Outstanding Revival of a Musical | Follies | nominated |
-| 2001 | Outstanding Costume Design | Theoni V. Aldredge | nominated |
-| 2001 | Outstanding Choreography | Kathleen Marshall | nominated |
-| 2001 | Outstanding Revival of a Musical | Follies | nominated |
+| 2001 | Drama Desk Award | Jonathan Tunick | nominated |
+| 2001 | Drama Desk Award | Polly Bergen | nominated |
+| 2001 | Drama Desk Award | Follies | nominated |
+| 2001 | Outer Critics Circle | Theoni V. Aldredge | nominated |
+| 2001 | Outer Critics Circle | Kathleen Marshall | nominated |
+| 2001 | Outer Critics Circle | Follies | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

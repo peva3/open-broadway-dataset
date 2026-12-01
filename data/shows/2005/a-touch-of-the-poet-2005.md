@@ -414,7 +414,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
   - id: "playbill-11437-2006-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2006
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -652,7 +652,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Costume Design (Play) | Santo Loquasto | nominated |
-| 2006 | Outstanding Actor in a Play | Gabriel Byrne | won |
+| 2006 | Outer Critics Circle | Gabriel Byrne | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

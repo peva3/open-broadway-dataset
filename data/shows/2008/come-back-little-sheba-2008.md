@@ -430,7 +430,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11388-2008-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -445,7 +445,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-back-little-sheba-biltmore-theatre-vault-0000001512"
   - id: "playbill-11388-2008-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -460,7 +460,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/come-back-little-sheba-biltmore-theatre-vault-0000001512"
   - id: "playbill-11388-2008-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -693,9 +693,9 @@ Awards: 0 wins, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actress (Play) | S. Epatha Merkerson | nominated |
-| 2008 | Outstanding Actress in a Play | S. Epatha Merkerson | nominated |
-| 2008 | Outstanding Actor in a Play | Kevin Anderson | nominated |
-| 2008 | Outstanding Revival of a Play | Come Back, Little Sheba | nominated |
+| 2008 | Outer Critics Circle | S. Epatha Merkerson | nominated |
+| 2008 | Outer Critics Circle | Kevin Anderson | nominated |
+| 2008 | Outer Critics Circle | Come Back, Little Sheba | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

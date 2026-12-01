@@ -1160,7 +1160,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-5965-1990-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1175,7 +1175,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/meet-me-in-st-louis-george-gershwin-theatre-vault-0000011042"
   - id: "playbill-5965-1990-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1990
     category: "Theatre World Award"
     result: "won"
@@ -1514,8 +1514,8 @@ Awards: 1 win, 5 nominations.
 | 1990 | Choreographer | Joan Brickhill | nominated |
 | 1990 | Musical | Meet Me in St. Louis | nominated |
 | 1990 | Original Musical Score | Meet Me in St. Louis | nominated |
-| 1990 | Outstanding New Broadway Musical | Meet Me in St. Louis | nominated |
-| 1990 | Theatre World Award | Jason Workman | won |
+| 1990 | Outer Critics Circle | Meet Me in St. Louis | nominated |
+| 1990 | Theatre World Awards | Jason Workman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

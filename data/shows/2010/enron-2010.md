@@ -638,7 +638,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-329645-2010-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -653,7 +653,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/enron-broadhurst-theatre-vault-0000001986"
   - id: "playbill-329645-2010-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -901,8 +901,8 @@ Awards: 0 wins, 6 nominations.
 | 2010 | Lighting Design (Play) | Mark Henderson | nominated |
 | 2010 | Original Musical Score | Enron | nominated |
 | 2010 | Sound Design (Play) | Adam Cork | nominated |
-| 2010 | Outstanding Sound Design of a Play | Adam Cork | nominated |
-| 2010 | Distinguished Production of a Play | Enron | nominated |
+| 2010 | Drama Desk Award | Adam Cork | nominated |
+| 2010 | Drama League | Enron | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

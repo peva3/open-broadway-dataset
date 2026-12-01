@@ -382,7 +382,7 @@ synopsis:
   url: "https://playbill.com/production/plaza-suitehudson-theatre-2021-2022"
 awards:
   - id: "playbill-333374-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -397,7 +397,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/plaza-suitehudson-theatre-2021-2022"
   - id: "playbill-333374-2022-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -600,8 +600,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2022 | Distinguished Performance | Sarah Jessica Parker | nominated |
-| 2022 | Outstanding Costume Design | Jane Greenwood | nominated |
+| 2022 | Drama League | Sarah Jessica Parker | nominated |
+| 2022 | Outer Critics Circle | Jane Greenwood | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

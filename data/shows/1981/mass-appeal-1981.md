@@ -242,7 +242,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-323771-1981-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -257,7 +257,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mass-appeal-booth-theatre-vault-0000001690"
   - id: "playbill-323771-1981-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding New Play"
     result: "nominated"
@@ -272,7 +272,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mass-appeal-booth-theatre-vault-0000001690"
   - id: "playbill-323771-1981-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -287,7 +287,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mass-appeal-booth-theatre-vault-0000001690"
   - id: "playbill-323771-1982-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 1982
     category: "John Gassner Award"
     result: "won"
@@ -302,7 +302,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mass-appeal-booth-theatre-vault-0000001690"
   - id: "playbill-323771-1982-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1982
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -317,7 +317,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mass-appeal-booth-theatre-vault-0000001690"
   - id: "playbill-323771-1981-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1981
     category: "Special Award"
     result: "won"
@@ -332,7 +332,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mass-appeal-booth-theatre-vault-0000001690"
   - id: "playbill-323771-1982-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1982
     category: "Theatre World Award"
     result: "won"
@@ -521,13 +521,13 @@ Awards: 4 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 1982 | Actor (Play) | Milo O'Shea | nominated |
 | 1982 | Director (Play) | Geraldine Fitzgerald | nominated |
-| 1981 | Outstanding Actor in a Play | Milo O'Shea | nominated |
-| 1981 | Outstanding New Play | Mass Appeal | nominated |
-| 1981 | Outstanding Director of a Play | Geraldine Fitzgerald | nominated |
-| 1982 | John Gassner Award | Bill C. Davis | won |
-| 1982 | Outstanding Actor in a Play | Milo O'Shea | won |
-| 1981 | Special Award | Geraldine Fitzgerald | won |
-| 1982 | Theatre World Award | Michael O'Keefe | won |
+| 1981 | Drama Desk Award | Milo O'Shea | nominated |
+| 1981 | Drama Desk Award | Mass Appeal | nominated |
+| 1981 | Drama Desk Award | Geraldine Fitzgerald | nominated |
+| 1982 | Outer Critics Circle | Bill C. Davis | won |
+| 1982 | Outer Critics Circle | Milo O'Shea | won |
+| 1981 | Outer Critics Circle | Geraldine Fitzgerald | won |
+| 1982 | Theatre World Awards | Michael O'Keefe | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

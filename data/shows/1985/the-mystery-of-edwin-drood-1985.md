@@ -1443,7 +1443,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
   - id: "playbill-6168-1986-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1458,7 +1458,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1473,7 +1473,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1488,7 +1488,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1503,7 +1503,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1518,7 +1518,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1533,7 +1533,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Costume Design"
     result: "won"
@@ -1548,7 +1548,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Music"
     result: "won"
@@ -1563,7 +1563,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1578,7 +1578,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Musical"
     result: "won"
@@ -1593,7 +1593,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1608,7 +1608,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1623,7 +1623,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1638,7 +1638,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1653,7 +1653,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1986
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1668,7 +1668,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1986
     category: "Outstanding Costume Design"
     result: "won"
@@ -1683,7 +1683,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1986
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1698,7 +1698,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1986
     category: "Outstanding Set Design"
     result: "won"
@@ -1713,7 +1713,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1986
     category: "Theatre World Award"
     result: "won"
@@ -1728,7 +1728,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
   - id: "playbill-6168-1986-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1986
     category: "Theatre World Award"
     result: "won"
@@ -2066,26 +2066,26 @@ Awards: 19 wins, 12 nominations.
 | 1986 | Director (Musical) | Wilford Leach | won |
 | 1986 | Musical | The Mystery of Edwin Drood | won |
 | 1986 | Original Musical Score | The Mystery of Edwin Drood | won |
-| 1986 | Outstanding Lighting Design | Paul Gallo | nominated |
-| 1986 | Outstanding Actress in a Musical | Patti Cohenour | nominated |
-| 1986 | Outstanding Featured Actor in a Musical | Joe Grifasi | nominated |
-| 1986 | Outstanding Orchestrations | Rupert Holmes | won |
-| 1986 | Outstanding Set Design | Bob Shaw | nominated |
-| 1986 | Outstanding Actor in a Musical | Howard McGillin | nominated |
-| 1986 | Outstanding Costume Design | Lindsay W. Davis | won |
-| 1986 | Outstanding Music | Rupert Holmes | won |
-| 1986 | Outstanding Book of a Musical | Rupert Holmes | won |
-| 1986 | Outstanding Musical | The Mystery of Edwin Drood | won |
-| 1986 | Outstanding Actor in a Musical | George Rose | won |
-| 1986 | Outstanding Actress in a Musical | Cleo Laine | nominated |
-| 1986 | Outstanding Featured Actress in a Musical | Jana Schneider | won |
-| 1986 | Outstanding Director of a Musical | Wilford Leach | won |
-| 1986 | Outstanding New Broadway Musical | The Mystery of Edwin Drood | won |
-| 1986 | Outstanding Costume Design | Lindsay W. Davis | won |
-| 1986 | Outstanding Lighting Design | Paul Gallo | won |
-| 1986 | Outstanding Set Design | Bob Shaw | won |
-| 1986 | Theatre World Award | Howard McGillin | won |
-| 1986 | Theatre World Award | Cleo Laine | won |
+| 1986 | Drama Desk Award | Paul Gallo | nominated |
+| 1986 | Drama Desk Award | Patti Cohenour | nominated |
+| 1986 | Drama Desk Award | Joe Grifasi | nominated |
+| 1986 | Drama Desk Award | Rupert Holmes | won |
+| 1986 | Drama Desk Award | Bob Shaw | nominated |
+| 1986 | Drama Desk Award | Howard McGillin | nominated |
+| 1986 | Drama Desk Award | Lindsay W. Davis | won |
+| 1986 | Drama Desk Award | Rupert Holmes | won |
+| 1986 | Drama Desk Award | Rupert Holmes | won |
+| 1986 | Drama Desk Award | The Mystery of Edwin Drood | won |
+| 1986 | Drama Desk Award | George Rose | won |
+| 1986 | Drama Desk Award | Cleo Laine | nominated |
+| 1986 | Drama Desk Award | Jana Schneider | won |
+| 1986 | Drama Desk Award | Wilford Leach | won |
+| 1986 | Outer Critics Circle | The Mystery of Edwin Drood | won |
+| 1986 | Outer Critics Circle | Lindsay W. Davis | won |
+| 1986 | Outer Critics Circle | Paul Gallo | won |
+| 1986 | Outer Critics Circle | Bob Shaw | won |
+| 1986 | Theatre World Awards | Howard McGillin | won |
+| 1986 | Theatre World Awards | Cleo Laine | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

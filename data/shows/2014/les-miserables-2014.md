@@ -2032,7 +2032,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330650-2014-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -2047,7 +2047,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
   - id: "playbill-330650-2014-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -2062,7 +2062,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
   - id: "playbill-330650-2014-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2077,7 +2077,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
   - id: "playbill-330650-2014-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2092,7 +2092,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
   - id: "playbill-330650-2014-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -2107,7 +2107,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
   - id: "playbill-330650-2014-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2122,7 +2122,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
   - id: "playbill-330650-2014-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2014
     category: "Theatre World Award"
     result: "won"
@@ -2521,13 +2521,13 @@ Awards: 1 win, 9 nominations.
 | 2014 | Actor (Musical) | Ramin Karimloo | nominated |
 | 2014 | Revival (Musical) | Les Misérables | nominated |
 | 2014 | Sound Design (Musical) | Mick Potter | nominated |
-| 2014 | Outstanding Revival of a Musical | Les Misérables | nominated |
-| 2014 | Distinguished Revival of a Musical | Les Misérables | nominated |
-| 2014 | Outstanding Director of a Musical | James Powell | nominated |
-| 2014 | Outstanding Director of a Musical | Laurence Connor | nominated |
-| 2014 | Outstanding Revival of a Musical | Les Misérables | nominated |
-| 2014 | Outstanding Lighting Design | Paule Constable | nominated |
-| 2014 | Theatre World Award | Ramin Karimloo | won |
+| 2014 | Drama Desk Award | Les Misérables | nominated |
+| 2014 | Drama League | Les Misérables | nominated |
+| 2014 | Outer Critics Circle | James Powell | nominated |
+| 2014 | Outer Critics Circle | Laurence Connor | nominated |
+| 2014 | Outer Critics Circle | Les Misérables | nominated |
+| 2014 | Outer Critics Circle | Paule Constable | nominated |
+| 2014 | Theatre World Awards | Ramin Karimloo | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

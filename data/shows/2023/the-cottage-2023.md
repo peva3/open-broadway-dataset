@@ -393,7 +393,7 @@ synopsis:
   url: "https://playbill.com/production/the-cottage-broadway-helen-hayes-theatre-2023"
 awards:
   - id: "playbill-pb-thecottage-2023-07-09-2024-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -408,7 +408,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cottage-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-thecottage-2023-07-09-2024-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -423,7 +423,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cottage-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-thecottage-2023-07-09-2024-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -611,9 +611,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2024 | Outstanding Featured Performer in a Broadway Play | Alex Moffat | nominated |
-| 2024 | Outstanding Scenic Design | Paul Tate dePoo III | nominated |
-| 2024 | Outstanding Costume Design | Sydney Maresca | nominated |
+| 2024 | Outer Critics Circle | Alex Moffat | nominated |
+| 2024 | Outer Critics Circle | Paul Tate dePoo III | nominated |
+| 2024 | Outer Critics Circle | Sydney Maresca | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

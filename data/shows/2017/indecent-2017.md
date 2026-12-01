@@ -579,7 +579,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331700-2017-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Play"
     result: "nominated"
@@ -594,7 +594,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indecent-cort-theatre-2016-2017"
   - id: "playbill-331700-2017-outstanding-lighting-design-for-a-play-00"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Lighting Design for a Play"
     result: "won"
@@ -609,7 +609,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indecent-cort-theatre-2016-2017"
   - id: "playbill-331700-2017-outstanding-play-01"
-    award: "Outstanding Play"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Play"
     result: "nominated"
@@ -624,7 +624,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indecent-cort-theatre-2016-2017"
   - id: "playbill-331700-2017-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -639,7 +639,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indecent-cort-theatre-2016-2017"
   - id: "playbill-331700-2017-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Director of a Play"
     result: "won"
@@ -654,7 +654,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indecent-cort-theatre-2016-2017"
   - id: "playbill-331700-2017-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -669,7 +669,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indecent-cort-theatre-2016-2017"
   - id: "playbill-331700-2017-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -684,7 +684,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indecent-cort-theatre-2016-2017"
   - id: "playbill-331700-2017-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -699,7 +699,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indecent-cort-theatre-2016-2017"
   - id: "playbill-331700-2017-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -714,7 +714,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/indecent-cort-theatre-2016-2017"
   - id: "playbill-331700-2017-dorothy-loudon-award-for-excellence-in-the-theater-00"
-    award: "Dorothy Loudon Award for Excellence in the Theater"
+    award: "Theatre World Awards"
     year: 2017
     category: "Dorothy Loudon Award for Excellence in the Theater"
     result: "won"
@@ -954,16 +954,16 @@ Awards: 5 wins, 8 nominations.
 | 2017 | Director (Play) | Rebecca Taichman | won |
 | 2017 | Lighting Design (Play) | Christopher Akerlind | won |
 | 2017 | Play | Indecent | nominated |
-| 2017 | Outstanding Play | Paula Vogel | nominated |
-| 2017 | Outstanding Lighting Design for a Play | Christopher Akerlind | won |
-| 2017 | Outstanding Play | Indecent | nominated |
-| 2017 | Outstanding New Broadway Play | Indecent | nominated |
-| 2017 | Outstanding Director of a Play | Rebecca Taichman | won |
-| 2017 | Outstanding Lighting Design | Christopher Akerlind | nominated |
-| 2017 | Outstanding Projection Design | Tal Yarden | nominated |
-| 2017 | Outstanding Featured Actor in a Play | Richard Topol | nominated |
-| 2017 | Outstanding Featured Actress in a Play | Katrina Lenk | nominated |
-| 2017 | Dorothy Loudon Award for Excellence in the Theater | Katrina Lenk | won |
+| 2017 | Drama Desk Award | Paula Vogel | nominated |
+| 2017 | Drama Desk Award | Christopher Akerlind | won |
+| 2017 | Drama League | Indecent | nominated |
+| 2017 | Outer Critics Circle | Indecent | nominated |
+| 2017 | Outer Critics Circle | Rebecca Taichman | won |
+| 2017 | Outer Critics Circle | Christopher Akerlind | nominated |
+| 2017 | Outer Critics Circle | Tal Yarden | nominated |
+| 2017 | Outer Critics Circle | Richard Topol | nominated |
+| 2017 | Outer Critics Circle | Katrina Lenk | nominated |
+| 2017 | Theatre World Awards | Katrina Lenk | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

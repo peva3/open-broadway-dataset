@@ -1037,7 +1037,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
   - id: "playbill-4520-1947-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1947
     category: "Theatre World Award"
     result: "won"
@@ -1367,7 +1367,7 @@ Awards: 4 wins, 0 nominations.
 | 1947 | Actor (Featured Role – Musical) | David Wayne | won |
 | 1947 | Choreographer | Michael Kidd | won |
 | 1948 | Conductor and Musical Director | Max Meth | won |
-| 1947 | Theatre World Award | David Wayne | won |
+| 1947 | Theatre World Awards | David Wayne | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1580,7 +1580,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-4032-1990-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1595,7 +1595,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1610,7 +1610,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Set Design"
     result: "won"
@@ -1625,7 +1625,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Music"
     result: "won"
@@ -1640,7 +1640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Lyrics"
     result: "won"
@@ -1655,7 +1655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1670,7 +1670,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1685,7 +1685,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1700,7 +1700,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1715,7 +1715,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1730,7 +1730,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Musical"
     result: "won"
@@ -1745,7 +1745,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1760,7 +1760,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1990
     category: "Best Musical"
     result: "won"
@@ -1775,7 +1775,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1990
     category: "Best Musical"
     result: "won"
@@ -1790,7 +1790,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1990
     category: "Best Musical"
     result: "won"
@@ -1805,7 +1805,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Costume Design"
     result: "won"
@@ -1820,7 +1820,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1835,7 +1835,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Set Design"
     result: "won"
@@ -1850,7 +1850,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1865,7 +1865,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1880,7 +1880,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1895,7 +1895,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1910,7 +1910,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-actor-in-a-musical-02"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1925,7 +1925,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Director"
     result: "won"
@@ -1940,7 +1940,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
   - id: "playbill-4032-1990-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Special Award"
     result: "won"
@@ -2270,31 +2270,31 @@ Awards: 23 wins, 13 nominations.
 | 1990 | Musical | City of Angels | won |
 | 1990 | Original Musical Score | City of Angels | won |
 | 1990 | Scenic Designer | Robin Wagner | won |
-| 1990 | Outstanding Lighting Design | Paul Gallo | nominated |
-| 1990 | Outstanding Costume Design | Florence Klotz | nominated |
-| 1990 | Outstanding Set Design | Robin Wagner | won |
-| 1990 | Outstanding Music | Cy Coleman | won |
-| 1990 | Outstanding Lyrics | David Zippel | won |
-| 1990 | Outstanding Book of a Musical | Larry Gelbart | won |
-| 1990 | Outstanding Director of a Musical | Michael Blakemore | nominated |
-| 1990 | Outstanding Featured Actress in a Musical | Randy Graff | won |
-| 1990 | Outstanding Featured Actor in a Musical | René Auberjonois | nominated |
-| 1990 | Outstanding Actor in a Musical | James Naughton | won |
-| 1990 | Outstanding Musical | City of Angels | won |
-| 1990 | Outstanding Orchestrations | Bill Byers | won |
-| 1990 | Best Musical | Cy Coleman | won |
-| 1990 | Best Musical | David Zippel | won |
-| 1990 | Best Musical | Larry Gelbart | won |
-| 1990 | Outstanding Costume Design | City of Angels | won |
-| 1990 | Outstanding Lighting Design | City of Angels | won |
-| 1990 | Outstanding Set Design | City of Angels | won |
-| 1990 | Outstanding New Broadway Musical | City of Angels | won |
-| 1990 | Outstanding Actress in a Musical | Dee Hoty | nominated |
-| 1990 | Outstanding Actress in a Musical | Randy Graff | nominated |
-| 1990 | Outstanding Actor in a Musical | James Naughton | nominated |
-| 1990 | Outstanding Actor in a Musical | René Auberjonois | nominated |
-| 1990 | Outstanding Director | Michael Blakemore | won |
-| 1990 | Special Award | Larry Gelbart | won |
+| 1990 | Drama Desk Award | Paul Gallo | nominated |
+| 1990 | Drama Desk Award | Florence Klotz | nominated |
+| 1990 | Drama Desk Award | Robin Wagner | won |
+| 1990 | Drama Desk Award | Cy Coleman | won |
+| 1990 | Drama Desk Award | David Zippel | won |
+| 1990 | Drama Desk Award | Larry Gelbart | won |
+| 1990 | Drama Desk Award | Michael Blakemore | nominated |
+| 1990 | Drama Desk Award | Randy Graff | won |
+| 1990 | Drama Desk Award | René Auberjonois | nominated |
+| 1990 | Drama Desk Award | James Naughton | won |
+| 1990 | Drama Desk Award | City of Angels | won |
+| 1990 | Drama Desk Award | Bill Byers | won |
+| 1990 | New York Drama Critics' Circle | Cy Coleman | won |
+| 1990 | New York Drama Critics' Circle | David Zippel | won |
+| 1990 | New York Drama Critics' Circle | Larry Gelbart | won |
+| 1990 | Outer Critics Circle | City of Angels | won |
+| 1990 | Outer Critics Circle | City of Angels | won |
+| 1990 | Outer Critics Circle | City of Angels | won |
+| 1990 | Outer Critics Circle | City of Angels | won |
+| 1990 | Outer Critics Circle | Dee Hoty | nominated |
+| 1990 | Outer Critics Circle | Randy Graff | nominated |
+| 1990 | Outer Critics Circle | James Naughton | nominated |
+| 1990 | Outer Critics Circle | René Auberjonois | nominated |
+| 1990 | Outer Critics Circle | Michael Blakemore | won |
+| 1990 | Outer Critics Circle | Larry Gelbart | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

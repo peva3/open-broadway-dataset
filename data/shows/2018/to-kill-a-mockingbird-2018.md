@@ -1400,7 +1400,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332165-2019-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -1415,7 +1415,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
   - id: "playbill-332165-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -1430,7 +1430,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
   - id: "playbill-332165-2019-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -1445,7 +1445,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
   - id: "playbill-332165-2019-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -1460,7 +1460,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
   - id: "playbill-332165-2019-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -1475,7 +1475,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
   - id: "playbill-332165-2019-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -1490,7 +1490,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
   - id: "playbill-332165-2019-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -1505,7 +1505,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
   - id: "playbill-332165-2019-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2019
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1800,14 +1800,14 @@ Awards: 4 wins, 13 nominations.
 | 2019 | Best Lighting Design of a Play | Jennifer Tipton | nominated |
 | 2019 | Best Sound Design of a Play | Scott Lehrer | nominated |
 | 2019 | Best Direction of a Play | Bartlett Sher | nominated |
-| 2019 | Outstanding Featured Actress in a Play | Celia Keenan-Bolger | won |
-| 2019 | Distinguished Performance | Jeff Daniels | nominated |
-| 2019 | Distinguished Performance | Celia Keenan-Bolger | nominated |
-| 2019 | Outstanding Production of a Play | Aaron Sorkin | nominated |
-| 2019 | Outstanding Featured Actress in a Play | Celia Keenan-Bolger | won |
-| 2019 | Outstanding Director of a Play | Bartlett Sher | nominated |
-| 2019 | Outstanding New Broadway Play | Aaron Sorkin | nominated |
-| 2019 | Outstanding Debut Performance | Gbenga Akinnagbe | won |
+| 2019 | Drama Desk Award | Celia Keenan-Bolger | won |
+| 2019 | Drama League | Jeff Daniels | nominated |
+| 2019 | Drama League | Celia Keenan-Bolger | nominated |
+| 2019 | Drama League | Aaron Sorkin | nominated |
+| 2019 | Outer Critics Circle | Celia Keenan-Bolger | won |
+| 2019 | Outer Critics Circle | Bartlett Sher | nominated |
+| 2019 | Outer Critics Circle | Aaron Sorkin | nominated |
+| 2019 | Theatre World Awards | Gbenga Akinnagbe | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

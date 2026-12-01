@@ -534,7 +534,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-9319-1966-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1966
     category: "Best Play"
     result: "nominated"
@@ -549,7 +549,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-royal-hunt-of-the-sun-anta-playhouse-vault-0000005300"
   - id: "playbill-9319-1966-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1966
     category: "Theatre World Award"
     result: "won"
@@ -788,8 +788,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1966 | Best Play | Peter Shaffer | nominated |
-| 1966 | Theatre World Award | David Carradine | won |
+| 1966 | New York Drama Critics' Circle | Peter Shaffer | nominated |
+| 1966 | Theatre World Awards | David Carradine | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

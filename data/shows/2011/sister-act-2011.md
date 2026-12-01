@@ -1405,7 +1405,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329806-2011-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1420,7 +1420,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2011
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1435,7 +1435,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Musical"
     result: "nominated"
@@ -1450,7 +1450,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1465,7 +1465,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1480,7 +1480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Music"
     result: "nominated"
@@ -1495,7 +1495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1510,7 +1510,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1525,7 +1525,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1540,7 +1540,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1555,7 +1555,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1570,7 +1570,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding New Score"
     result: "nominated"
@@ -1585,7 +1585,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1600,7 +1600,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1615,7 +1615,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1630,7 +1630,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1645,7 +1645,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-outstanding-actress-in-a-musical-02"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1660,7 +1660,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
   - id: "playbill-329806-2011-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2011
     category: "Theatre World Award"
     result: "won"
@@ -2010,24 +2010,24 @@ Awards: 1 win, 22 nominations.
 | 2011 | Book (Musical) | Cheri Steinkellner, Bill Steinkellner and Douglas Carter Beane | nominated |
 | 2011 | Musical | Sister Act | nominated |
 | 2011 | Original Musical Score | Sister Act | nominated |
-| 2011 | Outstanding Choreographer in a Broadway Show | Anthony Van Laast | nominated |
-| 2011 | Outstanding Female Dancer in a Broadway Show | Patina Miller | nominated |
-| 2011 | Outstanding Musical | Sister Act | nominated |
-| 2011 | Outstanding Actress in a Musical | Patina Miller | nominated |
-| 2011 | Outstanding Featured Actress in a Musical | Victoria Clark | nominated |
-| 2011 | Outstanding Music | Alan Menken | nominated |
-| 2011 | Outstanding Lyrics | Glenn Slater | nominated |
-| 2011 | Distinguished Production of a Musical | Sister Act | nominated |
-| 2011 | Outstanding Featured Actor in a Musical | Chester Gregory | nominated |
-| 2011 | Outstanding Actress in a Musical | Patina Miller | nominated |
-| 2011 | Outstanding Featured Actress in a Musical | Marla Mindelle | nominated |
-| 2011 | Outstanding New Score | Sister Act | nominated |
-| 2011 | Outstanding Director of a Musical | Jerry Zaks | nominated |
-| 2011 | Outstanding Costume Design | Lez Brotherston | nominated |
-| 2011 | Outstanding Lighting Design | Natasha Katz | nominated |
-| 2011 | Outstanding New Broadway Musical | Sister Act | nominated |
-| 2011 | Outstanding Actress in a Musical | Victoria Clark | nominated |
-| 2011 | Theatre World Award | Patina Miller | won |
+| 2011 | Astaire Awards | Anthony Van Laast | nominated |
+| 2011 | Astaire Awards | Patina Miller | nominated |
+| 2011 | Drama Desk Award | Sister Act | nominated |
+| 2011 | Drama Desk Award | Patina Miller | nominated |
+| 2011 | Drama Desk Award | Victoria Clark | nominated |
+| 2011 | Drama Desk Award | Alan Menken | nominated |
+| 2011 | Drama Desk Award | Glenn Slater | nominated |
+| 2011 | Drama League | Sister Act | nominated |
+| 2011 | Outer Critics Circle | Chester Gregory | nominated |
+| 2011 | Outer Critics Circle | Patina Miller | nominated |
+| 2011 | Outer Critics Circle | Marla Mindelle | nominated |
+| 2011 | Outer Critics Circle | Sister Act | nominated |
+| 2011 | Outer Critics Circle | Jerry Zaks | nominated |
+| 2011 | Outer Critics Circle | Lez Brotherston | nominated |
+| 2011 | Outer Critics Circle | Natasha Katz | nominated |
+| 2011 | Outer Critics Circle | Sister Act | nominated |
+| 2011 | Outer Critics Circle | Victoria Clark | nominated |
+| 2011 | Theatre World Awards | Patina Miller | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

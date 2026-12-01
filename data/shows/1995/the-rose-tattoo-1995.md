@@ -460,7 +460,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
   - id: "playbill-324424-1995-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -475,7 +475,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rose-tattoo-circle-in-the-square-theatre-vault-0000003234"
   - id: "playbill-324424-1995-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1995
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -490,7 +490,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rose-tattoo-circle-in-the-square-theatre-vault-0000003234"
   - id: "playbill-324424-1995-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1995
     category: "Theatre World Award"
     result: "won"
@@ -716,9 +716,9 @@ Awards: 1 win, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1995 | Revival (Play) | The Rose Tattoo | nominated |
-| 1995 | Outstanding Featured Actor in a Play | Anthony LaPaglia | nominated |
-| 1995 | Outstanding Actress in a Play | Mercedes Ruehl | nominated |
-| 1995 | Theatre World Award | Anthony LaPaglia | won |
+| 1995 | Drama Desk Award | Anthony LaPaglia | nominated |
+| 1995 | Drama Desk Award | Mercedes Ruehl | nominated |
+| 1995 | Theatre World Awards | Anthony LaPaglia | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1354,7 +1354,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-4683-2001-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Musical"
     result: "nominated"
@@ -1369,7 +1369,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1384,7 +1384,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1399,7 +1399,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1414,7 +1414,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1429,7 +1429,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1444,7 +1444,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1459,7 +1459,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1474,7 +1474,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1489,7 +1489,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1504,7 +1504,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Music"
     result: "won"
@@ -1519,7 +1519,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2001
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1534,7 +1534,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1549,7 +1549,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1564,7 +1564,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-03"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1579,7 +1579,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1594,7 +1594,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1609,7 +1609,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1624,7 +1624,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1639,7 +1639,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
   - id: "playbill-4683-2001-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2001
     category: "Theatre World Award"
     result: "won"
@@ -1945,26 +1945,26 @@ Awards: 3 wins, 27 nominations.
 | 2001 | Musical | The Full Monty | nominated |
 | 2001 | Orchestrations | Harold Wheeler | nominated |
 | 2001 | Original Musical Score | The Full Monty | nominated |
-| 2001 | Outstanding Musical | The Full Monty | nominated |
-| 2001 | Outstanding Actor in a Musical | Patrick Wilson | nominated |
-| 2001 | Outstanding Featured Actor in a Musical | John Ellison Conlee | nominated |
-| 2001 | Outstanding Featured Actor in a Musical | André De Shields | nominated |
-| 2001 | Outstanding Director of a Musical | Jack O'Brien | nominated |
-| 2001 | Outstanding Choreography | Jerry Mitchell | nominated |
-| 2001 | Outstanding Book of a Musical | Terrence McNally | nominated |
-| 2001 | Outstanding Orchestrations | Harold Wheeler | nominated |
-| 2001 | Outstanding Lighting Design | Howell Binkley | nominated |
-| 2001 | Outstanding Lyrics | David Yazbek | nominated |
-| 2001 | Outstanding Music | David Yazbek | won |
-| 2001 | Distinguished Production of a Musical | The Full Monty | nominated |
-| 2001 | Outstanding Choreography | Jerry Mitchell | nominated |
-| 2001 | Outstanding Featured Actor in a Musical | André De Shields | won |
-| 2001 | Outstanding Featured Actor in a Musical | John Ellison Conlee | nominated |
-| 2001 | Outstanding Featured Actress in a Musical | Kathleen Freeman | nominated |
-| 2001 | Outstanding Actor in a Musical | Patrick Wilson | nominated |
-| 2001 | Outstanding New Broadway Musical | The Full Monty | nominated |
-| 2001 | Outstanding Director of a Musical | Jack O'Brien | nominated |
-| 2001 | Theatre World Award | Kathleen Freeman | won |
+| 2001 | Drama Desk Award | The Full Monty | nominated |
+| 2001 | Drama Desk Award | Patrick Wilson | nominated |
+| 2001 | Drama Desk Award | John Ellison Conlee | nominated |
+| 2001 | Drama Desk Award | André De Shields | nominated |
+| 2001 | Drama Desk Award | Jack O'Brien | nominated |
+| 2001 | Drama Desk Award | Jerry Mitchell | nominated |
+| 2001 | Drama Desk Award | Terrence McNally | nominated |
+| 2001 | Drama Desk Award | Harold Wheeler | nominated |
+| 2001 | Drama Desk Award | Howell Binkley | nominated |
+| 2001 | Drama Desk Award | David Yazbek | nominated |
+| 2001 | Drama Desk Award | David Yazbek | won |
+| 2001 | Drama League | The Full Monty | nominated |
+| 2001 | Outer Critics Circle | Jerry Mitchell | nominated |
+| 2001 | Outer Critics Circle | André De Shields | won |
+| 2001 | Outer Critics Circle | John Ellison Conlee | nominated |
+| 2001 | Outer Critics Circle | Kathleen Freeman | nominated |
+| 2001 | Outer Critics Circle | Patrick Wilson | nominated |
+| 2001 | Outer Critics Circle | The Full Monty | nominated |
+| 2001 | Outer Critics Circle | Jack O'Brien | nominated |
+| 2001 | Theatre World Awards | Kathleen Freeman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

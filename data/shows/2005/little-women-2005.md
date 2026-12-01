@@ -712,7 +712,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-5687-2005-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -727,7 +727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-women-virginia-theatre-vault-0000005227"
   - id: "playbill-5687-2005-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -742,7 +742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-women-virginia-theatre-vault-0000005227"
   - id: "playbill-5687-2005-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/little-women-virginia-theatre-vault-0000005227"
   - id: "playbill-5687-2005-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1046,10 +1046,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actress (Musical) | Sutton Foster | nominated |
-| 2005 | Outstanding Orchestrations | Kim Scharnberg | nominated |
-| 2005 | Outstanding Featured Actress in a Musical | Maureen McGovern | nominated |
-| 2005 | Outstanding Actress in a Musical | Sutton Foster | nominated |
-| 2005 | Outstanding Actress in a Musical | Sutton Foster | nominated |
+| 2005 | Drama Desk Award | Kim Scharnberg | nominated |
+| 2005 | Drama Desk Award | Maureen McGovern | nominated |
+| 2005 | Drama Desk Award | Sutton Foster | nominated |
+| 2005 | Outer Critics Circle | Sutton Foster | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

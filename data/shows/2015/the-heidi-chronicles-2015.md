@@ -421,7 +421,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331114-2015-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -436,7 +436,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093"
   - id: "playbill-331114-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -451,7 +451,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093"
   - id: "playbill-331114-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -466,7 +466,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093"
   - id: "playbill-331114-2015-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -481,7 +481,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093"
   - id: "playbill-331114-2015-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -496,7 +496,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093"
   - id: "playbill-331114-2015-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -708,12 +708,12 @@ Awards: 0 wins, 7 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Actress (Play) | Elisabeth Moss | nominated |
-| 2015 | Distinguished Revival of a Play | The Heidi Chronicles | nominated |
-| 2015 | Distinguished Performance | Bryce Pinkham | nominated |
-| 2015 | Distinguished Performance | Elisabeth Moss | nominated |
-| 2015 | Outstanding Revival of a Play | The Heidi Chronicles | nominated |
-| 2015 | Outstanding Featured Actor in a Play | Bryce Pinkham | nominated |
-| 2015 | Outstanding Actress in a Play | Elisabeth Moss | nominated |
+| 2015 | Drama League | The Heidi Chronicles | nominated |
+| 2015 | Drama League | Bryce Pinkham | nominated |
+| 2015 | Drama League | Elisabeth Moss | nominated |
+| 2015 | Outer Critics Circle | The Heidi Chronicles | nominated |
+| 2015 | Outer Critics Circle | Bryce Pinkham | nominated |
+| 2015 | Outer Critics Circle | Elisabeth Moss | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

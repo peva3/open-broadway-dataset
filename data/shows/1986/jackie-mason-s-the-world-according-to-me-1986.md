@@ -387,7 +387,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323899-1987-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1987
     category: "Special Award"
     result: "won"
@@ -554,7 +554,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1987 | Special Award | Jackie Mason | won |
+| 1987 | Outer Critics Circle | Jackie Mason | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

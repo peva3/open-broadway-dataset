@@ -647,7 +647,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-4919-2000-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Costume Design"
     result: "won"
@@ -662,7 +662,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-green-bird-cort-theatre-vault-0000003477"
   - id: "playbill-4919-2000-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -677,7 +677,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-green-bird-cort-theatre-vault-0000003477"
   - id: "playbill-4919-2000-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -958,9 +958,9 @@ Awards: 1 win, 4 nominations.
 | --- | --- | --- | --- |
 | 2000 | Actor (Featured Role – Play) | Derek Smith | nominated |
 | 2000 | Costume Designer | Constance Hoffman | nominated |
-| 2000 | Outstanding Costume Design | Constance Hoffman | won |
-| 2000 | Outstanding New Broadway Play | The Green Bird | nominated |
-| 2000 | Outstanding Lighting Design | Donald Holder | nominated |
+| 2000 | Outer Critics Circle | Constance Hoffman | won |
+| 2000 | Outer Critics Circle | The Green Bird | nominated |
+| 2000 | Outer Critics Circle | Donald Holder | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

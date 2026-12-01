@@ -132,7 +132,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323617-1977-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1977
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -293,7 +293,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1977 | Unique Theatrical Experience | Mummenschanz | nominated |
+| 1977 | Drama Desk Award | Mummenschanz | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

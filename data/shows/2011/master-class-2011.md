@@ -385,7 +385,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-329893-2012-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -608,7 +608,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Revival (Play) | Master Class | nominated |
-| 2012 | Outstanding Actress in a Play | Tyne Daly | nominated |
+| 2012 | Outer Critics Circle | Tyne Daly | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

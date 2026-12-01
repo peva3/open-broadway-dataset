@@ -878,7 +878,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-311564-1991-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding New Play"
     result: "nominated"
@@ -893,7 +893,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
   - id: "playbill-311564-1991-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Director of a Play"
     result: "won"
@@ -908,7 +908,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
   - id: "playbill-311564-1991-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -923,7 +923,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
   - id: "playbill-311564-1991-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1991
     category: "Best Play"
     result: "won"
@@ -938,7 +938,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
   - id: "playbill-311564-1991-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Director"
     result: "nominated"
@@ -953,7 +953,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
   - id: "playbill-311564-1991-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -968,7 +968,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
   - id: "playbill-311564-1991-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -1221,13 +1221,13 @@ Awards: 3 wins, 8 nominations.
 | 1991 | Actress (Play) | Stockard Channing | nominated |
 | 1991 | Director (Play) | Jerry Zaks | won |
 | 1991 | Play | Six Degrees of Separation | nominated |
-| 1991 | Outstanding New Play | Six Degrees of Separation | nominated |
-| 1991 | Outstanding Director of a Play | Jerry Zaks | won |
-| 1991 | Outstanding Actress in a Play | Stockard Channing | nominated |
-| 1991 | Best Play | John Guare | won |
-| 1991 | Outstanding Director | Jerry Zaks | nominated |
-| 1991 | Outstanding New Broadway Play | Six Degrees of Separation | nominated |
-| 1991 | Outstanding Actress in a Play | Stockard Channing | nominated |
+| 1991 | Drama Desk Award | Six Degrees of Separation | nominated |
+| 1991 | Drama Desk Award | Jerry Zaks | won |
+| 1991 | Drama Desk Award | Stockard Channing | nominated |
+| 1991 | New York Drama Critics' Circle | John Guare | won |
+| 1991 | Outer Critics Circle | Jerry Zaks | nominated |
+| 1991 | Outer Critics Circle | Six Degrees of Separation | nominated |
+| 1991 | Outer Critics Circle | Stockard Channing | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

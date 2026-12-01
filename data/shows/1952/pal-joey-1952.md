@@ -807,7 +807,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1952/category/any/show/any/"
   - id: "playbill-6504-1952-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1952
     category: "Best Musical"
     result: "won"
@@ -822,7 +822,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pal-joey-broadhurst-theatre-vault-0000002084"
   - id: "playbill-6504-1952-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1952
     category: "Best Musical"
     result: "won"
@@ -837,7 +837,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/pal-joey-broadhurst-theatre-vault-0000002084"
   - id: "playbill-6504-1952-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1952
     category: "Best Musical"
     result: "won"
@@ -1126,9 +1126,9 @@ Awards: 6 wins, 0 nominations.
 | 1952 | Actress (Featured Role – Musical) | Helen Gallagher | won |
 | 1952 | Choreographer | Robert Alton | won |
 | 1952 | Conductor and Musical Director | Max Meth | won |
-| 1952 | Best Musical | Richard Rodgers | won |
-| 1952 | Best Musical | Lorenz Hart | won |
-| 1952 | Best Musical | John O'Hara | won |
+| 1952 | New York Drama Critics' Circle | Richard Rodgers | won |
+| 1952 | New York Drama Critics' Circle | Lorenz Hart | won |
+| 1952 | New York Drama Critics' Circle | John O'Hara | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

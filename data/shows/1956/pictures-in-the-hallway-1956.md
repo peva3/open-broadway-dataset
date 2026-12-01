@@ -129,7 +129,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321261-1957-vernon-rice-award-00"
-    award: "Vernon Rice Award"
+    award: "Drama Desk Award"
     year: 1957
     category: "Vernon Rice Award"
     result: "won"
@@ -275,7 +275,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1957 | Vernon Rice Award | Paul Shyre | won |
+| 1957 | Drama Desk Award | Paul Shyre | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -202,7 +202,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11407-2007-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -378,7 +378,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2007 | Distinguished Production of a Musical | Kiki & Herb: Alive on Broadway | nominated |
+| 2007 | Drama League | Kiki & Herb: Alive on Broadway | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

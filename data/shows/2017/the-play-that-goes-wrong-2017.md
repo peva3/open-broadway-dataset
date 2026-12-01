@@ -901,7 +901,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331744-2017-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -916,7 +916,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-play-that-goes-wronglyceum-theatre-2016-2017"
   - id: "playbill-331744-2017-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Play"
     result: "nominated"
@@ -931,7 +931,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-play-that-goes-wronglyceum-theatre-2016-2017"
   - id: "playbill-331744-2017-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1154,9 +1154,9 @@ Awards: 2 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Scenic Design (Play) | Nigel Hook | won |
-| 2017 | Outstanding Set Design for a Play | Nigel Hook | won |
-| 2017 | Outstanding Play | The Play That Goes Wrong | nominated |
-| 2017 | Outstanding Set Design | Nigel Hook | nominated |
+| 2017 | Drama Desk Award | Nigel Hook | won |
+| 2017 | Drama League | The Play That Goes Wrong | nominated |
+| 2017 | Outer Critics Circle | Nigel Hook | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

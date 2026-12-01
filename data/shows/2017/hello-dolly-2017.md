@@ -1523,7 +1523,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331455-2017-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1538,7 +1538,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1553,7 +1553,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1568,7 +1568,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1583,7 +1583,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -1598,7 +1598,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1613,7 +1613,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -1628,7 +1628,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1643,7 +1643,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1658,7 +1658,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1673,7 +1673,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1688,7 +1688,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1703,7 +1703,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1718,7 +1718,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -1733,7 +1733,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1748,7 +1748,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1763,7 +1763,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Choreographer"
     result: "won"
@@ -1778,7 +1778,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1793,7 +1793,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1808,7 +1808,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1823,7 +1823,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1838,7 +1838,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1853,7 +1853,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1868,7 +1868,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2017-outstanding-revival-of-a-musical-02"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1883,7 +1883,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hello-dolly-vault-0000014156"
   - id: "playbill-331455-2018-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2018
     category: "Outstanding Debut Performance"
     result: "won"
@@ -2216,31 +2216,31 @@ Awards: 14 wins, 21 nominations.
 | 2017 | Orchestrations | Larry Hochman | nominated |
 | 2017 | Revival (Musical) | Hello, Dolly! | won |
 | 2017 | Scenic Design (Musical) | Santo Loquasto | nominated |
-| 2017 | Outstanding Choreography in a Broadway Show | Warren Carlyle | nominated |
-| 2017 | Outstanding Ensemble in a Broadway Show | Cameron Adams | nominated |
-| 2017 | Outstanding Set Design for a Musical | Santo Loquasto | nominated |
-| 2017 | Outstanding Choreography | Warren Carlyle | nominated |
-| 2017 | Outstanding Costume Design of a Musical | Santo Loquasto | nominated |
-| 2017 | Outstanding Sound Design of a Musical | Scott Lehrer | nominated |
-| 2017 | Outstanding Wig and Hair Design | Campbell Young Associates | nominated |
-| 2017 | Outstanding Revival of a Musical | Scott Rudin | won |
-| 2017 | Outstanding Actress in a Musical | Bette Midler | won |
-| 2017 | Outstanding Featured Actor in a Musical | Gavin Creel | won |
-| 2017 | Outstanding Featured Actress in a Musical | Kate Baldwin | nominated |
-| 2017 | Outstanding Director of a Musical | Jerry Zaks | nominated |
-| 2017 | Outstanding Revival of a Musical | Hello, Dolly! | won |
-| 2017 | Distinguished Performance | David Hyde Pierce | nominated |
-| 2017 | Outstanding Featured Actress in a Musical | Kate Baldwin | nominated |
-| 2017 | Outstanding Director of a Musical | Jerry Zaks | nominated |
-| 2017 | Outstanding Choreographer | Warren Carlyle | won |
-| 2017 | Outstanding Costume Design | Santo Loquasto | nominated |
-| 2017 | Outstanding Lighting Design | Natasha Katz | nominated |
-| 2017 | Outstanding Orchestrations | Larry Hochman | won |
-| 2017 | Outstanding Actor in a Musical | David Hyde Pierce | nominated |
-| 2017 | Outstanding Actress in a Musical | Bette Midler | won |
-| 2017 | Outstanding Featured Actor in a Musical | Gavin Creel | won |
-| 2017 | Outstanding Revival of a Musical | Hello, Dolly! | won |
-| 2018 | Outstanding Debut Performance | Charlie Stemp | won |
+| 2017 | Chita Rivera Awards | Warren Carlyle | nominated |
+| 2017 | Chita Rivera Awards | Cameron Adams | nominated |
+| 2017 | Drama Desk Award | Santo Loquasto | nominated |
+| 2017 | Drama Desk Award | Warren Carlyle | nominated |
+| 2017 | Drama Desk Award | Santo Loquasto | nominated |
+| 2017 | Drama Desk Award | Scott Lehrer | nominated |
+| 2017 | Drama Desk Award | Campbell Young Associates | nominated |
+| 2017 | Drama Desk Award | Scott Rudin | won |
+| 2017 | Drama Desk Award | Bette Midler | won |
+| 2017 | Drama Desk Award | Gavin Creel | won |
+| 2017 | Drama Desk Award | Kate Baldwin | nominated |
+| 2017 | Drama Desk Award | Jerry Zaks | nominated |
+| 2017 | Drama League | Hello, Dolly! | won |
+| 2017 | Drama League | David Hyde Pierce | nominated |
+| 2017 | Outer Critics Circle | Kate Baldwin | nominated |
+| 2017 | Outer Critics Circle | Jerry Zaks | nominated |
+| 2017 | Outer Critics Circle | Warren Carlyle | won |
+| 2017 | Outer Critics Circle | Santo Loquasto | nominated |
+| 2017 | Outer Critics Circle | Natasha Katz | nominated |
+| 2017 | Outer Critics Circle | Larry Hochman | won |
+| 2017 | Outer Critics Circle | David Hyde Pierce | nominated |
+| 2017 | Outer Critics Circle | Bette Midler | won |
+| 2017 | Outer Critics Circle | Gavin Creel | won |
+| 2017 | Outer Critics Circle | Hello, Dolly! | won |
+| 2018 | Theatre World Awards | Charlie Stemp | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

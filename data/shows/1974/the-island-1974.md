@@ -134,7 +134,7 @@ synopsis:
   url: "https://playbill.com/production/the-island-edison-theatre-vault-0000013407"
 awards:
   - id: "playbill-321777-1975-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -149,7 +149,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-island-edison-theatre-vault-0000013407"
   - id: "playbill-321777-1975-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -164,7 +164,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-island-edison-theatre-vault-0000013407"
   - id: "playbill-321777-1975-outstanding-new-play-foreign-00"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding New Play (Foreign)"
     result: "nominated"
@@ -179,7 +179,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-island-edison-theatre-vault-0000013407"
   - id: "playbill-321777-1975-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -194,7 +194,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-island-edison-theatre-vault-0000013407"
   - id: "playbill-321777-1975-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1975
     category: "Best Play"
     result: "nominated"
@@ -348,11 +348,11 @@ Awards: 0 wins, 5 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Outstanding Actor in a Play | Winston Ntshona | nominated |
-| 1975 | Outstanding Actor in a Play | John Kani | nominated |
-| 1975 | Outstanding New Play (Foreign) | The Island | nominated |
-| 1975 | Outstanding Director of a Play | Athol Fugard | nominated |
-| 1975 | Best Play | Athol Fugard | nominated |
+| 1975 | Drama Desk Award | Winston Ntshona | nominated |
+| 1975 | Drama Desk Award | John Kani | nominated |
+| 1975 | Drama Desk Award | The Island | nominated |
+| 1975 | Drama Desk Award | Athol Fugard | nominated |
+| 1975 | New York Drama Critics' Circle | Athol Fugard | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

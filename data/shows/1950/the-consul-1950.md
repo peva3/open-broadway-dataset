@@ -381,7 +381,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
   - id: "playbill-4107-1950-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1950
     category: "Best Musical"
     result: "won"
@@ -396,7 +396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-consul-ethel-barrymore-theatre-vault-0000004396"
   - id: "playbill-4107-1950-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1950
     category: "Outstanding Musical"
     result: "won"
@@ -597,8 +597,8 @@ Awards: 3 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1951 | Conductor and Musical Director | Lehman Engel | won |
-| 1950 | Best Musical | Gian-Carlo Menotti | won |
-| 1950 | Outstanding Musical | The Consul | won |
+| 1950 | New York Drama Critics' Circle | Gian-Carlo Menotti | won |
+| 1950 | Outer Critics Circle | The Consul | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

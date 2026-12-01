@@ -401,7 +401,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2738-1970-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Costume Design"
     result: "won"
@@ -596,7 +596,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1970 | Outstanding Costume Design | Willa Kim | won |
+| 1970 | Drama Desk Award | Willa Kim | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

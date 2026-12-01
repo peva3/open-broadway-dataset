@@ -1521,7 +1521,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-330669-2018-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1536,7 +1536,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1551,7 +1551,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Costume Design of a Musical"
     result: "won"
@@ -1566,7 +1566,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1581,7 +1581,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1596,7 +1596,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1611,7 +1611,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
     result: "won"
@@ -1626,7 +1626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-revival-of-a-broadway-or-off-broadway-musical-01"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
     result: "won"
@@ -1641,7 +1641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1656,7 +1656,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1671,7 +1671,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1686,7 +1686,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1701,7 +1701,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1716,7 +1716,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1731,7 +1731,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Costume Design"
     result: "won"
@@ -1746,7 +1746,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1761,7 +1761,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1776,7 +1776,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1791,7 +1791,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1806,7 +1806,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
   - id: "playbill-330669-2018-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2018
     category: "Outstanding Debut Performance"
     result: "won"
@@ -2160,26 +2160,26 @@ Awards: 11 wins, 19 nominations.
 | 2018 | Lighting Design (Musical) | Donald Holder | nominated |
 | 2018 | Revival (Musical) | My Fair Lady | nominated |
 | 2018 | Scenic Design (Musical) | Michael Yeargan | nominated |
-| 2018 | Outstanding Male Dancer in a Broadway Show | Norbert Leo Butz | nominated |
-| 2018 | Outstanding Featured Actress in a Musical | Diana Rigg | nominated |
-| 2018 | Outstanding Costume Design of a Musical | Catherine Zuber | won |
-| 2018 | Outstanding Director of a Musical | Bartlett Sher | nominated |
-| 2018 | Outstanding Actor in a Musical | Harry Hadden-Paton | nominated |
-| 2018 | Outstanding Revival of a Musical | Lincoln Center Theater | won |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Musical | Bartlett Sher | won |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Musical | Lincoln Center Theater | won |
-| 2018 | Distinguished Performance | Harry Hadden-Paton | nominated |
-| 2018 | Distinguished Performance | Lauren Ambrose | nominated |
-| 2018 | Outstanding Featured Actor in a Musical | Norbert Leo Butz | won |
-| 2018 | Outstanding Actress in a Musical | Lauren Ambrose | won |
-| 2018 | Outstanding Actor in a Musical | Harry Hadden-Paton | nominated |
-| 2018 | Outstanding Sound Design | Marc Salzberg | nominated |
-| 2018 | Outstanding Costume Design | Catherine Zuber | won |
-| 2018 | Outstanding Set Design | Michael Yeargan | nominated |
-| 2018 | Outstanding Choreographer | Christopher Gattelli | nominated |
-| 2018 | Outstanding Director of a Musical | Bartlett Sher | won |
-| 2018 | Outstanding Revival of a Musical | Lincoln Center Theater | won |
-| 2018 | Outstanding Debut Performance | Harry Hadden-Paton | won |
+| 2018 | Chita Rivera Awards | Norbert Leo Butz | nominated |
+| 2018 | Drama Desk Award | Diana Rigg | nominated |
+| 2018 | Drama Desk Award | Catherine Zuber | won |
+| 2018 | Drama Desk Award | Bartlett Sher | nominated |
+| 2018 | Drama Desk Award | Harry Hadden-Paton | nominated |
+| 2018 | Drama Desk Award | Lincoln Center Theater | won |
+| 2018 | Drama League | Bartlett Sher | won |
+| 2018 | Drama League | Lincoln Center Theater | won |
+| 2018 | Drama League | Harry Hadden-Paton | nominated |
+| 2018 | Drama League | Lauren Ambrose | nominated |
+| 2018 | Outer Critics Circle | Norbert Leo Butz | won |
+| 2018 | Outer Critics Circle | Lauren Ambrose | won |
+| 2018 | Outer Critics Circle | Harry Hadden-Paton | nominated |
+| 2018 | Outer Critics Circle | Marc Salzberg | nominated |
+| 2018 | Outer Critics Circle | Catherine Zuber | won |
+| 2018 | Outer Critics Circle | Michael Yeargan | nominated |
+| 2018 | Outer Critics Circle | Christopher Gattelli | nominated |
+| 2018 | Outer Critics Circle | Bartlett Sher | won |
+| 2018 | Outer Critics Circle | Lincoln Center Theater | won |
+| 2018 | Theatre World Awards | Harry Hadden-Paton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

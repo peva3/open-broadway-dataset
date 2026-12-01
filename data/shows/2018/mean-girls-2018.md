@@ -1610,7 +1610,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-332088-2018-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1625,7 +1625,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1640,7 +1640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -1655,7 +1655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -1670,7 +1670,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Musical"
     result: "nominated"
@@ -1685,7 +1685,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1700,7 +1700,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1715,7 +1715,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1730,7 +1730,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1745,7 +1745,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1760,7 +1760,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1775,7 +1775,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -1790,7 +1790,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-projection-design-01"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -1805,7 +1805,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -1820,7 +1820,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1835,7 +1835,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1850,7 +1850,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1865,7 +1865,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1880,7 +1880,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-03"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1895,7 +1895,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-04"
-    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1910,7 +1910,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1925,7 +1925,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-projection-design-02"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -1940,7 +1940,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-projection-design-03"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -1955,7 +1955,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1970,7 +1970,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1985,7 +1985,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -2000,7 +2000,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2015,7 +2015,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-02"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -2030,7 +2030,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-03"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -2045,7 +2045,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
   - id: "playbill-332088-2018-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2393,36 +2393,36 @@ Awards: 3 wins, 39 nominations.
 | 2018 | Original Musical Score | Mean Girls | nominated |
 | 2018 | Scenic Design (Musical) | Scott Pask, Finn Ross & Adam Young | nominated |
 | 2018 | Sound Design (Musical) | Brian Ronan | nominated |
-| 2018 | Outstanding Choreography in a Broadway Show | Casey Nicholaw | nominated |
-| 2018 | Outstanding Female Dancer in a Broadway Show | Ashley Park | nominated |
-| 2018 | Outstanding Ensemble in a Broadway Show | Mean Girls | won |
-| 2018 | Outstanding Wig and Hair Design | Josh Marquette | nominated |
-| 2018 | Outstanding Musical | Mean Girls | nominated |
-| 2018 | Outstanding Book of a Musical | Tina Fey | won |
-| 2018 | Outstanding Lyrics | Nell Benjamin | nominated |
-| 2018 | Outstanding Featured Actor in a Musical | Grey Henson | nominated |
-| 2018 | Outstanding Featured Actress in a Musical | Ashley Park | nominated |
-| 2018 | Outstanding Featured Actress in a Musical | Kate Rockwell | nominated |
-| 2018 | Outstanding Choreography | Casey Nicholaw | nominated |
-| 2018 | Outstanding Projection Design | Finn Ross | nominated |
-| 2018 | Outstanding Projection Design | Adam Young | nominated |
-| 2018 | Outstanding Costume Design of a Musical | Gregg Barnes | nominated |
-| 2018 | Distinguished Performance | Ashley Park | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Casey Nicholaw | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Nell Benjamin | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Lorne Michaels | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Tina Fey | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Jeff Richmond | nominated |
-| 2018 | Distinguished Performance | Taylor Louderman | nominated |
-| 2018 | Outstanding Projection Design | Finn Ross | nominated |
-| 2018 | Outstanding Projection Design | Adam Young | nominated |
-| 2018 | Outstanding New Broadway Musical | Lorne Michaels | nominated |
-| 2018 | Outstanding Actress in a Musical | Erika Henningsen | nominated |
-| 2018 | Outstanding Book of a Musical | Tina Fey | won |
-| 2018 | Outstanding Actress in a Musical | Taylor Louderman | nominated |
-| 2018 | Outstanding Featured Actress in a Musical | Kerry Butler | nominated |
-| 2018 | Outstanding Featured Actress in a Musical | Ashley Park | nominated |
-| 2018 | Outstanding Director of a Musical | Casey Nicholaw | nominated |
+| 2018 | Chita Rivera Awards | Casey Nicholaw | nominated |
+| 2018 | Chita Rivera Awards | Ashley Park | nominated |
+| 2018 | Chita Rivera Awards | Mean Girls | won |
+| 2018 | Drama Desk Award | Josh Marquette | nominated |
+| 2018 | Drama Desk Award | Mean Girls | nominated |
+| 2018 | Drama Desk Award | Tina Fey | won |
+| 2018 | Drama Desk Award | Nell Benjamin | nominated |
+| 2018 | Drama Desk Award | Grey Henson | nominated |
+| 2018 | Drama Desk Award | Ashley Park | nominated |
+| 2018 | Drama Desk Award | Kate Rockwell | nominated |
+| 2018 | Drama Desk Award | Casey Nicholaw | nominated |
+| 2018 | Drama Desk Award | Finn Ross | nominated |
+| 2018 | Drama Desk Award | Adam Young | nominated |
+| 2018 | Drama Desk Award | Gregg Barnes | nominated |
+| 2018 | Drama League | Ashley Park | nominated |
+| 2018 | Drama League | Casey Nicholaw | nominated |
+| 2018 | Drama League | Nell Benjamin | nominated |
+| 2018 | Drama League | Lorne Michaels | nominated |
+| 2018 | Drama League | Tina Fey | nominated |
+| 2018 | Drama League | Jeff Richmond | nominated |
+| 2018 | Drama League | Taylor Louderman | nominated |
+| 2018 | Outer Critics Circle | Finn Ross | nominated |
+| 2018 | Outer Critics Circle | Adam Young | nominated |
+| 2018 | Outer Critics Circle | Lorne Michaels | nominated |
+| 2018 | Outer Critics Circle | Erika Henningsen | nominated |
+| 2018 | Outer Critics Circle | Tina Fey | won |
+| 2018 | Outer Critics Circle | Taylor Louderman | nominated |
+| 2018 | Outer Critics Circle | Kerry Butler | nominated |
+| 2018 | Outer Critics Circle | Ashley Park | nominated |
+| 2018 | Outer Critics Circle | Casey Nicholaw | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

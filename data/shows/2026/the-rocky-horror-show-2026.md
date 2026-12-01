@@ -680,7 +680,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -695,7 +695,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -710,7 +710,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -725,7 +725,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -740,7 +740,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Scenic Design of a Musical"
     result: "nominated"
@@ -755,7 +755,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-featured-performance-in-a-musical-00"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Featured Performance in a Musical"
     result: "nominated"
@@ -770,7 +770,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -785,7 +785,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -800,7 +800,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -815,7 +815,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -830,7 +830,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -845,7 +845,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Direction of a Musical"
     result: "nominated"
@@ -860,7 +860,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "nominated"
@@ -875,7 +875,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -890,7 +890,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
-    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    award: "Theatre World Awards"
     year: 2026
     category: "Outstanding Broadway or Off-Broadway Debut Performance"
     result: "won"
@@ -1133,21 +1133,21 @@ Awards: 1 win, 14 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2026 | Outstanding Choreography in a Broadway Show | Ani Taj | nominated |
-| 2026 | Outstanding Ensemble in a Broadway Show | The Rocky Horror Show | nominated |
-| 2026 | Outstanding Wig and Hair Design | Alberto “Albee” Alvarado | nominated |
-| 2026 | Outstanding Costume Design of a Musical | David Israel Reynoso | nominated |
-| 2026 | Outstanding Scenic Design of a Musical | dots | nominated |
-| 2026 | Outstanding Featured Performance in a Musical | Stephanie Hsu | nominated |
-| 2026 | Outstanding Lead Performance in a Musical | Luke Evans | nominated |
-| 2026 | Outstanding Revival of a Musical | The Rocky Horror Show | nominated |
-| 2026 | Outstanding Revival of a Musical | The Rocky Horror Show | nominated |
-| 2026 | Distinguished Performance | Stephanie Hsu | nominated |
-| 2026 | Distinguished Performance | Luke Evans | nominated |
-| 2026 | Outstanding Direction of a Musical | Sam Pinkleton | nominated |
-| 2026 | Outstanding Featured Performer in a Broadway Musical | Andrew Durand | nominated |
-| 2026 | Outstanding Lead Performer in a Broadway Musical | Luke Evans | nominated |
-| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Luke Evans | won |
+| 2026 | Chita Rivera Awards | Ani Taj | nominated |
+| 2026 | Chita Rivera Awards | The Rocky Horror Show | nominated |
+| 2026 | Drama Desk Award | Alberto “Albee” Alvarado | nominated |
+| 2026 | Drama Desk Award | David Israel Reynoso | nominated |
+| 2026 | Drama Desk Award | dots | nominated |
+| 2026 | Drama Desk Award | Stephanie Hsu | nominated |
+| 2026 | Drama Desk Award | Luke Evans | nominated |
+| 2026 | Drama Desk Award | The Rocky Horror Show | nominated |
+| 2026 | Drama League | The Rocky Horror Show | nominated |
+| 2026 | Drama League | Stephanie Hsu | nominated |
+| 2026 | Drama League | Luke Evans | nominated |
+| 2026 | Drama League | Sam Pinkleton | nominated |
+| 2026 | Outer Critics Circle | Andrew Durand | nominated |
+| 2026 | Outer Critics Circle | Luke Evans | nominated |
+| 2026 | Theatre World Awards | Luke Evans | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

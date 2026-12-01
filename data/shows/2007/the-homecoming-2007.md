@@ -442,7 +442,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11380-2008-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -457,7 +457,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
   - id: "playbill-11380-2008-outstanding-ensemble-performance-01"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -472,7 +472,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
   - id: "playbill-11380-2008-outstanding-ensemble-performance-02"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -487,7 +487,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
   - id: "playbill-11380-2008-outstanding-ensemble-performance-03"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -502,7 +502,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
   - id: "playbill-11380-2008-outstanding-ensemble-performance-04"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -517,7 +517,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
   - id: "playbill-11380-2008-outstanding-ensemble-performance-05"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -532,7 +532,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
   - id: "playbill-11380-2008-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -547,7 +547,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
   - id: "playbill-11380-2008-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -562,7 +562,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
   - id: "playbill-11380-2008-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -789,15 +789,15 @@ Awards: 7 wins, 5 nominations.
 | 2008 | Actress (Play) | Eve Best | nominated |
 | 2008 | Actor (Featured Role – Play) | Raul Esparza | nominated |
 | 2008 | Revival (Play) | The Homecoming | nominated |
-| 2008 | Outstanding Ensemble Performance | Raúl Esparza | won |
-| 2008 | Outstanding Ensemble Performance | Ian McShane | won |
-| 2008 | Outstanding Ensemble Performance | Gareth Saxe | won |
-| 2008 | Outstanding Ensemble Performance | James Frain | won |
-| 2008 | Outstanding Ensemble Performance | Eve Best | won |
-| 2008 | Outstanding Ensemble Performance | Michael McKean | won |
-| 2008 | Outstanding Featured Actor in a Play | Raúl Esparza | nominated |
-| 2008 | Outstanding Actress in a Play | Eve Best | nominated |
-| 2008 | Outstanding Revival of a Play | The Homecoming | won |
+| 2008 | Drama Desk Award | Raúl Esparza | won |
+| 2008 | Drama Desk Award | Ian McShane | won |
+| 2008 | Drama Desk Award | Gareth Saxe | won |
+| 2008 | Drama Desk Award | James Frain | won |
+| 2008 | Drama Desk Award | Eve Best | won |
+| 2008 | Drama Desk Award | Michael McKean | won |
+| 2008 | Outer Critics Circle | Raúl Esparza | nominated |
+| 2008 | Outer Critics Circle | Eve Best | nominated |
+| 2008 | Outer Critics Circle | The Homecoming | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

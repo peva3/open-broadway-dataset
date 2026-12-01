@@ -652,7 +652,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-332885-2023-outstanding-wig-and-hair-00"
-    award: "Outstanding Wig and Hair"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Wig and Hair"
     result: "nominated"
@@ -667,7 +667,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/almost-famous-broadway-2022"
   - id: "playbill-332885-2023-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -682,7 +682,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/almost-famous-broadway-2022"
   - id: "playbill-332885-2023-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Music"
     result: "nominated"
@@ -697,7 +697,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/almost-famous-broadway-2022"
   - id: "playbill-332885-2023-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Music"
     result: "nominated"
@@ -712,7 +712,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/almost-famous-broadway-2022"
   - id: "playbill-332885-2023-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2023
     category: "Outstanding Debut Performance"
     result: "won"
@@ -968,11 +968,11 @@ Awards: 1 win, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Almost Famous | nominated |
-| 2023 | Outstanding Wig and Hair | Campbell Young Associates | nominated |
-| 2023 | Outstanding Sound Design of a Musical | Peter Hylenski | nominated |
-| 2023 | Outstanding Music | Tom Kitt | nominated |
-| 2023 | Outstanding Music | AnnMarie Milazzo | nominated |
-| 2023 | Outstanding Debut Performance | Casey Likes | won |
+| 2023 | Drama Desk Award | Campbell Young Associates | nominated |
+| 2023 | Drama Desk Award | Peter Hylenski | nominated |
+| 2023 | Drama Desk Award | Tom Kitt | nominated |
+| 2023 | Drama Desk Award | AnnMarie Milazzo | nominated |
+| 2023 | Theatre World Awards | Casey Likes | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -359,7 +359,7 @@ synopsis:
   url: "https://playbill.com/production/david-byrnes-american-utopiast-james-theatre-2021-2022"
 awards:
   - id: "playbill-333560-2022-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -552,7 +552,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2022 | Outstanding Production of a Musical | David Byrne's American Utopia | nominated |
+| 2022 | Drama League | David Byrne's American Utopia | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

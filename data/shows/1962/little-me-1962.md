@@ -778,7 +778,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
   - id: "playbill-5640-1963-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1963
     category: "Theatre World Award"
     result: "won"
@@ -1037,7 +1037,7 @@ Awards: 2 wins, 9 nominations.
 | 1963 | Musical | Little Me | nominated |
 | 1963 | Original Musical Score | Cy Coleman and Carolyn Leigh | nominated |
 | 1963 | Producer (Musical) | Cy Feuer and Ernest Martin | nominated |
-| 1963 | Theatre World Award | Swen Swenson | won |
+| 1963 | Theatre World Awards | Swen Swenson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

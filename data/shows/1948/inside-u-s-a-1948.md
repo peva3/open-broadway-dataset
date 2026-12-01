@@ -858,7 +858,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-5218-1948-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1948
     category: "Theatre World Award"
     result: "won"
@@ -873,7 +873,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/inside-usa-new-century-theatre-vault-0000006185"
   - id: "playbill-5218-1948-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1948
     category: "Theatre World Award"
     result: "won"
@@ -1164,8 +1164,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1948 | Theatre World Award | Estelle Loring | won |
-| 1948 | Theatre World Award | Valerie Bettis | won |
+| 1948 | Theatre World Awards | Estelle Loring | won |
+| 1948 | Theatre World Awards | Valerie Bettis | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -736,7 +736,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-329983-2012-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Musical"
     result: "nominated"
@@ -751,7 +751,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
   - id: "playbill-329983-2012-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -766,7 +766,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
   - id: "playbill-329983-2012-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -781,7 +781,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
   - id: "playbill-329983-2012-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -796,7 +796,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
   - id: "playbill-329983-2012-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Music"
     result: "nominated"
@@ -811,7 +811,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
   - id: "playbill-329983-2012-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -826,7 +826,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
   - id: "playbill-329983-2012-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding New Score"
     result: "nominated"
@@ -841,7 +841,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
   - id: "playbill-329983-2012-outstanding-new-score-01"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding New Score"
     result: "nominated"
@@ -856,7 +856,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
   - id: "playbill-329983-2012-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -871,7 +871,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
   - id: "playbill-329983-2012-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2012
     category: "Theatre World Award"
     result: "won"
@@ -1149,16 +1149,16 @@ Awards: 1 win, 11 nominations.
 | --- | --- | --- | --- |
 | 2012 | Actress (Musical) | Laura Osnes | nominated |
 | 2012 | Original Musical Score | Bonnie & Clyde | nominated |
-| 2012 | Outstanding Musical | Bonnie & Clyde | nominated |
-| 2012 | Outstanding Featured Actress in a Musical | Melissa Van Der Schyff | nominated |
-| 2012 | Outstanding Orchestrations | John McDaniel | nominated |
-| 2012 | Outstanding Lyrics | Don Black | nominated |
-| 2012 | Outstanding Music | Frank Wildhorn | nominated |
-| 2012 | Outstanding Featured Actress in a Musical | Melissa Van Der Schyff | nominated |
-| 2012 | Outstanding New Score | Don Black | nominated |
-| 2012 | Outstanding New Score | Frank Wildhorn | nominated |
-| 2012 | Outstanding New Broadway Musical | Bonnie & Clyde | nominated |
-| 2012 | Theatre World Award | Jeremy Jordan | won |
+| 2012 | Drama Desk Award | Bonnie & Clyde | nominated |
+| 2012 | Drama Desk Award | Melissa Van Der Schyff | nominated |
+| 2012 | Drama Desk Award | John McDaniel | nominated |
+| 2012 | Drama Desk Award | Don Black | nominated |
+| 2012 | Drama Desk Award | Frank Wildhorn | nominated |
+| 2012 | Outer Critics Circle | Melissa Van Der Schyff | nominated |
+| 2012 | Outer Critics Circle | Don Black | nominated |
+| 2012 | Outer Critics Circle | Frank Wildhorn | nominated |
+| 2012 | Outer Critics Circle | Bonnie & Clyde | nominated |
+| 2012 | Theatre World Awards | Jeremy Jordan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

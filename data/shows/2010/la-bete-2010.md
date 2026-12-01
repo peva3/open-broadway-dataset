@@ -463,7 +463,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329765-2011-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -700,7 +700,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2011 | Actress (Featured Role – Play) | Joanna Lumley | nominated |
 | 2011 | Costume Design (Play) | Mark Thompson | nominated |
-| 2011 | Distinguished Revival of a Play | La Bête | nominated |
+| 2011 | Drama League | La Bête | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

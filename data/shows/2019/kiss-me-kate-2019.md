@@ -854,7 +854,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332470-2019-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -869,7 +869,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -884,7 +884,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -899,7 +899,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -914,7 +914,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-outstanding-male-dancer-in-a-broadway-show-02"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2019
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -929,7 +929,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Choreography"
     result: "won"
@@ -944,7 +944,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -959,7 +959,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -974,7 +974,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
     result: "won"
@@ -989,7 +989,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -1004,7 +1004,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1019,7 +1019,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Choreographer"
     result: "won"
@@ -1034,7 +1034,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1049,7 +1049,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
   - id: "playbill-332470-2019-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2019
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1344,20 +1344,20 @@ Awards: 4 wins, 14 nominations.
 | 2019 | Best Performance by an Actress in a Leading Role in a Musical | Kelli O'Hara | nominated |
 | 2019 | Best Choreography | Warren Carlyle | nominated |
 | 2019 | Best Orchestrations | Larry Hochman | nominated |
-| 2019 | Outstanding Choreography in a Broadway Show | Warren Carlyle | nominated |
-| 2019 | Outstanding Ensemble in a Broadway Show | Darius Barnes | nominated |
-| 2019 | Outstanding Male Dancer in a Broadway Show | James T. Lane | nominated |
-| 2019 | Outstanding Male Dancer in a Broadway Show | Rick Faugno | nominated |
-| 2019 | Outstanding Male Dancer in a Broadway Show | Corbin Bleu | nominated |
-| 2019 | Outstanding Choreography | Warren Carlyle | won |
-| 2019 | Outstanding Featured Actor in a Musical | Corbin Bleu | nominated |
-| 2019 | Outstanding Revival of a Musical | Roundabout Theatre Company | nominated |
-| 2019 | Outstanding Revival of a Broadway or Off-Broadway Musical | Roundabout Theatre Company | won |
-| 2019 | Distinguished Performance | Kelli O'Hara | nominated |
-| 2019 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
-| 2019 | Outstanding Choreographer | Warren Carlyle | won |
-| 2019 | Outstanding Revival of a Musical | Roundabout Theatre Company | nominated |
-| 2019 | Outstanding Debut Performance | Stephanie Styles | won |
+| 2019 | Chita Rivera Awards | Warren Carlyle | nominated |
+| 2019 | Chita Rivera Awards | Darius Barnes | nominated |
+| 2019 | Chita Rivera Awards | James T. Lane | nominated |
+| 2019 | Chita Rivera Awards | Rick Faugno | nominated |
+| 2019 | Chita Rivera Awards | Corbin Bleu | nominated |
+| 2019 | Drama Desk Award | Warren Carlyle | won |
+| 2019 | Drama Desk Award | Corbin Bleu | nominated |
+| 2019 | Drama Desk Award | Roundabout Theatre Company | nominated |
+| 2019 | Drama League | Roundabout Theatre Company | won |
+| 2019 | Drama League | Kelli O'Hara | nominated |
+| 2019 | Outer Critics Circle | Kelli O'Hara | nominated |
+| 2019 | Outer Critics Circle | Warren Carlyle | won |
+| 2019 | Outer Critics Circle | Roundabout Theatre Company | nominated |
+| 2019 | Theatre World Awards | Stephanie Styles | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

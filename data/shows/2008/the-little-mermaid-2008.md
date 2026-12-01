@@ -1607,7 +1607,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11353-2008-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1622,7 +1622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-mermaid-lunt-fontanne-theatre-vault-0000005011"
   - id: "playbill-11353-2008-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1637,7 +1637,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-mermaid-lunt-fontanne-theatre-vault-0000005011"
   - id: "playbill-11353-2008-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1652,7 +1652,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-mermaid-lunt-fontanne-theatre-vault-0000005011"
   - id: "playbill-11353-2008-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -2059,10 +2059,10 @@ Awards: 0 wins, 6 nominations.
 | --- | --- | --- | --- |
 | 2008 | Lighting Design (Musical) | Natasha Katz | nominated |
 | 2008 | Original Musical Score | The Little Mermaid | nominated |
-| 2008 | Outstanding Set Design for a Musical | George Tsypin | nominated |
-| 2008 | Outstanding Lighting Design | Natasha Katz | nominated |
-| 2008 | Outstanding Actress in a Musical | Sierra Boggess | nominated |
-| 2008 | Outstanding Featured Actress in a Musical | Sherie Rene Scott | nominated |
+| 2008 | Drama Desk Award | George Tsypin | nominated |
+| 2008 | Drama Desk Award | Natasha Katz | nominated |
+| 2008 | Drama Desk Award | Sierra Boggess | nominated |
+| 2008 | Outer Critics Circle | Sherie Rene Scott | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -568,7 +568,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324697-2010-outstanding-musical-revue-00"
-    award: "Outstanding Musical Revue"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Musical Revue"
     result: "won"
@@ -583,7 +583,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
   - id: "playbill-324697-2010-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -598,7 +598,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
   - id: "playbill-324697-2010-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Drama League"
     year: 2010
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -613,7 +613,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
   - id: "playbill-324697-2010-outstanding-new-broadway-musical-01"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -628,7 +628,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
   - id: "playbill-324697-2010-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -643,7 +643,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
   - id: "playbill-324697-2010-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Set Design"
     result: "nominated"
@@ -658,7 +658,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
   - id: "playbill-324697-2010-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -933,13 +933,13 @@ Awards: 3 wins, 6 nominations.
 | --- | --- | --- | --- |
 | 2010 | Actress (Featured Role – Musical) | Barbara Cook | nominated |
 | 2010 | Sound Design (Musical) | Dan Moses Schreier | nominated |
-| 2010 | Outstanding Musical Revue | Sondheim on Sondheim | won |
-| 2010 | Distinguished Production of a Musical | Sondheim on Sondheim | won |
-| 2010 | Outstanding New Broadway Musical | Sondheim on Sondheim | won |
-| 2010 | Outstanding New Broadway Musical | Sondheim on Sondheim | nominated |
-| 2010 | Outstanding Lighting Design | Ken Billington | nominated |
-| 2010 | Outstanding Set Design | Beowulf Boritt | nominated |
-| 2010 | Outstanding Actress in a Musical | Barbara Cook | nominated |
+| 2010 | Drama Desk Award | Sondheim on Sondheim | won |
+| 2010 | Drama League | Sondheim on Sondheim | won |
+| 2010 | Drama League | Sondheim on Sondheim | won |
+| 2010 | Outer Critics Circle | Sondheim on Sondheim | nominated |
+| 2010 | Outer Critics Circle | Ken Billington | nominated |
+| 2010 | Outer Critics Circle | Beowulf Boritt | nominated |
+| 2010 | Outer Critics Circle | Barbara Cook | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

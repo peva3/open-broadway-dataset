@@ -373,7 +373,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-323846-1984-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding New Play"
     result: "nominated"
@@ -388,7 +388,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000013339"
   - id: "playbill-323846-1984-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Director of a Play"
     result: "won"
@@ -403,7 +403,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000013339"
   - id: "playbill-323846-1984-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Set Design"
     result: "nominated"
@@ -418,7 +418,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000013339"
   - id: "playbill-323846-1984-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -433,7 +433,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000013339"
   - id: "playbill-323846-1984-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1984
     category: "Outstanding Director"
     result: "won"
@@ -644,11 +644,11 @@ Awards: 3 wins, 6 nominations.
 | 1984 | Actress (Featured Role – Play) | Deborah Rush | nominated |
 | 1984 | Director (Play) | Michael Blakemore | nominated |
 | 1984 | Play | Noises Off | nominated |
-| 1984 | Outstanding New Play | Noises Off | nominated |
-| 1984 | Outstanding Director of a Play | Michael Blakemore | won |
-| 1984 | Outstanding Set Design | Michael Annals | nominated |
-| 1984 | Outstanding Ensemble Performance | Victor Garber | won |
-| 1984 | Outstanding Director | Michael Blakemore | won |
+| 1984 | Drama Desk Award | Noises Off | nominated |
+| 1984 | Drama Desk Award | Michael Blakemore | won |
+| 1984 | Drama Desk Award | Michael Annals | nominated |
+| 1984 | Drama Desk Award | Victor Garber | won |
+| 1984 | Outer Critics Circle | Michael Blakemore | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

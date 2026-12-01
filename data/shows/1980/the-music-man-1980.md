@@ -564,7 +564,7 @@ synopsis:
   url: "https://playbill.com/production/the-music-man-city-center-vault-0000013122"
 awards:
   - id: "playbill-6130-1981-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1981
     category: "Theatre World Award"
     result: "won"
@@ -822,7 +822,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1981 | Theatre World Award | Meg Bussert | won |
+| 1981 | Theatre World Awards | Meg Bussert | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -784,7 +784,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-thenotebook-2024-02-11-2024-outstanding-featured-performer-in-a-musical-00"
-    award: "Outstanding Featured Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Featured Performer in a Musical"
     result: "nominated"
@@ -799,7 +799,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
   - id: "playbill-pb-thenotebook-2024-02-11-2024-outstanding-featured-performer-in-a-musical-01"
-    award: "Outstanding Featured Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Featured Performer in a Musical"
     result: "nominated"
@@ -814,7 +814,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
   - id: "playbill-pb-thenotebook-2024-02-11-2024-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -829,7 +829,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
   - id: "playbill-pb-thenotebook-2024-02-11-2024-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -844,7 +844,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
   - id: "playbill-pb-thenotebook-2024-02-11-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -859,7 +859,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
   - id: "playbill-pb-thenotebook-2024-02-11-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -874,7 +874,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
   - id: "playbill-pb-thenotebook-2024-02-11-2024-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1119,13 +1119,13 @@ Awards: 0 wins, 10 nominations.
 | 2024 | Best Book of a Musical | The Notebook | nominated |
 | 2024 | Best Performance by an Actor in a Leading Role in a Musical | Dorian Harewood | nominated |
 | 2024 | Best Performance by an Actress in a Leading Role in a Musical | Maryann Plunkett | nominated |
-| 2024 | Outstanding Featured Performer in a Musical | Dorian Harewood | nominated |
-| 2024 | Outstanding Featured Performer in a Musical | Maryann Plunkett | nominated |
-| 2024 | Outstanding Production of a Musical | Bekah Brunstetter | nominated |
-| 2024 | Outstanding Production of a Musical | Ingrid Michaelson | nominated |
-| 2024 | Distinguished Performance | Dorian Harewood | nominated |
-| 2024 | Distinguished Performance | Maryann Plunkett | nominated |
-| 2024 | Outstanding Lead Performer in a Broadway Musical | Maryann Plunkett | nominated |
+| 2024 | Drama Desk Award | Dorian Harewood | nominated |
+| 2024 | Drama Desk Award | Maryann Plunkett | nominated |
+| 2024 | Drama League | Bekah Brunstetter | nominated |
+| 2024 | Drama League | Ingrid Michaelson | nominated |
+| 2024 | Drama League | Dorian Harewood | nominated |
+| 2024 | Drama League | Maryann Plunkett | nominated |
+| 2024 | Outer Critics Circle | Maryann Plunkett | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

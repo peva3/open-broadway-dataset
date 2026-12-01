@@ -454,7 +454,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331270-2016-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -469,7 +469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
   - id: "playbill-331270-2016-outstanding-female-dancer-in-a-broadway-show-01"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -484,7 +484,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
   - id: "playbill-331270-2016-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -499,7 +499,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
   - id: "playbill-331270-2016-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -514,7 +514,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
   - id: "playbill-331270-2016-outstanding-ensemble-in-a-broadway-show-01"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
   - id: "playbill-331270-2016-outstanding-ensemble-in-a-broadway-show-02"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
   - id: "playbill-331270-2016-outstanding-ensemble-in-a-broadway-show-03"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -559,7 +559,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
   - id: "playbill-331270-2016-outstanding-ensemble-in-a-broadway-show-04"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -574,7 +574,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
   - id: "playbill-331270-2016-outstanding-ensemble-in-a-broadway-show-05"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -589,7 +589,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
   - id: "playbill-331270-2016-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Choreography"
     result: "nominated"
@@ -604,7 +604,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
   - id: "playbill-331270-2016-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -619,7 +619,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
   - id: "playbill-331270-2016-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -634,7 +634,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
   - id: "playbill-331270-2016-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -863,19 +863,19 @@ Awards: 0 wins, 14 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Choreographer | Randy Skinner | nominated |
-| 2016 | Outstanding Female Dancer in a Broadway Show | Eloise Kropp | nominated |
-| 2016 | Outstanding Female Dancer in a Broadway Show | Mara Davi | nominated |
-| 2016 | Outstanding Choreographer in a Broadway Show | Randy Skinner | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Cary Tedder | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Mara Davi | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | John Bolton | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Lesli Margherita | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Eloise Kropp | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Danny Gardner | nominated |
-| 2016 | Outstanding Choreography | Randy Skinner | nominated |
-| 2016 | Distinguished Revival of a Musical | Dames at Sea | nominated |
-| 2016 | Outstanding Choreographer | Randy Skinner | nominated |
-| 2016 | Outstanding Revival of a Musical | Dames at Sea | nominated |
+| 2016 | Astaire Awards | Eloise Kropp | nominated |
+| 2016 | Astaire Awards | Mara Davi | nominated |
+| 2016 | Astaire Awards | Randy Skinner | nominated |
+| 2016 | Astaire Awards | Cary Tedder | nominated |
+| 2016 | Astaire Awards | Mara Davi | nominated |
+| 2016 | Astaire Awards | John Bolton | nominated |
+| 2016 | Astaire Awards | Lesli Margherita | nominated |
+| 2016 | Astaire Awards | Eloise Kropp | nominated |
+| 2016 | Astaire Awards | Danny Gardner | nominated |
+| 2016 | Drama Desk Award | Randy Skinner | nominated |
+| 2016 | Drama Desk Award | Dames at Sea | nominated |
+| 2016 | Outer Critics Circle | Randy Skinner | nominated |
+| 2016 | Outer Critics Circle | Dames at Sea | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

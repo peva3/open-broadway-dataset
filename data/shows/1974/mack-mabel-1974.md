@@ -636,7 +636,7 @@ synopsis:
   url: "https://playbill.com/production/mack-mabel-majestic-theatre-vault-0000007831"
 awards:
   - id: "playbill-5781-1975-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mack-mabel-majestic-theatre-vault-0000007831"
   - id: "playbill-5781-1975-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mack-mabel-majestic-theatre-vault-0000007831"
   - id: "playbill-5781-1975-outstanding-music-and-lyrics-00"
-    award: "Outstanding Music and Lyrics"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Music and Lyrics"
     result: "nominated"
@@ -915,9 +915,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Outstanding Actress in a Musical | Bernadette Peters | nominated |
-| 1975 | Outstanding Actor in a Musical | Robert Preston | nominated |
-| 1975 | Outstanding Music and Lyrics | Jerry Herman | nominated |
+| 1975 | Drama Desk Award | Bernadette Peters | nominated |
+| 1975 | Drama Desk Award | Robert Preston | nominated |
+| 1975 | Drama Desk Award | Jerry Herman | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

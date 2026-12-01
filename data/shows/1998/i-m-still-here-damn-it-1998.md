@@ -160,7 +160,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311879-1998-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -332,7 +332,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1998 | Outstanding Solo Performance | Sandra Bernhard | nominated |
+| 1998 | Outer Critics Circle | Sandra Bernhard | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

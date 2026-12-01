@@ -522,7 +522,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
   - id: "playbill-322952-1958-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1958
     category: "Best American Play"
     result: "won"
@@ -537,7 +537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/look-homeward-angel-ethel-barrymore-theatre-vault-0000004377"
   - id: "playbill-322952-1958-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1958
     category: "Outstanding Play"
     result: "won"
@@ -552,7 +552,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/look-homeward-angel-ethel-barrymore-theatre-vault-0000004377"
   - id: "playbill-322952-1958-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1958
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -764,9 +764,9 @@ Awards: 3 wins, 7 nominations.
 | 1958 | Director [Play or Musical] | George Roy Hill | nominated |
 | 1958 | Play | Look Homeward, Angel | nominated |
 | 1958 | Scenic Designer | Jo Mielziner | nominated |
-| 1958 | Best American Play | Ketti Frings | won |
-| 1958 | Outstanding Play | Look Homeward, Angel | won |
-| 1958 | Pulitzer Prize for Drama | Ketti Frings | won |
+| 1958 | New York Drama Critics' Circle | Ketti Frings | won |
+| 1958 | Outer Critics Circle | Look Homeward, Angel | won |
+| 1958 | Pulitzer Prize | Ketti Frings | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

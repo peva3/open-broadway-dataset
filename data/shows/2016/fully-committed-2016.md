@@ -261,7 +261,7 @@ synopsis:
   url: "https://playbill.com/production/fully-committed-lyceum-theatre-vault-0000014150"
 awards:
   - id: "playbill-331467-2016-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -276,7 +276,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fully-committed-lyceum-theatre-vault-0000014150"
   - id: "playbill-331467-2016-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Solo Performance"
     result: "won"
@@ -452,8 +452,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2016 | Outstanding Set Design for a Play | Derek McLane | nominated |
-| 2016 | Outstanding Solo Performance | Jesse Tyler Ferguson | won |
+| 2016 | Drama Desk Award | Derek McLane | nominated |
+| 2016 | Drama Desk Award | Jesse Tyler Ferguson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -344,7 +344,7 @@ synopsis:
   url: "https://playbill.com/production/the-shark-is-broken-broadway-john-golden-theatre-2023"
 awards:
   - id: "playbill-pb-thesharkisbroken-2023-07-30-2024-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -359,7 +359,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-shark-is-broken-broadway-john-golden-theatre-2023"
   - id: "playbill-pb-thesharkisbroken-2023-07-30-2024-outstanding-new-broadway-play-01"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -550,8 +550,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2024 | Outstanding New Broadway Play | Joseph Nixon | nominated |
-| 2024 | Outstanding New Broadway Play | Ian Shaw | nominated |
+| 2024 | Outer Critics Circle | Joseph Nixon | nominated |
+| 2024 | Outer Critics Circle | Ian Shaw | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

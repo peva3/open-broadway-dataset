@@ -763,7 +763,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-323955-1990-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -778,7 +778,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488"
   - id: "playbill-323955-1990-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -793,7 +793,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488"
   - id: "playbill-323955-1990-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Set Design"
     result: "nominated"
@@ -808,7 +808,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488"
   - id: "playbill-323955-1990-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -823,7 +823,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488"
   - id: "playbill-323955-1990-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Director of a Play"
     result: "won"
@@ -838,7 +838,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488"
   - id: "playbill-323955-1990-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1990
     category: "Best Play"
     result: "nominated"
@@ -853,7 +853,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488"
   - id: "playbill-323955-1990-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -868,7 +868,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488"
   - id: "playbill-323955-1990-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -883,7 +883,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488"
   - id: "playbill-323955-1990-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -898,7 +898,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488"
   - id: "playbill-323955-1990-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Director"
     result: "nominated"
@@ -1160,16 +1160,16 @@ Awards: 4 wins, 14 nominations.
 | 1990 | Lighting Designer | Kevin Rigdon | nominated |
 | 1990 | Play | The Grapes of Wrath | won |
 | 1990 | Scenic Designer | Kevin Rigdon | nominated |
-| 1990 | Outstanding Actor in a Play | Gary Sinise | nominated |
-| 1990 | Outstanding Lighting Design | Kevin Rigdon | nominated |
-| 1990 | Outstanding Set Design | Kevin Rigdon | nominated |
-| 1990 | Outstanding Featured Actor in a Play | Francis Guinan | nominated |
-| 1990 | Outstanding Director of a Play | Frank Galati | won |
-| 1990 | Best Play | Frank Galati | nominated |
-| 1990 | Outstanding Actor in a Play | Gary Sinise | nominated |
-| 1990 | Outstanding Actress in a Play | Lois Smith | nominated |
-| 1990 | Outstanding New Broadway Play | The Grapes of Wrath | won |
-| 1990 | Outstanding Director | Frank Galati | nominated |
+| 1990 | Drama Desk Award | Gary Sinise | nominated |
+| 1990 | Drama Desk Award | Kevin Rigdon | nominated |
+| 1990 | Drama Desk Award | Kevin Rigdon | nominated |
+| 1990 | Drama Desk Award | Francis Guinan | nominated |
+| 1990 | Drama Desk Award | Frank Galati | won |
+| 1990 | New York Drama Critics' Circle | Frank Galati | nominated |
+| 1990 | Outer Critics Circle | Gary Sinise | nominated |
+| 1990 | Outer Critics Circle | Lois Smith | nominated |
+| 1990 | Outer Critics Circle | The Grapes of Wrath | won |
+| 1990 | Outer Critics Circle | Frank Galati | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

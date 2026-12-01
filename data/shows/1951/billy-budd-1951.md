@@ -328,7 +328,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322795-1951-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1951
     category: "Best American Play"
     result: "nominated"
@@ -343,7 +343,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-budd-biltmore-theatre-vault-0000001561"
   - id: "playbill-322795-1951-best-american-play-01"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1951
     category: "Best American Play"
     result: "nominated"
@@ -358,7 +358,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/billy-budd-biltmore-theatre-vault-0000001561"
   - id: "playbill-322795-1951-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1951
     category: "Outstanding Play"
     result: "won"
@@ -553,9 +553,9 @@ Awards: 1 win, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1951 | Best American Play | Louis O. Coxe | nominated |
-| 1951 | Best American Play | Robert Chapman | nominated |
-| 1951 | Outstanding Play | Billy Budd | won |
+| 1951 | New York Drama Critics' Circle | Louis O. Coxe | nominated |
+| 1951 | New York Drama Critics' Circle | Robert Chapman | nominated |
+| 1951 | Outer Critics Circle | Billy Budd | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

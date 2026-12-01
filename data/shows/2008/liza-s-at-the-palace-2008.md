@@ -306,7 +306,7 @@ synopsis:
   url: "https://playbill.com/production/lizas-at-the-palace-palace-theatre-vault-0000009138"
 awards:
   - id: "playbill-311748-2009-special-award-00"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2009
     category: "Special Award"
     result: "won"
@@ -321,7 +321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lizas-at-the-palace-palace-theatre-vault-0000009138"
   - id: "playbill-311748-2009-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Musical"
     result: "nominated"
@@ -336,7 +336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lizas-at-the-palace-palace-theatre-vault-0000009138"
   - id: "playbill-311748-2009-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -537,9 +537,9 @@ Awards: 1 win, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2009 | Special Award | Liza Minnelli | won |
-| 2009 | Outstanding Musical | Liza's at the Palace.... | nominated |
-| 2009 | Distinguished Production of a Musical | Liza's at the Palace.... | nominated |
+| 2009 | Drama Desk Award | Liza Minnelli | won |
+| 2009 | Drama Desk Award | Liza's at the Palace.... | nominated |
+| 2009 | Drama League | Liza's at the Palace.... | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -446,7 +446,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
   - id: "playbill-322913-1956-special-citation-00"
-    award: "Special Citation"
+    award: "Outer Critics Circle"
     year: 1956
     category: "Special Citation"
     result: "won"
@@ -461,7 +461,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-time-for-sergeants-alvin-theatre-vault-0000000915"
   - id: "playbill-322913-1956-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1956
     category: "Theatre World Award"
     result: "won"
@@ -670,8 +670,8 @@ Awards: 3 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1956 | Scenic Designer | Peter Larkin | won |
-| 1956 | Special Citation | Peter Larkin | won |
-| 1956 | Theatre World Award | Andy Griffith | won |
+| 1956 | Outer Critics Circle | Peter Larkin | won |
+| 1956 | Theatre World Awards | Andy Griffith | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

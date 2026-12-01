@@ -181,7 +181,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311558-1976-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -353,7 +353,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1976 | Outstanding Lighting Design | Leon DiLeone | nominated |
+| 1976 | Drama Desk Award | Leon DiLeone | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

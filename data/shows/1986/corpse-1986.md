@@ -293,7 +293,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323868-1986-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1986
     category: "Outstanding Director"
     result: "won"
@@ -473,7 +473,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1986 | Outstanding Director | John Tillinger | won |
+| 1986 | Outer Critics Circle | John Tillinger | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

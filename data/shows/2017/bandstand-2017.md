@@ -903,7 +903,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331414-2017-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -918,7 +918,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-female-dancer-in-a-broadway-show-01"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -933,7 +933,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -948,7 +948,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-male-dancer-in-a-broadway-show-01"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -963,7 +963,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -978,7 +978,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2017
     category: "Outstanding Choreography in a Broadway Show"
     result: "won"
@@ -993,7 +993,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -1008,7 +1008,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -1023,7 +1023,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1038,7 +1038,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Orchestrations"
     result: "won"
@@ -1053,7 +1053,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1068,7 +1068,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1083,7 +1083,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Music"
     result: "nominated"
@@ -1098,7 +1098,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Choreography"
     result: "won"
@@ -1113,7 +1113,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1128,7 +1128,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2017
     category: "Distinguished Performance"
     result: "nominated"
@@ -1143,7 +1143,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama League"
     year: 2017
     category: "Outstanding Musical"
     result: "nominated"
@@ -1158,7 +1158,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1173,7 +1173,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-orchestrations-02"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1188,7 +1188,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-orchestrations-03"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1203,7 +1203,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
   - id: "playbill-331414-2017-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1490,27 +1490,27 @@ Awards: 5 wins, 18 nominations.
 | --- | --- | --- | --- |
 | 2017 | Choreographer | Andy Blankenbuehler | won |
 | 2017 | Orchestrations | Bill Elliott and Greg Anthony Rassen | nominated |
-| 2017 | Outstanding Female Dancer in a Broadway Show | Jaime Verazin | nominated |
-| 2017 | Outstanding Female Dancer in a Broadway Show | Andrea Dotto | nominated |
-| 2017 | Outstanding Male Dancer in a Broadway Show | Ryan Kasprzak | nominated |
-| 2017 | Outstanding Male Dancer in a Broadway Show | Max Clayton | nominated |
-| 2017 | Outstanding Ensemble in a Broadway Show | Mary Callanan | nominated |
-| 2017 | Outstanding Choreography in a Broadway Show | Andy Blankenbuehler | won |
-| 2017 | Outstanding Costume Design of a Musical | Paloma Young | nominated |
-| 2017 | Outstanding Lighting Design for a Musical | Jeff Croiter | nominated |
-| 2017 | Outstanding Orchestrations | Greg Anthony Rassen | won |
-| 2017 | Outstanding Orchestrations | Bill Elliott | won |
-| 2017 | Outstanding Book of a Musical | Richard Oberacker | nominated |
-| 2017 | Outstanding Book of a Musical | Rob Taylor | nominated |
-| 2017 | Outstanding Music | Richard Oberacker | nominated |
-| 2017 | Outstanding Choreography | Andy Blankenbuehler | won |
-| 2017 | Outstanding Actress in a Musical | Laura Osnes | nominated |
-| 2017 | Distinguished Performance | Laura Osnes | nominated |
-| 2017 | Outstanding Musical | Bandstand | nominated |
-| 2017 | Outstanding Choreographer | Andy Blankenbuehler | nominated |
-| 2017 | Outstanding Orchestrations | Greg Anthony Rassen | nominated |
-| 2017 | Outstanding Orchestrations | Bill Elliott | nominated |
-| 2017 | Outstanding Sound Design | Nevin Steinberg | nominated |
+| 2017 | Chita Rivera Awards | Jaime Verazin | nominated |
+| 2017 | Chita Rivera Awards | Andrea Dotto | nominated |
+| 2017 | Chita Rivera Awards | Ryan Kasprzak | nominated |
+| 2017 | Chita Rivera Awards | Max Clayton | nominated |
+| 2017 | Chita Rivera Awards | Mary Callanan | nominated |
+| 2017 | Chita Rivera Awards | Andy Blankenbuehler | won |
+| 2017 | Drama Desk Award | Paloma Young | nominated |
+| 2017 | Drama Desk Award | Jeff Croiter | nominated |
+| 2017 | Drama Desk Award | Greg Anthony Rassen | won |
+| 2017 | Drama Desk Award | Bill Elliott | won |
+| 2017 | Drama Desk Award | Richard Oberacker | nominated |
+| 2017 | Drama Desk Award | Rob Taylor | nominated |
+| 2017 | Drama Desk Award | Richard Oberacker | nominated |
+| 2017 | Drama Desk Award | Andy Blankenbuehler | won |
+| 2017 | Drama Desk Award | Laura Osnes | nominated |
+| 2017 | Drama League | Laura Osnes | nominated |
+| 2017 | Drama League | Bandstand | nominated |
+| 2017 | Outer Critics Circle | Andy Blankenbuehler | nominated |
+| 2017 | Outer Critics Circle | Greg Anthony Rassen | nominated |
+| 2017 | Outer Critics Circle | Bill Elliott | nominated |
+| 2017 | Outer Critics Circle | Nevin Steinberg | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

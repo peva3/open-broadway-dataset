@@ -1393,7 +1393,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-9580-2005-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Music"
     result: "nominated"
@@ -1408,7 +1408,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1423,7 +1423,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -1438,7 +1438,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-ensemble-performance-01"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -1453,7 +1453,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-ensemble-performance-02"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -1468,7 +1468,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-ensemble-performance-03"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -1483,7 +1483,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-ensemble-performance-04"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -1498,7 +1498,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-ensemble-performance-05"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -1513,7 +1513,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-ensemble-performance-06"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -1528,7 +1528,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-ensemble-performance-07"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -1543,7 +1543,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-ensemble-performance-08"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -1558,7 +1558,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Musical"
     result: "nominated"
@@ -1573,7 +1573,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1588,7 +1588,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1603,7 +1603,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2005
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1618,7 +1618,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1633,7 +1633,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2005
     category: "Theatre World Award"
     result: "won"
@@ -1648,7 +1648,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
   - id: "playbill-9580-2005-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2005
     category: "Theatre World Award"
     result: "won"
@@ -1945,24 +1945,24 @@ Awards: 16 wins, 8 nominations.
 | 2005 | Director (Musical) | James Lapine | nominated |
 | 2005 | Musical | The 25th Annual Putnam County Spelling Bee | nominated |
 | 2005 | Original Musical Score | The 25th Annual Putnam County Spelling Bee | nominated |
-| 2005 | Outstanding Music | William Finn | nominated |
-| 2005 | Outstanding Lyrics | William Finn | nominated |
-| 2005 | Outstanding Ensemble Performance | Jay Reiss | won |
-| 2005 | Outstanding Ensemble Performance | Dan Fogler | won |
-| 2005 | Outstanding Ensemble Performance | Sarah Saltzberg | won |
-| 2005 | Outstanding Ensemble Performance | Celia Keenan-Bolger | won |
-| 2005 | Outstanding Ensemble Performance | Derrick Baskin | won |
-| 2005 | Outstanding Ensemble Performance | Deborah S. Craig | won |
-| 2005 | Outstanding Ensemble Performance | Jesse Tyler Ferguson | won |
-| 2005 | Outstanding Ensemble Performance | Lisa Howard | won |
-| 2005 | Outstanding Ensemble Performance | Jose Llana | won |
-| 2005 | Outstanding Musical | The 25th Annual Putnam County Spelling Bee | nominated |
-| 2005 | Outstanding Director of a Musical | James Lapine | won |
-| 2005 | Outstanding Book of a Musical | Rachel Sheinkin | won |
-| 2005 | Distinguished Production of a Musical | The 25th Annual Putnam County Spelling Bee | nominated |
-| 2005 | Outstanding Featured Actor in a Musical | Dan Fogler | won |
-| 2005 | Theatre World Award | Celia Keenan-Bolger | won |
-| 2005 | Theatre World Award | Dan Fogler | won |
+| 2005 | Drama Desk Award | William Finn | nominated |
+| 2005 | Drama Desk Award | William Finn | nominated |
+| 2005 | Drama Desk Award | Jay Reiss | won |
+| 2005 | Drama Desk Award | Dan Fogler | won |
+| 2005 | Drama Desk Award | Sarah Saltzberg | won |
+| 2005 | Drama Desk Award | Celia Keenan-Bolger | won |
+| 2005 | Drama Desk Award | Derrick Baskin | won |
+| 2005 | Drama Desk Award | Deborah S. Craig | won |
+| 2005 | Drama Desk Award | Jesse Tyler Ferguson | won |
+| 2005 | Drama Desk Award | Lisa Howard | won |
+| 2005 | Drama Desk Award | Jose Llana | won |
+| 2005 | Drama Desk Award | The 25th Annual Putnam County Spelling Bee | nominated |
+| 2005 | Drama Desk Award | James Lapine | won |
+| 2005 | Drama Desk Award | Rachel Sheinkin | won |
+| 2005 | Drama League | The 25th Annual Putnam County Spelling Bee | nominated |
+| 2005 | Outer Critics Circle | Dan Fogler | won |
+| 2005 | Theatre World Awards | Celia Keenan-Bolger | won |
+| 2005 | Theatre World Awards | Dan Fogler | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

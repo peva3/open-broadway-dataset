@@ -131,7 +131,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-320965-1947-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1947
     category: "Best Foreign Play"
     result: "won"
@@ -282,7 +282,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1947 | Best Foreign Play | Jean-Paul Sartre | won |
+| 1947 | New York Drama Critics' Circle | Jean-Paul Sartre | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

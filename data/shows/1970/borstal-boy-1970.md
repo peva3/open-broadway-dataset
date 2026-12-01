@@ -640,7 +640,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
   - id: "playbill-323225-1970-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -655,7 +655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/borstal-boy-lyceum-theatre-vault-0000007138"
   - id: "playbill-323225-1970-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -670,7 +670,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/borstal-boy-lyceum-theatre-vault-0000007138"
   - id: "playbill-323225-1970-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1970
     category: "Best Play"
     result: "won"
@@ -685,7 +685,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/borstal-boy-lyceum-theatre-vault-0000007138"
   - id: "playbill-323225-1970-outstanding-performance-02"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -700,7 +700,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/borstal-boy-lyceum-theatre-vault-0000007138"
   - id: "playbill-323225-1970-outstanding-performance-03"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -951,11 +951,11 @@ Awards: 6 wins, 2 nominations.
 | 1970 | Actor (Play) | Frank Grimes | nominated |
 | 1970 | Director (Play) | Tomas MacAnna | nominated |
 | 1970 | Play | Borstal Boy | won |
-| 1970 | Outstanding Performance | Niall Toibin | won |
-| 1970 | Outstanding Performance | Frank Grimes | won |
-| 1970 | Best Play | Frank McMahon | won |
-| 1970 | Outstanding Performance | Niall Toibin | won |
-| 1970 | Outstanding Performance | Frank Grimes | won |
+| 1970 | Drama Desk Award | Niall Toibin | won |
+| 1970 | Drama Desk Award | Frank Grimes | won |
+| 1970 | New York Drama Critics' Circle | Frank McMahon | won |
+| 1970 | Outer Critics Circle | Niall Toibin | won |
+| 1970 | Outer Critics Circle | Frank Grimes | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

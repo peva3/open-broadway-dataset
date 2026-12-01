@@ -533,7 +533,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330397-2013-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -548,7 +548,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
   - id: "playbill-330397-2013-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Music in a Play"
     result: "won"
@@ -563,7 +563,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
   - id: "playbill-330397-2013-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -578,7 +578,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
   - id: "playbill-330397-2013-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Performance"
     result: "won"
@@ -593,7 +593,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
   - id: "playbill-330397-2013-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Set Design"
     result: "nominated"
@@ -608,7 +608,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
   - id: "playbill-330397-2013-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Director of a Play"
     result: "won"
@@ -623,7 +623,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
   - id: "playbill-330397-2013-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -638,7 +638,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
   - id: "playbill-330397-2013-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -653,7 +653,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
   - id: "playbill-330397-2013-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -668,7 +668,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
   - id: "playbill-330397-2013-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -683,7 +683,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
   - id: "playbill-330397-2013-dorothy-loudon-award-for-excellence-in-the-theater-00"
-    award: "Dorothy Loudon Award for Excellence in the Theater"
+    award: "Theatre World Awards"
     year: 2013
     category: "Dorothy Loudon Award for Excellence in the Theater"
     result: "won"
@@ -917,17 +917,17 @@ Awards: 8 wins, 8 nominations.
 | 2013 | Lighting Design (Play) | Japhy Weideman | nominated |
 | 2013 | Scenic Design (Play) | John Lee Beatty | won |
 | 2013 | Sound Design (Play) | Leon Rothenberg | won |
-| 2013 | Outstanding Actor in a Play | Nathan Lane | nominated |
-| 2013 | Outstanding Music in a Play | Glen Kelly | won |
-| 2013 | Distinguished Production of a Play | The Nance | nominated |
-| 2013 | Distinguished Performance | Nathan Lane | won |
-| 2013 | Outstanding Set Design | John Lee Beatty | nominated |
-| 2013 | Outstanding Director of a Play | Jack O'Brien | won |
-| 2013 | Outstanding New Broadway Play | The Nance | nominated |
-| 2013 | Outstanding Featured Actress in a Play | Cady Huffman | nominated |
-| 2013 | Outstanding Featured Actor in a Play | Jon Orsini | nominated |
-| 2013 | Outstanding Actor in a Play | Nathan Lane | won |
-| 2013 | Dorothy Loudon Award for Excellence in the Theater | Jon Orsini | won |
+| 2013 | Drama Desk Award | Nathan Lane | nominated |
+| 2013 | Drama Desk Award | Glen Kelly | won |
+| 2013 | Drama League | The Nance | nominated |
+| 2013 | Drama League | Nathan Lane | won |
+| 2013 | Outer Critics Circle | John Lee Beatty | nominated |
+| 2013 | Outer Critics Circle | Jack O'Brien | won |
+| 2013 | Outer Critics Circle | The Nance | nominated |
+| 2013 | Outer Critics Circle | Cady Huffman | nominated |
+| 2013 | Outer Critics Circle | Jon Orsini | nominated |
+| 2013 | Outer Critics Circle | Nathan Lane | won |
+| 2013 | Theatre World Awards | Jon Orsini | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

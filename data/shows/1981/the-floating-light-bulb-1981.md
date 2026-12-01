@@ -236,7 +236,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-323742-1981-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -251,7 +251,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-floating-light-bulb-vivian-beaumont-theatre-vault-0000011261"
   - id: "playbill-323742-1981-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1981
     category: "Outstanding Debut Performance"
     result: "won"
@@ -266,7 +266,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-floating-light-bulb-vivian-beaumont-theatre-vault-0000011261"
   - id: "playbill-323742-1981-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1981
     category: "Theatre World Award"
     result: "won"
@@ -450,9 +450,9 @@ Awards: 4 wins, 1 nomination.
 | --- | --- | --- | --- |
 | 1981 | Actor (Play) | Jack Weston | nominated |
 | 1981 | Actor (Featured Role – Play) | Brian Backer | won |
-| 1981 | Outstanding Featured Actor in a Play | Brian Backer | won |
-| 1981 | Outstanding Debut Performance | Brian Backer | won |
-| 1981 | Theatre World Award | Brian Backer | won |
+| 1981 | Drama Desk Award | Brian Backer | won |
+| 1981 | Outer Critics Circle | Brian Backer | won |
+| 1981 | Theatre World Awards | Brian Backer | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -520,7 +520,7 @@ synopsis:
   url: "https://playbill.com/production/man-of-la-mancha-marquis-theatre-vault-0000008194"
 awards:
   - id: "playbill-5861-1992-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -757,7 +757,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1992 | Outstanding Revival of a Musical | Man of La Mancha | nominated |
+| 1992 | Outer Critics Circle | Man of La Mancha | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

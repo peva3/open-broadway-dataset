@@ -767,7 +767,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
   - id: "playbill-6402-1960-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1960
     category: "Theatre World Award"
     result: "won"
@@ -1049,7 +1049,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 1960 | Actress (Musical) | Carol Burnett | nominated |
 | 1960 | Musical | Once Upon a Mattress | nominated |
-| 1960 | Theatre World Award | Carol Burnett | won |
+| 1960 | Theatre World Awards | Carol Burnett | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

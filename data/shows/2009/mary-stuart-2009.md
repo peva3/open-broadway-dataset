@@ -619,7 +619,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-311734-2009-outstanding-lighting-design-for-a-play-00"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Lighting Design for a Play"
     result: "nominated"
@@ -634,7 +634,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
   - id: "playbill-311734-2009-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -649,7 +649,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
   - id: "playbill-311734-2009-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -664,7 +664,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
   - id: "playbill-311734-2009-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -679,7 +679,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
   - id: "playbill-311734-2009-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -694,7 +694,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
   - id: "playbill-311734-2009-outstanding-actress-in-a-play-02"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -709,7 +709,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
   - id: "playbill-311734-2009-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -942,13 +942,13 @@ Awards: 2 wins, 12 nominations.
 | 2009 | Lighting Design (Play) | Hugh Vanstone | nominated |
 | 2009 | Revival (Play) | Mary Stuart | nominated |
 | 2009 | Sound Design (Play) | Paul Arditti | nominated |
-| 2009 | Outstanding Lighting Design for a Play | Hugh Vanstone | nominated |
-| 2009 | Outstanding Actress in a Play | Janet McTeer | won |
-| 2009 | Outstanding Revival of a Play | Mary Stuart | nominated |
-| 2009 | Distinguished Revival of a Play | Mary Stuart | nominated |
-| 2009 | Outstanding Actress in a Play | Janet McTeer | nominated |
-| 2009 | Outstanding Actress in a Play | Harriet Walter | nominated |
-| 2009 | Outstanding Featured Actor in a Play | John Benjamin Hickey | nominated |
+| 2009 | Drama Desk Award | Hugh Vanstone | nominated |
+| 2009 | Drama Desk Award | Janet McTeer | won |
+| 2009 | Drama Desk Award | Mary Stuart | nominated |
+| 2009 | Drama League | Mary Stuart | nominated |
+| 2009 | Outer Critics Circle | Janet McTeer | nominated |
+| 2009 | Outer Critics Circle | Harriet Walter | nominated |
+| 2009 | Outer Critics Circle | John Benjamin Hickey | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

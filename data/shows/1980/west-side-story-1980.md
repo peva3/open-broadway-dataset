@@ -712,7 +712,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-7791-1980-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -988,7 +988,7 @@ Awards: 1 win, 3 nominations.
 | 1980 | Actress (Featured Role – Musical) | Debbie Allen | nominated |
 | 1980 | Actress (Featured Role – Musical) | Josie de Guzman | nominated |
 | 1980 | Revival | West Side Story | nominated |
-| 1980 | Outstanding Featured Actress in a Musical | Debbie Allen | won |
+| 1980 | Drama Desk Award | Debbie Allen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

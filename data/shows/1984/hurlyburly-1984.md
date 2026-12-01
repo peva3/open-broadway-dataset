@@ -403,7 +403,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
   - id: "playbill-323851-1985-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -612,7 +612,7 @@ Awards: 2 wins, 3 nominations.
 | 1985 | Actress (Featured Role – Play) | Judith Ivey | won |
 | 1985 | Actress (Featured Role – Play) | Sigourney Weaver | nominated |
 | 1985 | Play | Hurlyburly | nominated |
-| 1985 | Outstanding Featured Actress in a Play | Judith Ivey | won |
+| 1985 | Drama Desk Award | Judith Ivey | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

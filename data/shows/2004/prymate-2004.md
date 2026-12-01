@@ -278,7 +278,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11476-2004-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -483,7 +483,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2004 | Outstanding Featured Actor in a Play | André De Shields | nominated |
+| 2004 | Drama Desk Award | André De Shields | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

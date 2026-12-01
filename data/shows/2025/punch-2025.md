@@ -309,7 +309,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-punch-2025-09-14-2026-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -324,7 +324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/punch-broadway-samuel-j-friedman-theatre-2025"
   - id: "playbill-pb-punch-2025-09-14-2026-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -339,7 +339,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/punch-broadway-samuel-j-friedman-theatre-2025"
   - id: "playbill-pb-punch-2025-09-14-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
-    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    award: "Theatre World Awards"
     year: 2026
     category: "Outstanding Broadway or Off-Broadway Debut Performance"
     result: "won"
@@ -541,9 +541,9 @@ Awards: 1 win, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Performance by an Actor in a Leading Role in a Play | Will Harrison | nominated |
-| 2026 | Outstanding New Broadway Play | James Graham | nominated |
-| 2026 | Outstanding Lead Performer in a Broadway Play | Will Harrison | nominated |
-| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Will Harrison | won |
+| 2026 | Outer Critics Circle | James Graham | nominated |
+| 2026 | Outer Critics Circle | Will Harrison | nominated |
+| 2026 | Theatre World Awards | Will Harrison | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

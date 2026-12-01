@@ -313,7 +313,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
   - id: "playbill-321288-1957-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1957
     category: "Theatre World Award"
     result: "won"
@@ -502,7 +502,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 1958 | Costume Designer | Lucinda Ballard | nominated |
 | 1958 | Scenic Designer | Boris Aronson | nominated |
-| 1957 | Theatre World Award | Cliff Robertson | won |
+| 1957 | Theatre World Awards | Cliff Robertson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -753,7 +753,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-6594-1980-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1053,7 +1053,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1980 | Actress (Musical) | Sandy Duncan | nominated |
 | 1980 | Revival | Peter Pan | nominated |
-| 1980 | Outstanding Actress in a Musical | Sandy Duncan | nominated |
+| 1980 | Drama Desk Award | Sandy Duncan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

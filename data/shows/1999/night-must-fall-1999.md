@@ -386,7 +386,7 @@ synopsis:
   url: "https://playbill.com/production/night-must-fall-lyceum-theatre-vault-0000007097"
 awards:
   - id: "playbill-311876-1999-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -401,7 +401,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/night-must-fall-lyceum-theatre-vault-0000007097"
   - id: "playbill-311876-1999-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Set Design"
     result: "nominated"
@@ -416,7 +416,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/night-must-fall-lyceum-theatre-vault-0000007097"
   - id: "playbill-311876-1999-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -633,9 +633,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1999 | Outstanding Set Design for a Play | James Noone | nominated |
-| 1999 | Outstanding Set Design | James Noone | nominated |
-| 1999 | Outstanding Lighting Design | Brian MacDevitt | nominated |
+| 1999 | Drama Desk Award | James Noone | nominated |
+| 1999 | Outer Critics Circle | James Noone | nominated |
+| 1999 | Outer Critics Circle | Brian MacDevitt | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

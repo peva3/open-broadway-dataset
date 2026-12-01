@@ -774,7 +774,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-10737-2007-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Orchestrations"
     result: "won"
@@ -789,7 +789,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
   - id: "playbill-10737-2007-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -804,7 +804,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
   - id: "playbill-10737-2007-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -819,7 +819,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
   - id: "playbill-10737-2007-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -834,7 +834,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
   - id: "playbill-10737-2007-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -849,7 +849,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
   - id: "playbill-10737-2007-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Revival of a Musical"
     result: "won"
@@ -864,7 +864,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
   - id: "playbill-10737-2007-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -879,7 +879,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
   - id: "playbill-10737-2007-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -894,7 +894,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
   - id: "playbill-10737-2007-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1164,15 +1164,15 @@ Awards: 7 wins, 5 nominations.
 | 2007 | Actor (Musical) | Raul Esparza | nominated |
 | 2007 | Director (Musical) | John Doyle | nominated |
 | 2007 | Revival (Musical) | Company | won |
-| 2007 | Outstanding Orchestrations | Mary-Mitchell Campbell | won |
-| 2007 | Outstanding Featured Actress in a Musical | Barbara Walsh | nominated |
-| 2007 | Outstanding Director of a Musical | John Doyle | nominated |
-| 2007 | Outstanding Actor in a Musical | Raúl Esparza | won |
-| 2007 | Outstanding Revival of a Musical | Company | won |
-| 2007 | Distinguished Revival of a Musical | Company | won |
-| 2007 | Outstanding Revival of a Musical | Company | won |
-| 2007 | Outstanding Actor in a Musical | Raúl Esparza | won |
-| 2007 | Outstanding Director of a Musical | John Doyle | nominated |
+| 2007 | Drama Desk Award | Mary-Mitchell Campbell | won |
+| 2007 | Drama Desk Award | Barbara Walsh | nominated |
+| 2007 | Drama Desk Award | John Doyle | nominated |
+| 2007 | Drama Desk Award | Raúl Esparza | won |
+| 2007 | Drama Desk Award | Company | won |
+| 2007 | Drama League | Company | won |
+| 2007 | Outer Critics Circle | Company | won |
+| 2007 | Outer Critics Circle | Raúl Esparza | won |
+| 2007 | Outer Critics Circle | John Doyle | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

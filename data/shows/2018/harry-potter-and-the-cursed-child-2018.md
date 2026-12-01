@@ -3564,7 +3564,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-331875-2018-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -3579,7 +3579,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Director of a Play"
     result: "won"
@@ -3594,7 +3594,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -3609,7 +3609,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Music in a Play"
     result: "won"
@@ -3624,7 +3624,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Projection Design"
     result: "won"
@@ -3639,7 +3639,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-projection-design-01"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Projection Design"
     result: "won"
@@ -3654,7 +3654,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -3669,7 +3669,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-lighting-design-for-a-play-00"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Lighting Design for a Play"
     result: "won"
@@ -3684,7 +3684,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-costume-design-of-a-play-00"
-    award: "Outstanding Costume Design of a Play"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Costume Design of a Play"
     result: "nominated"
@@ -3699,7 +3699,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-production-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Play"
     result: "won"
@@ -3714,7 +3714,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-production-of-a-broadway-or-off-broadway-play-01"
-    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Play"
     result: "won"
@@ -3729,7 +3729,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-production-of-a-broadway-or-off-broadway-play-02"
-    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Production of a Broadway or Off-Broadway Play"
     result: "won"
@@ -3744,7 +3744,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -3759,7 +3759,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -3774,7 +3774,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -3789,7 +3789,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Lighting Design"
     result: "won"
@@ -3804,7 +3804,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-projection-design-02"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Projection Design"
     result: "won"
@@ -3819,7 +3819,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-projection-design-03"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Projection Design"
     result: "won"
@@ -3834,7 +3834,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Sound Design"
     result: "won"
@@ -3849,7 +3849,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -3864,7 +3864,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -3879,7 +3879,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Set Design"
     result: "won"
@@ -3894,7 +3894,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -3909,7 +3909,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Director of a Play"
     result: "won"
@@ -3924,7 +3924,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding New Score"
     result: "nominated"
@@ -3939,7 +3939,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2018
     category: "Outstanding Debut Performance"
     result: "won"
@@ -3954,7 +3954,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
   - id: "playbill-331875-2018-outstanding-debut-performance-01"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2018
     category: "Outstanding Debut Performance"
     result: "won"
@@ -4438,33 +4438,33 @@ Awards: 24 wins, 13 nominations.
 | 2018 | Play | Harry Potter and the Cursed Child, Parts One and Two | won |
 | 2018 | Scenic Design (Play) | Christine Jones | won |
 | 2018 | Sound Design (Play) | Gareth Fry | won |
-| 2018 | Outstanding Sound Design of a Play | Gareth Fry | won |
-| 2018 | Outstanding Director of a Play | John Tiffany | won |
-| 2018 | Outstanding Featured Actor in a Play | Anthony Boyle | nominated |
-| 2018 | Outstanding Music in a Play | Imogen Heap | won |
-| 2018 | Outstanding Projection Design | Finn Ross | won |
-| 2018 | Outstanding Projection Design | Ash J Woodward | won |
-| 2018 | Outstanding Wig and Hair Design | Carole Hancock | nominated |
-| 2018 | Outstanding Lighting Design for a Play | Neil Austin | won |
-| 2018 | Outstanding Costume Design of a Play | Katrina Lindsay | nominated |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Play | Sonia Friedman Productions | won |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Play | John Tiffany | won |
-| 2018 | Outstanding Production of a Broadway or Off-Broadway Play | Jack Thorne | won |
-| 2018 | Distinguished Performance | Noma Dumezweni | nominated |
-| 2018 | Distinguished Performance | Anthony Boyle | nominated |
-| 2018 | Outstanding Featured Actor in a Play | Anthony Boyle | nominated |
-| 2018 | Outstanding Lighting Design | Neil Austin | won |
-| 2018 | Outstanding Projection Design | Finn Ross | won |
-| 2018 | Outstanding Projection Design | Ash J Woodward | won |
-| 2018 | Outstanding Sound Design | Gareth Fry | won |
-| 2018 | Outstanding New Broadway Play | Jack Thorne | won |
-| 2018 | Outstanding Costume Design | Katrina Lindsay | nominated |
-| 2018 | Outstanding Set Design | Christine Jones | won |
-| 2018 | Outstanding Choreographer | Steven Hoggett | nominated |
-| 2018 | Outstanding Director of a Play | John Tiffany | won |
-| 2018 | Outstanding New Score | Imogen Heap | nominated |
-| 2018 | Outstanding Debut Performance | Anthony Boyle | won |
-| 2018 | Outstanding Debut Performance | Noma Dumezweni | won |
+| 2018 | Drama Desk Award | Gareth Fry | won |
+| 2018 | Drama Desk Award | John Tiffany | won |
+| 2018 | Drama Desk Award | Anthony Boyle | nominated |
+| 2018 | Drama Desk Award | Imogen Heap | won |
+| 2018 | Drama Desk Award | Finn Ross | won |
+| 2018 | Drama Desk Award | Ash J Woodward | won |
+| 2018 | Drama Desk Award | Carole Hancock | nominated |
+| 2018 | Drama Desk Award | Neil Austin | won |
+| 2018 | Drama Desk Award | Katrina Lindsay | nominated |
+| 2018 | Drama League | Sonia Friedman Productions | won |
+| 2018 | Drama League | John Tiffany | won |
+| 2018 | Drama League | Jack Thorne | won |
+| 2018 | Drama League | Noma Dumezweni | nominated |
+| 2018 | Drama League | Anthony Boyle | nominated |
+| 2018 | Outer Critics Circle | Anthony Boyle | nominated |
+| 2018 | Outer Critics Circle | Neil Austin | won |
+| 2018 | Outer Critics Circle | Finn Ross | won |
+| 2018 | Outer Critics Circle | Ash J Woodward | won |
+| 2018 | Outer Critics Circle | Gareth Fry | won |
+| 2018 | Outer Critics Circle | Jack Thorne | won |
+| 2018 | Outer Critics Circle | Katrina Lindsay | nominated |
+| 2018 | Outer Critics Circle | Christine Jones | won |
+| 2018 | Outer Critics Circle | Steven Hoggett | nominated |
+| 2018 | Outer Critics Circle | John Tiffany | won |
+| 2018 | Outer Critics Circle | Imogen Heap | nominated |
+| 2018 | Theatre World Awards | Anthony Boyle | won |
+| 2018 | Theatre World Awards | Noma Dumezweni | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

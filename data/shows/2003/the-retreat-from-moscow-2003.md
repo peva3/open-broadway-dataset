@@ -414,7 +414,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-11473-2004-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -429,7 +429,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-retreat-from-moscow-booth-theatre-vault-0000001663"
   - id: "playbill-11473-2004-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -444,7 +444,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-retreat-from-moscow-booth-theatre-vault-0000001663"
   - id: "playbill-11473-2004-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -661,9 +661,9 @@ Awards: 1 win, 5 nominations.
 | 2004 | Actress (Play) | Eileen Atkins | nominated |
 | 2004 | Actor (Featured Role – Play) | Ben Chaplin | nominated |
 | 2004 | Play | The Retreat from Moscow | nominated |
-| 2004 | Outstanding Actress in a Play | Eileen Atkins | nominated |
-| 2004 | Distinguished Production of a Play | The Retreat from Moscow | nominated |
-| 2004 | Outstanding Actress in a Play | Eileen Atkins | won |
+| 2004 | Drama Desk Award | Eileen Atkins | nominated |
+| 2004 | Drama League | The Retreat from Moscow | nominated |
+| 2004 | Outer Critics Circle | Eileen Atkins | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

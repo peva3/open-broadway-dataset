@@ -649,7 +649,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
   - id: "playbill-4924-1985-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -664,7 +664,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
   - id: "playbill-4924-1985-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -679,7 +679,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
   - id: "playbill-4924-1985-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -694,7 +694,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
   - id: "playbill-4924-1985-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Music"
     result: "nominated"
@@ -709,7 +709,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
   - id: "playbill-4924-1985-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -724,7 +724,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
   - id: "playbill-4924-1985-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Set Design"
     result: "nominated"
@@ -739,7 +739,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
   - id: "playbill-4924-1985-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -754,7 +754,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
   - id: "playbill-4924-1985-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -769,7 +769,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
   - id: "playbill-4924-1985-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1985
     category: "Theatre World Award"
     result: "won"
@@ -1023,15 +1023,15 @@ Awards: 4 wins, 12 nominations.
 | 1985 | Musical | Grind | nominated |
 | 1985 | Original Musical Score | Grind | nominated |
 | 1985 | Scenic Designer | Clarke Dunham | nominated |
-| 1985 | Outstanding Featured Actress in a Musical | Leilani Jones | won |
-| 1985 | Outstanding Featured Actress in a Musical | Sharon Murray | nominated |
-| 1985 | Outstanding Featured Actor in a Musical | Timothy Nolen | nominated |
-| 1985 | Outstanding Music | Larry Grossman | nominated |
-| 1985 | Outstanding Lighting Design | Ken Billington | nominated |
-| 1985 | Outstanding Set Design | Clarke Dunham | nominated |
-| 1985 | Outstanding Orchestrations | Bill Byers | nominated |
-| 1985 | Outstanding Lyrics | Ellen Fitzhugh | nominated |
-| 1985 | Theatre World Award | Leilani Jones | won |
+| 1985 | Drama Desk Award | Leilani Jones | won |
+| 1985 | Drama Desk Award | Sharon Murray | nominated |
+| 1985 | Drama Desk Award | Timothy Nolen | nominated |
+| 1985 | Drama Desk Award | Larry Grossman | nominated |
+| 1985 | Drama Desk Award | Ken Billington | nominated |
+| 1985 | Drama Desk Award | Clarke Dunham | nominated |
+| 1985 | Drama Desk Award | Bill Byers | nominated |
+| 1985 | Drama Desk Award | Ellen Fitzhugh | nominated |
+| 1985 | Theatre World Awards | Leilani Jones | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

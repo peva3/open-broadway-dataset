@@ -182,7 +182,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
   - id: "playbill-323775-1982-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -197,7 +197,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-hothouse-playhouse-theatre-vault-0000013347"
   - id: "playbill-323775-1982-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1982
     category: "Outstanding Set Design"
     result: "nominated"
@@ -367,8 +367,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1982 | Actor (Featured Role – Play) | Richard Kavanaugh | nominated |
-| 1982 | Outstanding Lighting Design | Eugene Lee | nominated |
-| 1982 | Outstanding Set Design | Eugene Lee | nominated |
+| 1982 | Drama Desk Award | Eugene Lee | nominated |
+| 1982 | Drama Desk Award | Eugene Lee | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

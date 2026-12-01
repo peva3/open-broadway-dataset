@@ -281,7 +281,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323546-1975-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -465,7 +465,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Outstanding Featured Actor in a Play | David Dukes | nominated |
+| 1975 | Drama Desk Award | David Dukes | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1152,7 +1152,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324691-2010-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1167,7 +1167,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847"
   - id: "playbill-324691-2010-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1182,7 +1182,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847"
   - id: "playbill-324691-2010-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1197,7 +1197,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847"
   - id: "playbill-324691-2010-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1212,7 +1212,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847"
   - id: "playbill-324691-2010-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1227,7 +1227,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847"
   - id: "playbill-324691-2010-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Costume Design"
     result: "won"
@@ -1242,7 +1242,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847"
   - id: "playbill-324691-2010-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1257,7 +1257,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847"
   - id: "playbill-324691-2010-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Revival of a Musical"
     result: "won"
@@ -1272,7 +1272,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847"
   - id: "playbill-324691-2010-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1287,7 +1287,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847"
   - id: "playbill-324691-2010-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1302,7 +1302,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847"
   - id: "playbill-324691-2010-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Costume Design"
     result: "won"
@@ -1317,7 +1317,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847"
   - id: "playbill-324691-2010-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1633,18 +1633,18 @@ Awards: 11 wins, 12 nominations.
 | 2010 | Revival (Musical) | La Cage aux Folles | won |
 | 2010 | Scenic Design (Musical) | Tim Shortall | nominated |
 | 2010 | Sound Design (Musical) | Jonathan Deans | nominated |
-| 2010 | Outstanding Choreography | Lynne Page | nominated |
-| 2010 | Outstanding Sound Design of a Musical | Jonathan Deans | nominated |
-| 2010 | Outstanding Revival of a Musical | La Cage aux Folles | won |
-| 2010 | Outstanding Actor in a Musical | Douglas Hodge | won |
-| 2010 | Outstanding Featured Actor in a Musical | Robin de Jesús | nominated |
-| 2010 | Outstanding Costume Design | Matthew Wright | won |
-| 2010 | Outstanding Director of a Musical | Terry Johnson | nominated |
-| 2010 | Distinguished Revival of a Musical | La Cage aux Folles | won |
-| 2010 | Outstanding Actor in a Musical | Douglas Hodge | won |
-| 2010 | Outstanding Revival of a Musical | La Cage aux Folles | won |
-| 2010 | Outstanding Costume Design | Matthew Wright | won |
-| 2010 | Outstanding Director of a Musical | Terry Johnson | won |
+| 2010 | Drama Desk Award | Lynne Page | nominated |
+| 2010 | Drama Desk Award | Jonathan Deans | nominated |
+| 2010 | Drama Desk Award | La Cage aux Folles | won |
+| 2010 | Drama Desk Award | Douglas Hodge | won |
+| 2010 | Drama Desk Award | Robin de Jesús | nominated |
+| 2010 | Drama Desk Award | Matthew Wright | won |
+| 2010 | Drama Desk Award | Terry Johnson | nominated |
+| 2010 | Drama League | La Cage aux Folles | won |
+| 2010 | Outer Critics Circle | Douglas Hodge | won |
+| 2010 | Outer Critics Circle | La Cage aux Folles | won |
+| 2010 | Outer Critics Circle | Matthew Wright | won |
+| 2010 | Outer Critics Circle | Terry Johnson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

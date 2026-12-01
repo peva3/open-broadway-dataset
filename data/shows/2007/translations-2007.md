@@ -401,7 +401,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11405-2007-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -632,7 +632,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Revival (Play) | Translations | nominated |
-| 2007 | Distinguished Revival of a Play | Translations | nominated |
+| 2007 | Drama League | Translations | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

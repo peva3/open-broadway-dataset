@@ -863,7 +863,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
   - id: "playbill-4091-1970-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Director"
     result: "won"
@@ -878,7 +878,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
   - id: "playbill-4091-1970-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -893,7 +893,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
   - id: "playbill-4091-1970-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Music"
     result: "won"
@@ -908,7 +908,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
   - id: "playbill-4091-1970-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Set Design"
     result: "won"
@@ -923,7 +923,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
   - id: "playbill-4091-1970-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Lyrics"
     result: "won"
@@ -938,7 +938,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
   - id: "playbill-4091-1970-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1970
     category: "Best Musical"
     result: "won"
@@ -953,7 +953,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
   - id: "playbill-4091-1970-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1970
     category: "Best Musical"
     result: "won"
@@ -968,7 +968,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
   - id: "playbill-4091-1970-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1970
     category: "Outstanding Musical"
     result: "won"
@@ -983,7 +983,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
   - id: "playbill-4091-1970-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1970
     category: "Theatre World Award"
     result: "won"
@@ -1257,15 +1257,15 @@ Awards: 16 wins, 8 nominations.
 | 1971 | Original Musical Score | Stephen Sondheim | won |
 | 1971 | Producer (Musical) | Harold Prince | won |
 | 1971 | Scenic Designer | Boris Aronson | won |
-| 1970 | Outstanding Director | Harold Prince | won |
-| 1970 | Outstanding Book of a Musical | George Furth | won |
-| 1970 | Outstanding Music | Stephen Sondheim | won |
-| 1970 | Outstanding Set Design | Boris Aronson | won |
-| 1970 | Outstanding Lyrics | Stephen Sondheim | won |
-| 1970 | Best Musical | Stephen Sondheim | won |
-| 1970 | Best Musical | George Furth | won |
-| 1970 | Outstanding Musical | Company | won |
-| 1970 | Theatre World Award | Susan Browning | won |
+| 1970 | Drama Desk Award | Harold Prince | won |
+| 1970 | Drama Desk Award | George Furth | won |
+| 1970 | Drama Desk Award | Stephen Sondheim | won |
+| 1970 | Drama Desk Award | Boris Aronson | won |
+| 1970 | Drama Desk Award | Stephen Sondheim | won |
+| 1970 | New York Drama Critics' Circle | Stephen Sondheim | won |
+| 1970 | New York Drama Critics' Circle | George Furth | won |
+| 1970 | Outer Critics Circle | Company | won |
+| 1970 | Theatre World Awards | Susan Browning | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

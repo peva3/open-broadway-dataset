@@ -850,7 +850,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329812-2011-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -865,7 +865,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
   - id: "playbill-329812-2011-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -880,7 +880,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
   - id: "playbill-329812-2011-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -895,7 +895,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
   - id: "playbill-329812-2011-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -910,7 +910,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
   - id: "playbill-329812-2011-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -925,7 +925,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
   - id: "playbill-329812-2011-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Music in a Play"
     result: "nominated"
@@ -940,7 +940,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
   - id: "playbill-329812-2011-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Set Design"
     result: "nominated"
@@ -955,7 +955,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
   - id: "playbill-329812-2011-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -970,7 +970,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
   - id: "playbill-329812-2011-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -985,7 +985,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
   - id: "playbill-329812-2011-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -1000,7 +1000,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
   - id: "playbill-329812-2011-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2011
     category: "Theatre World Award"
     result: "won"
@@ -1278,17 +1278,17 @@ Awards: 1 win, 17 nominations.
 | 2011 | Lighting Design (Play) | Kenneth Posner | nominated |
 | 2011 | Revival (Play) | The Merchant of Venice | nominated |
 | 2011 | Scenic Design (Play) | Mark Wendland | nominated |
-| 2011 | Outstanding Revival of a Play | The Merchant of Venice | nominated |
-| 2011 | Outstanding Sound Design of a Play | Acme Sound Partners | nominated |
-| 2011 | Outstanding Actor in a Play | Al Pacino | nominated |
-| 2011 | Outstanding Actress in a Play | Lily Rabe | nominated |
-| 2011 | Outstanding Director of a Play | Daniel Sullivan | nominated |
-| 2011 | Outstanding Music in a Play | Dan Moses Schreier | nominated |
-| 2011 | Outstanding Set Design | Mark Wendland | nominated |
-| 2011 | Distinguished Revival of a Play | The Merchant of Venice | nominated |
-| 2011 | Outstanding Revival of a Play | The Merchant of Venice | nominated |
-| 2011 | Outstanding Actor in a Play | Al Pacino | nominated |
-| 2011 | Theatre World Award | Heather Lind | won |
+| 2011 | Drama Desk Award | The Merchant of Venice | nominated |
+| 2011 | Drama Desk Award | Acme Sound Partners | nominated |
+| 2011 | Drama Desk Award | Al Pacino | nominated |
+| 2011 | Drama Desk Award | Lily Rabe | nominated |
+| 2011 | Drama Desk Award | Daniel Sullivan | nominated |
+| 2011 | Drama Desk Award | Dan Moses Schreier | nominated |
+| 2011 | Drama Desk Award | Mark Wendland | nominated |
+| 2011 | Drama League | The Merchant of Venice | nominated |
+| 2011 | Outer Critics Circle | The Merchant of Venice | nominated |
+| 2011 | Outer Critics Circle | Al Pacino | nominated |
+| 2011 | Theatre World Awards | Heather Lind | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

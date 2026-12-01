@@ -476,7 +476,7 @@ synopsis:
   url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
 awards:
   - id: "playbill-333347-2022-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Production of a Play"
     result: "won"
@@ -491,7 +491,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
   - id: "playbill-333347-2022-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -506,7 +506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
   - id: "playbill-333347-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -521,7 +521,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
   - id: "playbill-333347-2022-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -536,7 +536,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
   - id: "playbill-333347-2022-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Projection and Video Design"
     result: "won"
@@ -551,7 +551,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
   - id: "playbill-333347-2022-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Sound Design"
     result: "won"
@@ -566,7 +566,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
   - id: "playbill-333347-2022-outstanding-sound-design-01"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Sound Design"
     result: "won"
@@ -581,7 +581,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
   - id: "playbill-333347-2022-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Lighting Design"
     result: "won"
@@ -596,7 +596,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
   - id: "playbill-333347-2022-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -611,7 +611,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
   - id: "playbill-333347-2022-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Director of a Play"
     result: "won"
@@ -626,7 +626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
   - id: "playbill-333347-2022-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -641,7 +641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
   - id: "playbill-333347-2022-outstanding-actor-in-a-play-02"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -656,7 +656,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
   - id: "playbill-333347-2022-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -880,19 +880,19 @@ Awards: 8 wins, 5 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2022 | Outstanding Production of a Play | The Lehman Trilogy | won |
-| 2022 | Outstanding Direction of a Play | Sam Mendes | nominated |
-| 2022 | Distinguished Performance | Simon Russell Beale | nominated |
-| 2022 | Outstanding Actor in a Play | Adam Godley | nominated |
-| 2022 | Outstanding Projection and Video Design | Luke Halls | won |
-| 2022 | Outstanding Sound Design | Nick Powell | won |
-| 2022 | Outstanding Sound Design | Dominic Bilkey | won |
-| 2022 | Outstanding Lighting Design | Jon Clark | won |
-| 2022 | Outstanding Scenic Design | Es Devlin | nominated |
-| 2022 | Outstanding Director of a Play | Sam Mendes | won |
-| 2022 | Outstanding Actor in a Play | Adrian Lester | nominated |
-| 2022 | Outstanding Actor in a Play | Simon Russell Beale | won |
-| 2022 | Outstanding New Broadway Play | The Lehman Trilogy | won |
+| 2022 | Drama League | The Lehman Trilogy | won |
+| 2022 | Drama League | Sam Mendes | nominated |
+| 2022 | Drama League | Simon Russell Beale | nominated |
+| 2022 | Outer Critics Circle | Adam Godley | nominated |
+| 2022 | Outer Critics Circle | Luke Halls | won |
+| 2022 | Outer Critics Circle | Nick Powell | won |
+| 2022 | Outer Critics Circle | Dominic Bilkey | won |
+| 2022 | Outer Critics Circle | Jon Clark | won |
+| 2022 | Outer Critics Circle | Es Devlin | nominated |
+| 2022 | Outer Critics Circle | Sam Mendes | won |
+| 2022 | Outer Critics Circle | Adrian Lester | nominated |
+| 2022 | Outer Critics Circle | Simon Russell Beale | won |
+| 2022 | Outer Critics Circle | The Lehman Trilogy | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

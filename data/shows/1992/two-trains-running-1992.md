@@ -375,7 +375,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-323993-1992-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -390,7 +390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
   - id: "playbill-323993-1992-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1992
     category: "Best American Play"
     result: "won"
@@ -405,7 +405,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
   - id: "playbill-323993-1992-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Debut Performance"
     result: "won"
@@ -420,7 +420,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
   - id: "playbill-323993-1992-outstanding-debut-performance-01"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Debut Performance"
     result: "won"
@@ -435,7 +435,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
   - id: "playbill-323993-1992-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -450,7 +450,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
   - id: "playbill-323993-1992-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Director"
     result: "nominated"
@@ -465,7 +465,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
   - id: "playbill-323993-1992-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -480,7 +480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
   - id: "playbill-323993-1992-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1992
     category: "Theatre World Award"
     result: "won"
@@ -495,7 +495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
   - id: "playbill-323993-1992-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1992
     category: "Theatre World Award"
     result: "won"
@@ -696,15 +696,15 @@ Awards: 7 wins, 6 nominations.
 | 1992 | Actor (Featured Role – Play) | Roscoe Lee Browne | nominated |
 | 1992 | Actress (Featured Role – Play) | Cynthia Martells | nominated |
 | 1992 | Play | Two Trains Running | nominated |
-| 1992 | Outstanding Featured Actor in a Play | Laurence Fishburne | won |
-| 1992 | Best American Play | August Wilson | won |
-| 1992 | Outstanding Debut Performance | Cynthia Martells | won |
-| 1992 | Outstanding Debut Performance | Laurence Fishburne | won |
-| 1992 | Outstanding Actor in a Play | Roscoe Lee Browne | nominated |
-| 1992 | Outstanding Director | Lloyd Richards | nominated |
-| 1992 | Outstanding New Broadway Play | Two Trains Running | nominated |
-| 1992 | Theatre World Award | Laurence Fishburne | won |
-| 1992 | Theatre World Award | Al White | won |
+| 1992 | Drama Desk Award | Laurence Fishburne | won |
+| 1992 | New York Drama Critics' Circle | August Wilson | won |
+| 1992 | Outer Critics Circle | Cynthia Martells | won |
+| 1992 | Outer Critics Circle | Laurence Fishburne | won |
+| 1992 | Outer Critics Circle | Roscoe Lee Browne | nominated |
+| 1992 | Outer Critics Circle | Lloyd Richards | nominated |
+| 1992 | Outer Critics Circle | Two Trains Running | nominated |
+| 1992 | Theatre World Awards | Laurence Fishburne | won |
+| 1992 | Theatre World Awards | Al White | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

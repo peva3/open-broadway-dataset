@@ -912,7 +912,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-10730-2007-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -927,7 +927,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirate-queen-hilton-theatre-vault-0000004677"
   - id: "playbill-10730-2007-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -942,7 +942,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirate-queen-hilton-theatre-vault-0000004677"
   - id: "playbill-10730-2007-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Choreography"
     result: "nominated"
@@ -957,7 +957,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-pirate-queen-hilton-theatre-vault-0000004677"
   - id: "playbill-10730-2007-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1309,10 +1309,10 @@ Awards: 0 wins, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2007 | Outstanding Featured Actress in a Musical | Linda Balgord | nominated |
-| 2007 | Outstanding Costume Design | Martin Pakledinaz | nominated |
-| 2007 | Outstanding Choreography | Graciela Daniele | nominated |
-| 2007 | Outstanding Choreography | Carol Leavy Joyce | nominated |
+| 2007 | Drama Desk Award | Linda Balgord | nominated |
+| 2007 | Outer Critics Circle | Martin Pakledinaz | nominated |
+| 2007 | Outer Critics Circle | Graciela Daniele | nominated |
+| 2007 | Outer Critics Circle | Carol Leavy Joyce | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

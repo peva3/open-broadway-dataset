@@ -536,7 +536,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-3849-1979-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -773,7 +773,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Original Musical Score | Carmelina | nominated |
-| 1979 | Outstanding Featured Actress in a Musical | Grace Keagy | nominated |
+| 1979 | Drama Desk Award | Grace Keagy | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

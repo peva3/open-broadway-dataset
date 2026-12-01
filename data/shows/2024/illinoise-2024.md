@@ -621,7 +621,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
   - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
   - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-dancer-in-a-broadway-show-01"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
   - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-dancer-in-a-broadway-show-02"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -681,7 +681,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
   - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-dancer-in-a-broadway-show-03"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -696,7 +696,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
   - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-dancer-in-a-broadway-show-04"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Dancer in a Broadway Show"
     result: "nominated"
@@ -711,7 +711,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
   - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2024
     category: "Outstanding Ensemble in a Broadway Show"
     result: "won"
@@ -726,7 +726,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
   - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -741,7 +741,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
   - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-production-of-a-musical-01"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -977,15 +977,15 @@ Awards: 2 wins, 11 nominations.
 | 2024 | Best Lighting Design of a Musical | Brandon Stirling Baker | nominated |
 | 2024 | Best Choreography | Justin Peck | won |
 | 2024 | Best Orchestrations | Timo Andres | nominated |
-| 2024 | Outstanding Choreography in a Broadway Show | Justin Peck | nominated |
-| 2024 | Outstanding Dancer in a Broadway Show | Ben Cook | nominated |
-| 2024 | Outstanding Dancer in a Broadway Show | Gaby Diaz | nominated |
-| 2024 | Outstanding Dancer in a Broadway Show | Rachel Lockhart | nominated |
-| 2024 | Outstanding Dancer in a Broadway Show | Byron Tittle | nominated |
-| 2024 | Outstanding Dancer in a Broadway Show | Ricky Ubeda | nominated |
-| 2024 | Outstanding Ensemble in a Broadway Show | Illinoise | won |
-| 2024 | Outstanding Production of a Musical | Justin Peck | nominated |
-| 2024 | Outstanding Production of a Musical | Jackie Sibblies Drury | nominated |
+| 2024 | Chita Rivera Awards | Justin Peck | nominated |
+| 2024 | Chita Rivera Awards | Ben Cook | nominated |
+| 2024 | Chita Rivera Awards | Gaby Diaz | nominated |
+| 2024 | Chita Rivera Awards | Rachel Lockhart | nominated |
+| 2024 | Chita Rivera Awards | Byron Tittle | nominated |
+| 2024 | Chita Rivera Awards | Ricky Ubeda | nominated |
+| 2024 | Chita Rivera Awards | Illinoise | won |
+| 2024 | Drama League | Justin Peck | nominated |
+| 2024 | Drama League | Jackie Sibblies Drury | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

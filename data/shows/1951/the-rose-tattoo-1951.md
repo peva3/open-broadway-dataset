@@ -377,7 +377,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
   - id: "playbill-322794-1951-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1951
     category: "Theatre World Award"
     result: "won"
@@ -392,7 +392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rose-tattoo-martin-beck-theatre-vault-0000008282"
   - id: "playbill-322794-1951-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1951
     category: "Theatre World Award"
     result: "won"
@@ -589,8 +589,8 @@ Awards: 7 wins, 0 nominations.
 | 1951 | Play | The Rose Tattoo | won |
 | 1951 | Producer (Play) | Cheryl Crawford | won |
 | 1951 | Scenic Designer | Boris Aronson | won |
-| 1951 | Theatre World Award | Eli Wallach | won |
-| 1951 | Theatre World Award | Maureen Stapleton | won |
+| 1951 | Theatre World Awards | Eli Wallach | won |
+| 1951 | Theatre World Awards | Maureen Stapleton | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

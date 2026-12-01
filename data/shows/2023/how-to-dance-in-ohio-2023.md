@@ -634,7 +634,7 @@ synopsis:
   url: "https://playbill.com/production/how-to-dance-in-ohio-broadway-belasco-theatre-2023"
 awards:
   - id: "playbill-pb-howtodanceinohio-2023-11-19-2024-outstanding-lead-performer-in-a-musical-00"
-    award: "Outstanding Lead Performer in a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lead Performer in a Musical"
     result: "nominated"
@@ -649,7 +649,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-dance-in-ohio-broadway-belasco-theatre-2023"
   - id: "playbill-pb-howtodanceinohio-2023-11-19-2024-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -664,7 +664,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-dance-in-ohio-broadway-belasco-theatre-2023"
   - id: "playbill-pb-howtodanceinohio-2023-11-19-2024-special-award-00"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2024
     category: "Special Award"
     result: "won"
@@ -679,7 +679,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-dance-in-ohio-broadway-belasco-theatre-2023"
   - id: "playbill-pb-howtodanceinohio-2023-11-19-2024-special-award-01"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2024
     category: "Special Award"
     result: "won"
@@ -694,7 +694,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-dance-in-ohio-broadway-belasco-theatre-2023"
   - id: "playbill-pb-howtodanceinohio-2023-11-19-2024-special-award-02"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2024
     category: "Special Award"
     result: "won"
@@ -709,7 +709,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-dance-in-ohio-broadway-belasco-theatre-2023"
   - id: "playbill-pb-howtodanceinohio-2023-11-19-2024-special-award-03"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2024
     category: "Special Award"
     result: "won"
@@ -724,7 +724,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/how-to-dance-in-ohio-broadway-belasco-theatre-2023"
   - id: "playbill-pb-howtodanceinohio-2023-11-19-2024-special-award-04"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 2024
     category: "Special Award"
     result: "won"
@@ -961,13 +961,13 @@ Awards: 5 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2024 | Outstanding Lead Performer in a Musical | Liam Pearce | nominated |
-| 2024 | Outstanding Book of a Musical | Rebekah Greer Melocik | nominated |
-| 2024 | Special Award | Sammi Cannold | won |
-| 2024 | Special Award | Nicole D'Angelo | won |
-| 2024 | Special Award | Becky Leifman | won |
-| 2024 | Special Award | Ava Xiao-Lin Rigelhaupt | won |
-| 2024 | Special Award | Jeremy Wein | won |
+| 2024 | Drama Desk Award | Liam Pearce | nominated |
+| 2024 | Drama Desk Award | Rebekah Greer Melocik | nominated |
+| 2024 | Drama Desk Award | Sammi Cannold | won |
+| 2024 | Drama Desk Award | Nicole D'Angelo | won |
+| 2024 | Drama Desk Award | Becky Leifman | won |
+| 2024 | Drama Desk Award | Ava Xiao-Lin Rigelhaupt | won |
+| 2024 | Drama Desk Award | Jeremy Wein | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -489,7 +489,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330770-2014-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -504,7 +504,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
   - id: "playbill-330770-2014-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -519,7 +519,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
   - id: "playbill-330770-2014-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -534,7 +534,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
   - id: "playbill-330770-2014-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -549,7 +549,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
   - id: "playbill-330770-2014-outstanding-featured-actress-in-a-play-02"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -564,7 +564,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
   - id: "playbill-330770-2014-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2014
     category: "Theatre World Award"
     result: "won"
@@ -782,12 +782,12 @@ Awards: 4 wins, 7 nominations.
 | 2014 | Actress (Featured Role – Play) | Anika Noni Rose | nominated |
 | 2014 | Director (Play) | Kenny Leon | won |
 | 2014 | Revival (Play) | A Raisin in the Sun | won |
-| 2014 | Outstanding Featured Actress in a Play | Sophie Okonedo | nominated |
-| 2014 | Outstanding Actor in a Play | Denzel Washington | nominated |
-| 2014 | Distinguished Revival of a Play | A Raisin in the Sun | nominated |
-| 2014 | Outstanding Featured Actress in a Play | Anika Noni Rose | nominated |
-| 2014 | Outstanding Featured Actress in a Play | Sophie Okonedo | nominated |
-| 2014 | Theatre World Award | Sophie Okonedo | won |
+| 2014 | Drama Desk Award | Sophie Okonedo | nominated |
+| 2014 | Drama Desk Award | Denzel Washington | nominated |
+| 2014 | Drama League | A Raisin in the Sun | nominated |
+| 2014 | Outer Critics Circle | Anika Noni Rose | nominated |
+| 2014 | Outer Critics Circle | Sophie Okonedo | nominated |
+| 2014 | Theatre World Awards | Sophie Okonedo | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -615,7 +615,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Play"
     result: "nominated"
@@ -630,7 +630,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
   - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-featured-performance-in-a-play-00"
-    award: "Outstanding Featured Performance in a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Featured Performance in a Play"
     result: "won"
@@ -645,7 +645,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
   - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -660,7 +660,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
   - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-lighting-design-of-a-play-00"
-    award: "Outstanding Lighting Design of a Play"
+    award: "Drama Desk Award"
     year: 2025
     category: "Outstanding Lighting Design of a Play"
     result: "nominated"
@@ -675,7 +675,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
   - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -690,7 +690,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
   - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-direction-of-a-play-01"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -705,7 +705,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
   - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -720,7 +720,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
   - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-direction-of-a-play-02"
-    award: "Outstanding Direction of a Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -926,14 +926,14 @@ Awards: 4 wins, 11 nominations.
 | 2025 | Best Lighting Design of a Play | Natasha Katz and Hannah Wasileski | nominated |
 | 2025 | Best Sound Design of a Play | Palmer Hefferan | nominated |
 | 2025 | Best Direction of a Play | Danya Taymor | nominated |
-| 2025 | Outstanding Play | Kimberly Belflower | nominated |
-| 2025 | Outstanding Featured Performance in a Play | Amalia Yoo | won |
-| 2025 | Outstanding Direction of a Play | Danya Taymor | won |
-| 2025 | Outstanding Lighting Design of a Play | Natasha Katz | nominated |
-| 2025 | Outstanding Production of a Play | Kimberly Belflower | nominated |
-| 2025 | Outstanding Direction of a Play | Danya Taymor | nominated |
-| 2025 | Outstanding New Broadway Play | Kimberly Belflower | won |
-| 2025 | Outstanding Direction of a Play | Danya Taymor | won |
+| 2025 | Drama Desk Award | Kimberly Belflower | nominated |
+| 2025 | Drama Desk Award | Amalia Yoo | won |
+| 2025 | Drama Desk Award | Danya Taymor | won |
+| 2025 | Drama Desk Award | Natasha Katz | nominated |
+| 2025 | Drama League | Kimberly Belflower | nominated |
+| 2025 | Drama League | Danya Taymor | nominated |
+| 2025 | Outer Critics Circle | Kimberly Belflower | won |
+| 2025 | Outer Critics Circle | Danya Taymor | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

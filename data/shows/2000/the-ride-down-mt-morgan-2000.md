@@ -441,7 +441,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
   - id: "playbill-311863-2000-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2000
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -674,7 +674,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 2000 | Actress (Featured Role – Play) | Frances Conroy | nominated |
 | 2000 | Play | The Ride Down Mt. Morgan | nominated |
-| 2000 | Outstanding Featured Actress in a Play | Frances Conroy | won |
+| 2000 | Outer Critics Circle | Frances Conroy | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

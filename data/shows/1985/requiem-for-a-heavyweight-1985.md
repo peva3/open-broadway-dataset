@@ -394,7 +394,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
   - id: "playbill-323843-1985-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Set Design"
     result: "nominated"
@@ -409,7 +409,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/requiem-for-a-heavyweight-martin-beck-theatre-vault-0000008221"
   - id: "playbill-323843-1985-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -424,7 +424,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/requiem-for-a-heavyweight-martin-beck-theatre-vault-0000008221"
   - id: "playbill-323843-1985-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -439,7 +439,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/requiem-for-a-heavyweight-martin-beck-theatre-vault-0000008221"
   - id: "playbill-323843-1985-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1985
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -656,10 +656,10 @@ Awards: 1 win, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1985 | Actor (Play) | John Lithgow | nominated |
-| 1985 | Outstanding Set Design | Marjorie Kellogg | nominated |
-| 1985 | Outstanding Actor in a Play | John Lithgow | won |
-| 1985 | Outstanding Lighting Design | Ron Wallace | nominated |
-| 1985 | Outstanding Featured Actor in a Play | David Proval | nominated |
+| 1985 | Drama Desk Award | Marjorie Kellogg | nominated |
+| 1985 | Drama Desk Award | John Lithgow | won |
+| 1985 | Drama Desk Award | Ron Wallace | nominated |
+| 1985 | Drama Desk Award | David Proval | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

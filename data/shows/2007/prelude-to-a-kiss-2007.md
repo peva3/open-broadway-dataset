@@ -434,7 +434,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11469-2007-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -672,7 +672,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2007 | Outstanding Featured Actress in a Play | Robin Bartlett | nominated |
+| 2007 | Outer Critics Circle | Robin Bartlett | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

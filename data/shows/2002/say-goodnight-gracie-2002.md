@@ -480,7 +480,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-311601-2003-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -495,7 +495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/say-goodnight-gracie-helen-hayes-theatre-vault-0000006703"
   - id: "playbill-311601-2003-outstanding-solo-performance-01"
-    award: "Outstanding Solo Performance"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Solo Performance"
     result: "nominated"
@@ -707,8 +707,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Play | Say Goodnight Gracie | nominated |
-| 2003 | Outstanding Solo Performance | Frank Gorshin | nominated |
-| 2003 | Outstanding Solo Performance | Frank Gorshin | nominated |
+| 2003 | Drama Desk Award | Frank Gorshin | nominated |
+| 2003 | Outer Critics Circle | Frank Gorshin | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -827,7 +827,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-329641-2010-outstanding-musical-revue-00"
-    award: "Outstanding Musical Revue"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Musical Revue"
     result: "nominated"
@@ -842,7 +842,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/million-dollar-quartet-nederlander-theatre-vault-0000002704"
   - id: "playbill-329641-2010-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -857,7 +857,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/million-dollar-quartet-nederlander-theatre-vault-0000002704"
   - id: "playbill-329641-2010-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1120,9 +1120,9 @@ Awards: 2 wins, 4 nominations.
 | 2010 | Actor (Featured Role – Musical) | Levi Kreis | won |
 | 2010 | Book (Musical) | Colin Escott and Floyd Mutrux | nominated |
 | 2010 | Musical | Million Dollar Quartet | nominated |
-| 2010 | Outstanding Musical Revue | Million Dollar Quartet | nominated |
-| 2010 | Distinguished Production of a Musical | Million Dollar Quartet | nominated |
-| 2010 | Outstanding Featured Actor in a Musical | Levi Kreis | won |
+| 2010 | Drama Desk Award | Million Dollar Quartet | nominated |
+| 2010 | Drama League | Million Dollar Quartet | nominated |
+| 2010 | Outer Critics Circle | Levi Kreis | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -392,7 +392,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-11477-2004-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -407,7 +407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anna-in-the-tropics-royale-theatre-vault-0000010180"
   - id: "playbill-11477-2004-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 2004
     category: "John Gassner Award"
     result: "nominated"
@@ -422,7 +422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/anna-in-the-tropics-royale-theatre-vault-0000010180"
   - id: "playbill-11477-2003-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2003
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -645,9 +645,9 @@ Awards: 1 win, 4 nominations.
 | --- | --- | --- | --- |
 | 2004 | Actress (Featured Role – Play) | Daphne Rubin-Vega | nominated |
 | 2004 | Play | Anna in the Tropics | nominated |
-| 2004 | Outstanding New Broadway Play | Anna in the Tropics | nominated |
-| 2004 | John Gassner Award | Nilo Cruz | nominated |
-| 2003 | Pulitzer Prize for Drama | Nilo Cruz | won |
+| 2004 | Outer Critics Circle | Anna in the Tropics | nominated |
+| 2004 | Outer Critics Circle | Nilo Cruz | nominated |
+| 2003 | Pulitzer Prize | Nilo Cruz | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

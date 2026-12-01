@@ -293,7 +293,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323421-1980-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -479,7 +479,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1980 | Outstanding Costume Design | Rostislav Doboujinsky | nominated |
+| 1980 | Drama Desk Award | Rostislav Doboujinsky | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

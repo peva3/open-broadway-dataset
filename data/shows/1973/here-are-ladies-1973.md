@@ -100,7 +100,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321740-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -234,7 +234,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1971 | Outstanding Performance | Siobhán McKenna | won |
+| 1971 | Drama Desk Award | Siobhán McKenna | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

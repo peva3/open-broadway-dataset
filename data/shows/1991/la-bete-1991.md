@@ -378,7 +378,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-323965-1991-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding New Play"
     result: "nominated"
@@ -393,7 +393,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-bete-eugene-oneill-theatre-vault-0000004703"
   - id: "playbill-323965-1991-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Set Design"
     result: "nominated"
@@ -408,7 +408,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-bete-eugene-oneill-theatre-vault-0000004703"
   - id: "playbill-323965-1991-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -423,7 +423,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-bete-eugene-oneill-theatre-vault-0000004703"
   - id: "playbill-323965-1991-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -438,7 +438,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-bete-eugene-oneill-theatre-vault-0000004703"
   - id: "playbill-323965-1991-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -453,7 +453,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-bete-eugene-oneill-theatre-vault-0000004703"
   - id: "playbill-323965-1991-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -468,7 +468,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-bete-eugene-oneill-theatre-vault-0000004703"
   - id: "playbill-323965-1991-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Director"
     result: "nominated"
@@ -483,7 +483,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/la-bete-eugene-oneill-theatre-vault-0000004703"
   - id: "playbill-323965-1991-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Debut Performance"
     result: "won"
@@ -691,14 +691,14 @@ Awards: 1 win, 12 nominations.
 | 1991 | Director (Play) | Richard Jones | nominated |
 | 1991 | Lighting Designer | Jennifer Tipton | nominated |
 | 1991 | Scenic Designer | Richard Hudson | nominated |
-| 1991 | Outstanding New Play | La Bête | nominated |
-| 1991 | Outstanding Set Design | Richard Hudson | nominated |
-| 1991 | Outstanding Costume Design | Richard Hudson | nominated |
-| 1991 | Outstanding Director of a Play | Richard Jones | nominated |
-| 1991 | Outstanding Featured Actor in a Play | Dylan Baker | nominated |
-| 1991 | Outstanding Actor in a Play | Tom McGowan | nominated |
-| 1991 | Outstanding Director | Richard Jones | nominated |
-| 1991 | Outstanding Debut Performance | Tom McGowan | won |
+| 1991 | Drama Desk Award | La Bête | nominated |
+| 1991 | Drama Desk Award | Richard Hudson | nominated |
+| 1991 | Drama Desk Award | Richard Hudson | nominated |
+| 1991 | Drama Desk Award | Richard Jones | nominated |
+| 1991 | Drama Desk Award | Dylan Baker | nominated |
+| 1991 | Drama Desk Award | Tom McGowan | nominated |
+| 1991 | Outer Critics Circle | Richard Jones | nominated |
+| 1991 | Outer Critics Circle | Tom McGowan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

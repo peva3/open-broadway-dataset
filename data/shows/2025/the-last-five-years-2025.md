@@ -477,7 +477,7 @@ synopsis:
   url: "https://playbill.com/production/the-last-five-years-broadway-hudson-theatre-2025"
 awards:
   - id: "playbill-pb-thelastfiveyears-2025-03-23-2025-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -492,7 +492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-five-years-broadway-hudson-theatre-2025"
   - id: "playbill-pb-thelastfiveyears-2025-03-23-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -507,7 +507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-last-five-years-broadway-hudson-theatre-2025"
   - id: "playbill-pb-thelastfiveyears-2025-03-23-2025-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -710,9 +710,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2025 | Outstanding Revival of a Musical | The Last Five Years | nominated |
-| 2025 | Distinguished Performance | Nick Jonas | nominated |
-| 2025 | Distinguished Performance | Adrienne Warren | nominated |
+| 2025 | Drama League | The Last Five Years | nominated |
+| 2025 | Drama League | Nick Jonas | nominated |
+| 2025 | Drama League | Adrienne Warren | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -374,7 +374,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-lighting-design-for-a-play-00"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Lighting Design for a Play"
     result: "won"
@@ -389,7 +389,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
   - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-costume-design-for-a-play-00"
-    award: "Outstanding Costume Design for a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Costume Design for a Play"
     result: "won"
@@ -404,7 +404,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
   - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-scenic-design-for-a-play-00"
-    award: "Outstanding Scenic Design for a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Scenic Design for a Play"
     result: "won"
@@ -419,7 +419,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
   - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -434,7 +434,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
   - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -449,7 +449,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
   - id: "playbill-pb-clydes-2021-11-07-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -464,7 +464,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
   - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -479,7 +479,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
   - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -494,7 +494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
   - id: "playbill-pb-clydes-2021-11-07-2022-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -509,7 +509,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
   - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -524,7 +524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
   - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -539,7 +539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
   - id: "playbill-pb-clydes-2021-11-07-2022-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2022
     category: "Theatre World Award"
     result: "won"
@@ -739,18 +739,18 @@ Awards: 7 wins, 10 nominations.
 | 2022 | Best Performance by an Actress in a Featured Role in a Play | Uzo Aduba | nominated |
 | 2022 | Best Performance by an Actress in a Featured Role in a Play | Kara Young | nominated |
 | 2022 | Best Costume Design of a Play | Jennifer Moeller | nominated |
-| 2022 | Outstanding Lighting Design for a Play | Christopher Akerlind | won |
-| 2022 | Outstanding Costume Design for a Play | Jennifer Moeller | won |
-| 2022 | Outstanding Scenic Design for a Play | Takeshi Kata | won |
-| 2022 | Outstanding Featured Actress in a Play | Kara Young | nominated |
-| 2022 | Outstanding Featured Actor in a Play | Ron Cephas Jones | won |
-| 2022 | Distinguished Performance | Ron Cephas Jones | nominated |
-| 2022 | Outstanding Production of a Play | Clyde's | nominated |
-| 2022 | Outstanding Direction of a Play | Kate Whoriskey | won |
-| 2022 | Distinguished Performance | Uzo Aduba | nominated |
-| 2022 | Outstanding Featured Actress in a Play | Uzo Aduba | won |
-| 2022 | Outstanding New Broadway Play | Clyde's | nominated |
-| 2022 | Theatre World Award | Kara Young | won |
+| 2022 | Drama Desk Award | Christopher Akerlind | won |
+| 2022 | Drama Desk Award | Jennifer Moeller | won |
+| 2022 | Drama Desk Award | Takeshi Kata | won |
+| 2022 | Drama Desk Award | Kara Young | nominated |
+| 2022 | Drama Desk Award | Ron Cephas Jones | won |
+| 2022 | Drama League | Ron Cephas Jones | nominated |
+| 2022 | Drama League | Clyde's | nominated |
+| 2022 | Drama League | Kate Whoriskey | won |
+| 2022 | Drama League | Uzo Aduba | nominated |
+| 2022 | Outer Critics Circle | Uzo Aduba | won |
+| 2022 | Outer Critics Circle | Clyde's | nominated |
+| 2022 | Theatre World Awards | Kara Young | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

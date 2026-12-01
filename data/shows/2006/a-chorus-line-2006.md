@@ -1552,7 +1552,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-9570-2007-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1567,7 +1567,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-gerald-schoenfeld-theatre-vault-0000009540"
   - id: "playbill-9570-2007-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1582,7 +1582,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-chorus-line-gerald-schoenfeld-theatre-vault-0000009540"
   - id: "playbill-9570-2007-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1962,9 +1962,9 @@ Awards: 0 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 2007 | Actress (Featured Role – Musical) | Charlotte d'Amboise | nominated |
 | 2007 | Revival (Musical) | A Chorus Line | nominated |
-| 2007 | Distinguished Revival of a Musical | A Chorus Line | nominated |
-| 2007 | Outstanding Revival of a Musical | A Chorus Line | nominated |
-| 2007 | Outstanding Featured Actress in a Musical | Charlotte d'Amboise | nominated |
+| 2007 | Drama League | A Chorus Line | nominated |
+| 2007 | Outer Critics Circle | A Chorus Line | nominated |
+| 2007 | Outer Critics Circle | Charlotte d'Amboise | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

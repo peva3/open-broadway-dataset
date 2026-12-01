@@ -556,7 +556,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-323900-1987-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -571,7 +571,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
   - id: "playbill-323900-1987-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Drama Desk Award"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -586,7 +586,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
   - id: "playbill-323900-1987-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Drama Desk Award"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -601,7 +601,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
   - id: "playbill-323900-1987-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -616,7 +616,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
   - id: "playbill-323900-1987-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -631,7 +631,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
   - id: "playbill-323900-1987-theatre-world-award-03"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -838,12 +838,12 @@ Awards: 4 wins, 5 nominations.
 | 1987 | Actress (Featured Role – Play) | Annette Bening | nominated |
 | 1987 | Director (Play) | Carole Rothman | nominated |
 | 1987 | Play | Coastal Disturbances | nominated |
-| 1987 | Outstanding Director of a Play | Carole Rothman | nominated |
-| 1987 | Theatre World Award | Tim Daly | won |
-| 1987 | Theatre World Award | Annette Bening | won |
-| 1987 | Outstanding Lighting Design | Dennis Parichy | nominated |
-| 1987 | Theatre World Award | Annette Bening | won |
-| 1987 | Theatre World Award | Tim Daly | won |
+| 1987 | Drama Desk Award | Carole Rothman | nominated |
+| 1987 | Drama Desk Award | Tim Daly | won |
+| 1987 | Drama Desk Award | Annette Bening | won |
+| 1987 | Drama Desk Award | Dennis Parichy | nominated |
+| 1987 | Theatre World Awards | Annette Bening | won |
+| 1987 | Theatre World Awards | Tim Daly | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

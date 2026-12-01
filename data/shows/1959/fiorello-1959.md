@@ -993,7 +993,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
   - id: "playbill-4530-1960-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1960
     category: "Best Musical"
     result: "won"
@@ -1008,7 +1008,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
   - id: "playbill-4530-1960-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1960
     category: "Best Musical"
     result: "won"
@@ -1023,7 +1023,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
   - id: "playbill-4530-1960-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1960
     category: "Best Musical"
     result: "won"
@@ -1038,7 +1038,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
   - id: "playbill-4530-1960-best-musical-03"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1960
     category: "Best Musical"
     result: "won"
@@ -1053,7 +1053,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
   - id: "playbill-4530-1960-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1960
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1068,7 +1068,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
   - id: "playbill-4530-1960-pulitzer-prize-for-drama-01"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1960
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1083,7 +1083,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
   - id: "playbill-4530-1960-pulitzer-prize-for-drama-02"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1960
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1098,7 +1098,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
   - id: "playbill-4530-1960-pulitzer-prize-for-drama-03"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1960
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1408,14 +1408,14 @@ Awards: 12 wins, 4 nominations.
 | 1960 | Musical | Fiorello! | won |
 | 1960 | Producer (Musical) | Robert E. Griffith and Harold S. Prince (Harold Prince) | won |
 | 1960 | Scenic Design (Musical) | William and Jean Eckart | nominated |
-| 1960 | Best Musical | George Abbott | won |
-| 1960 | Best Musical | Jerry Bock | won |
-| 1960 | Best Musical | Sheldon Harnick | won |
-| 1960 | Best Musical | Jerome Weidman | won |
-| 1960 | Pulitzer Prize for Drama | George Abbott | won |
-| 1960 | Pulitzer Prize for Drama | Jerry Bock | won |
-| 1960 | Pulitzer Prize for Drama | Sheldon Harnick | won |
-| 1960 | Pulitzer Prize for Drama | Jerome Weidman | won |
+| 1960 | New York Drama Critics' Circle | George Abbott | won |
+| 1960 | New York Drama Critics' Circle | Jerry Bock | won |
+| 1960 | New York Drama Critics' Circle | Sheldon Harnick | won |
+| 1960 | New York Drama Critics' Circle | Jerome Weidman | won |
+| 1960 | Pulitzer Prize | George Abbott | won |
+| 1960 | Pulitzer Prize | Jerry Bock | won |
+| 1960 | Pulitzer Prize | Sheldon Harnick | won |
+| 1960 | Pulitzer Prize | Jerome Weidman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

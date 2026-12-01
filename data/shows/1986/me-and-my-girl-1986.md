@@ -2129,7 +2129,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-5951-1987-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Set Design"
     result: "nominated"
@@ -2144,7 +2144,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -2159,7 +2159,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Music"
     result: "won"
@@ -2174,7 +2174,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Music"
     result: "won"
@@ -2189,7 +2189,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-music-02"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Music"
     result: "won"
@@ -2204,7 +2204,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-music-03"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Music"
     result: "won"
@@ -2219,7 +2219,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -2234,7 +2234,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Musical"
     result: "nominated"
@@ -2249,7 +2249,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -2264,7 +2264,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Drama Desk Award"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -2279,7 +2279,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -2294,7 +2294,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2309,7 +2309,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -2324,7 +2324,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -2339,7 +2339,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -2354,7 +2354,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -2369,7 +2369,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-book-of-a-musical-02"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -2384,7 +2384,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-outstanding-book-of-a-musical-03"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -2399,7 +2399,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1987
     category: "Best Musical"
     result: "nominated"
@@ -2414,7 +2414,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1987
     category: "Best Musical"
     result: "nominated"
@@ -2429,7 +2429,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1987
     category: "Best Musical"
     result: "nominated"
@@ -2444,7 +2444,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
   - id: "playbill-5951-1987-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -2811,28 +2811,28 @@ Awards: 16 wins, 19 nominations.
 | 1987 | Musical | Me and My Girl | nominated |
 | 1987 | Original Musical Score | Me and My Girl | nominated |
 | 1987 | Scenic Designer | Martin Johns | nominated |
-| 1987 | Outstanding Set Design | Martin Johns | nominated |
-| 1987 | Outstanding Costume Design | Ann Curtis | nominated |
-| 1987 | Outstanding Music | Douglas Furber | won |
-| 1987 | Outstanding Music | Noel Gay | won |
-| 1987 | Outstanding Music | Mike Ockrent | won |
-| 1987 | Outstanding Music | Stephen Fry | won |
-| 1987 | Outstanding Orchestrations | Chris Walker | nominated |
-| 1987 | Outstanding Musical | Me and My Girl | nominated |
-| 1987 | Outstanding Actor in a Musical | Robert Lindsay | won |
-| 1987 | Theatre World Award | Robert Lindsay | won |
-| 1987 | Outstanding Actress in a Musical | Maryann Plunkett | nominated |
-| 1987 | Outstanding Featured Actor in a Musical | Tim Jerome | nominated |
-| 1987 | Outstanding Featured Actress in a Musical | Jane Summerhays | won |
-| 1987 | Outstanding Director of a Musical | Mike Ockrent | won |
-| 1987 | Outstanding Book of a Musical | Douglas Furber | won |
-| 1987 | Outstanding Book of a Musical | L. Arthur Rose | won |
-| 1987 | Outstanding Book of a Musical | Mike Ockrent | won |
-| 1987 | Outstanding Book of a Musical | Stephen Fry | won |
-| 1987 | Best Musical | Douglas Furber | nominated |
-| 1987 | Best Musical | L. Arthur Rose | nominated |
-| 1987 | Best Musical | Noel Gay | nominated |
-| 1987 | Theatre World Award | Robert Lindsay | won |
+| 1987 | Drama Desk Award | Martin Johns | nominated |
+| 1987 | Drama Desk Award | Ann Curtis | nominated |
+| 1987 | Drama Desk Award | Douglas Furber | won |
+| 1987 | Drama Desk Award | Noel Gay | won |
+| 1987 | Drama Desk Award | Mike Ockrent | won |
+| 1987 | Drama Desk Award | Stephen Fry | won |
+| 1987 | Drama Desk Award | Chris Walker | nominated |
+| 1987 | Drama Desk Award | Me and My Girl | nominated |
+| 1987 | Drama Desk Award | Robert Lindsay | won |
+| 1987 | Drama Desk Award | Robert Lindsay | won |
+| 1987 | Drama Desk Award | Maryann Plunkett | nominated |
+| 1987 | Drama Desk Award | Tim Jerome | nominated |
+| 1987 | Drama Desk Award | Jane Summerhays | won |
+| 1987 | Drama Desk Award | Mike Ockrent | won |
+| 1987 | Drama Desk Award | Douglas Furber | won |
+| 1987 | Drama Desk Award | L. Arthur Rose | won |
+| 1987 | Drama Desk Award | Mike Ockrent | won |
+| 1987 | Drama Desk Award | Stephen Fry | won |
+| 1987 | New York Drama Critics' Circle | Douglas Furber | nominated |
+| 1987 | New York Drama Critics' Circle | L. Arthur Rose | nominated |
+| 1987 | New York Drama Critics' Circle | Noel Gay | nominated |
+| 1987 | Theatre World Awards | Robert Lindsay | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

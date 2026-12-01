@@ -399,7 +399,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
   - id: "playbill-324451-1997-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1997
     category: "Theatre World Award"
     result: "won"
@@ -621,7 +621,7 @@ Awards: 1 win, 3 nominations.
 | 1997 | Actor (Play) | Brian Bedford | nominated |
 | 1997 | Actress (Featured Role – Play) | Helen Carey | nominated |
 | 1997 | Revival (Play) | London Assurance | nominated |
-| 1997 | Theatre World Award | Helen Carey | won |
+| 1997 | Theatre World Awards | Helen Carey | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

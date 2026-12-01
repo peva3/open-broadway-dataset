@@ -464,7 +464,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-liberation-2025-10-12-2026-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Production of a Play"
     result: "won"
@@ -479,7 +479,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/liberation-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-liberation-2025-10-12-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -494,7 +494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/liberation-broadway-james-earl-jones-theatre-2025"
   - id: "playbill-pb-liberation-2025-10-12-2026-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2026
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -694,9 +694,9 @@ Awards: 3 wins, 5 nominations.
 | 2026 | Best Performance by an Actress in a Featured Role in a Play | Betsy Aidem | nominated |
 | 2026 | Best Costume Design of a Play | Qween Jean | nominated |
 | 2026 | Best Direction of a Play | Whitney White | nominated |
-| 2026 | Outstanding Production of a Play | Bess Wohl | won |
-| 2026 | Distinguished Performance | Susannah Flood | nominated |
-| 2026 | Pulitzer Prize for Drama | Bess Wohl | won |
+| 2026 | Drama League | Bess Wohl | won |
+| 2026 | Drama League | Susannah Flood | nominated |
+| 2026 | Pulitzer Prize | Bess Wohl | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -857,7 +857,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-4449-1992-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -872,7 +872,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/falsettos-john-golden-theatre-vault-0000008390"
   - id: "playbill-4449-1992-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Revival"
     result: "nominated"
@@ -887,7 +887,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/falsettos-john-golden-theatre-vault-0000008390"
   - id: "playbill-4449-1992-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1992
     category: "Theatre World Award"
     result: "won"
@@ -1149,9 +1149,9 @@ Awards: 3 wins, 7 nominations.
 | 1992 | Director (Musical) | James Lapine | nominated |
 | 1992 | Musical | Falsettos | nominated |
 | 1992 | Original Musical Score | Falsettos | won |
-| 1992 | Outstanding Featured Actress in a Musical | Barbara Walsh | nominated |
-| 1992 | Outstanding Revival | Falsettos | nominated |
-| 1992 | Theatre World Award | Jonathan C. Kaplan | won |
+| 1992 | Drama Desk Award | Barbara Walsh | nominated |
+| 1992 | Drama Desk Award | Falsettos | nominated |
+| 1992 | Theatre World Awards | Jonathan C. Kaplan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

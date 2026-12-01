@@ -286,7 +286,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311918-1977-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -301,7 +301,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-texas-trilogy-lu-ann-hampton-laverty-oberlander-broadhurst-theatre-vault-0000002023"
   - id: "playbill-311918-1977-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Director of a Play"
     result: "won"
@@ -316,7 +316,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-texas-trilogy-lu-ann-hampton-laverty-oberlander-broadhurst-theatre-vault-0000002023"
   - id: "playbill-311918-1977-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -494,9 +494,9 @@ Awards: 1 win, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1977 | Outstanding Featured Actor in a Play | Everett McGill | nominated |
-| 1977 | Outstanding Director of a Play | Alan Schneider | won |
-| 1977 | Outstanding Actress in a Play | Diane Ladd | nominated |
+| 1977 | Drama Desk Award | Everett McGill | nominated |
+| 1977 | Drama Desk Award | Alan Schneider | won |
+| 1977 | Drama Desk Award | Diane Ladd | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

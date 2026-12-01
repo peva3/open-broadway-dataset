@@ -219,7 +219,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-323275-1974-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Performance"
     result: "won"
@@ -234,7 +234,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fat-friend-brooks-atkinson-theatre-vault-0000008035"
   - id: "playbill-323275-1974-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1974
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -422,8 +422,8 @@ Awards: 2 wins, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actor (Featured Role – Play) | George Rose | nominated |
-| 1974 | Outstanding Performance | George Rose | won |
-| 1974 | Outstanding Actor in a Play | George Rose | won |
+| 1974 | Drama Desk Award | George Rose | won |
+| 1974 | Outer Critics Circle | George Rose | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -473,7 +473,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11378-2007-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Sound Design"
     result: "won"
@@ -488,7 +488,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
   - id: "playbill-11378-2007-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -503,7 +503,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
   - id: "playbill-11378-2007-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -518,7 +518,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
   - id: "playbill-11378-2007-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Revival of a Play"
     result: "won"
@@ -533,7 +533,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
   - id: "playbill-11378-2007-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2007
     category: "Special Citation"
     result: "won"
@@ -548,7 +548,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
   - id: "playbill-11378-2007-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -563,7 +563,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
   - id: "playbill-11378-2007-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -578,7 +578,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
   - id: "playbill-11378-2007-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2007
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -593,7 +593,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
   - id: "playbill-11378-2007-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2007
     category: "Theatre World Award"
     result: "won"
@@ -815,15 +815,15 @@ Awards: 9 wins, 6 nominations.
 | 2007 | Lighting Design (Play) | Jason Taylor | nominated |
 | 2007 | Revival (Play) | Journey's End | won |
 | 2007 | Scenic Design (Play) | Jonathan Fensom | nominated |
-| 2007 | Outstanding Sound Design | Gregory Clarke | won |
-| 2007 | Outstanding Featured Actor in a Play | Boyd Gaines | won |
-| 2007 | Outstanding Revival of a Play | Journey's End | won |
-| 2007 | Distinguished Revival of a Play | Journey's End | won |
-| 2007 | Special Citation | Journey's End | won |
-| 2007 | Outstanding Revival of a Play | Journey's End | won |
-| 2007 | Outstanding Featured Actor in a Play | Boyd Gaines | won |
-| 2007 | Outstanding Director of a Play | David Grindley | nominated |
-| 2007 | Theatre World Award | Stark Sands | won |
+| 2007 | Drama Desk Award | Gregory Clarke | won |
+| 2007 | Drama Desk Award | Boyd Gaines | won |
+| 2007 | Drama Desk Award | Journey's End | won |
+| 2007 | Drama League | Journey's End | won |
+| 2007 | New York Drama Critics' Circle | Journey's End | won |
+| 2007 | Outer Critics Circle | Journey's End | won |
+| 2007 | Outer Critics Circle | Boyd Gaines | won |
+| 2007 | Outer Critics Circle | David Grindley | nominated |
+| 2007 | Theatre World Awards | Stark Sands | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

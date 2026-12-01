@@ -487,7 +487,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-7844-1979-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -727,7 +727,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Choreographer | Dan Siretta | nominated |
-| 1979 | Outstanding Actor in a Musical | Charles Repole | nominated |
+| 1979 | Drama Desk Award | Charles Repole | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

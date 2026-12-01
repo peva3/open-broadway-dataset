@@ -477,7 +477,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
   - id: "playbill-322993-1960-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1960
     category: "Outstanding Play"
     result: "won"
@@ -492,7 +492,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-miracle-worker-playhouse-theatre-vault-0000009347"
   - id: "playbill-322993-1960-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1960
     category: "Theatre World Award"
     result: "won"
@@ -707,8 +707,8 @@ Awards: 7 wins, 1 nomination.
 | 1960 | Producer (Play) | Fred Coe | won |
 | 1960 | Scenic Design (Play) | George Jenkins | nominated |
 | 1960 | Stage Technician | John Walters, chief carpenter | won |
-| 1960 | Outstanding Play | The Miracle Worker | won |
-| 1960 | Theatre World Award | Patty Duke | won |
+| 1960 | Outer Critics Circle | The Miracle Worker | won |
+| 1960 | Theatre World Awards | Patty Duke | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

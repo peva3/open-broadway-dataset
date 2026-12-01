@@ -708,7 +708,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-323913-1987-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -723,7 +723,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
   - id: "playbill-323913-1987-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Play"
     result: "won"
@@ -738,7 +738,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
   - id: "playbill-323913-1987-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Drama Desk Award"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -753,7 +753,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
   - id: "playbill-323913-1987-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -768,7 +768,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
   - id: "playbill-323913-1987-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -783,7 +783,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
   - id: "playbill-323913-1987-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -798,7 +798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
   - id: "playbill-323913-1987-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding New Play"
     result: "won"
@@ -813,7 +813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
   - id: "playbill-323913-1987-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1987
     category: "Best Play"
     result: "won"
@@ -828,7 +828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
   - id: "playbill-323913-1987-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1987
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -843,7 +843,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
   - id: "playbill-323913-1987-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1987
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -858,7 +858,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
   - id: "playbill-323913-1987-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 1987
     category: "John Gassner Award"
     result: "won"
@@ -873,7 +873,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
   - id: "playbill-323913-1987-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1987
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -888,7 +888,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
   - id: "playbill-323913-1987-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -1103,19 +1103,19 @@ Awards: 15 wins, 4 nominations.
 | 1987 | Actress (Featured Role – Play) | Mary Alice | won |
 | 1987 | Director (Play) | Lloyd Richards | won |
 | 1987 | Play | Fences | won |
-| 1987 | Outstanding Actor in a Play | James Earl Jones | won |
-| 1987 | Outstanding Play | August Wilson | won |
-| 1987 | Theatre World Award | Courtney B. Vance | won |
-| 1987 | Outstanding Featured Actor in a Play | Frankie Faison | nominated |
-| 1987 | Outstanding Featured Actress in a Play | Mary Alice | won |
-| 1987 | Outstanding Director of a Play | Lloyd Richards | nominated |
-| 1987 | Outstanding New Play | Fences | won |
-| 1987 | Best Play | August Wilson | won |
-| 1987 | Outstanding Actor in a Play | James Earl Jones | won |
-| 1987 | Outstanding New Broadway Play | Fences | won |
-| 1987 | John Gassner Award | August Wilson | won |
-| 1987 | Pulitzer Prize for Drama | August Wilson | won |
-| 1987 | Theatre World Award | Courtney B. Vance | won |
+| 1987 | Drama Desk Award | James Earl Jones | won |
+| 1987 | Drama Desk Award | August Wilson | won |
+| 1987 | Drama Desk Award | Courtney B. Vance | won |
+| 1987 | Drama Desk Award | Frankie Faison | nominated |
+| 1987 | Drama Desk Award | Mary Alice | won |
+| 1987 | Drama Desk Award | Lloyd Richards | nominated |
+| 1987 | Drama Desk Award | Fences | won |
+| 1987 | New York Drama Critics' Circle | August Wilson | won |
+| 1987 | Outer Critics Circle | James Earl Jones | won |
+| 1987 | Outer Critics Circle | Fences | won |
+| 1987 | Outer Critics Circle | August Wilson | won |
+| 1987 | Pulitzer Prize | August Wilson | won |
+| 1987 | Theatre World Awards | Courtney B. Vance | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

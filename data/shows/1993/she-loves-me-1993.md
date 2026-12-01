@@ -1023,7 +1023,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-7098-1994-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1038,7 +1038,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
   - id: "playbill-7098-1994-outstanding-supporting-actress-in-a-musical-00"
-    award: "Outstanding Supporting Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Supporting Actress in a Musical"
     result: "nominated"
@@ -1053,7 +1053,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
   - id: "playbill-7098-1994-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1068,7 +1068,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
   - id: "playbill-7098-1994-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1083,7 +1083,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
   - id: "playbill-7098-1994-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1098,7 +1098,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
   - id: "playbill-7098-1994-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1113,7 +1113,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
   - id: "playbill-7098-1994-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Choreography"
     result: "won"
@@ -1128,7 +1128,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
   - id: "playbill-7098-1994-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1143,7 +1143,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
   - id: "playbill-7098-1994-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1454,15 +1454,15 @@ Awards: 7 wins, 11 nominations.
 | 1994 | Director (Musical) | Scott Ellis | nominated |
 | 1994 | Revival (Musical) | She Loves Me | nominated |
 | 1994 | Scenic Designer | Tony Walton | nominated |
-| 1994 | Outstanding Revival of a Musical | She Loves Me | won |
-| 1994 | Outstanding Supporting Actress in a Musical | Sally Mayes | nominated |
-| 1994 | Outstanding Director of a Musical | Scott Ellis | nominated |
-| 1994 | Outstanding Actor in a Musical | Boyd Gaines | won |
-| 1994 | Outstanding Choreography | Rob Marshall | nominated |
-| 1994 | Outstanding Actor in a Musical | Boyd Gaines | won |
-| 1994 | Outstanding Choreography | Rob Marshall | won |
-| 1994 | Outstanding Director of a Musical | Scott Ellis | won |
-| 1994 | Outstanding Revival of a Musical | She Loves Me | won |
+| 1994 | Drama Desk Award | She Loves Me | won |
+| 1994 | Drama Desk Award | Sally Mayes | nominated |
+| 1994 | Drama Desk Award | Scott Ellis | nominated |
+| 1994 | Drama Desk Award | Boyd Gaines | won |
+| 1994 | Drama Desk Award | Rob Marshall | nominated |
+| 1994 | Outer Critics Circle | Boyd Gaines | won |
+| 1994 | Outer Critics Circle | Rob Marshall | won |
+| 1994 | Outer Critics Circle | Scott Ellis | won |
+| 1994 | Outer Critics Circle | She Loves Me | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

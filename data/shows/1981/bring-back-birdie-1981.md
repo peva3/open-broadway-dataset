@@ -582,7 +582,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-3711-1981-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -841,7 +841,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1981 | Actress (Musical) | Chita Rivera | nominated |
-| 1981 | Outstanding Actress in a Musical | Chita Rivera | nominated |
+| 1981 | Drama Desk Award | Chita Rivera | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

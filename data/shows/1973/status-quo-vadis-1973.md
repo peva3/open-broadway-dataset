@@ -254,7 +254,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321736-1973-most-promising-performer-00"
-    award: "Most Promising Performer"
+    award: "Drama Desk Award"
     year: 1973
     category: "Most Promising Performer"
     result: "won"
@@ -419,7 +419,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1973 | Most Promising Performer | Gail Strickland | won |
+| 1973 | Drama Desk Award | Gail Strickland | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

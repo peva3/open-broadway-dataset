@@ -452,7 +452,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-7942-2003-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2003
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -698,7 +698,7 @@ Awards: 0 wins, 4 nominations.
 | 2003 | Book (Musical) | Willie Reale | nominated |
 | 2003 | Musical | A Year with Frog and Toad | nominated |
 | 2003 | Original Musical Score | A Year with Frog and Toad | nominated |
-| 2003 | Distinguished Production of a Musical | A Year with Frog and Toad | nominated |
+| 2003 | Drama League | A Year with Frog and Toad | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

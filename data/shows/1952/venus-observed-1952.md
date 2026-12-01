@@ -197,7 +197,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322820-1952-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1952
     category: "Best Foreign Play"
     result: "won"
@@ -377,7 +377,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1952 | Best Foreign Play | Christopher Fry | won |
+| 1952 | New York Drama Critics' Circle | Christopher Fry | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

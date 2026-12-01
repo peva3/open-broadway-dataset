@@ -254,7 +254,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322866-1954-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1954
     category: "Best American Play"
     result: "nominated"
@@ -269,7 +269,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-caine-mutiny-court-martial-plymouth-theatre-vault-0000009623"
   - id: "playbill-322866-1954-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1954
     category: "Outstanding Play"
     result: "won"
@@ -450,8 +450,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1954 | Best American Play | Herman Wouk | nominated |
-| 1954 | Outstanding Play | The Caine Mutiny Court-Martial | won |
+| 1954 | New York Drama Critics' Circle | Herman Wouk | nominated |
+| 1954 | Outer Critics Circle | The Caine Mutiny Court-Martial | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

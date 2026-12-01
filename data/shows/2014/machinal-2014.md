@@ -624,7 +624,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330794-2014-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -639,7 +639,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/machinal-american-airlines-theatre-vault-0000014018"
   - id: "playbill-330794-2014-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -654,7 +654,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/machinal-american-airlines-theatre-vault-0000014018"
   - id: "playbill-330794-2014-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Set Design"
     result: "nominated"
@@ -669,7 +669,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/machinal-american-airlines-theatre-vault-0000014018"
   - id: "playbill-330794-2014-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -684,7 +684,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/machinal-american-airlines-theatre-vault-0000014018"
   - id: "playbill-330794-2014-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -699,7 +699,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/machinal-american-airlines-theatre-vault-0000014018"
   - id: "playbill-330794-2014-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -714,7 +714,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/machinal-american-airlines-theatre-vault-0000014018"
   - id: "playbill-330794-2014-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2014
     category: "Theatre World Award"
     result: "won"
@@ -968,13 +968,13 @@ Awards: 2 wins, 9 nominations.
 | 2014 | Lighting Design (Play) | Jane Cox | nominated |
 | 2014 | Scenic Design (Play) | Es Devlin | nominated |
 | 2014 | Sound Design (Play) | Matt Tierney | nominated |
-| 2014 | Outstanding Sound Design of a Play | Matt Tierney | won |
-| 2014 | Outstanding Lighting Design | Jane Cox | nominated |
-| 2014 | Outstanding Set Design | Es Devlin | nominated |
-| 2014 | Outstanding Director of a Play | Lyndsey Turner | nominated |
-| 2014 | Outstanding Revival of a Play | Machinal | nominated |
-| 2014 | Outstanding Actress in a Play | Rebecca Hall | nominated |
-| 2014 | Theatre World Award | Rebecca Hall | won |
+| 2014 | Drama Desk Award | Matt Tierney | won |
+| 2014 | Drama Desk Award | Jane Cox | nominated |
+| 2014 | Outer Critics Circle | Es Devlin | nominated |
+| 2014 | Outer Critics Circle | Lyndsey Turner | nominated |
+| 2014 | Outer Critics Circle | Machinal | nominated |
+| 2014 | Outer Critics Circle | Rebecca Hall | nominated |
+| 2014 | Theatre World Awards | Rebecca Hall | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

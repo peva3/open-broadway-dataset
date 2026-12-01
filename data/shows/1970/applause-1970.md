@@ -977,7 +977,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
   - id: "playbill-3248-1970-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Director"
     result: "won"
@@ -992,7 +992,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
   - id: "playbill-3248-1970-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -1007,7 +1007,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
   - id: "playbill-3248-1970-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Choreography"
     result: "won"
@@ -1022,7 +1022,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
   - id: "playbill-3248-1970-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -1037,7 +1037,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
   - id: "playbill-3248-1970-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1970
     category: "Theatre World Award"
     result: "won"
@@ -1052,7 +1052,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
   - id: "playbill-3248-1970-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1970
     category: "Theatre World Award"
     result: "won"
@@ -1357,12 +1357,12 @@ Awards: 10 wins, 7 nominations.
 | 1970 | Lighting Designer | Tharon Musser | nominated |
 | 1970 | Musical | Applause | won |
 | 1970 | Scenic Designer | Robert Randolph | nominated |
-| 1970 | Outstanding Director | Ron Field | won |
-| 1970 | Outstanding Performance | Lauren Bacall | won |
-| 1970 | Outstanding Choreography | Ron Field | won |
-| 1970 | Outstanding Performance | Bonnie Franklin | won |
-| 1970 | Theatre World Award | Bonnie Franklin | won |
-| 1970 | Theatre World Award | Len Cariou | won |
+| 1970 | Drama Desk Award | Ron Field | won |
+| 1970 | Drama Desk Award | Lauren Bacall | won |
+| 1970 | Drama Desk Award | Ron Field | won |
+| 1970 | Outer Critics Circle | Bonnie Franklin | won |
+| 1970 | Theatre World Awards | Bonnie Franklin | won |
+| 1970 | Theatre World Awards | Len Cariou | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

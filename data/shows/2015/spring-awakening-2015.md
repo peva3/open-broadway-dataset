@@ -749,7 +749,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -764,7 +764,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-01"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -779,7 +779,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-02"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -794,7 +794,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-03"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -809,7 +809,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-04"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -824,7 +824,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-05"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -839,7 +839,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-06"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -854,7 +854,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-07"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -869,7 +869,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-08"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -884,7 +884,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-09"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -899,7 +899,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-10"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -914,7 +914,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-11"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -929,7 +929,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-12"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -944,7 +944,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-13"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -959,7 +959,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-14"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -974,7 +974,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-15"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -989,7 +989,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-16"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1004,7 +1004,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-17"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1019,7 +1019,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1034,7 +1034,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2016
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1049,7 +1049,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1064,7 +1064,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -1079,7 +1079,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1094,7 +1094,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1109,7 +1109,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1124,7 +1124,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -1139,7 +1139,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1154,7 +1154,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1169,7 +1169,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1184,7 +1184,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1199,7 +1199,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2016
     category: "Theatre World Award"
     result: "won"
@@ -1214,7 +1214,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
   - id: "playbill-331297-2016-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2016
     category: "Theatre World Award"
     result: "won"
@@ -1491,38 +1491,38 @@ Awards: 3 wins, 32 nominations.
 | 2016 | Director (Musical) | Michael Arden | nominated |
 | 2016 | Lighting Design (Musical) | Ben Stanton | nominated |
 | 2016 | Revival (Musical) | Spring Awakening | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Krysta Rodriguez | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Alex Wyse | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Andy Mientus | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Amelia Hensley | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Sean Grandillo | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Kathryn Gallagher | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Sandra Mae Frank | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Treshelle Edmond | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Daniel N. Durant | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Joshua Castille | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Alex Boniello | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Katie Boeck | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Miles Barbee | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Elizabeth Greene | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Russell Harvard | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Ali Stroker | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Austin P. McKenzie | nominated |
-| 2016 | Outstanding Ensemble in a Broadway Show | Lauren Luiz | nominated |
-| 2016 | Outstanding Choreographer in a Broadway Show | Spencer Liff | nominated |
-| 2016 | Outstanding Female Dancer in a Broadway Show | Sandra Mae Frank | nominated |
-| 2016 | Outstanding Director of a Musical | Michael Arden | nominated |
-| 2016 | Outstanding Lighting Design for a Musical | Ben Stanton | nominated |
-| 2016 | Outstanding Choreography | Spencer Liff | nominated |
-| 2016 | Outstanding Revival of a Musical | Spring Awakening | nominated |
-| 2016 | Distinguished Revival of a Musical | Spring Awakening | nominated |
-| 2016 | Outstanding Projection Design | Lucy Mackinnon | nominated |
-| 2016 | Outstanding Revival of a Musical | Spring Awakening | nominated |
-| 2016 | Outstanding Lighting Design | Ben Stanton | nominated |
-| 2016 | Outstanding Director of a Musical | Michael Arden | won |
-| 2016 | Outstanding Choreographer | Spencer Liff | nominated |
-| 2016 | Theatre World Award | Austin P. McKenzie | won |
-| 2016 | Theatre World Award | Daniel N. Durant | won |
+| 2016 | Astaire Awards | Krysta Rodriguez | nominated |
+| 2016 | Astaire Awards | Alex Wyse | nominated |
+| 2016 | Astaire Awards | Andy Mientus | nominated |
+| 2016 | Astaire Awards | Amelia Hensley | nominated |
+| 2016 | Astaire Awards | Sean Grandillo | nominated |
+| 2016 | Astaire Awards | Kathryn Gallagher | nominated |
+| 2016 | Astaire Awards | Sandra Mae Frank | nominated |
+| 2016 | Astaire Awards | Treshelle Edmond | nominated |
+| 2016 | Astaire Awards | Daniel N. Durant | nominated |
+| 2016 | Astaire Awards | Joshua Castille | nominated |
+| 2016 | Astaire Awards | Alex Boniello | nominated |
+| 2016 | Astaire Awards | Katie Boeck | nominated |
+| 2016 | Astaire Awards | Miles Barbee | nominated |
+| 2016 | Astaire Awards | Elizabeth Greene | nominated |
+| 2016 | Astaire Awards | Russell Harvard | nominated |
+| 2016 | Astaire Awards | Ali Stroker | nominated |
+| 2016 | Astaire Awards | Austin P. McKenzie | nominated |
+| 2016 | Astaire Awards | Lauren Luiz | nominated |
+| 2016 | Astaire Awards | Spencer Liff | nominated |
+| 2016 | Astaire Awards | Sandra Mae Frank | nominated |
+| 2016 | Drama Desk Award | Michael Arden | nominated |
+| 2016 | Drama Desk Award | Ben Stanton | nominated |
+| 2016 | Drama Desk Award | Spencer Liff | nominated |
+| 2016 | Drama Desk Award | Spring Awakening | nominated |
+| 2016 | Drama League | Spring Awakening | nominated |
+| 2016 | Outer Critics Circle | Lucy Mackinnon | nominated |
+| 2016 | Outer Critics Circle | Spring Awakening | nominated |
+| 2016 | Outer Critics Circle | Ben Stanton | nominated |
+| 2016 | Outer Critics Circle | Michael Arden | won |
+| 2016 | Outer Critics Circle | Spencer Liff | nominated |
+| 2016 | Theatre World Awards | Austin P. McKenzie | won |
+| 2016 | Theatre World Awards | Daniel N. Durant | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

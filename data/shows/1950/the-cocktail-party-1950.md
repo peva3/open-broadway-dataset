@@ -268,7 +268,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
   - id: "playbill-322771-1950-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1950
     category: "Best Foreign Play"
     result: "won"
@@ -283,7 +283,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-cocktail-party-henry-millers-theatre-vault-0000013155"
   - id: "playbill-322771-1950-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1950
     category: "Outstanding Play"
     result: "won"
@@ -465,8 +465,8 @@ Awards: 4 wins, 0 nominations.
 | --- | --- | --- | --- |
 | 1950 | Play | The Cocktail Party | won |
 | 1950 | Producer (Play) | Gilbert Miller | won |
-| 1950 | Best Foreign Play | T.S. Eliot | won |
-| 1950 | Outstanding Play | The Cocktail Party | won |
+| 1950 | New York Drama Critics' Circle | T.S. Eliot | won |
+| 1950 | Outer Critics Circle | The Cocktail Party | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

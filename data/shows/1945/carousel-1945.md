@@ -774,7 +774,7 @@ synopsis:
   url: "https://playbill.com/production/carousel-majestic-theatre-vault-0000013229"
 awards:
   - id: "playbill-3870-1946-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1946
     category: "Best Musical"
     result: "won"
@@ -789,7 +789,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-majestic-theatre-vault-0000013229"
   - id: "playbill-3870-1946-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1946
     category: "Best Musical"
     result: "won"
@@ -804,7 +804,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/carousel-majestic-theatre-vault-0000013229"
   - id: "playbill-3870-1947-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1947
     category: "Theatre World Award"
     result: "won"
@@ -1081,9 +1081,9 @@ Awards: 3 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1946 | Best Musical | Richard Rodgers | won |
-| 1946 | Best Musical | Oscar Hammerstein II | won |
-| 1947 | Theatre World Award | Ann Crowley | won |
+| 1946 | New York Drama Critics' Circle | Richard Rodgers | won |
+| 1946 | New York Drama Critics' Circle | Oscar Hammerstein II | won |
+| 1947 | Theatre World Awards | Ann Crowley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

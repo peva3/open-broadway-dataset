@@ -365,7 +365,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-323885-1987-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding New Play"
     result: "nominated"
@@ -380,7 +380,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wild-honey-virginia-theatre-vault-0000005244"
   - id: "playbill-323885-1987-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Set Design"
     result: "nominated"
@@ -395,7 +395,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wild-honey-virginia-theatre-vault-0000005244"
   - id: "playbill-323885-1987-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -410,7 +410,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wild-honey-virginia-theatre-vault-0000005244"
   - id: "playbill-323885-1987-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -632,10 +632,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Lighting Designer | Martin Aronstein | nominated |
-| 1987 | Outstanding New Play | Wild Honey | nominated |
-| 1987 | Outstanding Set Design | John Gunter | nominated |
-| 1987 | Outstanding Actor in a Play | Ian McKellen | nominated |
-| 1987 | Outstanding Lighting Design | Martin Aronstein | nominated |
+| 1987 | Drama Desk Award | Wild Honey | nominated |
+| 1987 | Drama Desk Award | John Gunter | nominated |
+| 1987 | Drama Desk Award | Ian McKellen | nominated |
+| 1987 | Drama Desk Award | Martin Aronstein | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

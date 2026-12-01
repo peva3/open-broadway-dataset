@@ -426,7 +426,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
   - id: "playbill-332882-2019-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2019
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -441,7 +441,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
   - id: "playbill-332882-2019-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2019
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -456,7 +456,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
   - id: "playbill-332882-2019-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -471,7 +471,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
   - id: "playbill-332882-2019-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2019
     category: "Distinguished Performance"
     result: "nominated"
@@ -486,7 +486,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
   - id: "playbill-332882-2019-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -501,7 +501,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
   - id: "playbill-332882-2019-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -516,7 +516,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
   - id: "playbill-332882-2019-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Projection Design"
     result: "nominated"
@@ -531,7 +531,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
   - id: "playbill-332882-2019-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -546,7 +546,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
   - id: "playbill-332882-2019-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2019
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -766,15 +766,15 @@ Awards: 2 wins, 10 nominations.
 | 2019 | Best Revival of a Play | Arthur Miller’s All My Sons | nominated |
 | 2019 | Best Performance by an Actress in a Leading Role in a Play | Annette Bening | nominated |
 | 2019 | Best Performance by an Actor in a Featured Role in a Play | Benjamin Walker | nominated |
-| 2019 | Outstanding Featured Actor in a Play | Hampton Fluker | nominated |
-| 2019 | Outstanding Revival of a Broadway or Off-Broadway Play | Roundabout Theatre Company | nominated |
-| 2019 | Distinguished Performance | Annette Bening | nominated |
-| 2019 | Distinguished Performance | Tracy Letts | nominated |
-| 2019 | Outstanding Revival of a Play | Roundabout Theatre Company | won |
-| 2019 | Outstanding Director of a Play | Jack O'Brien | nominated |
-| 2019 | Outstanding Projection Design | Jeff Sugg | nominated |
-| 2019 | Outstanding Sound Design | John Gromada | nominated |
-| 2019 | Outstanding Featured Actor in a Play | Benjamin Walker | won |
+| 2019 | Drama Desk Award | Hampton Fluker | nominated |
+| 2019 | Drama League | Roundabout Theatre Company | nominated |
+| 2019 | Drama League | Annette Bening | nominated |
+| 2019 | Drama League | Tracy Letts | nominated |
+| 2019 | Outer Critics Circle | Roundabout Theatre Company | won |
+| 2019 | Outer Critics Circle | Jack O'Brien | nominated |
+| 2019 | Outer Critics Circle | Jeff Sugg | nominated |
+| 2019 | Outer Critics Circle | John Gromada | nominated |
+| 2019 | Outer Critics Circle | Benjamin Walker | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -507,7 +507,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-11478-2004-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/frozen-circle-in-the-square-theatre-vault-0000003220"
   - id: "playbill-11478-2004-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -752,8 +752,8 @@ Awards: 1 win, 6 nominations.
 | 2004 | Actor (Featured Role – Play) | Brí­an F. O'Byrne | nominated |
 | 2004 | Director (Play) | Doug Hughes | nominated |
 | 2004 | Play | Frozen | nominated |
-| 2004 | Outstanding Actor in a Play | Brían F. O'Byrne | nominated |
-| 2004 | Outstanding Actor in a Play | Brían F. O'Byrne | nominated |
+| 2004 | Drama Desk Award | Brían F. O'Byrne | nominated |
+| 2004 | Outer Critics Circle | Brían F. O'Byrne | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

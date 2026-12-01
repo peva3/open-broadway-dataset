@@ -212,7 +212,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322089-1968-vernon-rice-award-00"
-    award: "Vernon Rice Award"
+    award: "Drama Desk Award"
     year: 1968
     category: "Vernon Rice Award"
     result: "won"
@@ -376,7 +376,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1968 | Vernon Rice Award | Helen Hayes | won |
+| 1968 | Drama Desk Award | Helen Hayes | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

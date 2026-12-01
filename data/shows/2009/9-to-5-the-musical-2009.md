@@ -983,7 +983,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-311664-2009-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -998,7 +998,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Musical"
     result: "nominated"
@@ -1013,7 +1013,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1028,7 +1028,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1043,7 +1043,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1058,7 +1058,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1073,7 +1073,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1088,7 +1088,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-actress-in-a-musical-02"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1103,7 +1103,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1118,7 +1118,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1133,7 +1133,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1148,7 +1148,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -1163,7 +1163,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-lighting-design-for-a-musical-01"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -1178,7 +1178,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1193,7 +1193,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Music"
     result: "nominated"
@@ -1208,7 +1208,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1223,7 +1223,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1238,7 +1238,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-orchestrations-02"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1253,7 +1253,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1268,7 +1268,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1283,7 +1283,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-actress-in-a-musical-03"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1298,7 +1298,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
   - id: "playbill-311664-2009-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1604,28 +1604,28 @@ Awards: 1 win, 25 nominations.
 | 2009 | Actor (Featured Role – Musical) | Marc Kudisch | nominated |
 | 2009 | Choreographer | Andy Blankenbuehler | nominated |
 | 2009 | Original Musical Score | 9 to 5: The Musical | nominated |
-| 2009 | Outstanding Actress in a Musical | Megan Hilty | nominated |
-| 2009 | Outstanding Musical | 9 to 5 | nominated |
-| 2009 | Outstanding Actress in a Musical | Allison Janney | won |
-| 2009 | Outstanding Featured Actor in a Musical | Marc Kudisch | nominated |
-| 2009 | Outstanding Choreography | Andy Blankenbuehler | nominated |
-| 2009 | Outstanding Set Design for a Musical | Scott Pask | nominated |
-| 2009 | Outstanding Sound Design | John Shivers | nominated |
-| 2009 | Outstanding Actress in a Musical | Stephanie J. Block | nominated |
-| 2009 | Outstanding Book of a Musical | Patricia Resnick | nominated |
-| 2009 | Outstanding Costume Design | William Ivey Long | nominated |
-| 2009 | Outstanding Director of a Musical | Joe Mantello | nominated |
-| 2009 | Outstanding Lighting Design for a Musical | Jules Fisher | nominated |
-| 2009 | Outstanding Lighting Design for a Musical | Kenneth Posner | nominated |
-| 2009 | Outstanding Lyrics | Dolly Parton | nominated |
-| 2009 | Outstanding Music | Dolly Parton | nominated |
-| 2009 | Outstanding Orchestrations | Alex Lacamoire | nominated |
-| 2009 | Outstanding Orchestrations | Stephen Oremus | nominated |
-| 2009 | Outstanding Orchestrations | Bruce Coughlin | nominated |
-| 2009 | Distinguished Production of a Musical | 9 to 5 | nominated |
-| 2009 | Outstanding Featured Actress in a Musical | Kathy Fitzgerald | nominated |
-| 2009 | Outstanding Actress in a Musical | Megan Hilty | nominated |
-| 2009 | Outstanding Choreography | Andy Blankenbuehler | nominated |
+| 2009 | Drama Desk Award | Megan Hilty | nominated |
+| 2009 | Drama Desk Award | 9 to 5 | nominated |
+| 2009 | Drama Desk Award | Allison Janney | won |
+| 2009 | Drama Desk Award | Marc Kudisch | nominated |
+| 2009 | Drama Desk Award | Andy Blankenbuehler | nominated |
+| 2009 | Drama Desk Award | Scott Pask | nominated |
+| 2009 | Drama Desk Award | John Shivers | nominated |
+| 2009 | Drama Desk Award | Stephanie J. Block | nominated |
+| 2009 | Drama Desk Award | Patricia Resnick | nominated |
+| 2009 | Drama Desk Award | William Ivey Long | nominated |
+| 2009 | Drama Desk Award | Joe Mantello | nominated |
+| 2009 | Drama Desk Award | Jules Fisher | nominated |
+| 2009 | Drama Desk Award | Kenneth Posner | nominated |
+| 2009 | Drama Desk Award | Dolly Parton | nominated |
+| 2009 | Drama Desk Award | Dolly Parton | nominated |
+| 2009 | Drama Desk Award | Alex Lacamoire | nominated |
+| 2009 | Drama Desk Award | Stephen Oremus | nominated |
+| 2009 | Drama Desk Award | Bruce Coughlin | nominated |
+| 2009 | Drama League | 9 to 5 | nominated |
+| 2009 | Outer Critics Circle | Kathy Fitzgerald | nominated |
+| 2009 | Outer Critics Circle | Megan Hilty | nominated |
+| 2009 | Outer Critics Circle | Andy Blankenbuehler | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

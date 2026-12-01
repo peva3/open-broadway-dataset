@@ -627,7 +627,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-312365-1975-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -642,7 +642,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sherlock-holmes-broadhurst-theatre-vault-0000002027"
   - id: "playbill-312365-1975-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -657,7 +657,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sherlock-holmes-broadhurst-theatre-vault-0000002027"
   - id: "playbill-312365-1975-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Set Design"
     result: "won"
@@ -672,7 +672,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sherlock-holmes-broadhurst-theatre-vault-0000002027"
   - id: "playbill-312365-1975-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Lighting Design"
     result: "won"
@@ -687,7 +687,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sherlock-holmes-broadhurst-theatre-vault-0000002027"
   - id: "playbill-312365-1975-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -943,11 +943,11 @@ Awards: 4 wins, 5 nominations.
 | 1975 | Actor (Featured Role – Play) | Philip Locke | nominated |
 | 1975 | Lighting Designer | Neil Peter Jampolis | won |
 | 1975 | Scenic Designer | Carl Toms | won |
-| 1975 | Outstanding Director of a Play | Frank Dunlop | nominated |
-| 1975 | Outstanding Featured Actor in a Play | Philip Locke | nominated |
-| 1975 | Outstanding Set Design | Carl Toms | won |
-| 1975 | Outstanding Lighting Design | Neil Peter Jampolis | won |
-| 1975 | Outstanding Costume Design | Carl Toms | nominated |
+| 1975 | Drama Desk Award | Frank Dunlop | nominated |
+| 1975 | Drama Desk Award | Philip Locke | nominated |
+| 1975 | Drama Desk Award | Carl Toms | won |
+| 1975 | Drama Desk Award | Neil Peter Jampolis | won |
+| 1975 | Drama Desk Award | Carl Toms | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

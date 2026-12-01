@@ -601,7 +601,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-6598-1991-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Revival"
     result: "nominated"
@@ -870,7 +870,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1991 | Actress (Musical) | Cathy Rigby | nominated |
 | 1991 | Revival | Peter Pan | nominated |
-| 1991 | Outstanding Revival | Peter Pan | nominated |
+| 1991 | Outer Critics Circle | Peter Pan | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -370,7 +370,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-323391-1979-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -385,7 +385,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bedroom-farce-brooks-atkinson-theatre-vault-0000008031"
   - id: "playbill-323391-1979-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -400,7 +400,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bedroom-farce-brooks-atkinson-theatre-vault-0000008031"
   - id: "playbill-323391-1979-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -415,7 +415,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bedroom-farce-brooks-atkinson-theatre-vault-0000008031"
   - id: "playbill-323391-1979-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -430,7 +430,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/bedroom-farce-brooks-atkinson-theatre-vault-0000008031"
   - id: "playbill-323391-1979-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -629,11 +629,11 @@ Awards: 2 wins, 8 nominations.
 | 1979 | Actress (Featured Role – Play) | Susan Littler | nominated |
 | 1979 | Director (Play) | Alan Ayckbourn and Peter Hall | nominated |
 | 1979 | Play | Bedroom Farce | nominated |
-| 1979 | Outstanding Director of a Play | Peter Hall | nominated |
-| 1979 | Outstanding Director of a Play | Alan Ayckbourn | nominated |
-| 1979 | Outstanding Featured Actress in a Play | Susan Littler | nominated |
-| 1979 | Outstanding Featured Actress in a Play | Joan Hickson | nominated |
-| 1979 | Outstanding Featured Actor in a Play | Michael Gough | nominated |
+| 1979 | Drama Desk Award | Peter Hall | nominated |
+| 1979 | Drama Desk Award | Alan Ayckbourn | nominated |
+| 1979 | Drama Desk Award | Susan Littler | nominated |
+| 1979 | Drama Desk Award | Joan Hickson | nominated |
+| 1979 | Drama Desk Award | Michael Gough | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

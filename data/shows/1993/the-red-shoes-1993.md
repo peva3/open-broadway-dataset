@@ -906,7 +906,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-6847-1994-outstanding-supporting-actor-in-a-musical-00"
-    award: "Outstanding Supporting Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Supporting Actor in a Musical"
     result: "nominated"
@@ -921,7 +921,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-red-shoes-george-gershwin-theatre-vault-0000011033"
   - id: "playbill-6847-1994-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -936,7 +936,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-red-shoes-george-gershwin-theatre-vault-0000011033"
   - id: "playbill-6847-1994-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1994
     category: "Theatre World Award"
     result: "won"
@@ -1247,9 +1247,9 @@ Awards: 1 win, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1994 | Outstanding Supporting Actor in a Musical | George de la Peña | nominated |
-| 1994 | Outstanding Actress in a Musical | Margaret Illmann | nominated |
-| 1994 | Theatre World Award | Margaret Illmann | won |
+| 1994 | Drama Desk Award | George de la Peña | nominated |
+| 1994 | Drama Desk Award | Margaret Illmann | nominated |
+| 1994 | Theatre World Awards | Margaret Illmann | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -491,7 +491,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329904-2011-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -506,7 +506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/born-yesterday-cort-theatre-vault-0000013716"
   - id: "playbill-329904-2011-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -521,7 +521,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/born-yesterday-cort-theatre-vault-0000013716"
   - id: "playbill-329904-2011-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2011
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -536,7 +536,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/born-yesterday-cort-theatre-vault-0000013716"
   - id: "playbill-329904-2011-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -551,7 +551,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/born-yesterday-cort-theatre-vault-0000013716"
   - id: "playbill-329904-2011-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -792,11 +792,11 @@ Awards: 1 win, 6 nominations.
 | --- | --- | --- | --- |
 | 2011 | Actress (Play) | Nina Arianda | nominated |
 | 2011 | Costume Design (Play) | Catherine Zuber | nominated |
-| 2011 | Outstanding Actress in a Play | Nina Arianda | nominated |
-| 2011 | Outstanding Revival of a Play | Born Yesterday | nominated |
-| 2011 | Distinguished Revival of a Play | Born Yesterday | nominated |
-| 2011 | Outstanding Actress in a Play | Nina Arianda | won |
-| 2011 | Outstanding Revival of a Play | Born Yesterday | nominated |
+| 2011 | Drama Desk Award | Nina Arianda | nominated |
+| 2011 | Drama Desk Award | Born Yesterday | nominated |
+| 2011 | Drama League | Born Yesterday | nominated |
+| 2011 | Outer Critics Circle | Nina Arianda | won |
+| 2011 | Outer Critics Circle | Born Yesterday | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

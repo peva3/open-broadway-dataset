@@ -764,7 +764,7 @@ synopsis:
   url: "https://playbill.com/production/dianalongacre-theatre-2021-2022"
 awards:
   - id: "playbill-332211-2022-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -779,7 +779,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dianalongacre-theatre-2021-2022"
   - id: "playbill-332211-2022-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Lighting Design for a Musical"
     result: "nominated"
@@ -794,7 +794,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dianalongacre-theatre-2021-2022"
   - id: "playbill-332211-2022-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2022
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -1071,9 +1071,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2022 | Outstanding Actress in a Musical | Jeanna de Waal | nominated |
-| 2022 | Outstanding Lighting Design for a Musical | Natasha Katz | nominated |
-| 2022 | Outstanding Wig and Hair Design | Paul Huntley | nominated |
+| 2022 | Drama Desk Award | Jeanna de Waal | nominated |
+| 2022 | Drama Desk Award | Natasha Katz | nominated |
+| 2022 | Drama Desk Award | Paul Huntley | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

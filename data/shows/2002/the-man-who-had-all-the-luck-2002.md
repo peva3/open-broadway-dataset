@@ -412,7 +412,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-311695-2002-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -642,7 +642,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actor (Featured Role – Play) | Sam Robards | nominated |
-| 2002 | Outstanding Featured Actor in a Play | Sam Robards | nominated |
+| 2002 | Drama Desk Award | Sam Robards | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

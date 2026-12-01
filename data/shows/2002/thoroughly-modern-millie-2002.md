@@ -1985,7 +1985,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
   - id: "playbill-7521-2002-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Musical"
     result: "won"
@@ -2000,7 +2000,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -2015,7 +2015,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2030,7 +2030,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -2045,7 +2045,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -2060,7 +2060,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2075,7 +2075,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -2090,7 +2090,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -2105,7 +2105,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Orchestrations"
     result: "won"
@@ -2120,7 +2120,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Orchestrations"
     result: "won"
@@ -2135,7 +2135,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -2150,7 +2150,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -2165,7 +2165,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -2180,7 +2180,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2002
     category: "Outstanding Music"
     result: "nominated"
@@ -2195,7 +2195,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2002
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -2210,7 +2210,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -2225,7 +2225,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2240,7 +2240,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -2255,7 +2255,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2270,7 +2270,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -2285,7 +2285,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -2300,7 +2300,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Choreography"
     result: "nominated"
@@ -2315,7 +2315,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
   - id: "playbill-7521-2002-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2002
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -2715,29 +2715,29 @@ Awards: 13 wins, 21 nominations.
 | 2002 | Musical | Thoroughly Modern Millie | won |
 | 2002 | Orchestrations | Doug Besterman & Ralph Burns | won |
 | 2002 | Original Musical Score | Thoroughly Modern Millie | nominated |
-| 2002 | Outstanding Musical | Thoroughly Modern Millie | won |
-| 2002 | Outstanding Actress in a Musical | Sutton Foster | won |
-| 2002 | Outstanding Featured Actor in a Musical | Marc Kudisch | nominated |
-| 2002 | Outstanding Featured Actress in a Musical | Harriet Harris | won |
-| 2002 | Outstanding Director of a Musical | Michael Mayer | won |
-| 2002 | Outstanding Choreography | Rob Ashford | nominated |
-| 2002 | Outstanding Book of a Musical | Dick Scanlan | nominated |
-| 2002 | Outstanding Book of a Musical | Richard Morris | nominated |
-| 2002 | Outstanding Orchestrations | Ralph Burns | won |
-| 2002 | Outstanding Orchestrations | Doug Besterman | won |
-| 2002 | Outstanding Set Design for a Musical | David Gallo | nominated |
-| 2002 | Outstanding Costume Design | Martin Pakledinaz | nominated |
-| 2002 | Outstanding Lyrics | Dick Scanlan | nominated |
-| 2002 | Outstanding Music | Jeanine Tesori | nominated |
-| 2002 | Distinguished Production of a Musical | Thoroughly Modern Millie | nominated |
-| 2002 | Outstanding Costume Design | Martin Pakledinaz | nominated |
-| 2002 | Outstanding Director of a Musical | Michael Mayer | nominated |
-| 2002 | Outstanding New Broadway Musical | Thoroughly Modern Millie | nominated |
-| 2002 | Outstanding Featured Actor in a Musical | Marc Kudisch | nominated |
-| 2002 | Outstanding Featured Actress in a Musical | Angela Christian | nominated |
-| 2002 | Outstanding Lighting Design | Donald Holder | nominated |
-| 2002 | Outstanding Choreography | Rob Ashford | nominated |
-| 2002 | Outstanding Actress in a Musical | Sutton Foster | won |
+| 2002 | Drama Desk Award | Thoroughly Modern Millie | won |
+| 2002 | Drama Desk Award | Sutton Foster | won |
+| 2002 | Drama Desk Award | Marc Kudisch | nominated |
+| 2002 | Drama Desk Award | Harriet Harris | won |
+| 2002 | Drama Desk Award | Michael Mayer | won |
+| 2002 | Drama Desk Award | Rob Ashford | nominated |
+| 2002 | Drama Desk Award | Dick Scanlan | nominated |
+| 2002 | Drama Desk Award | Richard Morris | nominated |
+| 2002 | Drama Desk Award | Ralph Burns | won |
+| 2002 | Drama Desk Award | Doug Besterman | won |
+| 2002 | Drama Desk Award | David Gallo | nominated |
+| 2002 | Drama Desk Award | Martin Pakledinaz | nominated |
+| 2002 | Drama Desk Award | Dick Scanlan | nominated |
+| 2002 | Drama Desk Award | Jeanine Tesori | nominated |
+| 2002 | Drama League | Thoroughly Modern Millie | nominated |
+| 2002 | Outer Critics Circle | Martin Pakledinaz | nominated |
+| 2002 | Outer Critics Circle | Michael Mayer | nominated |
+| 2002 | Outer Critics Circle | Thoroughly Modern Millie | nominated |
+| 2002 | Outer Critics Circle | Marc Kudisch | nominated |
+| 2002 | Outer Critics Circle | Angela Christian | nominated |
+| 2002 | Outer Critics Circle | Donald Holder | nominated |
+| 2002 | Outer Critics Circle | Rob Ashford | nominated |
+| 2002 | Outer Critics Circle | Sutton Foster | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

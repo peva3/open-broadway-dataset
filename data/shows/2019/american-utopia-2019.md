@@ -348,7 +348,7 @@ synopsis:
   url: "https://playbill.com/production/david-byrnes-american-utopiahudson-theatre-2019-2020"
 awards:
   - id: "playbill-333100-2022-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -363,7 +363,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/david-byrnes-american-utopiahudson-theatre-2019-2020"
   - id: "playbill-333100-2022-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2022
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -554,8 +554,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2022 | Outstanding Choreography in a Broadway Show | Annie-B Parson | nominated |
-| 2022 | Outstanding Ensemble in a Broadway Show | David Byrne's American Utopia | nominated |
+| 2022 | Chita Rivera Awards | Annie-B Parson | nominated |
+| 2022 | Chita Rivera Awards | David Byrne's American Utopia | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

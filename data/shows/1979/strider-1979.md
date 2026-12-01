@@ -381,7 +381,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
   - id: "playbill-2847-1980-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -396,7 +396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/strider-helen-hayes-theatre-vault-0000004467"
   - id: "playbill-2847-1980-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -411,7 +411,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/strider-helen-hayes-theatre-vault-0000004467"
   - id: "playbill-2847-1980-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Sound Design"
     result: "won"
@@ -426,7 +426,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/strider-helen-hayes-theatre-vault-0000004467"
   - id: "playbill-2847-1980-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -441,7 +441,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/strider-helen-hayes-theatre-vault-0000004467"
   - id: "playbill-2847-1980-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -456,7 +456,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/strider-helen-hayes-theatre-vault-0000004467"
   - id: "playbill-2847-1980-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Music in a Play"
     result: "won"
@@ -471,7 +471,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/strider-helen-hayes-theatre-vault-0000004467"
   - id: "playbill-2847-1980-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1980
     category: "Outstanding Performance"
     result: "won"
@@ -688,13 +688,13 @@ Awards: 3 wins, 6 nominations.
 | --- | --- | --- | --- |
 | 1980 | Actor (Play) | Gerlad Hiken | nominated |
 | 1980 | Actress (Featured Role – Play) | Pamela Burrell | nominated |
-| 1980 | Outstanding Actor in a Play | Gerald Hiken | nominated |
-| 1980 | Outstanding Lyrics | Steve Brown | nominated |
-| 1980 | Outstanding Sound Design | Norman L. Berman | won |
-| 1980 | Outstanding Director of a Play | Lynne Gannaway | nominated |
-| 1980 | Outstanding Director of a Play | Robert Kalfin | nominated |
-| 1980 | Outstanding Music in a Play | Norman L. Berman | won |
-| 1980 | Outstanding Performance | Gerald Hiken | won |
+| 1980 | Drama Desk Award | Gerald Hiken | nominated |
+| 1980 | Drama Desk Award | Steve Brown | nominated |
+| 1980 | Drama Desk Award | Norman L. Berman | won |
+| 1980 | Drama Desk Award | Lynne Gannaway | nominated |
+| 1980 | Drama Desk Award | Robert Kalfin | nominated |
+| 1980 | Drama Desk Award | Norman L. Berman | won |
+| 1980 | Outer Critics Circle | Gerald Hiken | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

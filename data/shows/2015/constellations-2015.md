@@ -325,7 +325,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331038-2015-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -340,7 +340,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/constellations-samuel-j-friedman-theatre-vault-0000014069"
   - id: "playbill-331038-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -355,7 +355,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/constellations-samuel-j-friedman-theatre-vault-0000014069"
   - id: "playbill-331038-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -370,7 +370,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/constellations-samuel-j-friedman-theatre-vault-0000014069"
   - id: "playbill-331038-2015-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2015
     category: "Theatre World Award"
     result: "won"
@@ -580,10 +580,10 @@ Awards: 1 win, 4 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Actress (Play) | Ruth Wilson | nominated |
-| 2015 | Distinguished Production of a Play | Constellations | nominated |
-| 2015 | Distinguished Performance | Ruth Wilson | nominated |
-| 2015 | Distinguished Performance | Jake Gyllenhaal | nominated |
-| 2015 | Theatre World Award | Ruth Wilson | won |
+| 2015 | Drama League | Constellations | nominated |
+| 2015 | Drama League | Ruth Wilson | nominated |
+| 2015 | Drama League | Jake Gyllenhaal | nominated |
+| 2015 | Theatre World Awards | Ruth Wilson | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

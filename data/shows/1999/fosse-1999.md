@@ -1649,7 +1649,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-4634-1999-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1664,7 +1664,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1679,7 +1679,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1694,7 +1694,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Drama League"
     year: 1999
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1709,7 +1709,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1999
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -1724,7 +1724,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1739,7 +1739,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1754,7 +1754,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1769,7 +1769,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1784,7 +1784,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1799,7 +1799,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-new-broadway-musical-01"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1814,7 +1814,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1829,7 +1829,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1844,7 +1844,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-director-of-a-musical-02"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1859,7 +1859,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
   - id: "playbill-4634-1999-outstanding-director-of-a-musical-03"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -2238,21 +2238,21 @@ Awards: 6 wins, 17 nominations.
 | 1999 | Lighting Designer | Andrew Bridge | won |
 | 1999 | Musical | Fosse. | won |
 | 1999 | Orchestrations | Ralph Burns and Douglas Besterman | won |
-| 1999 | Outstanding Director of a Musical | Richard Maltby, Jr. | nominated |
-| 1999 | Outstanding Director of a Musical | Ann Reinking | nominated |
-| 1999 | Outstanding Featured Actress in a Musical | Jane Lanier | nominated |
-| 1999 | Outstanding New Broadway Musical | Fosse | won |
-| 1999 | Distinguished Production of a Musical | Fosse | won |
-| 1999 | Outstanding Costume Design | Santo Loquasto | nominated |
-| 1999 | Outstanding Featured Actor in a Musical | Scott Wise | nominated |
-| 1999 | Outstanding Featured Actress in a Musical | Elizabeth Parkinson | nominated |
-| 1999 | Outstanding Lighting Design | Andrew Bridge | nominated |
-| 1999 | Outstanding Actress in a Musical | Valarie Pettiford | nominated |
-| 1999 | Outstanding New Broadway Musical | Fosse | won |
-| 1999 | Outstanding Choreography | Ann Reinking | nominated |
-| 1999 | Outstanding Choreography | Chet Walker | nominated |
-| 1999 | Outstanding Director of a Musical | Richard Maltby, Jr. | nominated |
-| 1999 | Outstanding Director of a Musical | Ann Reinking | nominated |
+| 1999 | Drama Desk Award | Richard Maltby, Jr. | nominated |
+| 1999 | Drama Desk Award | Ann Reinking | nominated |
+| 1999 | Drama Desk Award | Jane Lanier | nominated |
+| 1999 | Drama League | Fosse | won |
+| 1999 | Drama League | Fosse | won |
+| 1999 | Outer Critics Circle | Santo Loquasto | nominated |
+| 1999 | Outer Critics Circle | Scott Wise | nominated |
+| 1999 | Outer Critics Circle | Elizabeth Parkinson | nominated |
+| 1999 | Outer Critics Circle | Andrew Bridge | nominated |
+| 1999 | Outer Critics Circle | Valarie Pettiford | nominated |
+| 1999 | Outer Critics Circle | Fosse | won |
+| 1999 | Outer Critics Circle | Ann Reinking | nominated |
+| 1999 | Outer Critics Circle | Chet Walker | nominated |
+| 1999 | Outer Critics Circle | Richard Maltby, Jr. | nominated |
+| 1999 | Outer Critics Circle | Ann Reinking | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

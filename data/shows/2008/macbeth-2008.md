@@ -658,7 +658,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-311604-2008-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -673,7 +673,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/macbeth-lyceum-theatre-vault-0000007082"
   - id: "playbill-311604-2008-outstanding-projection-and-video-design-00"
-    award: "Outstanding Projection and Video Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Projection and Video Design"
     result: "nominated"
@@ -688,7 +688,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/macbeth-lyceum-theatre-vault-0000007082"
   - id: "playbill-311604-2008-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -933,9 +933,9 @@ Awards: 0 wins, 9 nominations.
 | 2008 | Revival (Play) | Macbeth | nominated |
 | 2008 | Scenic Design (Play) | Anthony Ward | nominated |
 | 2008 | Sound Design (Play) | Adam Cork | nominated |
-| 2008 | Outstanding Sound Design | Adam Cork | nominated |
-| 2008 | Outstanding Projection and Video Design | Lorna Heavey | nominated |
-| 2008 | Outstanding Actor in a Play | Patrick Stewart | nominated |
+| 2008 | Drama Desk Award | Adam Cork | nominated |
+| 2008 | Drama Desk Award | Lorna Heavey | nominated |
+| 2008 | Outer Critics Circle | Patrick Stewart | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

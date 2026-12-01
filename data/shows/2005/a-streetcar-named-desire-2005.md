@@ -540,7 +540,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-11444-2005-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -555,7 +555,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-streetcar-named-desire-studio-54-vault-0000004925"
   - id: "playbill-11444-2005-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -570,7 +570,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-streetcar-named-desire-studio-54-vault-0000004925"
   - id: "playbill-11444-2005-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Set Design"
     result: "nominated"
@@ -585,7 +585,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-streetcar-named-desire-studio-54-vault-0000004925"
   - id: "playbill-11444-2005-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -600,7 +600,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-streetcar-named-desire-studio-54-vault-0000004925"
   - id: "playbill-11444-2005-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -615,7 +615,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-streetcar-named-desire-studio-54-vault-0000004925"
   - id: "playbill-11444-2005-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -859,12 +859,12 @@ Awards: 1 win, 8 nominations.
 | 2005 | Actress (Featured Role – Play) | Amy Ryan | nominated |
 | 2005 | Costume Design (Play) | William Ivey Long | nominated |
 | 2005 | Lighting Design (Play) | Donald Holder | nominated |
-| 2005 | Outstanding Set Design for a Play | Robert Brill | nominated |
-| 2005 | Outstanding Revival of a Play | A Streetcar Named Desire | nominated |
-| 2005 | Outstanding Set Design | Robert Brill | nominated |
-| 2005 | Outstanding Featured Actress in a Play | Amy Ryan | won |
-| 2005 | Outstanding Featured Actor in a Play | Chris Bauer | nominated |
-| 2005 | Outstanding Actress in a Play | Natasha Richardson | nominated |
+| 2005 | Drama Desk Award | Robert Brill | nominated |
+| 2005 | Outer Critics Circle | A Streetcar Named Desire | nominated |
+| 2005 | Outer Critics Circle | Robert Brill | nominated |
+| 2005 | Outer Critics Circle | Amy Ryan | won |
+| 2005 | Outer Critics Circle | Chris Bauer | nominated |
+| 2005 | Outer Critics Circle | Natasha Richardson | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

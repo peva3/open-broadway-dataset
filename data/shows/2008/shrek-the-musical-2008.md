@@ -1201,7 +1201,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-11552-2009-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1216,7 +1216,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Musical"
     result: "nominated"
@@ -1231,7 +1231,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1246,7 +1246,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1261,7 +1261,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1276,7 +1276,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1291,7 +1291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1306,7 +1306,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1321,7 +1321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Costume Design"
     result: "won"
@@ -1336,7 +1336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1351,7 +1351,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1366,7 +1366,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Music"
     result: "nominated"
@@ -1381,7 +1381,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -1396,7 +1396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1411,7 +1411,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Costume Design"
     result: "won"
@@ -1426,7 +1426,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1441,7 +1441,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1456,7 +1456,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1471,7 +1471,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1486,7 +1486,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding New Score"
     result: "nominated"
@@ -1501,7 +1501,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Set Design"
     result: "won"
@@ -1516,7 +1516,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-actor-in-a-musical-02"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -1531,7 +1531,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1546,7 +1546,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
   - id: "playbill-11552-2009-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1907,30 +1907,30 @@ Awards: 7 wins, 24 nominations.
 | 2009 | Musical | Shrek The Musical | nominated |
 | 2009 | Orchestrations | Danny Troob and John Clancy | nominated |
 | 2009 | Original Musical Score | Shrek The Musical | nominated |
-| 2009 | Outstanding Book of a Musical | David Lindsay-Abaire | nominated |
-| 2009 | Outstanding Musical | Shrek the Musical | nominated |
-| 2009 | Outstanding Actor in a Musical | Brian d'Arcy James | won |
-| 2009 | Outstanding Actress in a Musical | Sutton Foster | nominated |
-| 2009 | Outstanding Featured Actor in a Musical | Christopher Sieber | nominated |
-| 2009 | Outstanding Orchestrations | Danny Troob | nominated |
-| 2009 | Outstanding Orchestrations | John Clancy | nominated |
-| 2009 | Outstanding Actor in a Musical | Daniel Breaker | nominated |
-| 2009 | Outstanding Costume Design | Tim Hatley | won |
-| 2009 | Outstanding Director of a Musical | Jason Moore | nominated |
-| 2009 | Outstanding Lyrics | David Lindsay-Abaire | nominated |
-| 2009 | Outstanding Music | Jeanine Tesori | nominated |
-| 2009 | Outstanding Set Design for a Musical | Tim Hatley | won |
-| 2009 | Distinguished Production of a Musical | Shrek the Musical | nominated |
-| 2009 | Outstanding Costume Design | Tim Hatley | won |
-| 2009 | Outstanding Director of a Musical | Jason Moore | nominated |
-| 2009 | Outstanding Featured Actor in a Musical | Christopher Sieber | nominated |
-| 2009 | Outstanding Featured Actor in a Musical | Daniel Breaker | nominated |
-| 2009 | Outstanding New Broadway Musical | Shrek the Musical | nominated |
-| 2009 | Outstanding New Score | Shrek the Musical | nominated |
-| 2009 | Outstanding Set Design | Tim Hatley | won |
-| 2009 | Outstanding Actor in a Musical | Brian d'Arcy James | won |
-| 2009 | Outstanding Actress in a Musical | Sutton Foster | won |
-| 2009 | Outstanding Choreography | Josh Prince | nominated |
+| 2009 | Drama Desk Award | David Lindsay-Abaire | nominated |
+| 2009 | Drama Desk Award | Shrek the Musical | nominated |
+| 2009 | Drama Desk Award | Brian d'Arcy James | won |
+| 2009 | Drama Desk Award | Sutton Foster | nominated |
+| 2009 | Drama Desk Award | Christopher Sieber | nominated |
+| 2009 | Drama Desk Award | Danny Troob | nominated |
+| 2009 | Drama Desk Award | John Clancy | nominated |
+| 2009 | Drama Desk Award | Daniel Breaker | nominated |
+| 2009 | Drama Desk Award | Tim Hatley | won |
+| 2009 | Drama Desk Award | Jason Moore | nominated |
+| 2009 | Drama Desk Award | David Lindsay-Abaire | nominated |
+| 2009 | Drama Desk Award | Jeanine Tesori | nominated |
+| 2009 | Drama Desk Award | Tim Hatley | won |
+| 2009 | Drama League | Shrek the Musical | nominated |
+| 2009 | Outer Critics Circle | Tim Hatley | won |
+| 2009 | Outer Critics Circle | Jason Moore | nominated |
+| 2009 | Outer Critics Circle | Christopher Sieber | nominated |
+| 2009 | Outer Critics Circle | Daniel Breaker | nominated |
+| 2009 | Outer Critics Circle | Shrek the Musical | nominated |
+| 2009 | Outer Critics Circle | Shrek the Musical | nominated |
+| 2009 | Outer Critics Circle | Tim Hatley | won |
+| 2009 | Outer Critics Circle | Brian d'Arcy James | won |
+| 2009 | Outer Critics Circle | Sutton Foster | won |
+| 2009 | Outer Critics Circle | Josh Prince | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

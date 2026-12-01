@@ -433,7 +433,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331120-2015-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -448,7 +448,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skylight-john-golden-theatre-vault-0000014082"
   - id: "playbill-331120-2015-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -463,7 +463,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skylight-john-golden-theatre-vault-0000014082"
   - id: "playbill-331120-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -478,7 +478,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skylight-john-golden-theatre-vault-0000014082"
   - id: "playbill-331120-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -493,7 +493,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/skylight-john-golden-theatre-vault-0000014082"
   - id: "playbill-331120-2015-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -692,11 +692,11 @@ Awards: 1 win, 11 nominations.
 | 2015 | Lighting Design (Play) | Natasha Katz | nominated |
 | 2015 | Revival (Play) | Skylight | won |
 | 2015 | Scenic Design (Play) | Bob Crowley | nominated |
-| 2015 | Outstanding Actress in a Play | Carey Mulligan | nominated |
-| 2015 | Distinguished Revival of a Play | Skylight | nominated |
-| 2015 | Distinguished Performance | Bill Nighy | nominated |
-| 2015 | Distinguished Performance | Carey Mulligan | nominated |
-| 2015 | Outstanding Revival of a Play | Skylight | nominated |
+| 2015 | Drama Desk Award | Carey Mulligan | nominated |
+| 2015 | Drama League | Skylight | nominated |
+| 2015 | Drama League | Bill Nighy | nominated |
+| 2015 | Drama League | Carey Mulligan | nominated |
+| 2015 | Outer Critics Circle | Skylight | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

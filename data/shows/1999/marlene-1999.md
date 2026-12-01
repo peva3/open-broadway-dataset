@@ -325,7 +325,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-5898-1999-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -536,7 +536,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1999 | Actress (Musical) | Sian Phillips | nominated |
 | 1999 | Book (Musical) | Pam Gems | nominated |
-| 1999 | Outstanding Actress in a Musical | Siån Phillips | nominated |
+| 1999 | Drama Desk Award | Siån Phillips | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

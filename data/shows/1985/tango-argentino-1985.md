@@ -478,7 +478,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
   - id: "playbill-7475-1986-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1986
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -493,7 +493,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/tango-argentino-mark-hellinger-theatre-vault-0000005777"
   - id: "playbill-7475-1986-unique-theatrical-experience-01"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1986
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -706,8 +706,8 @@ Awards: 0 wins, 5 nominations.
 | 1986 | Choreographer | Tango Argentino | nominated |
 | 1986 | Director (Musical) | Claudio Segovia and Hector Orezzoli | nominated |
 | 1986 | Musical | Tango Argentino | nominated |
-| 1986 | Unique Theatrical Experience | Mel Howard | nominated |
-| 1986 | Unique Theatrical Experience | Donald K. Donald | nominated |
+| 1986 | Drama Desk Award | Mel Howard | nominated |
+| 1986 | Drama Desk Award | Donald K. Donald | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

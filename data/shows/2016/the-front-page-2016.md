@@ -646,7 +646,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
   - id: "playbill-331522-2017-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -661,7 +661,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/15001"
   - id: "playbill-331522-2017-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -676,7 +676,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/15001"
   - id: "playbill-331522-2017-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Set Design for a Play"
     result: "nominated"
@@ -691,7 +691,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/15001"
   - id: "playbill-331522-2017-outstanding-costume-design-of-a-play-00"
-    award: "Outstanding Costume Design of a Play"
+    award: "Drama Desk Award"
     year: 2017
     category: "Outstanding Costume Design of a Play"
     result: "nominated"
@@ -706,7 +706,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/15001"
   - id: "playbill-331522-2017-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -721,7 +721,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/15001"
   - id: "playbill-331522-2017-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -736,7 +736,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/15001"
   - id: "playbill-331522-2017-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Set Design"
     result: "nominated"
@@ -751,7 +751,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/15001"
   - id: "playbill-331522-2017-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2017
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -990,14 +990,14 @@ Awards: 0 wins, 10 nominations.
 | --- | --- | --- | --- |
 | 2017 | Actor (Featured Role – Play) | Nathan Lane | nominated |
 | 2017 | Scenic Design (Play) | Douglas W. Schmidt | nominated |
-| 2017 | Outstanding Revival of a Play | Scott Rudin | nominated |
-| 2017 | Outstanding Featured Actor in a Play | Nathan Lane | nominated |
-| 2017 | Outstanding Set Design for a Play | Douglas W. Schmidt | nominated |
-| 2017 | Outstanding Costume Design of a Play | Ann Roth | nominated |
-| 2017 | Outstanding Revival of a Play | The Front Page | nominated |
-| 2017 | Outstanding Director of a Play | Jack O'Brien | nominated |
-| 2017 | Outstanding Set Design | Douglas W. Schmidt | nominated |
-| 2017 | Outstanding Featured Actor in a Play | Nathan Lane | nominated |
+| 2017 | Drama Desk Award | Scott Rudin | nominated |
+| 2017 | Drama Desk Award | Nathan Lane | nominated |
+| 2017 | Drama Desk Award | Douglas W. Schmidt | nominated |
+| 2017 | Drama Desk Award | Ann Roth | nominated |
+| 2017 | Outer Critics Circle | The Front Page | nominated |
+| 2017 | Outer Critics Circle | Jack O'Brien | nominated |
+| 2017 | Outer Critics Circle | Douglas W. Schmidt | nominated |
+| 2017 | Outer Critics Circle | Nathan Lane | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

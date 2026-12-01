@@ -664,7 +664,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331176-2015-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Set Design"
     result: "nominated"
@@ -679,7 +679,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -694,7 +694,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Music"
     result: "nominated"
@@ -709,7 +709,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -724,7 +724,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -739,7 +739,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Musical"
     result: "nominated"
@@ -754,7 +754,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -769,7 +769,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -784,7 +784,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -799,7 +799,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "won"
@@ -814,7 +814,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -829,7 +829,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -844,7 +844,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -859,7 +859,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -874,7 +874,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
   - id: "playbill-331176-2015-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding New Score"
     result: "nominated"
@@ -1150,21 +1150,21 @@ Awards: 1 win, 19 nominations.
 | 2015 | Lighting Design (Musical) | Japhy Weideman | nominated |
 | 2015 | Musical | The Visit | nominated |
 | 2015 | Original Musical Score | The Visit | nominated |
-| 2015 | Outstanding Set Design | Scott Pask | nominated |
-| 2015 | Outstanding Director of a Musical | John Doyle | nominated |
-| 2015 | Outstanding Music | John Kander | nominated |
-| 2015 | Outstanding Lyrics | Fred Ebb | nominated |
-| 2015 | Outstanding Book of a Musical | Terrence McNally | nominated |
-| 2015 | Outstanding Musical | The Visit | nominated |
-| 2015 | Outstanding Actress in a Musical | Chita Rivera | nominated |
-| 2015 | Distinguished Production of a Musical | The Visit | nominated |
-| 2015 | Distinguished Performance | Roger Rees | nominated |
-| 2015 | Distinguished Performance | Chita Rivera | won |
-| 2015 | Outstanding New Broadway Musical | The Visit | nominated |
-| 2015 | Outstanding Lighting Design | Japhy Weideman | nominated |
-| 2015 | Outstanding Actress in a Musical | Chita Rivera | nominated |
-| 2015 | Outstanding Book of a Musical | The Visit | nominated |
-| 2015 | Outstanding New Score | The Visit | nominated |
+| 2015 | Drama Desk Award | Scott Pask | nominated |
+| 2015 | Drama Desk Award | John Doyle | nominated |
+| 2015 | Drama Desk Award | John Kander | nominated |
+| 2015 | Drama Desk Award | Fred Ebb | nominated |
+| 2015 | Drama Desk Award | Terrence McNally | nominated |
+| 2015 | Drama Desk Award | The Visit | nominated |
+| 2015 | Drama Desk Award | Chita Rivera | nominated |
+| 2015 | Drama League | The Visit | nominated |
+| 2015 | Drama League | Roger Rees | nominated |
+| 2015 | Drama League | Chita Rivera | won |
+| 2015 | Outer Critics Circle | The Visit | nominated |
+| 2015 | Outer Critics Circle | Japhy Weideman | nominated |
+| 2015 | Outer Critics Circle | Chita Rivera | nominated |
+| 2015 | Outer Critics Circle | The Visit | nominated |
+| 2015 | Outer Critics Circle | The Visit | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

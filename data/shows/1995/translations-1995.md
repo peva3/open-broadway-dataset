@@ -312,7 +312,7 @@ synopsis:
   url: "https://playbill.com/production/translations-plymouth-theatre-vault-0000009554"
 awards:
   - id: "playbill-311740-1995-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1995
     category: "Theatre World Award"
     result: "won"
@@ -522,7 +522,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1995 | Theatre World Award | Rufus Sewell | won |
+| 1995 | Theatre World Awards | Rufus Sewell | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

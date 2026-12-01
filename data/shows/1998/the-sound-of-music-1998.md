@@ -1229,7 +1229,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-7269-1998-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1244,7 +1244,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/the-sound-of-music-martin-beck-theatre-vault-0000008210"
   - id: "playbill-7269-1998-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -1259,7 +1259,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/the-sound-of-music-martin-beck-theatre-vault-0000008210"
   - id: "playbill-7269-1998-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1274,7 +1274,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/the-sound-of-music-martin-beck-theatre-vault-0000008210"
   - id: "playbill-7269-1998-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1289,7 +1289,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/the-sound-of-music-martin-beck-theatre-vault-0000008210"
   - id: "playbill-7269-1998-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1304,7 +1304,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/the-sound-of-music-martin-beck-theatre-vault-0000008210"
   - id: "playbill-7269-1998-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Set Design"
     result: "nominated"
@@ -1669,12 +1669,12 @@ Awards: 0 wins, 7 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Revival (Musical) | The Sound of Music | nominated |
-| 1998 | Outstanding Orchestrations | Bruce Coughlin | nominated |
-| 1998 | Distinguished Production of a Revival | The Sound of Music | nominated |
-| 1998 | Outstanding Actress in a Musical | Rebecca Luker | nominated |
-| 1998 | Outstanding Revival of a Musical | The Sound of Music | nominated |
-| 1998 | Outstanding Featured Actress in a Musical | Jan Maxwell | nominated |
-| 1998 | Outstanding Set Design | Heidi Ettinger | nominated |
+| 1998 | Drama Desk Award | Bruce Coughlin | nominated |
+| 1998 | Drama League | The Sound of Music | nominated |
+| 1998 | Outer Critics Circle | Rebecca Luker | nominated |
+| 1998 | Outer Critics Circle | The Sound of Music | nominated |
+| 1998 | Outer Critics Circle | Jan Maxwell | nominated |
+| 1998 | Outer Critics Circle | Heidi Ettinger | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

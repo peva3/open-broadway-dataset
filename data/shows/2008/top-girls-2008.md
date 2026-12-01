@@ -408,7 +408,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11390-2008-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -647,7 +647,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actress (Featured Role – Play) | Martha Plimpton | nominated |
-| 2008 | Outstanding Featured Actress in a Play | Marisa Tomei | nominated |
+| 2008 | Drama Desk Award | Marisa Tomei | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

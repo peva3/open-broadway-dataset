@@ -446,7 +446,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
   - id: "playbill-323030-1961-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1961
     category: "Best American Play"
     result: "won"
@@ -461,7 +461,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/all-the-way-home-belasco-theatre-vault-0000010812"
   - id: "playbill-323030-1961-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1961
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -673,8 +673,8 @@ Awards: 3 wins, 4 nominations.
 | 1961 | Director (Play) | Arthur Penn | nominated |
 | 1961 | Play | All the Way Home | nominated |
 | 1961 | Scenic Design (Play) | David Hays | nominated |
-| 1961 | Best American Play | Tad Mosel | won |
-| 1961 | Pulitzer Prize for Drama | Tad Mosel | won |
+| 1961 | New York Drama Critics' Circle | Tad Mosel | won |
+| 1961 | Pulitzer Prize | Tad Mosel | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -450,7 +450,7 @@ synopsis:
   url: "https://playbill.com/production/peter-pan-goes-wrong-broadway-ethel-barrymore-theatre-2023"
 awards:
   - id: "playbill-pb-peterpangoeswrong-2023-03-19-2023-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 2023
     category: "Unique Theatrical Experience"
     result: "won"
@@ -465,7 +465,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/peter-pan-goes-wrong-broadway-ethel-barrymore-theatre-2023"
   - id: "playbill-pb-peterpangoeswrong-2023-03-19-2023-outstanding-costume-design-of-a-play-00"
-    award: "Outstanding Costume Design of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Costume Design of a Play"
     result: "nominated"
@@ -480,7 +480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/peter-pan-goes-wrong-broadway-ethel-barrymore-theatre-2023"
   - id: "playbill-pb-peterpangoeswrong-2023-03-19-2023-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -495,7 +495,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/peter-pan-goes-wrong-broadway-ethel-barrymore-theatre-2023"
   - id: "playbill-pb-peterpangoeswrong-2023-03-19-2023-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -510,7 +510,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/peter-pan-goes-wrong-broadway-ethel-barrymore-theatre-2023"
   - id: "playbill-pb-peterpangoeswrong-2023-03-19-2023-outstanding-production-of-a-play-01"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -525,7 +525,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/peter-pan-goes-wrong-broadway-ethel-barrymore-theatre-2023"
   - id: "playbill-pb-peterpangoeswrong-2023-03-19-2023-outstanding-production-of-a-play-02"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -540,7 +540,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/peter-pan-goes-wrong-broadway-ethel-barrymore-theatre-2023"
   - id: "playbill-pb-peterpangoeswrong-2023-03-19-2023-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -555,7 +555,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/peter-pan-goes-wrong-broadway-ethel-barrymore-theatre-2023"
   - id: "playbill-pb-peterpangoeswrong-2023-03-19-2023-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -570,7 +570,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/peter-pan-goes-wrong-broadway-ethel-barrymore-theatre-2023"
   - id: "playbill-pb-peterpangoeswrong-2023-03-19-2023-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -772,15 +772,15 @@ Awards: 1 win, 8 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2023 | Unique Theatrical Experience | Peter Pan Goes Wrong | won |
-| 2023 | Outstanding Costume Design of a Play | Roberto Surace | nominated |
-| 2023 | Outstanding Direction of a Play | Adam Meggido | nominated |
-| 2023 | Outstanding Production of a Play | Henry Lewis | nominated |
-| 2023 | Outstanding Production of a Play | Jonathan Sayer | nominated |
-| 2023 | Outstanding Production of a Play | Henry Shields | nominated |
-| 2023 | Outstanding New Broadway Play | Peter Pan Goes Wrong | nominated |
-| 2023 | Outstanding Scenic Design | Simon Scullion | nominated |
-| 2023 | Outstanding Director of a Play | Adam Meggido | nominated |
+| 2023 | Drama Desk Award | Peter Pan Goes Wrong | won |
+| 2023 | Drama Desk Award | Roberto Surace | nominated |
+| 2023 | Drama Desk Award | Adam Meggido | nominated |
+| 2023 | Drama League | Henry Lewis | nominated |
+| 2023 | Drama League | Jonathan Sayer | nominated |
+| 2023 | Drama League | Henry Shields | nominated |
+| 2023 | Outer Critics Circle | Peter Pan Goes Wrong | nominated |
+| 2023 | Outer Critics Circle | Simon Scullion | nominated |
+| 2023 | Outer Critics Circle | Adam Meggido | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

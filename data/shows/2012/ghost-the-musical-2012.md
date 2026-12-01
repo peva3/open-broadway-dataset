@@ -755,7 +755,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-330044-2012-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Set Design"
     result: "won"
@@ -770,7 +770,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ghost-the-musical-lunt-fontanne-theatre-vault-0000013800"
   - id: "playbill-330044-2012-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Set Design"
     result: "won"
@@ -785,7 +785,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ghost-the-musical-lunt-fontanne-theatre-vault-0000013800"
   - id: "playbill-330044-2012-outstanding-set-design-02"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Set Design"
     result: "won"
@@ -800,7 +800,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ghost-the-musical-lunt-fontanne-theatre-vault-0000013800"
   - id: "playbill-330044-2012-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -815,7 +815,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ghost-the-musical-lunt-fontanne-theatre-vault-0000013800"
   - id: "playbill-330044-2012-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -830,7 +830,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ghost-the-musical-lunt-fontanne-theatre-vault-0000013800"
   - id: "playbill-330044-2012-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1131,12 +1131,12 @@ Awards: 4 wins, 5 nominations.
 | 2012 | Actress (Featured Role – Musical) | Da'Vine Joy Randolph | nominated |
 | 2012 | Lighting Design (Musical) | Hugh Vanstone | nominated |
 | 2012 | Scenic Design (Musical) | Rob Howell and Jon Driscoll | nominated |
-| 2012 | Outstanding Set Design | Jon Driscoll | won |
-| 2012 | Outstanding Set Design | Rob Howell | won |
-| 2012 | Outstanding Set Design | Paul Kieve | won |
-| 2012 | Distinguished Production of a Musical | Ghost The Musical | nominated |
-| 2012 | Outstanding Featured Actress in a Musical | Da'Vine Joy Randolph | nominated |
-| 2012 | Outstanding Lighting Design | Hugh Vanstone | won |
+| 2012 | Drama Desk Award | Jon Driscoll | won |
+| 2012 | Drama Desk Award | Rob Howell | won |
+| 2012 | Drama Desk Award | Paul Kieve | won |
+| 2012 | Drama League | Ghost The Musical | nominated |
+| 2012 | Outer Critics Circle | Da'Vine Joy Randolph | nominated |
+| 2012 | Outer Critics Circle | Hugh Vanstone | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

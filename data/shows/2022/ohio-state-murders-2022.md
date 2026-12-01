@@ -351,7 +351,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -366,7 +366,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
   - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-lighting-design-of-a-play-00"
-    award: "Outstanding Lighting Design of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lighting Design of a Play"
     result: "nominated"
@@ -381,7 +381,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
   - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-scenic-design-of-a-play-00"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Scenic Design of a Play"
     result: "nominated"
@@ -396,7 +396,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
   - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-lead-performance-in-a-play-00"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Lead Performance in a Play"
     result: "nominated"
@@ -411,7 +411,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
   - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -426,7 +426,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
   - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -441,7 +441,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
   - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-revival-of-a-play-02"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -456,7 +456,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
   - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -644,14 +644,14 @@ Awards: 0 wins, 9 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Performance by an Actress in a Leading Role in a Play | Audra McDonald | nominated |
-| 2023 | Outstanding Sound Design of a Play | Justin Ellington | nominated |
-| 2023 | Outstanding Lighting Design of a Play | Allen Lee Hughes | nominated |
-| 2023 | Outstanding Scenic Design of a Play | Beowulf Boritt | nominated |
-| 2023 | Outstanding Lead Performance in a Play | Audra McDonald | nominated |
-| 2023 | Outstanding Revival of a Play | Ohio State Murders | nominated |
-| 2023 | Outstanding Revival of a Play | Ohio State Murders | nominated |
-| 2023 | Outstanding Revival of a Play | Ohio State Murders | nominated |
-| 2023 | Outstanding Lead Performer in a Broadway Play | Audra McDonald | nominated |
+| 2023 | Drama Desk Award | Justin Ellington | nominated |
+| 2023 | Drama Desk Award | Allen Lee Hughes | nominated |
+| 2023 | Drama Desk Award | Beowulf Boritt | nominated |
+| 2023 | Drama Desk Award | Audra McDonald | nominated |
+| 2023 | Drama Desk Award | Ohio State Murders | nominated |
+| 2023 | Drama League | Ohio State Murders | nominated |
+| 2023 | Outer Critics Circle | Ohio State Murders | nominated |
+| 2023 | Outer Critics Circle | Audra McDonald | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

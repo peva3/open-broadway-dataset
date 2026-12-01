@@ -755,7 +755,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
   - id: "playbill-5496-1959-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1959
     category: "Best Musical"
     result: "won"
@@ -770,7 +770,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/la-plume-de-ma-tante-royale-theatre-vault-0000010239"
   - id: "playbill-5496-1959-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1959
     category: "Best Musical"
     result: "won"
@@ -785,7 +785,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/la-plume-de-ma-tante-royale-theatre-vault-0000010239"
   - id: "playbill-5496-1959-best-musical-02"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1959
     category: "Best Musical"
     result: "won"
@@ -800,7 +800,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/la-plume-de-ma-tante-royale-theatre-vault-0000010239"
   - id: "playbill-5496-1959-best-musical-03"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1959
     category: "Best Musical"
     result: "won"
@@ -1070,10 +1070,10 @@ Awards: 4 wins, 3 nominations.
 | 1959 | Conductor and Musical Director | Gershon Kingsley | nominated |
 | 1959 | Director [Play or Musical] | Robert Dhery | nominated |
 | 1959 | Musical | La Plume de Ma Tante | nominated |
-| 1959 | Best Musical | Robert Dhéry | won |
-| 1959 | Best Musical | Gerard Calvi | won |
-| 1959 | Best Musical | Francis Blanche | won |
-| 1959 | Best Musical | Ross Parker | won |
+| 1959 | New York Drama Critics' Circle | Robert Dhéry | won |
+| 1959 | New York Drama Critics' Circle | Gerard Calvi | won |
+| 1959 | New York Drama Critics' Circle | Francis Blanche | won |
+| 1959 | New York Drama Critics' Circle | Ross Parker | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

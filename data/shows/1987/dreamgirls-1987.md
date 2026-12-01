@@ -743,7 +743,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-4325-1988-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -758,7 +758,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-ambassador-theatre-vault-0000000983"
   - id: "playbill-4325-1988-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Revival"
     result: "nominated"
@@ -1037,8 +1037,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Revival | Dreamgirls | nominated |
-| 1988 | Outstanding Featured Actor in a Musical | Herbert Lee Rawlings, Jr. | nominated |
-| 1988 | Outstanding Revival | Dreamgirls | nominated |
+| 1988 | Drama Desk Award | Herbert Lee Rawlings, Jr. | nominated |
+| 1988 | Drama Desk Award | Dreamgirls | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

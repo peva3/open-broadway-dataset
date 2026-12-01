@@ -562,7 +562,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-324102-1998-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Play"
     result: "won"
@@ -577,7 +577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
   - id: "playbill-324102-1998-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -592,7 +592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
   - id: "playbill-324102-1998-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1998
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -607,7 +607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
   - id: "playbill-324102-1998-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Drama League"
     year: 1998
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -622,7 +622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
   - id: "playbill-324102-1998-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 1998
     category: "Distinguished Production of a Play"
     result: "won"
@@ -637,7 +637,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
   - id: "playbill-324102-1998-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1998
     category: "Best Play"
     result: "nominated"
@@ -652,7 +652,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
   - id: "playbill-324102-1998-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -667,7 +667,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
   - id: "playbill-324102-1998-outstanding-new-broadway-play-01"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -682,7 +682,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
   - id: "playbill-324102-1998-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -697,7 +697,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
   - id: "playbill-324102-1998-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -712,7 +712,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
   - id: "playbill-324102-1998-outstanding-actress-in-a-play-02"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -727,7 +727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
   - id: "playbill-324102-1998-theatre-world-special-award-00"
-    award: "Theatre World Special Award"
+    award: "Theatre World Awards"
     year: 1998
     category: "Theatre World Special Award"
     result: "won"
@@ -938,18 +938,18 @@ Awards: 9 wins, 9 nominations.
 | 1998 | Actress (Featured Role – Play) | Anna Manahan | won |
 | 1998 | Director (Play) | Garry Hynes | won |
 | 1998 | Play | The Beauty Queen of Leenane | nominated |
-| 1998 | Outstanding Play | Martin McDonagh | won |
-| 1998 | Outstanding Director of a Play | Garry Hynes | nominated |
-| 1998 | Outstanding Actress in a Play | Marie Mullen | nominated |
-| 1998 | Outstanding New Broadway Play | The Beauty Queen of Leenane | won |
-| 1998 | Distinguished Production of a Play | The Beauty Queen of Leenane | won |
-| 1998 | Best Play | Martin McDonagh | nominated |
-| 1998 | Outstanding Director of a Play | Garry Hynes | nominated |
-| 1998 | Outstanding New Broadway Play | The Beauty Queen of Leenane | won |
-| 1998 | Outstanding Featured Actor in a Play | Tom Murphy | nominated |
-| 1998 | Outstanding Actress in a Play | Anna Manahan | nominated |
-| 1998 | Outstanding Actress in a Play | Marie Mullen | nominated |
-| 1998 | Theatre World Special Award | The Beauty Queen of Leenane | won |
+| 1998 | Drama Desk Award | Martin McDonagh | won |
+| 1998 | Drama Desk Award | Garry Hynes | nominated |
+| 1998 | Drama Desk Award | Marie Mullen | nominated |
+| 1998 | Drama League | The Beauty Queen of Leenane | won |
+| 1998 | Drama League | The Beauty Queen of Leenane | won |
+| 1998 | New York Drama Critics' Circle | Martin McDonagh | nominated |
+| 1998 | Outer Critics Circle | Garry Hynes | nominated |
+| 1998 | Outer Critics Circle | The Beauty Queen of Leenane | won |
+| 1998 | Outer Critics Circle | Tom Murphy | nominated |
+| 1998 | Outer Critics Circle | Anna Manahan | nominated |
+| 1998 | Outer Critics Circle | Marie Mullen | nominated |
+| 1998 | Theatre World Awards | The Beauty Queen of Leenane | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

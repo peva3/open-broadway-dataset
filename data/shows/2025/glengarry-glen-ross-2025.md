@@ -314,7 +314,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
   - id: "playbill-pb-glengarryglenross-2025-03-16-2025-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2025
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -329,7 +329,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-broadway-palace-theatre-2025"
   - id: "playbill-pb-glengarryglenross-2025-03-16-2025-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2025
     category: "Distinguished Performance"
     result: "nominated"
@@ -344,7 +344,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-broadway-palace-theatre-2025"
   - id: "playbill-pb-glengarryglenross-2025-03-16-2025-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -359,7 +359,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/glengarry-glen-ross-broadway-palace-theatre-2025"
   - id: "playbill-pb-glengarryglenross-2025-03-16-2025-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2025
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -539,10 +539,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Performance by an Actor in a Featured Role in a Play | Bob Odenkirk | nominated |
-| 2025 | Outstanding Revival of a Play | Glengarry Glen Ross | nominated |
-| 2025 | Distinguished Performance | Kieran Culkin | nominated |
-| 2025 | Outstanding Revival of a Play | Glengarry Glen Ross | nominated |
-| 2025 | Outstanding Featured Performer in a Broadway Play | Kieran Culkin | nominated |
+| 2025 | Drama League | Glengarry Glen Ross | nominated |
+| 2025 | Drama League | Kieran Culkin | nominated |
+| 2025 | Outer Critics Circle | Glengarry Glen Ross | nominated |
+| 2025 | Outer Critics Circle | Kieran Culkin | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

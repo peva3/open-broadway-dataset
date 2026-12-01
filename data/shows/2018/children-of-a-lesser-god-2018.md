@@ -427,7 +427,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-331134-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -442,7 +442,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018"
   - id: "playbill-331134-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-01"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Play"
     result: "nominated"
@@ -457,7 +457,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018"
   - id: "playbill-331134-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -472,7 +472,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018"
   - id: "playbill-331134-2018-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -487,7 +487,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018"
   - id: "playbill-331134-2018-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -502,7 +502,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018"
   - id: "playbill-331134-2018-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2018
     category: "Outstanding Debut Performance"
     result: "won"
@@ -718,12 +718,12 @@ Awards: 1 win, 8 nominations.
 | 2018 | Actress (Play) | Lauren Ridloff | nominated |
 | 2018 | Actress (Featured Role – Play) | Deborah Findlay | nominated |
 | 2018 | Play | The Children | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Hal Luftig | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Kenny Leon | nominated |
-| 2018 | Distinguished Performance | Joshua Jackson | nominated |
-| 2018 | Distinguished Performance | Lauren Ridloff | nominated |
-| 2018 | Outstanding Actress in a Play | Lauren Ridloff | nominated |
-| 2018 | Outstanding Debut Performance | Lauren Ridloff | won |
+| 2018 | Drama League | Hal Luftig | nominated |
+| 2018 | Drama League | Kenny Leon | nominated |
+| 2018 | Drama League | Joshua Jackson | nominated |
+| 2018 | Drama League | Lauren Ridloff | nominated |
+| 2018 | Outer Critics Circle | Lauren Ridloff | nominated |
+| 2018 | Theatre World Awards | Lauren Ridloff | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

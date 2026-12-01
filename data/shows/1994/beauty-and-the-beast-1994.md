@@ -5754,7 +5754,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-3409-1994-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Choreography"
     result: "nominated"
@@ -5769,7 +5769,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -5784,7 +5784,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-lyrics-01"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -5799,7 +5799,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Music"
     result: "nominated"
@@ -5814,7 +5814,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -5829,7 +5829,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-special-effects-00"
-    award: "Outstanding Special Effects"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Special Effects"
     result: "nominated"
@@ -5844,7 +5844,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-special-effects-01"
-    award: "Outstanding Special Effects"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Special Effects"
     result: "nominated"
@@ -5859,7 +5859,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-supporting-actor-in-a-musical-00"
-    award: "Outstanding Supporting Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Supporting Actor in a Musical"
     result: "nominated"
@@ -5874,7 +5874,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Musical"
     result: "nominated"
@@ -5889,7 +5889,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -5904,7 +5904,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -5919,7 +5919,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -5934,7 +5934,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -5949,7 +5949,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -5964,7 +5964,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
   - id: "playbill-3409-1994-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1994
     category: "Theatre World Award"
     result: "won"
@@ -6559,21 +6559,21 @@ Awards: 2 wins, 22 nominations.
 | 1994 | Lighting Designer | Natasha Katz | nominated |
 | 1994 | Musical | Beauty and the Beast | nominated |
 | 1994 | Original Musical Score | Beauty and the Beast | nominated |
-| 1994 | Outstanding Choreography | Matt West | nominated |
-| 1994 | Outstanding Lyrics | Howard Ashman | nominated |
-| 1994 | Outstanding Lyrics | Tim Rice | nominated |
-| 1994 | Outstanding Music | Alan Menken | nominated |
-| 1994 | Outstanding Sound Design | T. Richard Fitzgerald | nominated |
-| 1994 | Outstanding Special Effects | Jim Steinmeyer | nominated |
-| 1994 | Outstanding Special Effects | John Gaughan | nominated |
-| 1994 | Outstanding Supporting Actor in a Musical | Burke Moses | nominated |
-| 1994 | Outstanding Musical | Beauty and the Beast | nominated |
-| 1994 | Outstanding Orchestrations | Danny Troob | nominated |
-| 1994 | Outstanding Orchestrations | Beauty and the Beast | nominated |
-| 1994 | Outstanding Actor in a Musical | Terrence Mann | nominated |
-| 1994 | Outstanding Actress in a Musical | Susan Egan | nominated |
-| 1994 | Outstanding New Broadway Musical | Beauty and the Beast | nominated |
-| 1994 | Theatre World Award | Burke Moses | won |
+| 1994 | Drama Desk Award | Matt West | nominated |
+| 1994 | Drama Desk Award | Howard Ashman | nominated |
+| 1994 | Drama Desk Award | Tim Rice | nominated |
+| 1994 | Drama Desk Award | Alan Menken | nominated |
+| 1994 | Drama Desk Award | T. Richard Fitzgerald | nominated |
+| 1994 | Drama Desk Award | Jim Steinmeyer | nominated |
+| 1994 | Drama Desk Award | John Gaughan | nominated |
+| 1994 | Drama Desk Award | Burke Moses | nominated |
+| 1994 | Drama Desk Award | Beauty and the Beast | nominated |
+| 1994 | Drama Desk Award | Danny Troob | nominated |
+| 1994 | Drama Desk Award | Beauty and the Beast | nominated |
+| 1994 | Drama Desk Award | Terrence Mann | nominated |
+| 1994 | Drama Desk Award | Susan Egan | nominated |
+| 1994 | Outer Critics Circle | Beauty and the Beast | nominated |
+| 1994 | Theatre World Awards | Burke Moses | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -495,7 +495,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330819-2014-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -510,7 +510,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/of-mice-and-men-longacre-theatre-vault-0000014046"
   - id: "playbill-330819-2014-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -525,7 +525,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/of-mice-and-men-longacre-theatre-vault-0000014046"
   - id: "playbill-330819-2014-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -540,7 +540,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/of-mice-and-men-longacre-theatre-vault-0000014046"
   - id: "playbill-330819-2014-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2014
     category: "Theatre World Award"
     result: "won"
@@ -758,10 +758,10 @@ Awards: 1 win, 5 nominations.
 | --- | --- | --- | --- |
 | 2014 | Actor (Play) | Chris O'Dowd | nominated |
 | 2014 | Lighting Design (Play) | Japhy Weideman | nominated |
-| 2014 | Outstanding Actor in a Play | Chris O'Dowd | nominated |
-| 2014 | Outstanding Revival of a Play | Of Mice and Men | nominated |
-| 2014 | Distinguished Revival of a Play | Of Mice and Men | nominated |
-| 2014 | Theatre World Award | Chris O'Dowd | won |
+| 2014 | Drama Desk Award | Chris O'Dowd | nominated |
+| 2014 | Drama Desk Award | Of Mice and Men | nominated |
+| 2014 | Drama League | Of Mice and Men | nominated |
+| 2014 | Theatre World Awards | Chris O'Dowd | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -452,7 +452,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11359-2008-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -467,7 +467,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-seafarer-booth-theatre-vault-0000001656"
   - id: "playbill-11359-2008-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -482,7 +482,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-seafarer-booth-theatre-vault-0000001656"
   - id: "playbill-11359-2008-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -497,7 +497,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-seafarer-booth-theatre-vault-0000001656"
   - id: "playbill-11359-2008-outstanding-featured-actor-in-a-play-01"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -708,10 +708,10 @@ Awards: 2 wins, 6 nominations.
 | 2008 | Actor (Featured Role – Play) | Conleth Hill | nominated |
 | 2008 | Director (Play) | Conor McPherson | nominated |
 | 2008 | Play | The Seafarer | nominated |
-| 2008 | Outstanding Featured Actor in a Play | Conleth Hill | won |
-| 2008 | Distinguished Production of a Play | The Seafarer | nominated |
-| 2008 | Outstanding New Broadway Play | The Seafarer | nominated |
-| 2008 | Outstanding Featured Actor in a Play | Jim Norton | nominated |
+| 2008 | Drama Desk Award | Conleth Hill | won |
+| 2008 | Drama League | The Seafarer | nominated |
+| 2008 | Outer Critics Circle | The Seafarer | nominated |
+| 2008 | Outer Critics Circle | Jim Norton | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

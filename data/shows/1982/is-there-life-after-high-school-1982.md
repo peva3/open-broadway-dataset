@@ -290,7 +290,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-2889-1982-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1982
     category: "Theatre World Award"
     result: "won"
@@ -495,7 +495,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1982 | Theatre World Award | James Widdoes | won |
+| 1982 | Theatre World Awards | James Widdoes | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

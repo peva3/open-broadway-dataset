@@ -306,7 +306,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-330407-2013-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -321,7 +321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/orphansbroadway-gerald-schoenfeld-theatre-2013"
   - id: "playbill-330407-2013-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -336,7 +336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/productions/orphansbroadway-gerald-schoenfeld-theatre-2013"
   - id: "playbill-330407-2013-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2013
     category: "Theatre World Award"
     result: "won"
@@ -532,9 +532,9 @@ Awards: 2 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 2013 | Actor (Play) | Tom Sturridge | nominated |
 | 2013 | Revival (Play) | Orphans | nominated |
-| 2013 | Outstanding Revival of a Play | Orphans | nominated |
-| 2013 | Outstanding Featured Actor in a Play | Tom Sturridge | won |
-| 2013 | Theatre World Award | Tom Sturridge | won |
+| 2013 | Outer Critics Circle | Orphans | nominated |
+| 2013 | Outer Critics Circle | Tom Sturridge | won |
+| 2013 | Theatre World Awards | Tom Sturridge | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

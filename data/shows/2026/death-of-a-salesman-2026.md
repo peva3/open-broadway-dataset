@@ -611,7 +611,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -626,7 +626,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-lighting-design-of-a-play-00"
-    award: "Outstanding Lighting Design of a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lighting Design of a Play"
     result: "won"
@@ -641,7 +641,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-scenic-design-of-a-play-00"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Scenic Design of a Play"
     result: "won"
@@ -656,7 +656,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-lead-performance-in-a-play-00"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lead Performance in a Play"
     result: "nominated"
@@ -671,7 +671,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-lead-performance-in-a-play-01"
-    award: "Outstanding Lead Performance in a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lead Performance in a Play"
     result: "nominated"
@@ -686,7 +686,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -701,7 +701,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -716,7 +716,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -731,7 +731,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -746,7 +746,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-direction-of-a-play-01"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -761,7 +761,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-best-ensemble-performance-00"
-    award: "Best Ensemble Performance"
+    award: "New York Drama Critics' Circle"
     year: 2026
     category: "Best Ensemble Performance"
     result: "won"
@@ -776,7 +776,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -791,7 +791,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-featured-performer-in-a-broadway-play-00"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "won"
@@ -806,7 +806,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-featured-performer-in-a-broadway-play-01"
-    award: "Outstanding Featured Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Featured Performer in a Broadway Play"
     result: "nominated"
@@ -821,7 +821,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "won"
@@ -836,7 +836,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-direction-of-a-play-02"
-    award: "Outstanding Direction of a Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Direction of a Play"
     result: "won"
@@ -851,7 +851,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-revival-of-a-play-02"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -866,7 +866,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
   - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
-    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    award: "Theatre World Awards"
     year: 2026
     category: "Outstanding Broadway or Off-Broadway Debut Performance"
     result: "won"
@@ -1087,24 +1087,24 @@ Awards: 18 wins, 9 nominations.
 | 2026 | Best Lighting Design of a Play | Jack Knowles | won |
 | 2026 | Best Sound Design of a Play | Mikaal Sulaiman | won |
 | 2026 | Best Direction of a Play | Joe Mantello | won |
-| 2026 | Outstanding Direction of a Play | Joe Mantello | won |
-| 2026 | Outstanding Lighting Design of a Play | Jack Knowles | won |
-| 2026 | Outstanding Scenic Design of a Play | Chloe Lamford | won |
-| 2026 | Outstanding Lead Performance in a Play | Laurie Metcalf | nominated |
-| 2026 | Outstanding Lead Performance in a Play | Nathan Lane | nominated |
-| 2026 | Outstanding Revival of a Play | Death of a Salesman | won |
-| 2026 | Outstanding Revival of a Play | Death of a Salesman | won |
-| 2026 | Distinguished Performance | Laurie Metcalf | nominated |
-| 2026 | Distinguished Performance | Christopher Abbott | nominated |
-| 2026 | Outstanding Direction of a Play | Joe Mantello | won |
-| 2026 | Best Ensemble Performance | Death of a Salesman | won |
-| 2026 | Outstanding Lighting Design | Jack Knowles | nominated |
-| 2026 | Outstanding Featured Performer in a Broadway Play | Laurie Metcalf | won |
-| 2026 | Outstanding Featured Performer in a Broadway Play | Christopher Abbott | nominated |
-| 2026 | Outstanding Lead Performer in a Broadway Play | Nathan Lane | won |
-| 2026 | Outstanding Direction of a Play | Joe Mantello | won |
-| 2026 | Outstanding Revival of a Play | Death of a Salesman | won |
-| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Ben Ahlers | won |
+| 2026 | Drama Desk Award | Joe Mantello | won |
+| 2026 | Drama Desk Award | Jack Knowles | won |
+| 2026 | Drama Desk Award | Chloe Lamford | won |
+| 2026 | Drama Desk Award | Laurie Metcalf | nominated |
+| 2026 | Drama Desk Award | Nathan Lane | nominated |
+| 2026 | Drama Desk Award | Death of a Salesman | won |
+| 2026 | Drama League | Death of a Salesman | won |
+| 2026 | Drama League | Laurie Metcalf | nominated |
+| 2026 | Drama League | Christopher Abbott | nominated |
+| 2026 | Drama League | Joe Mantello | won |
+| 2026 | New York Drama Critics' Circle | Death of a Salesman | won |
+| 2026 | Outer Critics Circle | Jack Knowles | nominated |
+| 2026 | Outer Critics Circle | Laurie Metcalf | won |
+| 2026 | Outer Critics Circle | Christopher Abbott | nominated |
+| 2026 | Outer Critics Circle | Nathan Lane | won |
+| 2026 | Outer Critics Circle | Joe Mantello | won |
+| 2026 | Outer Critics Circle | Death of a Salesman | won |
+| 2026 | Theatre World Awards | Ben Ahlers | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

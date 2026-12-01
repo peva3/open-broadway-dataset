@@ -269,7 +269,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323405-1980-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -445,7 +445,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1980 | Outstanding Director of a Play | Alan Schneider | nominated |
+| 1980 | Drama Desk Award | Alan Schneider | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

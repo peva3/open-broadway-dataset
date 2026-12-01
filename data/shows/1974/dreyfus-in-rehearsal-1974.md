@@ -245,7 +245,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321769-1975-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Special Award"
     result: "won"
@@ -412,7 +412,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Special Award | Tovah Feldshuh | won |
+| 1975 | Outer Critics Circle | Tovah Feldshuh | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

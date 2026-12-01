@@ -486,7 +486,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-4006-1989-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1989
     category: "Special Award"
     result: "won"
@@ -729,7 +729,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1989 | Special Award | The Jewish Repertory Theatre | won |
+| 1989 | Outer Critics Circle | The Jewish Repertory Theatre | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

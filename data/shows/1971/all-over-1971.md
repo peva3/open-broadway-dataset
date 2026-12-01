@@ -253,7 +253,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
   - id: "playbill-321686-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -430,7 +430,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actress (Play) | Colleen Dewhurst | nominated |
-| 1971 | Outstanding Performance | Colleen Dewhurst | won |
+| 1971 | Drama Desk Award | Colleen Dewhurst | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

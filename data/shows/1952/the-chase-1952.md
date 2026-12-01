@@ -177,7 +177,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321162-1952-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1952
     category: "Special Award"
     result: "won"
@@ -192,7 +192,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-chase-playhouse-theatre-vault-0000009380"
   - id: "playbill-321162-1952-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1952
     category: "Theatre World Award"
     result: "won"
@@ -344,8 +344,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1952 | Special Award | Kim Stanley | won |
-| 1952 | Theatre World Award | Kim Stanley | won |
+| 1952 | Outer Critics Circle | Kim Stanley | won |
+| 1952 | Theatre World Awards | Kim Stanley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

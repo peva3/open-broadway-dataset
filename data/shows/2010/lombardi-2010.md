@@ -552,7 +552,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
   - id: "playbill-329640-2011-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Set Design"
     result: "nominated"
@@ -567,7 +567,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lombardi-circle-in-the-square-theatre-vault-0000003213"
   - id: "playbill-329640-2011-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Set Design"
     result: "nominated"
@@ -582,7 +582,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lombardi-circle-in-the-square-theatre-vault-0000003213"
   - id: "playbill-329640-2011-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2011
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -597,7 +597,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lombardi-circle-in-the-square-theatre-vault-0000003213"
   - id: "playbill-329640-2011-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2011
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -834,10 +834,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actress (Featured Role – Play) | Judith Light | nominated |
-| 2011 | Outstanding Set Design | David Korins | nominated |
-| 2011 | Outstanding Set Design | Zachary Borovay | nominated |
-| 2011 | Outstanding Featured Actress in a Play | Judith Light | nominated |
-| 2011 | Outstanding Actress in a Play | Judith Light | nominated |
+| 2011 | Drama Desk Award | David Korins | nominated |
+| 2011 | Drama Desk Award | Zachary Borovay | nominated |
+| 2011 | Drama Desk Award | Judith Light | nominated |
+| 2011 | Outer Critics Circle | Judith Light | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

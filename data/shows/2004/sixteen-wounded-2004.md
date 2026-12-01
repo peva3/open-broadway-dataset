@@ -336,7 +336,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-11483-2004-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -351,7 +351,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sixteen-wounded-walter-kerr-theatre-vault-0000010039"
   - id: "playbill-11483-2004-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -366,7 +366,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sixteen-wounded-walter-kerr-theatre-vault-0000010039"
   - id: "playbill-11483-2004-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -381,7 +381,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sixteen-wounded-walter-kerr-theatre-vault-0000010039"
   - id: "playbill-11483-2004-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -606,10 +606,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Featured Role – Play) | Omar Metwally | nominated |
-| 2004 | Outstanding Featured Actress in a Play | Jan Maxwell | nominated |
-| 2004 | Outstanding New Broadway Play | Sixteen Wounded | nominated |
-| 2004 | Outstanding Featured Actress in a Play | Jan Maxwell | nominated |
-| 2004 | Outstanding Featured Actor in a Play | Omar Metwally | nominated |
+| 2004 | Drama Desk Award | Jan Maxwell | nominated |
+| 2004 | Outer Critics Circle | Sixteen Wounded | nominated |
+| 2004 | Outer Critics Circle | Jan Maxwell | nominated |
+| 2004 | Outer Critics Circle | Omar Metwally | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

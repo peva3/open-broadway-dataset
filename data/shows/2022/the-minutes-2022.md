@@ -535,7 +535,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-331923-2022-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -550,7 +550,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-minutesstudio-54-2021-2022"
   - id: "playbill-331923-2022-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -565,7 +565,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-minutesstudio-54-2021-2022"
   - id: "playbill-331923-2022-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -580,7 +580,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-minutesstudio-54-2021-2022"
   - id: "playbill-331923-2022-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -595,7 +595,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-minutesstudio-54-2021-2022"
   - id: "playbill-331923-2022-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -610,7 +610,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-minutesstudio-54-2021-2022"
   - id: "playbill-331923-2022-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -625,7 +625,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-minutesstudio-54-2021-2022"
   - id: "playbill-331923-2022-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Outer Critics Circle"
     year: 2022
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -861,13 +861,13 @@ Awards: 0 wins, 8 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Play | The Minutes | nominated |
-| 2022 | Outstanding Production of a Play | The Minutes | nominated |
-| 2022 | Outstanding New Broadway Play | The Minutes | nominated |
-| 2022 | Outstanding Featured Actor in a Play | Austin Pendleton | nominated |
-| 2022 | Outstanding Director of a Play | Anna D. Shapiro | nominated |
-| 2022 | Outstanding Scenic Design | David Zinn | nominated |
-| 2022 | Outstanding Lighting Design | Brian MacDevitt | nominated |
-| 2022 | Outstanding Sound Design | André Pluess | nominated |
+| 2022 | Drama League | The Minutes | nominated |
+| 2022 | Outer Critics Circle | The Minutes | nominated |
+| 2022 | Outer Critics Circle | Austin Pendleton | nominated |
+| 2022 | Outer Critics Circle | Anna D. Shapiro | nominated |
+| 2022 | Outer Critics Circle | David Zinn | nominated |
+| 2022 | Outer Critics Circle | Brian MacDevitt | nominated |
+| 2022 | Outer Critics Circle | André Pluess | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

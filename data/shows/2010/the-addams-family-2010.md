@@ -1479,7 +1479,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-11338-2010-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Music"
     result: "nominated"
@@ -1494,7 +1494,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -1509,7 +1509,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1524,7 +1524,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1539,7 +1539,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1554,7 +1554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Set Design"
     result: "won"
@@ -1569,7 +1569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Set Design"
     result: "won"
@@ -1584,7 +1584,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-set-design-02"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Set Design"
     result: "won"
@@ -1599,7 +1599,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1614,7 +1614,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Musical"
     result: "nominated"
@@ -1629,7 +1629,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1644,7 +1644,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1659,7 +1659,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1674,7 +1674,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1689,7 +1689,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1704,7 +1704,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-set-design-03"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Set Design"
     result: "won"
@@ -1719,7 +1719,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
   - id: "playbill-11338-2010-outstanding-set-design-04"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Set Design"
     result: "won"
@@ -2088,23 +2088,23 @@ Awards: 5 wins, 14 nominations.
 | --- | --- | --- | --- |
 | 2010 | Actor (Featured Role – Musical) | Kevin Chamberlin | nominated |
 | 2010 | Original Musical Score | The Addams Family | nominated |
-| 2010 | Outstanding Music | Andrew Lippa | nominated |
-| 2010 | Outstanding Lyrics | Andrew Lippa | nominated |
-| 2010 | Outstanding Lighting Design | Natasha Katz | nominated |
-| 2010 | Outstanding Featured Actress in a Musical | Carolee Carmello | nominated |
-| 2010 | Outstanding Actor in a Musical | Nathan Lane | nominated |
-| 2010 | Outstanding Set Design | Phelim McDermott | won |
-| 2010 | Outstanding Set Design | Julian Crouch | won |
-| 2010 | Outstanding Set Design | Basil Twist | won |
-| 2010 | Outstanding Featured Actor in a Musical | Kevin Chamberlin | nominated |
-| 2010 | Outstanding Musical | The Addams Family | nominated |
-| 2010 | Distinguished Production of a Musical | The Addams Family | nominated |
-| 2010 | Outstanding Featured Actress in a Musical | Carolee Carmello | nominated |
-| 2010 | Outstanding Featured Actor in a Musical | Kevin Chamberlin | nominated |
-| 2010 | Outstanding Actress in a Musical | Bebe Neuwirth | nominated |
-| 2010 | Outstanding Actor in a Musical | Nathan Lane | nominated |
-| 2010 | Outstanding Set Design | Phelim McDermott | won |
-| 2010 | Outstanding Set Design | Julian Crouch | won |
+| 2010 | Drama Desk Award | Andrew Lippa | nominated |
+| 2010 | Drama Desk Award | Andrew Lippa | nominated |
+| 2010 | Drama Desk Award | Natasha Katz | nominated |
+| 2010 | Drama Desk Award | Carolee Carmello | nominated |
+| 2010 | Drama Desk Award | Nathan Lane | nominated |
+| 2010 | Drama Desk Award | Phelim McDermott | won |
+| 2010 | Drama Desk Award | Julian Crouch | won |
+| 2010 | Drama Desk Award | Basil Twist | won |
+| 2010 | Drama Desk Award | Kevin Chamberlin | nominated |
+| 2010 | Drama Desk Award | The Addams Family | nominated |
+| 2010 | Drama League | The Addams Family | nominated |
+| 2010 | Outer Critics Circle | Carolee Carmello | nominated |
+| 2010 | Outer Critics Circle | Kevin Chamberlin | nominated |
+| 2010 | Outer Critics Circle | Bebe Neuwirth | nominated |
+| 2010 | Outer Critics Circle | Nathan Lane | nominated |
+| 2010 | Outer Critics Circle | Phelim McDermott | won |
+| 2010 | Outer Critics Circle | Julian Crouch | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

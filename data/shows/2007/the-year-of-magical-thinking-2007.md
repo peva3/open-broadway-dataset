@@ -367,7 +367,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11406-2007-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 2007
     category: "Outstanding Solo Performance"
     result: "won"
@@ -382,7 +382,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-year-of-magical-thinking-booth-theatre-vault-0000001657"
   - id: "playbill-11406-2007-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2007
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -591,8 +591,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actress (Play) | Vanessa Redgrave | nominated |
-| 2007 | Outstanding Solo Performance | Vanessa Redgrave | won |
-| 2007 | Distinguished Production of a Play | The Year of Magical Thinking | nominated |
+| 2007 | Drama Desk Award | Vanessa Redgrave | won |
+| 2007 | Drama League | The Year of Magical Thinking | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

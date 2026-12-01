@@ -311,7 +311,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-323966-1991-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -326,7 +326,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-speed-of-darkness-belasco-theatre-vault-0000010774"
   - id: "playbill-323966-1991-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -341,7 +341,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-speed-of-darkness-belasco-theatre-vault-0000010774"
   - id: "playbill-323966-1991-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -545,9 +545,9 @@ Awards: 0 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 1991 | Actor (Featured Role – Play) | Stephen Lang | nominated |
 | 1991 | Actress (Featured Role – Play) | Kathryn Erbe | nominated |
-| 1991 | Outstanding New Broadway Play | The Speed of Darkness | nominated |
-| 1991 | Outstanding Actor in a Play | Stephen Lang | nominated |
-| 1991 | Outstanding Actor in a Play | Len Cariou | nominated |
+| 1991 | Outer Critics Circle | The Speed of Darkness | nominated |
+| 1991 | Outer Critics Circle | Stephen Lang | nominated |
+| 1991 | Outer Critics Circle | Len Cariou | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

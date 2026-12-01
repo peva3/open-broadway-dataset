@@ -492,7 +492,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
   - id: "playbill-pb-fatham-2023-03-26-2023-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -507,7 +507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fat-ham-broadway-american-airlines-theatre-2023"
   - id: "playbill-pb-fatham-2023-03-26-2023-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Play"
     result: "nominated"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fat-ham-broadway-american-airlines-theatre-2023"
   - id: "playbill-pb-fatham-2023-03-26-2023-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -537,7 +537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fat-ham-broadway-american-airlines-theatre-2023"
   - id: "playbill-pb-fatham-2023-03-26-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -552,7 +552,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/fat-ham-broadway-american-airlines-theatre-2023"
   - id: "playbill-pb-fatham-2023-03-26-2023-outstanding-ensemble-in-an-off-broadway-show-00"
-    award: "Outstanding Ensemble in an Off-Broadway Show"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding Ensemble in an Off-Broadway Show"
     result: "won"
@@ -763,11 +763,11 @@ Awards: 1 win, 9 nominations.
 | 2023 | Best Costume Design of a Play | Dominique Fawn Hill | nominated |
 | 2023 | Best Lighting Design of a Play | Bradley King | nominated |
 | 2023 | Best Direction of a Play | Saheem Ali | nominated |
-| 2023 | Outstanding Sound Design of a Play | Mikaal Sulaiman | nominated |
-| 2023 | Outstanding Play | James Ijames | nominated |
-| 2023 | Outstanding Production of a Play | James Ijames | nominated |
-| 2023 | Distinguished Performance | Marcel Spears | nominated |
-| 2023 | Outstanding Ensemble in an Off-Broadway Show | James Ijames | won |
+| 2023 | Drama Desk Award | Mikaal Sulaiman | nominated |
+| 2023 | Drama Desk Award | James Ijames | nominated |
+| 2023 | Drama League | James Ijames | nominated |
+| 2023 | Drama League | Marcel Spears | nominated |
+| 2023 | Outer Critics Circle | James Ijames | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

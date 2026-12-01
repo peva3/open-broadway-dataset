@@ -515,7 +515,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
   - id: "playbill-311727-1987-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -530,7 +530,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
   - id: "playbill-311727-1987-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Set Design"
     result: "nominated"
@@ -545,7 +545,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
   - id: "playbill-311727-1987-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -560,7 +560,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
   - id: "playbill-311727-1987-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Lighting Design"
     result: "won"
@@ -575,7 +575,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
   - id: "playbill-311727-1987-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -590,7 +590,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
   - id: "playbill-311727-1987-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -605,7 +605,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
   - id: "playbill-311727-1987-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Drama Desk Award"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -620,7 +620,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
   - id: "playbill-311727-1987-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Director of a Play"
     result: "won"
@@ -635,7 +635,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
   - id: "playbill-311727-1987-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding New Play"
     result: "nominated"
@@ -650,7 +650,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
   - id: "playbill-311727-1987-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1987
     category: "Best Foreign Play"
     result: "won"
@@ -665,7 +665,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
   - id: "playbill-311727-1987-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1987
     category: "Theatre World Award"
     result: "won"
@@ -894,17 +894,17 @@ Awards: 5 wins, 13 nominations.
 | 1987 | Lighting Designer | Beverly Emmons and Chris Parry | nominated |
 | 1987 | Play | Les Liaisons Dangereuses | nominated |
 | 1987 | Scenic Designer | Bob Crowley | nominated |
-| 1987 | Outstanding Featured Actress in a Play | Suzanne Burden | nominated |
-| 1987 | Outstanding Set Design | Bob Crowley | nominated |
-| 1987 | Outstanding Costume Design | Bob Crowley | nominated |
-| 1987 | Outstanding Lighting Design | Chris Parry | won |
-| 1987 | Outstanding Actor in a Play | Alan Rickman | nominated |
-| 1987 | Outstanding Actress in a Play | Lindsay Duncan | nominated |
-| 1987 | Theatre World Award | Lindsay Duncan | won |
-| 1987 | Outstanding Director of a Play | Howard Davies | won |
-| 1987 | Outstanding New Play | Les Liaisons Dangereuses | nominated |
-| 1987 | Best Foreign Play | Christopher Hampton | won |
-| 1987 | Theatre World Award | Lindsay Duncan | won |
+| 1987 | Drama Desk Award | Suzanne Burden | nominated |
+| 1987 | Drama Desk Award | Bob Crowley | nominated |
+| 1987 | Drama Desk Award | Bob Crowley | nominated |
+| 1987 | Drama Desk Award | Chris Parry | won |
+| 1987 | Drama Desk Award | Alan Rickman | nominated |
+| 1987 | Drama Desk Award | Lindsay Duncan | nominated |
+| 1987 | Drama Desk Award | Lindsay Duncan | won |
+| 1987 | Drama Desk Award | Howard Davies | won |
+| 1987 | Drama Desk Award | Les Liaisons Dangereuses | nominated |
+| 1987 | New York Drama Critics' Circle | Christopher Hampton | won |
+| 1987 | Theatre World Awards | Lindsay Duncan | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

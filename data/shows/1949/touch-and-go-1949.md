@@ -541,7 +541,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
   - id: "playbill-7606-1950-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1950
     category: "Theatre World Award"
     result: "won"
@@ -751,7 +751,7 @@ Awards: 2 wins, 0 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1950 | Choreographer | Helen Tamiris | won |
-| 1950 | Theatre World Award | Nancy Andrews | won |
+| 1950 | Theatre World Awards | Nancy Andrews | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

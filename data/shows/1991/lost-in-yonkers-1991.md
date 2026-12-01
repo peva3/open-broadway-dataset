@@ -974,7 +974,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-323999-1991-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding New Play"
     result: "won"
@@ -989,7 +989,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
   - id: "playbill-323999-1991-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1004,7 +1004,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
   - id: "playbill-323999-1991-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -1019,7 +1019,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
   - id: "playbill-323999-1991-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -1034,7 +1034,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
   - id: "playbill-323999-1991-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -1049,7 +1049,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
   - id: "playbill-323999-1991-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Director"
     result: "won"
@@ -1064,7 +1064,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
   - id: "playbill-323999-1991-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -1079,7 +1079,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
   - id: "playbill-323999-1991-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -1094,7 +1094,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
   - id: "playbill-323999-1991-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1991
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1324,15 +1324,15 @@ Awards: 12 wins, 2 nominations.
 | 1991 | Actress (Featured Role – Play) | Irene Worth | won |
 | 1991 | Director (Play) | Gene Saks | nominated |
 | 1991 | Play | Lost in Yonkers | won |
-| 1991 | Outstanding New Play | Lost in Yonkers | won |
-| 1991 | Outstanding Costume Design | Santo Loquasto | nominated |
-| 1991 | Outstanding Featured Actress in a Play | Irene Worth | won |
-| 1991 | Outstanding Featured Actor in a Play | Kevin Spacey | won |
-| 1991 | Outstanding Actress in a Play | Mercedes Ruehl | won |
-| 1991 | Outstanding Director | Gene Saks | won |
-| 1991 | Outstanding New Broadway Play | Lost in Yonkers | won |
-| 1991 | Outstanding Actress in a Play | Mercedes Ruehl | won |
-| 1991 | Pulitzer Prize for Drama | Neil Simon | won |
+| 1991 | Drama Desk Award | Lost in Yonkers | won |
+| 1991 | Drama Desk Award | Santo Loquasto | nominated |
+| 1991 | Drama Desk Award | Irene Worth | won |
+| 1991 | Drama Desk Award | Kevin Spacey | won |
+| 1991 | Drama Desk Award | Mercedes Ruehl | won |
+| 1991 | Outer Critics Circle | Gene Saks | won |
+| 1991 | Outer Critics Circle | Lost in Yonkers | won |
+| 1991 | Outer Critics Circle | Mercedes Ruehl | won |
+| 1991 | Pulitzer Prize | Neil Simon | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -234,7 +234,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-312416-1976-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding New Play"
     result: "nominated"
@@ -249,7 +249,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lamppost-reunion-little-theatre-vault-0000006739"
   - id: "playbill-312416-1976-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -264,7 +264,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lamppost-reunion-little-theatre-vault-0000006739"
   - id: "playbill-312416-1976-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Set Design"
     result: "nominated"
@@ -279,7 +279,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lamppost-reunion-little-theatre-vault-0000006739"
   - id: "playbill-312416-1976-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -294,7 +294,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/lamppost-reunion-little-theatre-vault-0000006739"
   - id: "playbill-312416-1976-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1976
     category: "Theatre World Award"
     result: "won"
@@ -465,11 +465,11 @@ Awards: 1 win, 6 nominations.
 | --- | --- | --- | --- |
 | 1976 | Actor (Featured Role – Play) | Gabriel Dell | nominated |
 | 1976 | Play | Lamppost Reunion | nominated |
-| 1976 | Outstanding New Play | Lamppost Reunion | nominated |
-| 1976 | Outstanding Actor in a Play | Frank Quinn | nominated |
-| 1976 | Outstanding Set Design | Robert U. Taylor | nominated |
-| 1976 | Outstanding Director of a Play | Tom Signorelli | nominated |
-| 1976 | Theatre World Award | Danny Aiello | won |
+| 1976 | Drama Desk Award | Lamppost Reunion | nominated |
+| 1976 | Drama Desk Award | Frank Quinn | nominated |
+| 1976 | Drama Desk Award | Robert U. Taylor | nominated |
+| 1976 | Drama Desk Award | Tom Signorelli | nominated |
+| 1976 | Theatre World Awards | Danny Aiello | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

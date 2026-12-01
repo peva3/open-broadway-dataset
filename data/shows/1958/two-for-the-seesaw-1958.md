@@ -220,7 +220,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
   - id: "playbill-322955-1958-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1958
     category: "Theatre World Award"
     result: "won"
@@ -395,7 +395,7 @@ Awards: 2 wins, 2 nominations.
 | 1958 | Actress (Featured Role – Play) | Anne Bancroft | won |
 | 1958 | Director [Play or Musical] | Arthur Penn | nominated |
 | 1958 | Play | Two For The Seesaw | nominated |
-| 1958 | Theatre World Award | Anne Bancroft | won |
+| 1958 | Theatre World Awards | Anne Bancroft | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

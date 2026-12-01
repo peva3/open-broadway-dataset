@@ -898,7 +898,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
   - id: "playbill-4034-1999-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Music"
     result: "nominated"
@@ -913,7 +913,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -928,7 +928,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -943,7 +943,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -958,7 +958,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-outstanding-new-musical-00"
-    award: "Outstanding New Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding New Musical"
     result: "nominated"
@@ -973,7 +973,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-outstanding-new-musical-01"
-    award: "Outstanding New Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding New Musical"
     result: "nominated"
@@ -988,7 +988,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-outstanding-new-musical-02"
-    award: "Outstanding New Musical"
+    award: "Drama Desk Award"
     year: 1999
     category: "Outstanding New Musical"
     result: "nominated"
@@ -1003,7 +1003,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 1999
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1018,7 +1018,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1033,7 +1033,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1048,7 +1048,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1063,7 +1063,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1078,7 +1078,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1093,7 +1093,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
   - id: "playbill-4034-1999-outstanding-featured-actor-in-a-musical-02"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1999
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1423,20 +1423,20 @@ Awards: 2 wins, 14 nominations.
 | --- | --- | --- | --- |
 | 1999 | Musical | The Civil War. | nominated |
 | 1999 | Original Musical Score | The Civil War. | nominated |
-| 1999 | Outstanding Music | Frank Wildhorn | nominated |
-| 1999 | Outstanding Lighting Design | Paul Gallo | nominated |
-| 1999 | Outstanding Featured Actress in a Musical | Cheryl Freeman | nominated |
-| 1999 | Outstanding Featured Actor in a Musical | Michel Bell | nominated |
-| 1999 | Outstanding New Musical | Frank Wildhorn | nominated |
-| 1999 | Outstanding New Musical | Jack Murphy | nominated |
-| 1999 | Outstanding New Musical | Gregory Boyd | nominated |
-| 1999 | Distinguished Production of a Musical | The Civil War | nominated |
-| 1999 | Outstanding Director of a Musical | Jerry Zaks | nominated |
-| 1999 | Outstanding New Broadway Musical | The Civil War | nominated |
-| 1999 | Outstanding Lighting Design | Paul Gallo | won |
-| 1999 | Outstanding Featured Actress in a Musical | Cheryl Freeman | nominated |
-| 1999 | Outstanding Featured Actor in a Musical | Gilles Chiasson | nominated |
-| 1999 | Outstanding Featured Actor in a Musical | Michel Bell | won |
+| 1999 | Drama Desk Award | Frank Wildhorn | nominated |
+| 1999 | Drama Desk Award | Paul Gallo | nominated |
+| 1999 | Drama Desk Award | Cheryl Freeman | nominated |
+| 1999 | Drama Desk Award | Michel Bell | nominated |
+| 1999 | Drama Desk Award | Frank Wildhorn | nominated |
+| 1999 | Drama Desk Award | Jack Murphy | nominated |
+| 1999 | Drama Desk Award | Gregory Boyd | nominated |
+| 1999 | Drama League | The Civil War | nominated |
+| 1999 | Outer Critics Circle | Jerry Zaks | nominated |
+| 1999 | Outer Critics Circle | The Civil War | nominated |
+| 1999 | Outer Critics Circle | Paul Gallo | won |
+| 1999 | Outer Critics Circle | Cheryl Freeman | nominated |
+| 1999 | Outer Critics Circle | Gilles Chiasson | nominated |
+| 1999 | Outer Critics Circle | Michel Bell | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

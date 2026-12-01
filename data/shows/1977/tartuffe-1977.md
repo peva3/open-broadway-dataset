@@ -337,7 +337,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
   - id: "playbill-323591-1978-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -352,7 +352,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tartuffe-circle-in-the-square-theatre-vault-0000013265"
   - id: "playbill-323591-1978-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -367,7 +367,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/tartuffe-circle-in-the-square-theatre-vault-0000013265"
   - id: "playbill-323591-1978-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -568,9 +568,9 @@ Awards: 0 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 1978 | Actress (Featured Role – Play) | Swoosie Kurtz | nominated |
 | 1978 | Revival | Tartuffe | nominated |
-| 1978 | Outstanding Costume Design | Zack Brown | nominated |
-| 1978 | Outstanding Actress in a Play | Tammy Grimes | nominated |
-| 1978 | Outstanding Actress in a Play | Patricia Elliott | nominated |
+| 1978 | Drama Desk Award | Zack Brown | nominated |
+| 1978 | Drama Desk Award | Tammy Grimes | nominated |
+| 1978 | Drama Desk Award | Patricia Elliott | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -492,7 +492,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
   - id: "playbill-323298-1976-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -507,7 +507,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/yentl-eugene-oneill-theatre-vault-0000004721"
   - id: "playbill-323298-1976-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1976
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -522,7 +522,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/yentl-eugene-oneill-theatre-vault-0000004721"
   - id: "playbill-323298-1976-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1976
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -537,7 +537,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/yentl-eugene-oneill-theatre-vault-0000004721"
   - id: "playbill-323298-1975-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -552,7 +552,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/yentl-eugene-oneill-theatre-vault-0000004721"
   - id: "playbill-323298-1975-special-award-00"
-    award: "Special Award"
+    award: "Drama Desk Award"
     year: 1975
     category: "Special Award"
     result: "won"
@@ -567,7 +567,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/yentl-eugene-oneill-theatre-vault-0000004721"
   - id: "playbill-323298-1975-special-award-01"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Special Award"
     result: "won"
@@ -582,7 +582,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/yentl-eugene-oneill-theatre-vault-0000004721"
   - id: "playbill-323298-1976-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1976
     category: "Theatre World Award"
     result: "won"
@@ -597,7 +597,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/yentl-eugene-oneill-theatre-vault-0000004721"
   - id: "playbill-323298-1976-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1976
     category: "Theatre World Award"
     result: "won"
@@ -824,14 +824,14 @@ Awards: 4 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Actress (Play) | Tovah Feldshuh | nominated |
-| 1976 | Outstanding Actress in a Play | Tovah Feldshuh | nominated |
-| 1976 | Unique Theatrical Experience | Yentl | nominated |
-| 1976 | Outstanding Featured Actress in a Play | Lynn Ann Leveridge | nominated |
-| 1975 | Outstanding Actress in a Play | Tovah Feldshuh | nominated |
-| 1975 | Special Award | Tovah Feldshuh | won |
-| 1975 | Special Award | Tovah Feldshuh | won |
-| 1976 | Theatre World Award | John Shea | won |
-| 1976 | Theatre World Award | Tovah Feldshuh | won |
+| 1976 | Drama Desk Award | Tovah Feldshuh | nominated |
+| 1976 | Drama Desk Award | Yentl | nominated |
+| 1976 | Drama Desk Award | Lynn Ann Leveridge | nominated |
+| 1975 | Drama Desk Award | Tovah Feldshuh | nominated |
+| 1975 | Drama Desk Award | Tovah Feldshuh | won |
+| 1975 | Outer Critics Circle | Tovah Feldshuh | won |
+| 1976 | Theatre World Awards | John Shea | won |
+| 1976 | Theatre World Awards | Tovah Feldshuh | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

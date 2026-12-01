@@ -2671,7 +2671,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
   - id: "playbill-324618-2009-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2009
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -2686,7 +2686,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rock-of-ages-brooks-atkinson-theatre-vault-0000007981"
   - id: "playbill-324618-2009-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -2701,7 +2701,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rock-of-ages-brooks-atkinson-theatre-vault-0000007981"
   - id: "playbill-324618-2009-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2009
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -2716,7 +2716,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rock-of-ages-brooks-atkinson-theatre-vault-0000007981"
   - id: "playbill-324618-2009-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2009
     category: "Theatre World Award"
     result: "won"
@@ -3108,10 +3108,10 @@ Awards: 1 win, 8 nominations.
 | 2009 | Director (Musical) | Kristin Hanggi | nominated |
 | 2009 | Musical | Rock of Ages | nominated |
 | 2009 | Sound Design (Musical) | Peter Hylenski | nominated |
-| 2009 | Distinguished Production of a Musical | Rock of Ages | nominated |
-| 2009 | Outstanding New Broadway Musical | Rock of Ages | nominated |
-| 2009 | Outstanding Featured Actor in a Musical | Wesley Taylor | nominated |
-| 2009 | Theatre World Award | Wesley Taylor | won |
+| 2009 | Drama League | Rock of Ages | nominated |
+| 2009 | Outer Critics Circle | Rock of Ages | nominated |
+| 2009 | Outer Critics Circle | Wesley Taylor | nominated |
+| 2009 | Theatre World Awards | Wesley Taylor | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

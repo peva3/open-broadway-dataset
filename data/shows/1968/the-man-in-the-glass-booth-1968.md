@@ -376,7 +376,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
   - id: "playbill-321628-1969-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -569,7 +569,7 @@ Awards: 1 win, 3 nominations.
 | 1969 | Actor (Play) | Donald Pleasence | nominated |
 | 1969 | Director (Play) | Harold Pinter | nominated |
 | 1969 | Play | The Man in the Glass Booth | nominated |
-| 1969 | Outstanding Performance | Donald Pleasence | won |
+| 1969 | Drama Desk Award | Donald Pleasence | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

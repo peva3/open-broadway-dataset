@@ -265,7 +265,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331384-2016-outstanding-set-design-for-a-play-00"
-    award: "Outstanding Set Design for a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Set Design for a Play"
     result: "won"
@@ -280,7 +280,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hughie-booth-theatre-vault-0000014148"
   - id: "playbill-331384-2016-outstanding-lighting-design-for-a-play-00"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Lighting Design for a Play"
     result: "nominated"
@@ -472,8 +472,8 @@ Awards: 1 win, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Scenic Design (Play) | Christopher Oram | nominated |
-| 2016 | Outstanding Set Design for a Play | Christopher Oram | won |
-| 2016 | Outstanding Lighting Design for a Play | Neil Austin | nominated |
+| 2016 | Drama Desk Award | Christopher Oram | won |
+| 2016 | Drama Desk Award | Neil Austin | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

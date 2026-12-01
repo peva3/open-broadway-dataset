@@ -625,7 +625,7 @@ synopsis:
   url: "https://playbill.com/production/minnies-boys-imperial-theatre-vault-0000006048"
 awards:
   - id: "playbill-6026-1970-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -640,7 +640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/minnies-boys-imperial-theatre-vault-0000006048"
   - id: "playbill-6026-1970-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1970
     category: "Outstanding Performance"
     result: "won"
@@ -655,7 +655,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/minnies-boys-imperial-theatre-vault-0000006048"
   - id: "playbill-6026-1970-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1970
     category: "Theatre World Award"
     result: "won"
@@ -915,9 +915,9 @@ Awards: 3 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1970 | Outstanding Performance | Lewis J. Stadlen | won |
-| 1970 | Outstanding Performance | Lewis J. Stadlen | won |
-| 1970 | Theatre World Award | Lewis J. Stadlen | won |
+| 1970 | Drama Desk Award | Lewis J. Stadlen | won |
+| 1970 | Outer Critics Circle | Lewis J. Stadlen | won |
+| 1970 | Theatre World Awards | Lewis J. Stadlen | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

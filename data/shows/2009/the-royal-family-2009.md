@@ -594,7 +594,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324658-2010-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -609,7 +609,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
   - id: "playbill-324658-2010-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -624,7 +624,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
   - id: "playbill-324658-2010-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -639,7 +639,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
   - id: "playbill-324658-2010-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Set Design"
     result: "nominated"
@@ -654,7 +654,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
   - id: "playbill-324658-2010-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -669,7 +669,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
   - id: "playbill-324658-2010-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -684,7 +684,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
   - id: "playbill-324658-2010-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -699,7 +699,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
   - id: "playbill-324658-2010-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -953,14 +953,14 @@ Awards: 2 wins, 11 nominations.
 | 2010 | Costume Design (Play) | Catherine Zuber | won |
 | 2010 | Revival (Play) | The Royal Family | nominated |
 | 2010 | Scenic Design (Play) | John Lee Beatty | nominated |
-| 2010 | Outstanding Actress in a Play | Jan Maxwell | won |
-| 2010 | Outstanding Costume Design | Catherine Zuber | nominated |
-| 2010 | Outstanding Revival of a Play | The Royal Family | nominated |
-| 2010 | Outstanding Set Design | John Lee Beatty | nominated |
-| 2010 | Outstanding Featured Actress in a Play | Rosemary Harris | nominated |
-| 2010 | Outstanding Featured Actor in a Play | Reg Rogers | nominated |
-| 2010 | Outstanding Actress in a Play | Jan Maxwell | nominated |
-| 2010 | Outstanding Director of a Play | Doug Hughes | nominated |
+| 2010 | Drama Desk Award | Jan Maxwell | won |
+| 2010 | Outer Critics Circle | Catherine Zuber | nominated |
+| 2010 | Outer Critics Circle | The Royal Family | nominated |
+| 2010 | Outer Critics Circle | John Lee Beatty | nominated |
+| 2010 | Outer Critics Circle | Rosemary Harris | nominated |
+| 2010 | Outer Critics Circle | Reg Rogers | nominated |
+| 2010 | Outer Critics Circle | Jan Maxwell | nominated |
+| 2010 | Outer Critics Circle | Doug Hughes | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

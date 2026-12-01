@@ -792,7 +792,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
   - id: "playbill-3950-1988-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -807,7 +807,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
   - id: "playbill-3950-1988-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -822,7 +822,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
   - id: "playbill-3950-1988-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -837,7 +837,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
   - id: "playbill-3950-1988-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -852,7 +852,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
   - id: "playbill-3950-1988-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Music"
     result: "nominated"
@@ -867,7 +867,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
   - id: "playbill-3950-1988-outstanding-music-01"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1988
     category: "Outstanding Music"
     result: "nominated"
@@ -882,7 +882,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
   - id: "playbill-3950-1988-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1988
     category: "Theatre World Award"
     result: "won"
@@ -1181,13 +1181,13 @@ Awards: 1 win, 8 nominations.
 | --- | --- | --- | --- |
 | 1988 | Actor (Musical) | David Carroll | nominated |
 | 1988 | Actress (Musical) | Judy Kuhn | nominated |
-| 1988 | Outstanding Actress in a Musical | Judy Kuhn | nominated |
-| 1988 | Outstanding Actor in a Musical | David Carroll | nominated |
-| 1988 | Outstanding Featured Actor in a Musical | Harry Goz | nominated |
-| 1988 | Outstanding Lighting Design | David Hersey | nominated |
-| 1988 | Outstanding Music | Björn Ulvaeus | nominated |
-| 1988 | Outstanding Music | Benny Andersson | nominated |
-| 1988 | Theatre World Award | Philip Casnoff | won |
+| 1988 | Drama Desk Award | Judy Kuhn | nominated |
+| 1988 | Drama Desk Award | David Carroll | nominated |
+| 1988 | Drama Desk Award | Harry Goz | nominated |
+| 1988 | Drama Desk Award | David Hersey | nominated |
+| 1988 | Drama Desk Award | Björn Ulvaeus | nominated |
+| 1988 | Drama Desk Award | Benny Andersson | nominated |
+| 1988 | Theatre World Awards | Philip Casnoff | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

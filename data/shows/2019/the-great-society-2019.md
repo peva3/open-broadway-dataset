@@ -554,7 +554,7 @@ synopsis:
   url: "https://playbill.com/production/the-great-societyvivian-beaumont-theater-2019-2020"
 awards:
   - id: "playbill-333223-2020-outstanding-wig-and-hair-design-00"
-    award: "Outstanding Wig and Hair Design"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Wig and Hair Design"
     result: "nominated"
@@ -788,7 +788,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2020 | Outstanding Wig and Hair Design | Tom Watson | nominated |
+| 2020 | Drama Desk Award | Tom Watson | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

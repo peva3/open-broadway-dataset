@@ -1000,7 +1000,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-6930-2001-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1015,7 +1015,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
   - id: "playbill-6930-2001-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1030,7 +1030,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
   - id: "playbill-6930-2001-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1045,7 +1045,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
   - id: "playbill-6930-2001-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1060,7 +1060,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
   - id: "playbill-6930-2001-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1075,7 +1075,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
   - id: "playbill-6930-2001-distinguished-production-of-a-revival-00"
-    award: "Distinguished Production of a Revival"
+    award: "Drama League"
     year: 2001
     category: "Distinguished Production of a Revival"
     result: "nominated"
@@ -1090,7 +1090,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
   - id: "playbill-6930-2001-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1105,7 +1105,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
   - id: "playbill-6930-2001-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1120,7 +1120,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
   - id: "playbill-6930-2001-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2001
     category: "Theatre World Award"
     result: "won"
@@ -1421,15 +1421,15 @@ Awards: 1 win, 12 nominations.
 | 2001 | Costume Designer | David C. Woolard | nominated |
 | 2001 | Director (Musical) | Christopher Ashley | nominated |
 | 2001 | Revival (Musical) | The Rocky Horror Show | nominated |
-| 2001 | Outstanding Set Design for a Musical | David Rockwell | nominated |
-| 2001 | Outstanding Choreography | Jerry Mitchell | nominated |
-| 2001 | Outstanding Director of a Musical | Christopher Ashley | nominated |
-| 2001 | Outstanding Actor in a Musical | Tom Hewitt | nominated |
-| 2001 | Outstanding Revival of a Musical | The Rocky Horror Show | nominated |
-| 2001 | Distinguished Production of a Revival | The Rocky Horror Show | nominated |
-| 2001 | Outstanding Director of a Musical | Christopher Ashley | nominated |
-| 2001 | Outstanding Revival of a Musical | The Rocky Horror Show | nominated |
-| 2001 | Theatre World Award | Raúl Esparza | won |
+| 2001 | Drama Desk Award | David Rockwell | nominated |
+| 2001 | Drama Desk Award | Jerry Mitchell | nominated |
+| 2001 | Drama Desk Award | Christopher Ashley | nominated |
+| 2001 | Drama Desk Award | Tom Hewitt | nominated |
+| 2001 | Drama Desk Award | The Rocky Horror Show | nominated |
+| 2001 | Drama League | The Rocky Horror Show | nominated |
+| 2001 | Outer Critics Circle | Christopher Ashley | nominated |
+| 2001 | Outer Critics Circle | The Rocky Horror Show | nominated |
+| 2001 | Theatre World Awards | Raúl Esparza | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

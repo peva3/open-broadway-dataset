@@ -1465,7 +1465,7 @@ synopsis:
   url: "https://playbill.com/production/oklahoma-st-james-theatre-vault-0000004221"
 awards:
   - id: "playbill-6345-1947-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1947
     category: "Theatre World Award"
     result: "won"
@@ -1867,7 +1867,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1947 | Theatre World Award | Dorothea MacFarland | won |
+| 1947 | Theatre World Awards | Dorothea MacFarland | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

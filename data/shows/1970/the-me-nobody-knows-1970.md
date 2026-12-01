@@ -434,7 +434,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
   - id: "playbill-5954-1970-most-promising-musical-writer-00"
-    award: "Most Promising Musical Writer"
+    award: "Drama Desk Award"
     year: 1970
     category: "Most Promising Musical Writer"
     result: "won"
@@ -449,7 +449,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-me-nobody-knows-helen-hayes-theatre-vault-0000004488"
   - id: "playbill-5954-1970-most-promising-musical-writer-01"
-    award: "Most Promising Musical Writer"
+    award: "Drama Desk Award"
     year: 1970
     category: "Most Promising Musical Writer"
     result: "won"
@@ -680,8 +680,8 @@ Awards: 2 wins, 6 nominations.
 | 1971 | Original Musical Score | Will Holt | nominated |
 | 1971 | Original Musical Score | Gary William Friedman | nominated |
 | 1971 | Producer (Musical) | Jeff Britton | nominated |
-| 1970 | Most Promising Musical Writer | Will Holt | won |
-| 1970 | Most Promising Musical Writer | Gary William Friedman | won |
+| 1970 | Drama Desk Award | Will Holt | won |
+| 1970 | Drama Desk Award | Gary William Friedman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

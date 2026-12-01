@@ -375,7 +375,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-324308-1981-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -390,7 +390,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-martin-beck-theatre-vault-0000008227"
   - id: "playbill-324308-1981-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1981
     category: "Outstanding Debut Performance"
     result: "won"
@@ -598,8 +598,8 @@ Awards: 1 win, 6 nominations.
 | 1981 | Actress (Featured Role – Play) | Maureen Stapleton | nominated |
 | 1981 | Director (Play) | Austin Pendleton | nominated |
 | 1981 | Revival | The Little Foxes | nominated |
-| 1981 | Outstanding Actress in a Play | Elizabeth Taylor | nominated |
-| 1981 | Outstanding Debut Performance | Elizabeth Taylor | won |
+| 1981 | Drama Desk Award | Elizabeth Taylor | nominated |
+| 1981 | Outer Critics Circle | Elizabeth Taylor | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -774,7 +774,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
   - id: "playbill-6372-1966-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1966
     category: "Theatre World Award"
     result: "won"
@@ -1057,7 +1057,7 @@ Awards: 1 win, 3 nominations.
 | 1966 | Actor (Musical) | John Cullum | nominated |
 | 1966 | Actress (Musical) | Barbara Harris | nominated |
 | 1966 | Original Musical Score | Burton Lane and Alan Jay Lerner | nominated |
-| 1966 | Theatre World Award | John Cullum | won |
+| 1966 | Theatre World Awards | John Cullum | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

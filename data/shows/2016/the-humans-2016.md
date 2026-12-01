@@ -682,7 +682,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
   - id: "playbill-331409-2016-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -697,7 +697,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Sound Design of a Play"
     result: "won"
@@ -712,7 +712,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-lighting-design-for-a-play-00"
-    award: "Outstanding Lighting Design for a Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Lighting Design for a Play"
     result: "won"
@@ -727,7 +727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -742,7 +742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-ensemble-performance-01"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-ensemble-performance-02"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -772,7 +772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-ensemble-performance-03"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -787,7 +787,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-ensemble-performance-04"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -802,7 +802,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-ensemble-performance-05"
-    award: "Outstanding Ensemble Performance"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -817,7 +817,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2016
     category: "Outstanding Play"
     result: "won"
@@ -832,7 +832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2016
     category: "Distinguished Production of a Play"
     result: "won"
@@ -847,7 +847,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2016
     category: "Best Play"
     result: "won"
@@ -862,7 +862,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -877,7 +877,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -892,7 +892,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -907,7 +907,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
   - id: "playbill-331409-2016-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2016
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -1132,22 +1132,22 @@ Awards: 16 wins, 6 nominations.
 | 2016 | Lighting Design (Play) | Justin Townsend | nominated |
 | 2016 | Play | The Humans | won |
 | 2016 | Scenic Design (Play) | David Zinn | won |
-| 2016 | Outstanding Director of a Play | Joe Mantello | nominated |
-| 2016 | Outstanding Sound Design of a Play | Fitz Patton | won |
-| 2016 | Outstanding Lighting Design for a Play | Justin Townsend | won |
-| 2016 | Outstanding Ensemble Performance | Cassie Beck | won |
-| 2016 | Outstanding Ensemble Performance | Jayne Houdyshell | won |
-| 2016 | Outstanding Ensemble Performance | Lauren Klein | won |
-| 2016 | Outstanding Ensemble Performance | Reed Birney | won |
-| 2016 | Outstanding Ensemble Performance | Arian Moayed | won |
-| 2016 | Outstanding Ensemble Performance | Sarah Steele | won |
-| 2016 | Outstanding Play | Stephen Karam | won |
-| 2016 | Distinguished Production of a Play | The Humans | won |
-| 2016 | Best Play | Stephen Karam | won |
-| 2016 | Outstanding New Broadway Play | The Humans | won |
-| 2016 | Outstanding Director of a Play | Joe Mantello | nominated |
-| 2016 | Outstanding Actress in a Play | Jayne Houdyshell | nominated |
-| 2016 | Outstanding Actor in a Play | Reed Birney | nominated |
+| 2016 | Drama Desk Award | Joe Mantello | nominated |
+| 2016 | Drama Desk Award | Fitz Patton | won |
+| 2016 | Drama Desk Award | Justin Townsend | won |
+| 2016 | Drama Desk Award | Cassie Beck | won |
+| 2016 | Drama Desk Award | Jayne Houdyshell | won |
+| 2016 | Drama Desk Award | Lauren Klein | won |
+| 2016 | Drama Desk Award | Reed Birney | won |
+| 2016 | Drama Desk Award | Arian Moayed | won |
+| 2016 | Drama Desk Award | Sarah Steele | won |
+| 2016 | Drama Desk Award | Stephen Karam | won |
+| 2016 | Drama League | The Humans | won |
+| 2016 | New York Drama Critics' Circle | Stephen Karam | won |
+| 2016 | Outer Critics Circle | The Humans | won |
+| 2016 | Outer Critics Circle | Joe Mantello | nominated |
+| 2016 | Outer Critics Circle | Jayne Houdyshell | nominated |
+| 2016 | Outer Critics Circle | Reed Birney | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

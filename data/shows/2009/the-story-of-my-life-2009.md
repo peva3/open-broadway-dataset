@@ -280,7 +280,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-311897-2009-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Music"
     result: "nominated"
@@ -295,7 +295,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-story-of-my-life-booth-theatre-vault-0000001653"
   - id: "playbill-311897-2009-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -310,7 +310,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-story-of-my-life-booth-theatre-vault-0000001653"
   - id: "playbill-311897-2009-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -325,7 +325,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-story-of-my-life-booth-theatre-vault-0000001653"
   - id: "playbill-311897-2009-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2009
     category: "Outstanding Musical"
     result: "nominated"
@@ -528,10 +528,10 @@ Awards: 0 wins, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2009 | Outstanding Music | Neil Bartram | nominated |
-| 2009 | Outstanding Lyrics | Neil Bartram | nominated |
-| 2009 | Outstanding Book of a Musical | Brian Hill | nominated |
-| 2009 | Outstanding Musical | The Story of My Life | nominated |
+| 2009 | Drama Desk Award | Neil Bartram | nominated |
+| 2009 | Drama Desk Award | Neil Bartram | nominated |
+| 2009 | Drama Desk Award | Brian Hill | nominated |
+| 2009 | Drama Desk Award | The Story of My Life | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

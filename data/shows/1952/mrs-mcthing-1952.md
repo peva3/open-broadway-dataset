@@ -310,7 +310,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-312487-1952-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1952
     category: "Best American Play"
     result: "nominated"
@@ -493,7 +493,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1952 | Best American Play | Mary Chase | nominated |
+| 1952 | New York Drama Critics' Circle | Mary Chase | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

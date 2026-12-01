@@ -1560,7 +1560,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-thegreatgatsby-2024-03-31-2024-outstanding-scenic-design-of-a-musical-00"
-    award: "Outstanding Scenic Design of a Musical"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Scenic Design of a Musical"
     result: "won"
@@ -1575,7 +1575,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
   - id: "playbill-pb-thegreatgatsby-2024-03-31-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -1590,7 +1590,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
   - id: "playbill-pb-thegreatgatsby-2024-03-31-2024-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1605,7 +1605,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
   - id: "playbill-pb-thegreatgatsby-2024-03-31-2024-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Scenic Design"
     result: "won"
@@ -1620,7 +1620,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
   - id: "playbill-pb-thegreatgatsby-2024-03-31-2024-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Costume Design"
     result: "won"
@@ -1635,7 +1635,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
   - id: "playbill-pb-thegreatgatsby-2024-03-31-2024-outstanding-video-projections-00"
-    award: "Outstanding Video/Projections"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Video/Projections"
     result: "nominated"
@@ -1944,12 +1944,12 @@ Awards: 4 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Costume Design of a Musical | Linda Cho | won |
-| 2024 | Outstanding Scenic Design of a Musical | Paul Tate dePoo III | won |
-| 2024 | Distinguished Performance | Eva Noblezada | nominated |
-| 2024 | Outstanding New Broadway Musical | The Great Gatsby | nominated |
-| 2024 | Outstanding Scenic Design | Paul Tate dePoo III | won |
-| 2024 | Outstanding Costume Design | Linda Cho | won |
-| 2024 | Outstanding Video/Projections | Paul Tate dePoo III | nominated |
+| 2024 | Drama Desk Award | Paul Tate dePoo III | won |
+| 2024 | Drama League | Eva Noblezada | nominated |
+| 2024 | Outer Critics Circle | The Great Gatsby | nominated |
+| 2024 | Outer Critics Circle | Paul Tate dePoo III | won |
+| 2024 | Outer Critics Circle | Linda Cho | won |
+| 2024 | Outer Critics Circle | Paul Tate dePoo III | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

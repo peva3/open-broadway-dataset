@@ -382,7 +382,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-323940-1989-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -397,7 +397,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shirley-valentine-booth-theatre-vault-0000001683"
   - id: "playbill-323940-1989-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding New Play"
     result: "nominated"
@@ -412,7 +412,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shirley-valentine-booth-theatre-vault-0000001683"
   - id: "playbill-323940-1989-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -427,7 +427,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shirley-valentine-booth-theatre-vault-0000001683"
   - id: "playbill-323940-1989-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1989
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -442,7 +442,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/shirley-valentine-booth-theatre-vault-0000001683"
   - id: "playbill-323940-1989-theatre-world-special-award-00"
-    award: "Theatre World Special Award"
+    award: "Theatre World Awards"
     year: 1989
     category: "Theatre World Special Award"
     result: "won"
@@ -623,11 +623,11 @@ Awards: 4 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1989 | Actress (Play) | Pauline Collins | won |
 | 1989 | Play | Shirley Valentine | nominated |
-| 1989 | Outstanding Actress in a Play | Pauline Collins | won |
-| 1989 | Outstanding New Play | Shirley Valentine | nominated |
-| 1989 | Outstanding Director of a Play | Simon Callow | nominated |
-| 1989 | Outstanding Actress in a Play | Pauline Collins | won |
-| 1989 | Theatre World Special Award | Pauline Collins | won |
+| 1989 | Drama Desk Award | Pauline Collins | won |
+| 1989 | Drama Desk Award | Shirley Valentine | nominated |
+| 1989 | Drama Desk Award | Simon Callow | nominated |
+| 1989 | Outer Critics Circle | Pauline Collins | won |
+| 1989 | Theatre World Awards | Pauline Collins | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

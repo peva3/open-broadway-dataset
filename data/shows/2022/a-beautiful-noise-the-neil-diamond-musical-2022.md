@@ -981,7 +981,7 @@ synopsis:
   url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
 awards:
   - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Choreography in a Broadway Show"
     result: "won"
@@ -996,7 +996,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
   - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-dancer-in-a-broadway-show-00"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
     result: "won"
@@ -1011,7 +1011,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
   - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-dancer-in-a-broadway-show-01"
-    award: "Outstanding Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
     result: "won"
@@ -1026,7 +1026,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
   - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2023
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1041,7 +1041,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
   - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-wig-and-hair-00"
-    award: "Outstanding Wig and Hair"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Wig and Hair"
     result: "nominated"
@@ -1056,7 +1056,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
   - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-featured-performance-in-a-musical-00"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Featured Performance in a Musical"
     result: "nominated"
@@ -1071,7 +1071,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
   - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-featured-performance-in-a-musical-01"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2023
     category: "Outstanding Featured Performance in a Musical"
     result: "nominated"
@@ -1086,7 +1086,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
   - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-production-of-a-musical-00"
-    award: "Outstanding Production of a Musical"
+    award: "Drama League"
     year: 2023
     category: "Outstanding Production of a Musical"
     result: "nominated"
@@ -1101,7 +1101,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
   - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2023
     category: "Distinguished Performance"
     result: "nominated"
@@ -1116,7 +1116,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
   - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2023
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1378,16 +1378,16 @@ Awards: 3 wins, 7 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2023 | Outstanding Choreography in a Broadway Show | Steven Hoggett | won |
-| 2023 | Outstanding Dancer in a Broadway Show | Robyn Hurder | won |
-| 2023 | Outstanding Dancer in a Broadway Show | Jess LeProtto | won |
-| 2023 | Outstanding Ensemble in a Broadway Show | A Beautiful Noise, The Neil Diamond Musical | nominated |
-| 2023 | Outstanding Wig and Hair | Luc Verschueren | nominated |
-| 2023 | Outstanding Featured Performance in a Musical | Robyn Hurder | nominated |
-| 2023 | Outstanding Featured Performance in a Musical | Mark Jacoby | nominated |
-| 2023 | Outstanding Production of a Musical | Anthony McCarten | nominated |
-| 2023 | Distinguished Performance | Will Swenson | nominated |
-| 2023 | Outstanding New Broadway Musical | A Beautiful Noise, The Neil Diamond Musical | nominated |
+| 2023 | Chita Rivera Awards | Steven Hoggett | won |
+| 2023 | Chita Rivera Awards | Robyn Hurder | won |
+| 2023 | Chita Rivera Awards | Jess LeProtto | won |
+| 2023 | Chita Rivera Awards | A Beautiful Noise, The Neil Diamond Musical | nominated |
+| 2023 | Drama Desk Award | Luc Verschueren | nominated |
+| 2023 | Drama Desk Award | Robyn Hurder | nominated |
+| 2023 | Drama Desk Award | Mark Jacoby | nominated |
+| 2023 | Drama League | Anthony McCarten | nominated |
+| 2023 | Drama League | Will Swenson | nominated |
+| 2023 | Outer Critics Circle | A Beautiful Noise, The Neil Diamond Musical | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

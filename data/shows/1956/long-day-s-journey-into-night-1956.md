@@ -320,7 +320,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
   - id: "playbill-322929-1957-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1957
     category: "Best American Play"
     result: "won"
@@ -335,7 +335,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-helen-hayes-theatre-vault-0000004510"
   - id: "playbill-322929-1957-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Outer Critics Circle"
     year: 1957
     category: "Outstanding Play"
     result: "won"
@@ -350,7 +350,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-helen-hayes-theatre-vault-0000004510"
   - id: "playbill-322929-1957-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1957
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -365,7 +365,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-helen-hayes-theatre-vault-0000004510"
   - id: "playbill-322929-1957-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1957
     category: "Theatre World Award"
     result: "won"
@@ -380,7 +380,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-helen-hayes-theatre-vault-0000004510"
   - id: "playbill-322929-1957-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1957
     category: "Theatre World Award"
     result: "won"
@@ -564,11 +564,11 @@ Awards: 8 wins, 4 nominations.
 | 1957 | Play | Long Day's Journey Into Night | won |
 | 1957 | Producer (Play) | Leigh Connell, Theodore Mann, and José Quintero | won |
 | 1957 | Stage Technician | Thomas Fitzgerald, sound man | nominated |
-| 1957 | Best American Play | Eugene O'Neill | won |
-| 1957 | Outstanding Play | Long Day's Journey Into Night | won |
-| 1957 | Pulitzer Prize for Drama | Eugene O'Neill | won |
-| 1957 | Theatre World Award | Jason Robards, Jr. | won |
-| 1957 | Theatre World Award | Bradford Dillman | won |
+| 1957 | New York Drama Critics' Circle | Eugene O'Neill | won |
+| 1957 | Outer Critics Circle | Long Day's Journey Into Night | won |
+| 1957 | Pulitzer Prize | Eugene O'Neill | won |
+| 1957 | Theatre World Awards | Jason Robards, Jr. | won |
+| 1957 | Theatre World Awards | Bradford Dillman | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

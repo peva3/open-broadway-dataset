@@ -313,7 +313,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
   - id: "playbill-pb-danah-2021-10-03-2022-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2022
     category: "Distinguished Performance"
     result: "nominated"
@@ -328,7 +328,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dana-hlyceum-theatre-2021-2022"
   - id: "playbill-pb-danah-2021-10-03-2022-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -343,7 +343,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/dana-hlyceum-theatre-2021-2022"
   - id: "playbill-pb-danah-2021-10-03-2022-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2022
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -524,9 +524,9 @@ Awards: 2 wins, 4 nominations.
 | 2022 | Best Performance by an Actress in a Leading Role in a Play | Deirdre O'Connell | won |
 | 2022 | Best Sound Design of a Play | Mikhail Fiksel | won |
 | 2022 | Best Direction of a Play | Les Waters | nominated |
-| 2022 | Distinguished Performance | Deirdre O'Connell | nominated |
-| 2022 | Outstanding Direction of a Play | Les Waters | nominated |
-| 2022 | Outstanding Production of a Play | Dana H. | nominated |
+| 2022 | Drama League | Deirdre O'Connell | nominated |
+| 2022 | Drama League | Les Waters | nominated |
+| 2022 | Drama League | Dana H. | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

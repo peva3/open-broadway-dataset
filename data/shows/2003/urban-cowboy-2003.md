@@ -706,7 +706,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
   - id: "playbill-7685-2003-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2003
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -721,7 +721,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urban-cowboy-broadhurst-theatre-vault-0000001996"
   - id: "playbill-7685-2003-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -736,7 +736,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/urban-cowboy-broadhurst-theatre-vault-0000001996"
   - id: "playbill-7685-2003-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2003
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1040,9 +1040,9 @@ Awards: 0 wins, 5 nominations.
 | --- | --- | --- | --- |
 | 2003 | Choreographer | Melinda Roy | nominated |
 | 2003 | Original Musical Score | Urban Cowboy The Musical | nominated |
-| 2003 | Outstanding Featured Actress in a Musical | Sally Mayes | nominated |
-| 2003 | Outstanding New Broadway Musical | Urban Cowboy | nominated |
-| 2003 | Outstanding Actress in a Musical | Jenn Colella | nominated |
+| 2003 | Drama Desk Award | Sally Mayes | nominated |
+| 2003 | Outer Critics Circle | Urban Cowboy | nominated |
+| 2003 | Outer Critics Circle | Jenn Colella | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

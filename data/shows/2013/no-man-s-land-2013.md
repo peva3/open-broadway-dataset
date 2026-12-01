@@ -270,7 +270,7 @@ synopsis:
   url: "https://playbill.com/production/no-mans-land-cort-theatre-vault-0000014012"
 awards:
   - id: "playbill-330636-2014-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -285,7 +285,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-mans-land-cort-theatre-vault-0000014012"
   - id: "playbill-330636-2014-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -300,7 +300,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-mans-land-cort-theatre-vault-0000014012"
   - id: "playbill-330636-2014-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -502,9 +502,9 @@ Awards: 0 wins, 3 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2014 | Outstanding Actor in a Play | Ian McKellen | nominated |
-| 2014 | Outstanding Revival of a Play | No Man's Land | nominated |
-| 2014 | Outstanding Actor in a Play | Ian McKellen | nominated |
+| 2014 | Drama Desk Award | Ian McKellen | nominated |
+| 2014 | Drama Desk Award | No Man's Land | nominated |
+| 2014 | Outer Critics Circle | Ian McKellen | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

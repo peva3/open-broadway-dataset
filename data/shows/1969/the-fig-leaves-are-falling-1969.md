@@ -530,7 +530,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
   - id: "playbill-4501-1969-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1969
     category: "Outstanding Performance"
     result: "won"
@@ -753,7 +753,7 @@ Awards: 1 win, 1 nomination.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1969 | Actress (Musical) | Dorothy Loudon | nominated |
-| 1969 | Outstanding Performance | Dorothy Loudon | won |
+| 1969 | Drama Desk Award | Dorothy Loudon | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

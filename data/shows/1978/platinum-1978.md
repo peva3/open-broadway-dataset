@@ -334,7 +334,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-6683-1979-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -349,7 +349,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/platinum-mark-hellinger-theatre-vault-0000005785"
   - id: "playbill-6683-1979-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -560,8 +560,8 @@ Awards: 0 wins, 4 nominations.
 | --- | --- | --- | --- |
 | 1979 | Actress (Musical) | Alexis Smith | nominated |
 | 1979 | Actor (Featured Role – Musical) | Richard Cox | nominated |
-| 1979 | Outstanding Featured Actor in a Musical | Richard Cox | nominated |
-| 1979 | Outstanding Featured Actress in a Musical | Lisa Mordente | nominated |
+| 1979 | Drama Desk Award | Richard Cox | nominated |
+| 1979 | Drama Desk Award | Lisa Mordente | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -310,7 +310,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-321783-1975-outstanding-new-play-american-00"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding New Play (American)"
     result: "nominated"
@@ -484,7 +484,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1975 | Outstanding New Play (American) | All Over Town | nominated |
+| 1975 | Drama Desk Award | All Over Town | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

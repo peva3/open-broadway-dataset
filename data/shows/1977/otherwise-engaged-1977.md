@@ -287,7 +287,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-323344-1977-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -302,7 +302,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
   - id: "playbill-323344-1977-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -317,7 +317,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
   - id: "playbill-323344-1977-outstanding-new-play-foreign-00"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "won"
@@ -332,7 +332,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
   - id: "playbill-323344-1977-outstanding-new-play-foreign-01"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "won"
@@ -347,7 +347,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
   - id: "playbill-323344-1977-outstanding-new-play-foreign-02"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "won"
@@ -362,7 +362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
   - id: "playbill-323344-1977-outstanding-new-play-foreign-03"
-    award: "Outstanding New Play (Foreign)"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding New Play (Foreign)"
     result: "won"
@@ -377,7 +377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
   - id: "playbill-323344-1977-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1977
     category: "Best Play"
     result: "won"
@@ -566,13 +566,13 @@ Awards: 5 wins, 4 nominations.
 | --- | --- | --- | --- |
 | 1977 | Actor (Play) | Tom Courtenay | nominated |
 | 1977 | Play | Otherwise Engaged | nominated |
-| 1977 | Outstanding Actor in a Play | Tom Courtenay | nominated |
-| 1977 | Outstanding Featured Actor in a Play | Michael Lombard | nominated |
-| 1977 | Outstanding New Play (Foreign) | Michael Codron | won |
-| 1977 | Outstanding New Play (Foreign) | James M. Nederlander | won |
-| 1977 | Outstanding New Play (Foreign) | Frank Milton | won |
-| 1977 | Outstanding New Play (Foreign) | Simon Gray | won |
-| 1977 | Best Play | Simon Gray | won |
+| 1977 | Drama Desk Award | Tom Courtenay | nominated |
+| 1977 | Drama Desk Award | Michael Lombard | nominated |
+| 1977 | Drama Desk Award | Michael Codron | won |
+| 1977 | Drama Desk Award | James M. Nederlander | won |
+| 1977 | Drama Desk Award | Frank Milton | won |
+| 1977 | Drama Desk Award | Simon Gray | won |
+| 1977 | New York Drama Critics' Circle | Simon Gray | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

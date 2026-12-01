@@ -3064,7 +3064,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
   - id: "playbill-6779-2001-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Orchestrations"
     result: "won"
@@ -3079,7 +3079,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -3094,7 +3094,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -3109,7 +3109,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Choreography"
     result: "won"
@@ -3124,7 +3124,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -3139,7 +3139,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -3154,7 +3154,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -3169,7 +3169,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -3184,7 +3184,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -3199,7 +3199,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Musical"
     result: "won"
@@ -3214,7 +3214,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Set Design for a Musical"
     result: "won"
@@ -3229,7 +3229,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Lyrics"
     result: "won"
@@ -3244,7 +3244,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -3259,7 +3259,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 2001
     category: "Outstanding Costume Design"
     result: "won"
@@ -3274,7 +3274,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2001
     category: "Distinguished Production of a Musical"
     result: "won"
@@ -3289,7 +3289,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Drama League"
     year: 2001
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -3304,7 +3304,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2001
     category: "Best Musical"
     result: "won"
@@ -3319,7 +3319,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 2001
     category: "Best Musical"
     result: "won"
@@ -3334,7 +3334,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Choreography"
     result: "won"
@@ -3349,7 +3349,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-new-broadway-musical-01"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -3364,7 +3364,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-actor-in-a-musical-02"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -3379,7 +3379,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-actor-in-a-musical-03"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -3394,7 +3394,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-featured-actress-in-a-musical-01"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -3409,7 +3409,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-featured-actor-in-a-musical-01"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -3424,7 +3424,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -3439,7 +3439,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -3454,7 +3454,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Costume Design"
     result: "won"
@@ -3469,7 +3469,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
   - id: "playbill-6779-2001-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2001
     category: "Outstanding Set Design"
     result: "won"
@@ -3892,34 +3892,34 @@ Awards: 36 wins, 7 nominations.
 | 2001 | Orchestrations | Doug Besterman | won |
 | 2001 | Original Musical Score | The Producers, the new Mel Brooks musical | won |
 | 2001 | Scenic Designer | Robin Wagner | won |
-| 2001 | Outstanding Orchestrations | Doug Besterman | won |
-| 2001 | Outstanding Book of a Musical | Mel Brooks | won |
-| 2001 | Outstanding Book of a Musical | Thomas Meehan | won |
-| 2001 | Outstanding Choreography | Susan Stroman | won |
-| 2001 | Outstanding Director of a Musical | Susan Stroman | won |
-| 2001 | Outstanding Featured Actress in a Musical | Cady Huffman | won |
-| 2001 | Outstanding Featured Actor in a Musical | Gary Beach | won |
-| 2001 | Outstanding Actor in a Musical | Nathan Lane | won |
-| 2001 | Outstanding Actor in a Musical | Matthew Broderick | nominated |
-| 2001 | Outstanding Musical | The Producers | won |
-| 2001 | Outstanding Set Design for a Musical | Robin Wagner | won |
-| 2001 | Outstanding Lyrics | Mel Brooks | won |
-| 2001 | Outstanding Lighting Design | Peter Kaczorowski | nominated |
-| 2001 | Outstanding Costume Design | William Ivey Long | won |
-| 2001 | Distinguished Production of a Musical | The Producers | won |
-| 2001 | Outstanding New Broadway Musical | The Producers | won |
-| 2001 | Best Musical | Mel Brooks | won |
-| 2001 | Best Musical | Thomas Meehan | won |
-| 2001 | Outstanding Choreography | Susan Stroman | won |
-| 2001 | Outstanding New Broadway Musical | The Producers | won |
-| 2001 | Outstanding Actor in a Musical | Nathan Lane | won |
-| 2001 | Outstanding Actor in a Musical | Matthew Broderick | nominated |
-| 2001 | Outstanding Featured Actress in a Musical | Cady Huffman | won |
-| 2001 | Outstanding Featured Actor in a Musical | Gary Beach | won |
-| 2001 | Outstanding Director of a Musical | Susan Stroman | won |
-| 2001 | Outstanding Lighting Design | Peter Kaczorowski | nominated |
-| 2001 | Outstanding Costume Design | William Ivey Long | won |
-| 2001 | Outstanding Set Design | Robin Wagner | won |
+| 2001 | Drama Desk Award | Doug Besterman | won |
+| 2001 | Drama Desk Award | Mel Brooks | won |
+| 2001 | Drama Desk Award | Thomas Meehan | won |
+| 2001 | Drama Desk Award | Susan Stroman | won |
+| 2001 | Drama Desk Award | Susan Stroman | won |
+| 2001 | Drama Desk Award | Cady Huffman | won |
+| 2001 | Drama Desk Award | Gary Beach | won |
+| 2001 | Drama Desk Award | Nathan Lane | won |
+| 2001 | Drama Desk Award | Matthew Broderick | nominated |
+| 2001 | Drama Desk Award | The Producers | won |
+| 2001 | Drama Desk Award | Robin Wagner | won |
+| 2001 | Drama Desk Award | Mel Brooks | won |
+| 2001 | Drama Desk Award | Peter Kaczorowski | nominated |
+| 2001 | Drama Desk Award | William Ivey Long | won |
+| 2001 | Drama League | The Producers | won |
+| 2001 | Drama League | The Producers | won |
+| 2001 | New York Drama Critics' Circle | Mel Brooks | won |
+| 2001 | New York Drama Critics' Circle | Thomas Meehan | won |
+| 2001 | Outer Critics Circle | Susan Stroman | won |
+| 2001 | Outer Critics Circle | The Producers | won |
+| 2001 | Outer Critics Circle | Nathan Lane | won |
+| 2001 | Outer Critics Circle | Matthew Broderick | nominated |
+| 2001 | Outer Critics Circle | Cady Huffman | won |
+| 2001 | Outer Critics Circle | Gary Beach | won |
+| 2001 | Outer Critics Circle | Susan Stroman | won |
+| 2001 | Outer Critics Circle | Peter Kaczorowski | nominated |
+| 2001 | Outer Critics Circle | William Ivey Long | won |
+| 2001 | Outer Critics Circle | Robin Wagner | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -275,7 +275,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
   - id: "playbill-8593-1959-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1959
     category: "Outstanding Set Design"
     result: "won"
@@ -458,7 +458,7 @@ Awards: 1 win, 3 nominations.
 | 1959 | Costume Designer | Oliver Messel | nominated |
 | 1959 | Director [Play or Musical] | Peter Glenville | nominated |
 | 1959 | Scenic Designer | Oliver Messel | nominated |
-| 1959 | Outstanding Set Design | Oliver Messel | won |
+| 1959 | Outer Critics Circle | Oliver Messel | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

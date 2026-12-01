@@ -226,7 +226,7 @@ synopsis:
   url: "https://playbill.com/production/macbeth-ethel-barrymore-theatre-vault-0000014000"
 awards:
   - id: "playbill-330644-2013-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -241,7 +241,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/macbeth-ethel-barrymore-theatre-vault-0000014000"
   - id: "playbill-330644-2013-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -412,8 +412,8 @@ Awards: 0 wins, 2 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2013 | Outstanding Sound Design of a Play | Fergus O'Hare | nominated |
-| 2013 | Distinguished Revival of a Play | Macbeth | nominated |
+| 2013 | Drama Desk Award | Fergus O'Hare | nominated |
+| 2013 | Drama League | Macbeth | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

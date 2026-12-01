@@ -1111,7 +1111,7 @@ synopsis:
   url: "https://playbill.com/production/west-side-storybroadway-theatre-2019-2020"
 awards:
   - id: "playbill-332792-2020-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1126,7 +1126,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-storybroadway-theatre-2019-2020"
   - id: "playbill-332792-2020-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1141,7 +1141,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-storybroadway-theatre-2019-2020"
   - id: "playbill-332792-2020-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1156,7 +1156,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-storybroadway-theatre-2019-2020"
   - id: "playbill-332792-2020-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1171,7 +1171,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-storybroadway-theatre-2019-2020"
   - id: "playbill-332792-2020-outstanding-projection-design-00"
-    award: "Outstanding Projection Design"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Projection Design"
     result: "won"
@@ -1186,7 +1186,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-storybroadway-theatre-2019-2020"
   - id: "playbill-332792-2020-outstanding-sound-design-for-a-musical-00"
-    award: "Outstanding Sound Design for a Musical"
+    award: "Drama Desk Award"
     year: 2020
     category: "Outstanding Sound Design for a Musical"
     result: "nominated"
@@ -1201,7 +1201,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-storybroadway-theatre-2019-2020"
   - id: "playbill-332792-2020-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1216,7 +1216,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/west-side-storybroadway-theatre-2019-2020"
   - id: "playbill-332792-2020-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -1553,14 +1553,14 @@ Awards: 1 win, 7 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2020 | Outstanding Revival of a Musical | West Side Story | nominated |
-| 2020 | Outstanding Featured Actress in a Musical | Yesenia Ayala | nominated |
-| 2020 | Outstanding Choreography | Anne Teresa De Keersmaeker | nominated |
-| 2020 | Outstanding Orchestrations | Jonathan Tunick | nominated |
-| 2020 | Outstanding Projection Design | Luke Halls | won |
-| 2020 | Outstanding Sound Design for a Musical | Tom Gibbons | nominated |
-| 2020 | Outstanding Revival of a Musical | West Side Story | nominated |
-| 2020 | Distinguished Performance | Isaac Powell | nominated |
+| 2020 | Drama Desk Award | West Side Story | nominated |
+| 2020 | Drama Desk Award | Yesenia Ayala | nominated |
+| 2020 | Drama Desk Award | Anne Teresa De Keersmaeker | nominated |
+| 2020 | Drama Desk Award | Jonathan Tunick | nominated |
+| 2020 | Drama Desk Award | Luke Halls | won |
+| 2020 | Drama Desk Award | Tom Gibbons | nominated |
+| 2020 | Drama League | West Side Story | nominated |
+| 2020 | Drama League | Isaac Powell | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

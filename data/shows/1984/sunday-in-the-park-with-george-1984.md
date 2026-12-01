@@ -949,7 +949,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-7373-1984-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Lighting Design"
     result: "won"
@@ -964,7 +964,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Lyrics"
     result: "won"
@@ -979,7 +979,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Orchestrations"
     result: "won"
@@ -994,7 +994,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Set Design"
     result: "won"
@@ -1009,7 +1009,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1024,7 +1024,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-costume-design-01"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1039,7 +1039,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1054,7 +1054,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-special-effects-00"
-    award: "Outstanding Special Effects"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Special Effects"
     result: "won"
@@ -1069,7 +1069,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Music"
     result: "nominated"
@@ -1084,7 +1084,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Musical"
     result: "won"
@@ -1099,7 +1099,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1114,7 +1114,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1129,7 +1129,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Director of a Musical"
     result: "won"
@@ -1144,7 +1144,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -1159,7 +1159,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1984
     category: "Best Musical"
     result: "won"
@@ -1174,7 +1174,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1984-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1984
     category: "Best Musical"
     result: "won"
@@ -1189,7 +1189,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1985-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1985
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -1204,7 +1204,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1985-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1985
     category: "Outstanding Set Design"
     result: "won"
@@ -1219,7 +1219,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1985-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1985
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1234,7 +1234,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686"
   - id: "playbill-7373-1985-pulitzer-prize-for-drama-01"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1985
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -1540,26 +1540,26 @@ Awards: 16 wins, 14 nominations.
 | 1984 | Musical | Sunday in the Park with George | nominated |
 | 1984 | Original Musical Score | Sunday in the Park with George | nominated |
 | 1984 | Scenic Designer | Tony Straiges | won |
-| 1984 | Outstanding Lighting Design | Richard Nelson | won |
-| 1984 | Outstanding Lyrics | Stephen Sondheim | won |
-| 1984 | Outstanding Orchestrations | Michael Starobin | won |
-| 1984 | Outstanding Set Design | Tony Straiges | won |
-| 1984 | Outstanding Costume Design | Patricia Zipprodt | nominated |
-| 1984 | Outstanding Costume Design | Ann Hould-Ward | nominated |
-| 1984 | Outstanding Featured Actor in a Musical | Charles Kimbrough | nominated |
-| 1984 | Outstanding Special Effects | Bran Ferren | won |
-| 1984 | Outstanding Music | Stephen Sondheim | nominated |
-| 1984 | Outstanding Musical | Sunday in the Park with George | won |
-| 1984 | Outstanding Actor in a Musical | Mandy Patinkin | nominated |
-| 1984 | Outstanding Actress in a Musical | Bernadette Peters | nominated |
-| 1984 | Outstanding Director of a Musical | James Lapine | won |
-| 1984 | Outstanding Book of a Musical | James Lapine | won |
-| 1984 | Best Musical | Stephen Sondheim | won |
-| 1984 | Best Musical | James Lapine | won |
-| 1985 | Outstanding New Broadway Musical | Sunday in the Park with George | won |
-| 1985 | Outstanding Set Design | Tony Straiges | won |
-| 1985 | Pulitzer Prize for Drama | Stephen Sondheim | won |
-| 1985 | Pulitzer Prize for Drama | James Lapine | won |
+| 1984 | Drama Desk Award | Richard Nelson | won |
+| 1984 | Drama Desk Award | Stephen Sondheim | won |
+| 1984 | Drama Desk Award | Michael Starobin | won |
+| 1984 | Drama Desk Award | Tony Straiges | won |
+| 1984 | Drama Desk Award | Patricia Zipprodt | nominated |
+| 1984 | Drama Desk Award | Ann Hould-Ward | nominated |
+| 1984 | Drama Desk Award | Charles Kimbrough | nominated |
+| 1984 | Drama Desk Award | Bran Ferren | won |
+| 1984 | Drama Desk Award | Stephen Sondheim | nominated |
+| 1984 | Drama Desk Award | Sunday in the Park with George | won |
+| 1984 | Drama Desk Award | Mandy Patinkin | nominated |
+| 1984 | Drama Desk Award | Bernadette Peters | nominated |
+| 1984 | Drama Desk Award | James Lapine | won |
+| 1984 | Drama Desk Award | James Lapine | won |
+| 1984 | New York Drama Critics' Circle | Stephen Sondheim | won |
+| 1984 | New York Drama Critics' Circle | James Lapine | won |
+| 1985 | Outer Critics Circle | Sunday in the Park with George | won |
+| 1985 | Outer Critics Circle | Tony Straiges | won |
+| 1985 | Pulitzer Prize | Stephen Sondheim | won |
+| 1985 | Pulitzer Prize | James Lapine | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

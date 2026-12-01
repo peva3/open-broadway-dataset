@@ -114,7 +114,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-10994-1981-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 1981
     category: "Unique Theatrical Experience"
     result: "nominated"
@@ -254,7 +254,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1981 | Unique Theatrical Experience | Compagnie Phillippe Genty | nominated |
+| 1981 | Drama Desk Award | Compagnie Phillippe Genty | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

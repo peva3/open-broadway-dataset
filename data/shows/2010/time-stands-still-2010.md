@@ -401,7 +401,7 @@ synopsis:
   url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
 awards:
   - id: "playbill-324666-2010-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -416,7 +416,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
   - id: "playbill-324666-2010-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -431,7 +431,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
   - id: "playbill-324666-2010-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -446,7 +446,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
   - id: "playbill-324666-2010-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -679,10 +679,10 @@ Awards: 0 wins, 4 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 2010 | Outstanding Actress in a Play | Laura Linney | nominated |
-| 2010 | Outstanding New Broadway Play | Time Stands Still | nominated |
-| 2010 | Outstanding Featured Actress in a Play | Alicia Silverstone | nominated |
-| 2010 | Outstanding Actress in a Play | Laura Linney | nominated |
+| 2010 | Drama Desk Award | Laura Linney | nominated |
+| 2010 | Outer Critics Circle | Time Stands Still | nominated |
+| 2010 | Outer Critics Circle | Alicia Silverstone | nominated |
+| 2010 | Outer Critics Circle | Laura Linney | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

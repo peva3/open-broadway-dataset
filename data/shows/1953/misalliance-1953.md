@@ -198,7 +198,7 @@ synopsis:
   url: "https://playbill.com/productions/misalliancebroadway-ethel-barrymore-theatre-1953"
 awards:
   - id: "playbill-323486-1953-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1953
     category: "Theatre World Award"
     result: "won"
@@ -375,7 +375,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1953 | Theatre World Award | Richard Kiley | won |
+| 1953 | Theatre World Awards | Richard Kiley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

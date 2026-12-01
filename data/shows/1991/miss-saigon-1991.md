@@ -4694,7 +4694,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-6043-1991-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -4709,7 +4709,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
   - id: "playbill-6043-1991-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -4724,7 +4724,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
   - id: "playbill-6043-1991-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Orchestrations"
     result: "won"
@@ -4739,7 +4739,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
   - id: "playbill-6043-1991-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Lighting Design"
     result: "won"
@@ -4754,7 +4754,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
   - id: "playbill-6043-1991-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -4769,7 +4769,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
   - id: "playbill-6043-1991-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -4784,7 +4784,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
   - id: "playbill-6043-1991-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding New Broadway Musical"
     result: "won"
@@ -4799,7 +4799,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
   - id: "playbill-6043-1991-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1991
     category: "Outstanding Director"
     result: "nominated"
@@ -4814,7 +4814,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
   - id: "playbill-6043-1991-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1991
     category: "Theatre World Award"
     result: "won"
@@ -5349,15 +5349,15 @@ Awards: 11 wins, 9 nominations.
 | 1991 | Musical | Miss Saigon | nominated |
 | 1991 | Original Musical Score | Miss Saigon | nominated |
 | 1991 | Scenic Designer | John Napier | nominated |
-| 1991 | Outstanding Actor in a Musical | Jonathan Pryce | won |
-| 1991 | Outstanding Actress in a Musical | Lea Salonga | won |
-| 1991 | Outstanding Orchestrations | William David Brohn | won |
-| 1991 | Outstanding Lighting Design | David Hersey | won |
-| 1991 | Outstanding Actor in a Musical | Jonathan Pryce | won |
-| 1991 | Outstanding Actress in a Musical | Lea Salonga | won |
-| 1991 | Outstanding New Broadway Musical | Miss Saigon | won |
-| 1991 | Outstanding Director | Nicholas Hytner | nominated |
-| 1991 | Theatre World Award | Lea Salonga | won |
+| 1991 | Drama Desk Award | Jonathan Pryce | won |
+| 1991 | Drama Desk Award | Lea Salonga | won |
+| 1991 | Drama Desk Award | William David Brohn | won |
+| 1991 | Drama Desk Award | David Hersey | won |
+| 1991 | Outer Critics Circle | Jonathan Pryce | won |
+| 1991 | Outer Critics Circle | Lea Salonga | won |
+| 1991 | Outer Critics Circle | Miss Saigon | won |
+| 1991 | Outer Critics Circle | Nicholas Hytner | nominated |
+| 1991 | Theatre World Awards | Lea Salonga | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

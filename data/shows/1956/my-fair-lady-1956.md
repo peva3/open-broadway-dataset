@@ -1452,7 +1452,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
   - id: "playbill-6138-1956-best-musical-00"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1956
     category: "Best Musical"
     result: "won"
@@ -1467,7 +1467,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-lady-mark-hellinger-theatre-vault-0000005810"
   - id: "playbill-6138-1956-best-musical-01"
-    award: "Best Musical"
+    award: "New York Drama Critics' Circle"
     year: 1956
     category: "Best Musical"
     result: "won"
@@ -1482,7 +1482,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-lady-mark-hellinger-theatre-vault-0000005810"
   - id: "playbill-6138-1962-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1962
     category: "Special Award"
     result: "won"
@@ -1497,7 +1497,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-lady-mark-hellinger-theatre-vault-0000005810"
   - id: "playbill-6138-1957-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1957
     category: "Outstanding Musical"
     result: "won"
@@ -1512,7 +1512,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-lady-mark-hellinger-theatre-vault-0000005810"
   - id: "playbill-6138-1956-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1956
     category: "Outstanding Musical"
     result: "won"
@@ -1527,7 +1527,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-fair-lady-mark-hellinger-theatre-vault-0000005810"
   - id: "playbill-6138-1956-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1956
     category: "Theatre World Award"
     result: "won"
@@ -1916,12 +1916,12 @@ Awards: 13 wins, 6 nominations.
 | 1957 | Producer (Musical) | Herman Levin | won |
 | 1957 | Scenic Designer | Oliver Smith | won |
 | 1957 | Scenic Designer | Oliver Smith | nominated |
-| 1956 | Best Musical | Alan Jay Lerner | won |
-| 1956 | Best Musical | Frederick Loewe | won |
-| 1962 | Special Award | Margaret Moser | won |
-| 1957 | Outstanding Musical | My Fair Lady | won |
-| 1956 | Outstanding Musical | My Fair Lady | won |
-| 1956 | Theatre World Award | John Michael King | won |
+| 1956 | New York Drama Critics' Circle | Alan Jay Lerner | won |
+| 1956 | New York Drama Critics' Circle | Frederick Loewe | won |
+| 1962 | Outer Critics Circle | Margaret Moser | won |
+| 1957 | Outer Critics Circle | My Fair Lady | won |
+| 1956 | Outer Critics Circle | My Fair Lady | won |
+| 1956 | Theatre World Awards | John Michael King | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

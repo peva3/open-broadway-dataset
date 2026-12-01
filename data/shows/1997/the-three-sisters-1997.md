@@ -483,7 +483,7 @@ synopsis:
   url: "https://playbill.com/production/the-three-sisters-criterion-center-stage-right-vault-0000003808"
 awards:
   - id: "playbill-311579-1997-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1997
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -706,7 +706,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1997 | Outstanding Featured Actor in a Play | Billy Crudup | nominated |
+| 1997 | Drama Desk Award | Billy Crudup | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

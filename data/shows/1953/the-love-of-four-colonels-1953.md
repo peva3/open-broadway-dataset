@@ -171,7 +171,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322838-1953-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1953
     category: "Best Foreign Play"
     result: "won"
@@ -343,7 +343,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1953 | Best Foreign Play | Peter Ustinov | won |
+| 1953 | New York Drama Critics' Circle | Peter Ustinov | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

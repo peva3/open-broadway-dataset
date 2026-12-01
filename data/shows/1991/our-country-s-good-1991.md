@@ -463,7 +463,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
   - id: "playbill-323973-1991-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1991
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -478,7 +478,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/our-countrys-good-nederlander-theatre-vault-0000002711"
   - id: "playbill-323973-1991-best-foreign-play-00"
-    award: "Best Foreign Play"
+    award: "New York Drama Critics' Circle"
     year: 1991
     category: "Best Foreign Play"
     result: "won"
@@ -698,8 +698,8 @@ Awards: 1 win, 7 nominations.
 | 1991 | Actress (Featured Role – Play) | J. Smith-Cameron | nominated |
 | 1991 | Director (Play) | Mark Lamos | nominated |
 | 1991 | Play | Our Country's Good | nominated |
-| 1991 | Outstanding Featured Actress in a Play | Tracey Ellis | nominated |
-| 1991 | Best Foreign Play | Timberlake Wertenbaker | won |
+| 1991 | Drama Desk Award | Tracey Ellis | nominated |
+| 1991 | New York Drama Critics' Circle | Timberlake Wertenbaker | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

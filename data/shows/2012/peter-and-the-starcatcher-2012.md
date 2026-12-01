@@ -866,7 +866,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-330118-2012-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -1124,7 +1124,7 @@ Awards: 5 wins, 5 nominations.
 | 2012 | Play | Peter and the Starcatcher | nominated |
 | 2012 | Scenic Design (Play) | Donyale Werle | won |
 | 2012 | Sound Design (Play) | Darron L West | won |
-| 2012 | Distinguished Production of a Play | Peter and the Starcatcher | nominated |
+| 2012 | Drama League | Peter and the Starcatcher | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

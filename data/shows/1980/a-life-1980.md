@@ -299,7 +299,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-323720-1981-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1981
     category: "Theatre World Award"
     result: "won"
@@ -487,7 +487,7 @@ Awards: 1 win, 4 nominations.
 | 1981 | Actor (Featured Role – Play) | Adam Redfield | nominated |
 | 1981 | Director (Play) | Peter Coe | nominated |
 | 1981 | Play | A Life | nominated |
-| 1981 | Theatre World Award | Adam Redfield | won |
+| 1981 | Theatre World Awards | Adam Redfield | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -648,7 +648,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
   - id: "playbill-333212-2020-outstanding-production-of-a-play-00"
-    award: "Outstanding Production of a Play"
+    award: "Drama League"
     year: 2020
     category: "Outstanding Production of a Play"
     result: "nominated"
@@ -663,7 +663,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/slave-playjohn-golden-theatre-2019-2020"
   - id: "playbill-333212-2020-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2020
     category: "Distinguished Performance"
     result: "nominated"
@@ -893,8 +893,8 @@ Awards: 0 wins, 14 nominations.
 | 2020 | Best Lighting Design of a Play | Jiyoun Chang | nominated |
 | 2020 | Best Sound Design of a Play | Lindsay Jones | nominated |
 | 2020 | Best Direction of a Play | Robert O'Hara | nominated |
-| 2020 | Outstanding Production of a Play | Jeremy O. Harris | nominated |
-| 2020 | Distinguished Performance | Ato Blankson-Wood | nominated |
+| 2020 | Drama League | Jeremy O. Harris | nominated |
+| 2020 | Drama League | Ato Blankson-Wood | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

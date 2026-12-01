@@ -469,7 +469,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-11461-2005-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Play"
     result: "nominated"
@@ -484,7 +484,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/democracy-brooks-atkinson-theatre-vault-0000007988"
   - id: "playbill-11461-2005-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -706,8 +706,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Play | Democracy | nominated |
-| 2005 | Outstanding Play | Michael Frayn | nominated |
-| 2005 | Outstanding New Broadway Play | Democracy | nominated |
+| 2005 | Drama Desk Award | Michael Frayn | nominated |
+| 2005 | Outer Critics Circle | Democracy | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

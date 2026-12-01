@@ -539,7 +539,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-11495-1989-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -554,7 +554,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/our-town-lyceum-theatre-vault-0000007113"
   - id: "playbill-11495-1989-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -569,7 +569,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/our-town-lyceum-theatre-vault-0000007113"
   - id: "playbill-11495-1989-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -584,7 +584,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/our-town-lyceum-theatre-vault-0000007113"
   - id: "playbill-11495-1989-outstanding-revival-00"
-    award: "Outstanding Revival"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Revival"
     result: "won"
@@ -599,7 +599,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/our-town-lyceum-theatre-vault-0000007113"
   - id: "playbill-11495-1989-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1989
     category: "Theatre World Award"
     result: "won"
@@ -811,11 +811,11 @@ Awards: 3 wins, 7 nominations.
 | 1989 | Costume Designer | Jane Greenwood | nominated |
 | 1989 | Director (Play) | Gregory Mosher | nominated |
 | 1989 | Revival | Our Town | won |
-| 1989 | Outstanding Lighting Design | Kevin Rigdon | nominated |
-| 1989 | Outstanding Featured Actress in a Play | Penelope Ann Miller | nominated |
-| 1989 | Outstanding Featured Actor in a Play | Eric Stoltz | nominated |
-| 1989 | Outstanding Revival | Our Town | won |
-| 1989 | Theatre World Award | Eric Stoltz | won |
+| 1989 | Drama Desk Award | Kevin Rigdon | nominated |
+| 1989 | Drama Desk Award | Penelope Ann Miller | nominated |
+| 1989 | Drama Desk Award | Eric Stoltz | nominated |
+| 1989 | Drama Desk Award | Our Town | won |
+| 1989 | Theatre World Awards | Eric Stoltz | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

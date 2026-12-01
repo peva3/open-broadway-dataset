@@ -603,7 +603,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-331133-2015-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Performance"
     result: "nominated"
@@ -618,7 +618,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hand-to-god-booth-theatre-vault-0000014087"
   - id: "playbill-331133-2015-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -633,7 +633,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hand-to-god-booth-theatre-vault-0000014087"
   - id: "playbill-331133-2015-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2015
     category: "Theatre World Award"
     result: "won"
@@ -847,9 +847,9 @@ Awards: 1 win, 7 nominations.
 | 2015 | Actress (Featured Role – Play) | Sarah Stiles | nominated |
 | 2015 | Director (Play) | Moritz von Stuelpnagel | nominated |
 | 2015 | Play | Hand to God | nominated |
-| 2015 | Distinguished Performance | Steven Boyer | nominated |
-| 2015 | Distinguished Production of a Play | Hand to God | nominated |
-| 2015 | Theatre World Award | Geneva Carr | won |
+| 2015 | Drama League | Steven Boyer | nominated |
+| 2015 | Drama League | Hand to God | nominated |
+| 2015 | Theatre World Awards | Geneva Carr | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

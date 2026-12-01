@@ -1108,7 +1108,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
   - id: "playbill-331724-2018-outstanding-female-dancer-in-a-broadway-show-00"
-    award: "Outstanding Female Dancer in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Female Dancer in a Broadway Show"
     result: "nominated"
@@ -1123,7 +1123,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1138,7 +1138,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2018
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1153,7 +1153,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-costume-design-of-a-musical-00"
-    award: "Outstanding Costume Design of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Costume Design of a Musical"
     result: "nominated"
@@ -1168,7 +1168,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-lighting-design-for-a-musical-00"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Lighting Design for a Musical"
     result: "won"
@@ -1183,7 +1183,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-lighting-design-for-a-musical-01"
-    award: "Outstanding Lighting Design for a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Lighting Design for a Musical"
     result: "won"
@@ -1198,7 +1198,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1213,13 +1213,13 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Orchestrations"
     result: "nominated"
     recipient: "AnnMarie Milazzo"
     recipient_type: "person"
-    person_id: "5349"
+    person_id: "5475"
     productions:
       - "Once On This Island"
     production_ids:
@@ -1228,7 +1228,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-orchestrations-01"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1243,7 +1243,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1258,7 +1258,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1273,7 +1273,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2018
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1288,7 +1288,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1303,7 +1303,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-revival-of-a-broadway-or-off-broadway-musical-01"
-    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    award: "Drama League"
     year: 2018
     category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
     result: "nominated"
@@ -1318,7 +1318,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1333,7 +1333,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2018
     category: "Distinguished Performance"
     result: "nominated"
@@ -1348,7 +1348,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1363,13 +1363,13 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-orchestrations-02"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Orchestrations"
     result: "nominated"
     recipient: "AnnMarie Milazzo"
     recipient_type: "person"
-    person_id: "5349"
+    person_id: "5475"
     productions:
       - "Once On This Island"
     production_ids:
@@ -1378,7 +1378,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-orchestrations-03"
-    award: "Outstanding Orchestrations"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1393,7 +1393,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -1408,7 +1408,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1423,7 +1423,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1438,7 +1438,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2018
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1453,7 +1453,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
   - id: "playbill-331724-2018-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Theatre World Awards"
     year: 2018
     category: "Outstanding Debut Performance"
     result: "won"
@@ -1743,30 +1743,30 @@ Awards: 4 wins, 28 nominations.
 | 2018 | Revival (Musical) | Once On This Island | won |
 | 2018 | Scenic Design (Musical) | Dane Laffrey | nominated |
 | 2018 | Sound Design (Musical) | Peter Hylenski | nominated |
-| 2018 | Outstanding Female Dancer in a Broadway Show | Hailey Kilgore | nominated |
-| 2018 | Outstanding Ensemble in a Broadway Show | Darlesia Cearcy | nominated |
-| 2018 | Outstanding Choreography in a Broadway Show | Camille A. Brown | nominated |
-| 2018 | Outstanding Costume Design of a Musical | Clint Ramos | nominated |
-| 2018 | Outstanding Lighting Design for a Musical | Jules Fisher | won |
-| 2018 | Outstanding Lighting Design for a Musical | Peggy Eisenhauer | won |
-| 2018 | Outstanding Set Design for a Musical | Dane Laffrey | nominated |
-| 2018 | Outstanding Orchestrations | AnnMarie Milazzo | nominated |
-| 2018 | Outstanding Orchestrations | Michael Starobin | nominated |
-| 2018 | Outstanding Choreography | Camille A. Brown | nominated |
-| 2018 | Outstanding Featured Actress in a Musical | Kenita R. Miller | nominated |
-| 2018 | Outstanding Revival of a Musical | Ken Davenport | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Musical | Ken Davenport | nominated |
-| 2018 | Outstanding Revival of a Broadway or Off-Broadway Musical | Michael Arden | nominated |
-| 2018 | Distinguished Performance | Alex Newell | nominated |
-| 2018 | Distinguished Performance | Hailey Kilgore | nominated |
-| 2018 | Outstanding Actress in a Musical | Hailey Kilgore | nominated |
-| 2018 | Outstanding Orchestrations | AnnMarie Milazzo | nominated |
-| 2018 | Outstanding Orchestrations | Michael Starobin | nominated |
-| 2018 | Outstanding Costume Design | Clint Ramos | nominated |
-| 2018 | Outstanding Choreographer | Camille A. Brown | nominated |
-| 2018 | Outstanding Director of a Musical | Michael Arden | nominated |
-| 2018 | Outstanding Revival of a Musical | Ken Davenport | nominated |
-| 2018 | Outstanding Debut Performance | Hailey Kilgore | won |
+| 2018 | Chita Rivera Awards | Hailey Kilgore | nominated |
+| 2018 | Chita Rivera Awards | Darlesia Cearcy | nominated |
+| 2018 | Chita Rivera Awards | Camille A. Brown | nominated |
+| 2018 | Drama Desk Award | Clint Ramos | nominated |
+| 2018 | Drama Desk Award | Jules Fisher | won |
+| 2018 | Drama Desk Award | Peggy Eisenhauer | won |
+| 2018 | Drama Desk Award | Dane Laffrey | nominated |
+| 2018 | Drama Desk Award | AnnMarie Milazzo | nominated |
+| 2018 | Drama Desk Award | Michael Starobin | nominated |
+| 2018 | Drama Desk Award | Camille A. Brown | nominated |
+| 2018 | Drama Desk Award | Kenita R. Miller | nominated |
+| 2018 | Drama Desk Award | Ken Davenport | nominated |
+| 2018 | Drama League | Ken Davenport | nominated |
+| 2018 | Drama League | Michael Arden | nominated |
+| 2018 | Drama League | Alex Newell | nominated |
+| 2018 | Drama League | Hailey Kilgore | nominated |
+| 2018 | Outer Critics Circle | Hailey Kilgore | nominated |
+| 2018 | Outer Critics Circle | AnnMarie Milazzo | nominated |
+| 2018 | Outer Critics Circle | Michael Starobin | nominated |
+| 2018 | Outer Critics Circle | Clint Ramos | nominated |
+| 2018 | Outer Critics Circle | Camille A. Brown | nominated |
+| 2018 | Outer Critics Circle | Michael Arden | nominated |
+| 2018 | Outer Critics Circle | Ken Davenport | nominated |
+| 2018 | Theatre World Awards | Hailey Kilgore | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

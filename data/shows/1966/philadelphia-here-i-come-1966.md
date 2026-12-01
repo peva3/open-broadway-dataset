@@ -354,7 +354,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
   - id: "playbill-321544-1966-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1966
     category: "Best Play"
     result: "nominated"
@@ -369,7 +369,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/philadelphia-here-i-come-helen-hayes-theatre-vault-0000004499"
   - id: "playbill-321544-1966-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1966
     category: "Outstanding Performance"
     result: "won"
@@ -384,7 +384,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/philadelphia-here-i-come-helen-hayes-theatre-vault-0000004499"
   - id: "playbill-321544-1966-outstanding-performance-01"
-    award: "Outstanding Performance"
+    award: "Outer Critics Circle"
     year: 1966
     category: "Outstanding Performance"
     result: "won"
@@ -571,9 +571,9 @@ Awards: 2 wins, 6 nominations.
 | 1966 | Actress (Featured Role – Play) | Mairin D. O'Sullivan | nominated |
 | 1966 | Director (Play) | Hilton Edwards | nominated |
 | 1966 | Play | Philadelphia, Here I Come! | nominated |
-| 1966 | Best Play | Brian Friel | nominated |
-| 1966 | Outstanding Performance | Patrick Bedford | won |
-| 1966 | Outstanding Performance | Donal Donnelly | won |
+| 1966 | New York Drama Critics' Circle | Brian Friel | nominated |
+| 1966 | Outer Critics Circle | Patrick Bedford | won |
+| 1966 | Outer Critics Circle | Donal Donnelly | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

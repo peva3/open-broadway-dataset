@@ -609,7 +609,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
   - id: "playbill-4936-1977-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -624,7 +624,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-broadway-theatre-vault-0000012267"
   - id: "playbill-4936-1977-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1977
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -639,7 +639,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/guys-and-dolls-broadway-theatre-vault-0000012267"
   - id: "playbill-4936-1977-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1977
     category: "Theatre World Award"
     result: "won"
@@ -898,9 +898,9 @@ Awards: 1 win, 5 nominations.
 | 1977 | Actor (Musical) | Robert Guillaume | nominated |
 | 1977 | Actress (Musical) | Ernestine Jackson | nominated |
 | 1977 | Revival | Guys and Dolls | nominated |
-| 1977 | Outstanding Actor in a Musical | Robert Guillaume | nominated |
-| 1977 | Outstanding Featured Actress in a Musical | Ernestine Jackson | nominated |
-| 1977 | Theatre World Award | Ken Page | won |
+| 1977 | Drama Desk Award | Robert Guillaume | nominated |
+| 1977 | Drama Desk Award | Ernestine Jackson | nominated |
+| 1977 | Theatre World Awards | Ken Page | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

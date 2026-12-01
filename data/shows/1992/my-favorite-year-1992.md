@@ -848,7 +848,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
   - id: "playbill-6150-1993-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -863,7 +863,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-favorite-year-vivian-beaumont-theatre-vault-0000011247"
   - id: "playbill-6150-1993-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -878,7 +878,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-favorite-year-vivian-beaumont-theatre-vault-0000011247"
   - id: "playbill-6150-1993-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1993
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -893,7 +893,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-favorite-year-vivian-beaumont-theatre-vault-0000011247"
   - id: "playbill-6150-1993-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1993
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -908,7 +908,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/my-favorite-year-vivian-beaumont-theatre-vault-0000011247"
   - id: "playbill-6150-1993-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1993
     category: "Theatre World Award"
     result: "won"
@@ -1216,11 +1216,11 @@ Awards: 3 wins, 5 nominations.
 | 1993 | Actor (Musical) | Tim Curry | nominated |
 | 1993 | Actress (Featured Role – Musical) | Andrea Martin | won |
 | 1993 | Actress (Featured Role – Musical) | Lainie Kazan | nominated |
-| 1993 | Outstanding Featured Actress in a Musical | Andrea Martin | won |
-| 1993 | Outstanding Featured Actor in a Musical | Josh Mostel | nominated |
-| 1993 | Outstanding Orchestrations | Michael Starobin | nominated |
-| 1993 | Outstanding Actress in a Musical | Lainie Kazan | nominated |
-| 1993 | Theatre World Award | Andrea Martin | won |
+| 1993 | Drama Desk Award | Andrea Martin | won |
+| 1993 | Drama Desk Award | Josh Mostel | nominated |
+| 1993 | Drama Desk Award | Michael Starobin | nominated |
+| 1993 | Outer Critics Circle | Lainie Kazan | nominated |
+| 1993 | Theatre World Awards | Andrea Martin | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

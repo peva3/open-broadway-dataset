@@ -310,7 +310,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
   - id: "playbill-323655-1989-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1989
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -325,7 +325,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/metamorphosis-ethel-barrymore-theatre-vault-0000004311"
   - id: "playbill-323655-1989-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1989
     category: "Special Award"
     result: "won"
@@ -340,7 +340,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/metamorphosis-ethel-barrymore-theatre-vault-0000004311"
   - id: "playbill-323655-1989-theatre-world-special-award-00"
-    award: "Theatre World Special Award"
+    award: "Theatre World Awards"
     year: 1989
     category: "Theatre World Special Award"
     result: "won"
@@ -542,9 +542,9 @@ Awards: 2 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1989 | Actor (Play) | Mikhail Baryshnikov | nominated |
 | 1989 | Lighting Designer | Brian Nason | nominated |
-| 1989 | Outstanding Actor in a Play | Mikhail Baryshnikov | nominated |
-| 1989 | Special Award | Mikhail Baryshnikov | won |
-| 1989 | Theatre World Special Award | Mikhail Baryshnikov | won |
+| 1989 | Drama Desk Award | Mikhail Baryshnikov | nominated |
+| 1989 | Outer Critics Circle | Mikhail Baryshnikov | won |
+| 1989 | Theatre World Awards | Mikhail Baryshnikov | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

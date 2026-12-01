@@ -605,7 +605,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-311577-1992-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -620,7 +620,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-shakespearean-actors-cort-theatre-vault-0000003487"
   - id: "playbill-311577-1992-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -635,7 +635,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-shakespearean-actors-cort-theatre-vault-0000003487"
   - id: "playbill-311577-1992-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -650,7 +650,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/two-shakespearean-actors-cort-theatre-vault-0000003487"
   - id: "playbill-311577-1992-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -894,10 +894,10 @@ Awards: 1 win, 8 nominations.
 | 1992 | Costume Designer | Jane Greenwood | nominated |
 | 1992 | Director (Play) | Jack O'Brien | nominated |
 | 1992 | Play | Two Shakespearean Actors | nominated |
-| 1992 | Outstanding Actor in a Play | Brian Bedford | won |
-| 1992 | Outstanding Featured Actor in a Play | Željko Ivanek | nominated |
-| 1992 | Outstanding Actor in a Play | Brian Bedford | nominated |
-| 1992 | Outstanding New Broadway Play | Two Shakespearean Actors | nominated |
+| 1992 | Drama Desk Award | Brian Bedford | won |
+| 1992 | Drama Desk Award | Željko Ivanek | nominated |
+| 1992 | Outer Critics Circle | Brian Bedford | nominated |
+| 1992 | Outer Critics Circle | Two Shakespearean Actors | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

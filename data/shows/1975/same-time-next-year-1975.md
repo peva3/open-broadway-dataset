@@ -258,7 +258,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
   - id: "playbill-323289-1975-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -273,7 +273,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/same-time-next-year-brooks-atkinson-theatre-vault-0000008033"
   - id: "playbill-323289-1975-outstanding-new-play-american-00"
-    award: "Outstanding New Play (American)"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding New Play (American)"
     result: "won"
@@ -288,7 +288,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/same-time-next-year-brooks-atkinson-theatre-vault-0000008033"
   - id: "playbill-323289-1975-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -303,7 +303,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/same-time-next-year-brooks-atkinson-theatre-vault-0000008033"
   - id: "playbill-323289-1975-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1975
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -318,7 +318,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/same-time-next-year-brooks-atkinson-theatre-vault-0000008033"
   - id: "playbill-323289-1975-outstanding-ensemble-performance-00"
-    award: "Outstanding Ensemble Performance"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -333,7 +333,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/same-time-next-year-brooks-atkinson-theatre-vault-0000008033"
   - id: "playbill-323289-1975-outstanding-ensemble-performance-01"
-    award: "Outstanding Ensemble Performance"
+    award: "Outer Critics Circle"
     year: 1975
     category: "Outstanding Ensemble Performance"
     result: "won"
@@ -524,12 +524,12 @@ Awards: 5 wins, 4 nominations.
 | 1975 | Actress (Play) | Ellen Burstyn | won |
 | 1975 | Director (Play) | Gene Saks | nominated |
 | 1975 | Play | Same Time, Next Year | nominated |
-| 1975 | Outstanding Actor in a Play | Charles Grodin | nominated |
-| 1975 | Outstanding New Play (American) | Same Time, Next Year | won |
-| 1975 | Outstanding Director of a Play | Gene Saks | nominated |
-| 1975 | Outstanding Actress in a Play | Ellen Burstyn | won |
-| 1975 | Outstanding Ensemble Performance | Charles Grodin | won |
-| 1975 | Outstanding Ensemble Performance | Ellen Burstyn | won |
+| 1975 | Drama Desk Award | Charles Grodin | nominated |
+| 1975 | Drama Desk Award | Same Time, Next Year | won |
+| 1975 | Drama Desk Award | Gene Saks | nominated |
+| 1975 | Drama Desk Award | Ellen Burstyn | won |
+| 1975 | Outer Critics Circle | Charles Grodin | won |
+| 1975 | Outer Critics Circle | Ellen Burstyn | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

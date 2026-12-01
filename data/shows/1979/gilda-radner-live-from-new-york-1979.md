@@ -227,7 +227,7 @@ synopsis:
   url: "https://playbill.com/production/gilda-radner-live-from-new-york-winter-garden-theatre-vault-0000011534"
 awards:
   - id: "playbill-2841-1980-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1980
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -406,7 +406,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1980 | Outstanding Featured Actor in a Musical | Don Novello | nominated |
+| 1980 | Drama Desk Award | Don Novello | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

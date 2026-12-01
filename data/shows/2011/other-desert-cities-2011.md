@@ -610,7 +610,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
   - id: "playbill-329982-2012-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2012
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -625,7 +625,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/other-desert-cities-booth-theatre-vault-0000013753"
   - id: "playbill-329982-2012-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2012
     category: "Distinguished Production of a Play"
     result: "won"
@@ -640,7 +640,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/other-desert-cities-booth-theatre-vault-0000013753"
   - id: "playbill-329982-2012-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2012
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -880,9 +880,9 @@ Awards: 3 wins, 5 nominations.
 | 2012 | Lighting Design (Play) | Kenneth Posner | nominated |
 | 2012 | Play | Other Desert Cities | nominated |
 | 2012 | Scenic Design (Play) | John Lee Beatty | nominated |
-| 2012 | Outstanding Featured Actress in a Play | Judith Light | won |
-| 2012 | Distinguished Production of a Play | Other Desert Cities | won |
-| 2012 | Outstanding Featured Actress in a Play | Judith Light | nominated |
+| 2012 | Drama Desk Award | Judith Light | won |
+| 2012 | Drama League | Other Desert Cities | won |
+| 2012 | Outer Critics Circle | Judith Light | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -742,7 +742,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
   - id: "playbill-6282-1971-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
   - id: "playbill-6282-1971-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Choreography"
     result: "won"
@@ -772,7 +772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
   - id: "playbill-6282-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -787,7 +787,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
   - id: "playbill-6282-1971-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Costume Design"
     result: "won"
@@ -802,7 +802,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
   - id: "playbill-6282-1971-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Book of a Musical"
     result: "won"
@@ -817,7 +817,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
   - id: "playbill-6282-1971-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Outer Critics Circle"
     year: 1971
     category: "Outstanding Musical"
     result: "won"
@@ -832,7 +832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
   - id: "playbill-6282-1971-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1971
     category: "Theatre World Award"
     result: "won"
@@ -1122,13 +1122,13 @@ Awards: 11 wins, 2 nominations.
 | 1971 | Choreographer | Donald Saddler | won |
 | 1971 | Costume Designer | Raoul Pène Du Bois | won |
 | 1971 | Director (Musical) | Burt Shevelove | nominated |
-| 1971 | Outstanding Book of a Musical | Burt Shevelove | won |
-| 1971 | Outstanding Choreography | Donald Saddler | won |
-| 1971 | Outstanding Performance | Helen Gallagher | won |
-| 1971 | Outstanding Costume Design | Raoul Pène Du Bois | won |
-| 1971 | Outstanding Book of a Musical | Burt Shevelove | won |
-| 1971 | Outstanding Musical | No, No, Nanette | won |
-| 1971 | Theatre World Award | Roger Rathburn | won |
+| 1971 | Drama Desk Award | Burt Shevelove | won |
+| 1971 | Drama Desk Award | Donald Saddler | won |
+| 1971 | Drama Desk Award | Helen Gallagher | won |
+| 1971 | Drama Desk Award | Raoul Pène Du Bois | won |
+| 1971 | Drama Desk Award | Burt Shevelove | won |
+| 1971 | Outer Critics Circle | No, No, Nanette | won |
+| 1971 | Theatre World Awards | Roger Rathburn | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

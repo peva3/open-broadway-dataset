@@ -152,7 +152,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-11521-1971-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1971
     category: "Outstanding Performance"
     result: "won"
@@ -167,7 +167,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/hedda-gabler-playhouse-theatre-vault-0000013069"
   - id: "playbill-11521-1971-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1971
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -324,8 +324,8 @@ Awards: 2 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1971 | Outstanding Performance | Claire Bloom | won |
-| 1971 | Outstanding Actress in a Play | Claire Bloom | won |
+| 1971 | Drama Desk Award | Claire Bloom | won |
+| 1971 | Outer Critics Circle | Claire Bloom | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

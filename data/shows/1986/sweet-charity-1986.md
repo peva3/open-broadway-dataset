@@ -1044,7 +1044,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
   - id: "playbill-7429-1986-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1059,7 +1059,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
   - id: "playbill-7429-1986-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -1074,7 +1074,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
   - id: "playbill-7429-1986-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Featured Actor in a Musical"
     result: "won"
@@ -1089,7 +1089,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
   - id: "playbill-7429-1986-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1104,7 +1104,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
   - id: "playbill-7429-1986-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1986
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -1119,7 +1119,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
   - id: "playbill-7429-1986-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 1986
     category: "Outstanding Choreography"
     result: "won"
@@ -1134,7 +1134,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
   - id: "playbill-7429-1986-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1986
     category: "Theatre World Award"
     result: "won"
@@ -1429,13 +1429,13 @@ Awards: 7 wins, 5 nominations.
 | 1986 | Actress (Featured Role – Musical) | Bebe Neuwirth | won |
 | 1986 | Costume Designer | Patricia Zipprodt | won |
 | 1986 | Revival | Sweet Charity | won |
-| 1986 | Outstanding Director of a Musical | Bob Fosse | nominated |
-| 1986 | Outstanding Featured Actress in a Musical | Bebe Neuwirth | nominated |
-| 1986 | Outstanding Featured Actor in a Musical | Michael Rupert | won |
-| 1986 | Outstanding Actress in a Musical | Debbie Allen | nominated |
-| 1986 | Outstanding Orchestrations | Ralph Burns | nominated |
-| 1986 | Outstanding Choreography | Bob Fosse | won |
-| 1986 | Theatre World Award | Mark Jacoby | won |
+| 1986 | Drama Desk Award | Bob Fosse | nominated |
+| 1986 | Drama Desk Award | Bebe Neuwirth | nominated |
+| 1986 | Drama Desk Award | Michael Rupert | won |
+| 1986 | Drama Desk Award | Debbie Allen | nominated |
+| 1986 | Drama Desk Award | Ralph Burns | nominated |
+| 1986 | Outer Critics Circle | Bob Fosse | won |
+| 1986 | Theatre World Awards | Mark Jacoby | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

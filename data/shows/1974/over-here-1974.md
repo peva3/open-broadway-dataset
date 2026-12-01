@@ -682,7 +682,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
   - id: "playbill-2780-1974-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Set Design"
     result: "won"
@@ -697,7 +697,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
   - id: "playbill-2780-1974-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1974
     category: "Outstanding Costume Design"
     result: "won"
@@ -712,7 +712,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
   - id: "playbill-2780-1974-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1974
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -727,7 +727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
   - id: "playbill-2780-1974-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 1974
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -742,7 +742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
   - id: "playbill-2780-1974-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1974
     category: "Theatre World Award"
     result: "won"
@@ -757,7 +757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
   - id: "playbill-2780-1974-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1974
     category: "Theatre World Award"
     result: "won"
@@ -772,7 +772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
   - id: "playbill-2780-1974-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1974
     category: "Theatre World Award"
     result: "won"
@@ -1045,13 +1045,13 @@ Awards: 8 wins, 4 nominations.
 | 1974 | Costume Designer | Carrie F. Robbins | nominated |
 | 1974 | Director (Musical) | Tom Moore | nominated |
 | 1974 | Musical | Over Here! | nominated |
-| 1974 | Outstanding Set Design | Douglas W. Schmidt | won |
-| 1974 | Outstanding Costume Design | Carrie F. Robbins | won |
-| 1974 | Outstanding Actress in a Musical | Ann Reinking | won |
-| 1974 | Outstanding Actress in a Musical | Janie Sell | won |
-| 1974 | Theatre World Award | Ann Reinking | won |
-| 1974 | Theatre World Award | John Driver | won |
-| 1974 | Theatre World Award | Janie Sell | won |
+| 1974 | Drama Desk Award | Douglas W. Schmidt | won |
+| 1974 | Drama Desk Award | Carrie F. Robbins | won |
+| 1974 | Outer Critics Circle | Ann Reinking | won |
+| 1974 | Outer Critics Circle | Janie Sell | won |
+| 1974 | Theatre World Awards | Ann Reinking | won |
+| 1974 | Theatre World Awards | John Driver | won |
+| 1974 | Theatre World Awards | Janie Sell | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

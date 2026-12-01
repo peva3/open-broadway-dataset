@@ -514,7 +514,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324668-2010-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -529,7 +529,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/superior-donuts-music-box-theatre-vault-0000013322"
   - id: "playbill-324668-2010-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding Featured Actor in a Play"
     result: "won"
@@ -544,7 +544,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/superior-donuts-music-box-theatre-vault-0000013322"
   - id: "playbill-324668-2010-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2010
     category: "Theatre World Award"
     result: "won"
@@ -778,9 +778,9 @@ Awards: 2 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actor (Featured Role – Play) | Jon Michael Hill | nominated |
-| 2010 | Outstanding New Broadway Play | Superior Donuts | nominated |
-| 2010 | Outstanding Featured Actor in a Play | Jon Michael Hill | won |
-| 2010 | Theatre World Award | Jon Michael Hill | won |
+| 2010 | Outer Critics Circle | Superior Donuts | nominated |
+| 2010 | Outer Critics Circle | Jon Michael Hill | won |
+| 2010 | Theatre World Awards | Jon Michael Hill | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

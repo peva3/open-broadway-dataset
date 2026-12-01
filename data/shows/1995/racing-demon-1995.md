@@ -465,7 +465,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
   - id: "playbill-324051-1996-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 1996
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -480,7 +480,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/racing-demon-vivian-beaumont-theatre-vault-0000011240"
   - id: "playbill-324051-1996-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1996
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -724,8 +724,8 @@ Awards: 0 wins, 3 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Play | Racing Demon | nominated |
-| 1996 | Distinguished Production of a Play | Racing Demon | nominated |
-| 1996 | Outstanding New Broadway Play | Racing Demon | nominated |
+| 1996 | Drama League | Racing Demon | nominated |
+| 1996 | Outer Critics Circle | Racing Demon | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

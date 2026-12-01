@@ -1386,7 +1386,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
   - id: "playbill-329802-2013-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2013
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1401,7 +1401,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-palace-theatre-vault-0000013955"
   - id: "playbill-329802-2013-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2013
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1416,7 +1416,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-palace-theatre-vault-0000013955"
   - id: "playbill-329802-2013-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1431,7 +1431,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/annie-palace-theatre-vault-0000013955"
   - id: "playbill-329802-2013-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2013
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1812,10 +1812,10 @@ Awards: 0 wins, 5 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Revival (Musical) | Annie | nominated |
-| 2013 | Outstanding Actor in a Musical | Anthony Warlow | nominated |
-| 2013 | Distinguished Revival of a Musical | Annie | nominated |
-| 2013 | Outstanding Revival of a Musical | Annie | nominated |
-| 2013 | Outstanding Actress in a Musical | Lilla Crawford | nominated |
+| 2013 | Drama Desk Award | Anthony Warlow | nominated |
+| 2013 | Drama League | Annie | nominated |
+| 2013 | Outer Critics Circle | Annie | nominated |
+| 2013 | Outer Critics Circle | Lilla Crawford | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

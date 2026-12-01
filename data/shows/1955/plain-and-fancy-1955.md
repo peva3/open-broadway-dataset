@@ -758,7 +758,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-6681-1955-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1955
     category: "Theatre World Award"
     result: "won"
@@ -773,7 +773,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/plain-and-fancy-mark-hellinger-theatre-vault-0000005811"
   - id: "playbill-6681-1955-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1955
     category: "Theatre World Award"
     result: "won"
@@ -788,7 +788,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/plain-and-fancy-mark-hellinger-theatre-vault-0000005811"
   - id: "playbill-6681-1955-theatre-world-award-02"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1955
     category: "Theatre World Award"
     result: "won"
@@ -1053,9 +1053,9 @@ Awards: 3 wins, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1955 | Theatre World Award | David Daniels | won |
-| 1955 | Theatre World Award | Barbara Cook | won |
-| 1955 | Theatre World Award | Shirl Conway | won |
+| 1955 | Theatre World Awards | David Daniels | won |
+| 1955 | Theatre World Awards | Barbara Cook | won |
+| 1955 | Theatre World Awards | Shirl Conway | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

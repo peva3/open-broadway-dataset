@@ -395,7 +395,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-330946-2015-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Revival of a Play"
     result: "nominated"
@@ -591,7 +591,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Revival (Play) | This Is Our Youth | nominated |
-| 2015 | Distinguished Revival of a Play | This Is Our Youth | nominated |
+| 2015 | Drama League | This Is Our Youth | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

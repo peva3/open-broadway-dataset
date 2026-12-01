@@ -740,7 +740,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
   - id: "playbill-2824-1979-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -755,7 +755,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
   - id: "playbill-2824-1979-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -770,7 +770,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
   - id: "playbill-2824-1979-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -785,7 +785,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
   - id: "playbill-2824-1979-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -800,7 +800,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
   - id: "playbill-2824-1979-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Featured Actress in a Musical"
     result: "nominated"
@@ -815,7 +815,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
   - id: "playbill-2824-1979-outstanding-costume-design-00"
-    award: "Outstanding Costume Design"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Costume Design"
     result: "nominated"
@@ -830,7 +830,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
   - id: "playbill-2824-1979-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Choreography"
     result: "won"
@@ -845,7 +845,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
   - id: "playbill-2824-1979-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 1979
     category: "Outstanding Choreography"
     result: "won"
@@ -1109,14 +1109,14 @@ Awards: 3 wins, 13 nominations.
 | 1979 | Director (Musical) | Michael Bennett | nominated |
 | 1979 | Lighting Designer | Tharon Musser | nominated |
 | 1979 | Musical | Ballroom | nominated |
-| 1979 | Outstanding Book of a Musical | Jerome Kass | nominated |
-| 1979 | Outstanding Director of a Musical | Michael Bennett | nominated |
-| 1979 | Outstanding Actress in a Musical | Dorothy Loudon | nominated |
-| 1979 | Outstanding Lighting Design | Tharon Musser | nominated |
-| 1979 | Outstanding Featured Actress in a Musical | Patricia Drylie | nominated |
-| 1979 | Outstanding Costume Design | Theoni V. Aldredge | nominated |
-| 1979 | Outstanding Choreography | Michael Bennett | won |
-| 1979 | Outstanding Choreography | Bob Avian | won |
+| 1979 | Drama Desk Award | Jerome Kass | nominated |
+| 1979 | Drama Desk Award | Michael Bennett | nominated |
+| 1979 | Drama Desk Award | Dorothy Loudon | nominated |
+| 1979 | Drama Desk Award | Tharon Musser | nominated |
+| 1979 | Drama Desk Award | Patricia Drylie | nominated |
+| 1979 | Drama Desk Award | Theoni V. Aldredge | nominated |
+| 1979 | Drama Desk Award | Michael Bennett | won |
+| 1979 | Drama Desk Award | Bob Avian | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

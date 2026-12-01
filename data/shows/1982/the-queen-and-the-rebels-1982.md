@@ -256,7 +256,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-323786-1983-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1983
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -436,7 +436,7 @@ Awards: 0 wins, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1983 | Outstanding Actress in a Play | Colleen Dewhurst | nominated |
+| 1983 | Drama Desk Award | Colleen Dewhurst | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

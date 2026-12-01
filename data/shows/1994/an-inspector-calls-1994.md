@@ -880,7 +880,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
   - id: "playbill-311787-1994-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Director of a Play"
     result: "won"
@@ -895,7 +895,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
   - id: "playbill-311787-1994-outstanding-special-effects-00"
-    award: "Outstanding Special Effects"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Special Effects"
     result: "won"
@@ -910,7 +910,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
   - id: "playbill-311787-1994-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Lighting Design"
     result: "won"
@@ -925,7 +925,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
   - id: "playbill-311787-1994-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Set Design"
     result: "won"
@@ -940,7 +940,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
   - id: "playbill-311787-1994-outstanding-music-in-a-play-00"
-    award: "Outstanding Music in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Music in a Play"
     result: "won"
@@ -955,7 +955,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
   - id: "playbill-311787-1994-outstanding-supporting-actor-in-a-play-00"
-    award: "Outstanding Supporting Actor in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Supporting Actor in a Play"
     result: "nominated"
@@ -970,7 +970,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
   - id: "playbill-311787-1994-outstanding-supporting-actress-in-a-play-00"
-    award: "Outstanding Supporting Actress in a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Supporting Actress in a Play"
     result: "won"
@@ -985,7 +985,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
   - id: "playbill-311787-1994-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 1994
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -1000,7 +1000,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
   - id: "playbill-311787-1994-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1994
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -1015,7 +1015,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
   - id: "playbill-311787-1994-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1994
     category: "Theatre World Award"
     result: "won"
@@ -1030,7 +1030,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
   - id: "playbill-311787-1994-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1994
     category: "Theatre World Award"
     result: "won"
@@ -1304,17 +1304,17 @@ Awards: 14 wins, 2 nominations.
 | 1994 | Lighting Designer | Rick Fisher | won |
 | 1994 | Revival (Play) | An Inspector Calls | won |
 | 1994 | Scenic Designer | Ian MacNeil | nominated |
-| 1994 | Outstanding Director of a Play | Stephen Daldry | won |
-| 1994 | Outstanding Special Effects | Gregory Meeh | won |
-| 1994 | Outstanding Lighting Design | Rick Fisher | won |
-| 1994 | Outstanding Set Design | Ian MacNeil | won |
-| 1994 | Outstanding Music in a Play | Stephen Warbeck | won |
-| 1994 | Outstanding Supporting Actor in a Play | Marcus D'Amico | nominated |
-| 1994 | Outstanding Supporting Actress in a Play | Jane Adams | won |
-| 1994 | Outstanding Revival of a Play | An Inspector Calls | won |
-| 1994 | Outstanding Revival of a Play | An Inspector Calls | won |
-| 1994 | Theatre World Award | Marcus D'Amico | won |
-| 1994 | Theatre World Award | Aden Gillett | won |
+| 1994 | Drama Desk Award | Stephen Daldry | won |
+| 1994 | Drama Desk Award | Gregory Meeh | won |
+| 1994 | Drama Desk Award | Rick Fisher | won |
+| 1994 | Drama Desk Award | Ian MacNeil | won |
+| 1994 | Drama Desk Award | Stephen Warbeck | won |
+| 1994 | Drama Desk Award | Marcus D'Amico | nominated |
+| 1994 | Drama Desk Award | Jane Adams | won |
+| 1994 | Drama Desk Award | An Inspector Calls | won |
+| 1994 | Outer Critics Circle | An Inspector Calls | won |
+| 1994 | Theatre World Awards | Marcus D'Amico | won |
+| 1994 | Theatre World Awards | Aden Gillett | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

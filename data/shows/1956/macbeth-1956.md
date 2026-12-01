@@ -463,7 +463,7 @@ synopsis:
   url: "https://playbill.com/production/macbeth-winter-garden-theatre-vault-0000011581"
 awards:
   - id: "playbill-323493-1956-vernon-rice-award-00"
-    award: "Vernon Rice Award"
+    award: "Drama Desk Award"
     year: 1956
     category: "Vernon Rice Award"
     result: "won"
@@ -674,7 +674,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1956 | Vernon Rice Award | Pernell Roberts | won |
+| 1956 | Drama Desk Award | Pernell Roberts | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

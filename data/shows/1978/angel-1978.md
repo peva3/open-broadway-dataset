@@ -402,7 +402,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
   - id: "playbill-3189-1978-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 1978
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -631,7 +631,7 @@ Awards: 0 wins, 2 nominations.
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Actress (Musical) | Frances Sternhagen | nominated |
-| 1978 | Outstanding Featured Actor in a Musical | Joel Higgins | nominated |
+| 1978 | Drama Desk Award | Joel Higgins | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

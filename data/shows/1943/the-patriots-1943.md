@@ -298,7 +298,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-320760-1943-best-american-play-00"
-    award: "Best American Play"
+    award: "New York Drama Critics' Circle"
     year: 1943
     category: "Best American Play"
     result: "won"
@@ -473,7 +473,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1943 | Best American Play | Sidney Kingsley | won |
+| 1943 | New York Drama Critics' Circle | Sidney Kingsley | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

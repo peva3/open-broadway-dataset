@@ -201,7 +201,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-322688-1946-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1946
     category: "Theatre World Award"
     result: "won"
@@ -373,7 +373,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1946 | Theatre World Award | Barbara Bel Geddes | won |
+| 1946 | Theatre World Awards | Barbara Bel Geddes | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

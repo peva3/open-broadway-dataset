@@ -418,7 +418,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
   - id: "playbill-324386-1992-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1992
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -433,7 +433,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-criterion-center-stage-right-vault-0000003839"
   - id: "playbill-324386-1992-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -448,7 +448,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-visit-criterion-center-stage-right-vault-0000003839"
   - id: "playbill-324386-1992-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 1992
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -667,9 +667,9 @@ Awards: 1 win, 4 nominations.
 | --- | --- | --- | --- |
 | 1992 | Actress (Play) | Jane Alexander | nominated |
 | 1992 | Revival | The Visit | nominated |
-| 1992 | Outstanding Actress in a Play | Jane Alexander | nominated |
-| 1992 | Outstanding Actress in a Play | Jane Alexander | nominated |
-| 1992 | Outstanding Revival of a Play | The Visit | won |
+| 1992 | Drama Desk Award | Jane Alexander | nominated |
+| 1992 | Outer Critics Circle | Jane Alexander | nominated |
+| 1992 | Outer Critics Circle | The Visit | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

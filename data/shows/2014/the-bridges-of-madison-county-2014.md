@@ -734,7 +734,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-330723-2014-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -749,7 +749,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
   - id: "playbill-330723-2014-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Orchestrations"
     result: "won"
@@ -764,7 +764,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
   - id: "playbill-330723-2014-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -779,7 +779,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
   - id: "playbill-330723-2014-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -794,7 +794,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
   - id: "playbill-330723-2014-outstanding-lyrics-00"
-    award: "Outstanding Lyrics"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Lyrics"
     result: "nominated"
@@ -809,7 +809,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
   - id: "playbill-330723-2014-outstanding-music-00"
-    award: "Outstanding Music"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Music"
     result: "won"
@@ -824,7 +824,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
   - id: "playbill-330723-2014-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Musical"
     result: "nominated"
@@ -839,7 +839,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
   - id: "playbill-330723-2014-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -854,7 +854,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
   - id: "playbill-330723-2014-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -869,7 +869,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
   - id: "playbill-330723-2014-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -884,7 +884,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
   - id: "playbill-330723-2014-outstanding-new-score-00"
-    award: "Outstanding New Score"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Score"
     result: "won"
@@ -899,7 +899,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
   - id: "playbill-330723-2014-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actress in a Musical"
     result: "nominated"
@@ -1168,18 +1168,18 @@ Awards: 5 wins, 11 nominations.
 | 2014 | Lighting Design (Musical) | Donald Holder | nominated |
 | 2014 | Orchestrations | Jason Robert Brown | won |
 | 2014 | Original Musical Score | The Bridges of Madison County | won |
-| 2014 | Outstanding Actor in a Musical | The Bridges of Madison County | nominated |
-| 2014 | Outstanding Orchestrations | Jason Robert Brown | won |
-| 2014 | Outstanding Book of a Musical | Marsha Norman | nominated |
-| 2014 | Outstanding Sound Design of a Musical | Jon Weston | nominated |
-| 2014 | Outstanding Lyrics | Jason Robert Brown | nominated |
-| 2014 | Outstanding Music | Jason Robert Brown | won |
-| 2014 | Outstanding Musical | The Bridges of Madison County | nominated |
-| 2014 | Outstanding Director of a Musical | Bartlett Sher | nominated |
-| 2014 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
-| 2014 | Distinguished Production of a Musical | The Bridges of Madison County | nominated |
-| 2014 | Outstanding New Score | Jason Robert Brown | won |
-| 2014 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
+| 2014 | Drama Desk Award | The Bridges of Madison County | nominated |
+| 2014 | Drama Desk Award | Jason Robert Brown | won |
+| 2014 | Drama Desk Award | Marsha Norman | nominated |
+| 2014 | Drama Desk Award | Jon Weston | nominated |
+| 2014 | Drama Desk Award | Jason Robert Brown | nominated |
+| 2014 | Drama Desk Award | Jason Robert Brown | won |
+| 2014 | Drama Desk Award | The Bridges of Madison County | nominated |
+| 2014 | Drama Desk Award | Bartlett Sher | nominated |
+| 2014 | Drama Desk Award | Kelli O'Hara | nominated |
+| 2014 | Drama League | The Bridges of Madison County | nominated |
+| 2014 | Outer Critics Circle | Jason Robert Brown | won |
+| 2014 | Outer Critics Circle | Kelli O'Hara | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

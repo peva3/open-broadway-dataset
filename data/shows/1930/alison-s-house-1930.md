@@ -165,7 +165,7 @@ synopsis:
   url: "https://playbill.com/productions/alisons-house-civic-repertory-theatre-vault-0000000013"
 awards:
   - id: "playbill-318372-1931-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1931
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -319,7 +319,7 @@ Awards: 1 win, 0 nominations.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1931 | Pulitzer Prize for Drama | Susan Glaspell | won |
+| 1931 | Pulitzer Prize | Susan Glaspell | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

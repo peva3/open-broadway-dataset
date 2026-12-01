@@ -1019,7 +1019,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
   - id: "playbill-11384-2008-unique-theatrical-experience-00"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 2008
     category: "Unique Theatrical Experience"
     result: "won"
@@ -1034,7 +1034,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
   - id: "playbill-11384-2008-unique-theatrical-experience-01"
-    award: "Unique Theatrical Experience"
+    award: "Drama Desk Award"
     year: 2008
     category: "Unique Theatrical Experience"
     result: "won"
@@ -1049,7 +1049,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
   - id: "playbill-11384-2008-outstanding-sound-design-00"
-    award: "Outstanding Sound Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Sound Design"
     result: "nominated"
@@ -1064,7 +1064,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
   - id: "playbill-11384-2008-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2008
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1079,7 +1079,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
   - id: "playbill-11384-2008-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2008
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -1094,7 +1094,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
   - id: "playbill-11384-2008-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -1109,7 +1109,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
   - id: "playbill-11384-2008-outstanding-lighting-design-01"
-    award: "Outstanding Lighting Design"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Lighting Design"
     result: "nominated"
@@ -1124,7 +1124,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
   - id: "playbill-11384-2008-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2008
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -1386,14 +1386,14 @@ Awards: 5 wins, 9 nominations.
 | 2008 | Play | The 39 Steps | nominated |
 | 2008 | Scenic Design (Play) | Peter McKintosh | nominated |
 | 2008 | Sound Design (Play) | Mic Pool | won |
-| 2008 | Unique Theatrical Experience | Huntington Theatre Company | won |
-| 2008 | Unique Theatrical Experience | Bob Boyett | won |
-| 2008 | Outstanding Sound Design | Mic Pool | nominated |
-| 2008 | Outstanding Lighting Design | Kevin Adams | won |
-| 2008 | Distinguished Production of a Play | The 39 Steps | nominated |
-| 2008 | Outstanding New Broadway Play | The 39 Steps | nominated |
-| 2008 | Outstanding Lighting Design | Kevin Adams | nominated |
-| 2008 | Outstanding Director of a Play | Maria Aitken | nominated |
+| 2008 | Drama Desk Award | Huntington Theatre Company | won |
+| 2008 | Drama Desk Award | Bob Boyett | won |
+| 2008 | Drama Desk Award | Mic Pool | nominated |
+| 2008 | Drama Desk Award | Kevin Adams | won |
+| 2008 | Drama League | The 39 Steps | nominated |
+| 2008 | Outer Critics Circle | The 39 Steps | nominated |
+| 2008 | Outer Critics Circle | Kevin Adams | nominated |
+| 2008 | Outer Critics Circle | Maria Aitken | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

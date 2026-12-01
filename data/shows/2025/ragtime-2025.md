@@ -1562,7 +1562,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-choreography-in-a-broadway-show-00"
-    award: "Outstanding Choreography in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Choreography in a Broadway Show"
     result: "nominated"
@@ -1577,7 +1577,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-ensemble-in-a-broadway-show-00"
-    award: "Outstanding Ensemble in a Broadway Show"
+    award: "Chita Rivera Awards"
     year: 2026
     category: "Outstanding Ensemble in a Broadway Show"
     result: "nominated"
@@ -1592,7 +1592,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lighting-design-of-a-musical-00"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lighting Design of a Musical"
     result: "nominated"
@@ -1607,7 +1607,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lighting-design-of-a-musical-01"
-    award: "Outstanding Lighting Design of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lighting Design of a Musical"
     result: "nominated"
@@ -1622,7 +1622,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1637,7 +1637,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-direction-of-a-musical-00"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Direction of a Musical"
     result: "won"
@@ -1652,7 +1652,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-featured-performance-in-a-musical-00"
-    award: "Outstanding Featured Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Featured Performance in a Musical"
     result: "won"
@@ -1667,7 +1667,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performance-in-a-musical-00"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lead Performance in a Musical"
     result: "won"
@@ -1682,7 +1682,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performance-in-a-musical-01"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lead Performance in a Musical"
     result: "won"
@@ -1697,7 +1697,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performance-in-a-musical-02"
-    award: "Outstanding Lead Performance in a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Lead Performance in a Musical"
     result: "nominated"
@@ -1712,7 +1712,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2026
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1727,7 +1727,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1742,7 +1742,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -1757,7 +1757,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "nominated"
@@ -1772,7 +1772,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-distinguished-performance-02"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2026
     category: "Distinguished Performance"
     result: "won"
@@ -1787,7 +1787,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-direction-of-a-musical-01"
-    award: "Outstanding Direction of a Musical"
+    award: "Drama League"
     year: 2026
     category: "Outstanding Direction of a Musical"
     result: "won"
@@ -1802,7 +1802,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-special-citation-00"
-    award: "Special Citation"
+    award: "New York Drama Critics' Circle"
     year: 2026
     category: "Special Citation"
     result: "won"
@@ -1817,7 +1817,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-video-projection-design-00"
-    award: "Outstanding Video/Projection Design"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Video/Projection Design"
     result: "won"
@@ -1832,7 +1832,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-featured-performer-in-a-broadway-musical-00"
-    award: "Outstanding Featured Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Featured Performer in a Broadway Musical"
     result: "won"
@@ -1847,7 +1847,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performer-in-a-broadway-musical-00"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "nominated"
@@ -1862,7 +1862,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performer-in-a-broadway-musical-01"
-    award: "Outstanding Lead Performer in a Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Lead Performer in a Broadway Musical"
     result: "won"
@@ -1877,7 +1877,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-direction-of-a-musical-02"
-    award: "Outstanding Direction of a Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Direction of a Musical"
     result: "won"
@@ -1892,7 +1892,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
   - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-revival-of-a-musical-02"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2026
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -2269,29 +2269,29 @@ Awards: 18 wins, 16 nominations.
 | 2026 | Best Sound Design of a Musical | Kai Harada | won |
 | 2026 | Best Direction of a Musical | Lear deBessonet | nominated |
 | 2026 | Best Choreography | Ellenore Scott | nominated |
-| 2026 | Outstanding Choreography in a Broadway Show | Ellenore Scott | nominated |
-| 2026 | Outstanding Ensemble in a Broadway Show | Ragtime | nominated |
-| 2026 | Outstanding Lighting Design of a Musical | Adam Honoré | nominated |
-| 2026 | Outstanding Lighting Design of a Musical | Donald Holder | nominated |
-| 2026 | Outstanding Sound Design of a Musical | Kai Harada | nominated |
-| 2026 | Outstanding Direction of a Musical | Lear deBessonet | won |
-| 2026 | Outstanding Featured Performance in a Musical | Ben Levi Ross | won |
-| 2026 | Outstanding Lead Performance in a Musical | Caissie Levy | won |
-| 2026 | Outstanding Lead Performance in a Musical | Joshua Henry | won |
-| 2026 | Outstanding Lead Performance in a Musical | Brandon Uranowitz | nominated |
-| 2026 | Outstanding Revival of a Musical | Ragtime | won |
-| 2026 | Outstanding Revival of a Musical | Ragtime | won |
-| 2026 | Distinguished Performance | Caissie Levy | nominated |
-| 2026 | Distinguished Performance | Brandon Uranowitz | nominated |
-| 2026 | Distinguished Performance | Joshua Henry | won |
-| 2026 | Outstanding Direction of a Musical | Lear deBessonet | won |
-| 2026 | Special Citation | Ragtime | won |
-| 2026 | Outstanding Video/Projection Design | 59 Studio | won |
-| 2026 | Outstanding Featured Performer in a Broadway Musical | Ben Levi Ross | won |
-| 2026 | Outstanding Lead Performer in a Broadway Musical | Brandon Uranowitz | nominated |
-| 2026 | Outstanding Lead Performer in a Broadway Musical | Joshua Henry | won |
-| 2026 | Outstanding Direction of a Musical | Lear deBessonet | won |
-| 2026 | Outstanding Revival of a Musical | Ragtime | won |
+| 2026 | Chita Rivera Awards | Ellenore Scott | nominated |
+| 2026 | Chita Rivera Awards | Ragtime | nominated |
+| 2026 | Drama Desk Award | Adam Honoré | nominated |
+| 2026 | Drama Desk Award | Donald Holder | nominated |
+| 2026 | Drama Desk Award | Kai Harada | nominated |
+| 2026 | Drama Desk Award | Lear deBessonet | won |
+| 2026 | Drama Desk Award | Ben Levi Ross | won |
+| 2026 | Drama Desk Award | Caissie Levy | won |
+| 2026 | Drama Desk Award | Joshua Henry | won |
+| 2026 | Drama Desk Award | Brandon Uranowitz | nominated |
+| 2026 | Drama Desk Award | Ragtime | won |
+| 2026 | Drama League | Ragtime | won |
+| 2026 | Drama League | Caissie Levy | nominated |
+| 2026 | Drama League | Brandon Uranowitz | nominated |
+| 2026 | Drama League | Joshua Henry | won |
+| 2026 | Drama League | Lear deBessonet | won |
+| 2026 | New York Drama Critics' Circle | Ragtime | won |
+| 2026 | Outer Critics Circle | 59 Studio | won |
+| 2026 | Outer Critics Circle | Ben Levi Ross | won |
+| 2026 | Outer Critics Circle | Brandon Uranowitz | nominated |
+| 2026 | Outer Critics Circle | Joshua Henry | won |
+| 2026 | Outer Critics Circle | Lear deBessonet | won |
+| 2026 | Outer Critics Circle | Ragtime | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

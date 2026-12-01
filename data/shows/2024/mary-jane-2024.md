@@ -359,7 +359,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-maryjane-2024-04-07-2024-outstanding-lead-performer-in-a-play-00"
-    award: "Outstanding Lead Performer in a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lead Performer in a Play"
     result: "nominated"
@@ -374,7 +374,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-jane-broadway-samuel-j-friedman-theatre-2024"
   - id: "playbill-pb-maryjane-2024-04-07-2024-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -389,7 +389,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-jane-broadway-samuel-j-friedman-theatre-2024"
   - id: "playbill-pb-maryjane-2024-04-07-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -404,7 +404,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-jane-broadway-samuel-j-friedman-theatre-2024"
   - id: "playbill-pb-maryjane-2024-04-07-2024-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "nominated"
@@ -419,7 +419,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-jane-broadway-samuel-j-friedman-theatre-2024"
   - id: "playbill-pb-maryjane-2024-04-07-2024-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -434,7 +434,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/mary-jane-broadway-samuel-j-friedman-theatre-2024"
   - id: "playbill-pb-maryjane-2024-04-07-2024-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2024
     category: "Theatre World Award"
     result: "won"
@@ -631,12 +631,12 @@ Awards: 1 win, 9 nominations.
 | 2024 | Best Performance by an Actress in a Leading Role in a Play | Rachel McAdams | nominated |
 | 2024 | Best Sound Design of a Play | Leah Gelpe | nominated |
 | 2024 | Best Direction of a Play | Anne Kauffman | nominated |
-| 2024 | Outstanding Lead Performer in a Play | Rachel McAdams | nominated |
-| 2024 | Outstanding Revival of a Play | Mary Jane | nominated |
-| 2024 | Distinguished Performance | Rachel McAdams | nominated |
-| 2024 | Outstanding Revival of a Play | Mary Jane | nominated |
-| 2024 | Outstanding Lead Performer in a Broadway Play | Rachel McAdams | nominated |
-| 2024 | Theatre World Award | Rachel McAdams | won |
+| 2024 | Drama Desk Award | Rachel McAdams | nominated |
+| 2024 | Drama League | Mary Jane | nominated |
+| 2024 | Drama League | Rachel McAdams | nominated |
+| 2024 | Outer Critics Circle | Mary Jane | nominated |
+| 2024 | Outer Critics Circle | Rachel McAdams | nominated |
+| 2024 | Theatre World Awards | Rachel McAdams | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

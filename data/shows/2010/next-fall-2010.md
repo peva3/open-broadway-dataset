@@ -446,7 +446,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
   - id: "playbill-324695-2010-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -461,7 +461,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/next-fall-helen-hayes-theatre-vault-0000006693"
   - id: "playbill-324695-2010-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2010
     category: "Outstanding Play"
     result: "nominated"
@@ -476,7 +476,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/next-fall-helen-hayes-theatre-vault-0000006693"
   - id: "playbill-324695-2010-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2010
     category: "Distinguished Production of a Play"
     result: "nominated"
@@ -491,7 +491,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/next-fall-helen-hayes-theatre-vault-0000006693"
   - id: "playbill-324695-2010-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2010
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -506,7 +506,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/next-fall-helen-hayes-theatre-vault-0000006693"
   - id: "playbill-324695-2010-john-gassner-award-00"
-    award: "John Gassner Award"
+    award: "Outer Critics Circle"
     year: 2010
     category: "John Gassner Award"
     result: "won"
@@ -724,11 +724,11 @@ Awards: 1 win, 6 nominations.
 | --- | --- | --- | --- |
 | 2010 | Director (Play) | Sheryl Kaller | nominated |
 | 2010 | Play | Next Fall | nominated |
-| 2010 | Outstanding Featured Actor in a Play | Sean Dugan | nominated |
-| 2010 | Outstanding Play | Geoffrey Nauffts | nominated |
-| 2010 | Distinguished Production of a Play | Next Fall | nominated |
-| 2010 | Outstanding New Broadway Play | Next Fall | nominated |
-| 2010 | John Gassner Award | Geoffrey Nauffts | won |
+| 2010 | Drama Desk Award | Sean Dugan | nominated |
+| 2010 | Drama Desk Award | Geoffrey Nauffts | nominated |
+| 2010 | Drama League | Next Fall | nominated |
+| 2010 | Outer Critics Circle | Next Fall | nominated |
+| 2010 | Outer Critics Circle | Geoffrey Nauffts | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -741,7 +741,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
   - id: "playbill-7905-1981-outstanding-featured-actress-in-a-musical-00"
-    award: "Outstanding Featured Actress in a Musical"
+    award: "Drama Desk Award"
     year: 1981
     category: "Outstanding Featured Actress in a Musical"
     result: "won"
@@ -1022,7 +1022,7 @@ Awards: 5 wins, 2 nominations.
 | 1981 | Director (Musical) | Robert Moore | nominated |
 | 1981 | Musical | Woman of the Year | nominated |
 | 1981 | Original Musical Score | Woman of the Year | won |
-| 1981 | Outstanding Featured Actress in a Musical | Marilyn Cooper | won |
+| 1981 | Drama Desk Award | Marilyn Cooper | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -1302,7 +1302,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
   - id: "playbill-7920-2004-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1317,7 +1317,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
   - id: "playbill-7920-2004-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Choreography"
     result: "won"
@@ -1332,7 +1332,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
   - id: "playbill-7920-2004-outstanding-revival-of-a-musical-00"
-    award: "Outstanding Revival of a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Revival of a Musical"
     result: "nominated"
@@ -1347,7 +1347,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
   - id: "playbill-7920-2004-outstanding-actress-in-a-musical-00"
-    award: "Outstanding Actress in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1362,7 +1362,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
   - id: "playbill-7920-2004-outstanding-featured-actor-in-a-musical-00"
-    award: "Outstanding Featured Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Featured Actor in a Musical"
     result: "nominated"
@@ -1377,7 +1377,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
   - id: "playbill-7920-2004-outstanding-set-design-for-a-musical-00"
-    award: "Outstanding Set Design for a Musical"
+    award: "Drama Desk Award"
     year: 2004
     category: "Outstanding Set Design for a Musical"
     result: "nominated"
@@ -1392,7 +1392,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
   - id: "playbill-7920-2004-distinguished-revival-of-a-musical-00"
-    award: "Distinguished Revival of a Musical"
+    award: "Drama League"
     year: 2004
     category: "Distinguished Revival of a Musical"
     result: "nominated"
@@ -1407,7 +1407,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
   - id: "playbill-7920-2004-outstanding-actress-in-a-musical-01"
-    award: "Outstanding Actress in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actress in a Musical"
     result: "won"
@@ -1422,7 +1422,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
   - id: "playbill-7920-2004-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1437,7 +1437,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
   - id: "playbill-7920-2004-outstanding-revival-of-a-musical-01"
-    award: "Outstanding Revival of a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Revival of a Musical"
     result: "won"
@@ -1452,7 +1452,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
   - id: "playbill-7920-2004-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1467,7 +1467,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
   - id: "playbill-7920-2004-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Outer Critics Circle"
     year: 2004
     category: "Outstanding Choreography"
     result: "won"
@@ -1482,7 +1482,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
   - id: "playbill-7920-2004-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2004
     category: "Theatre World Award"
     result: "won"
@@ -1818,19 +1818,19 @@ Awards: 7 wins, 11 nominations.
 | 2004 | Choreographer | Kathleen Marshall | won |
 | 2004 | Director (Musical) | Kathleen Marshall | nominated |
 | 2004 | Revival (Musical) | Wonderful Town | nominated |
-| 2004 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
-| 2004 | Outstanding Choreography | Kathleen Marshall | won |
-| 2004 | Outstanding Revival of a Musical | Wonderful Town | nominated |
-| 2004 | Outstanding Actress in a Musical | Donna Murphy | won |
-| 2004 | Outstanding Featured Actor in a Musical | Raymond Jaramillo McLeod | nominated |
-| 2004 | Outstanding Set Design for a Musical | John Lee Beatty | nominated |
-| 2004 | Distinguished Revival of a Musical | Wonderful Town | nominated |
-| 2004 | Outstanding Actress in a Musical | Donna Murphy | won |
-| 2004 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
-| 2004 | Outstanding Revival of a Musical | Wonderful Town | won |
-| 2004 | Outstanding Actor in a Musical | Gregg Edelman | nominated |
-| 2004 | Outstanding Choreography | Kathleen Marshall | won |
-| 2004 | Theatre World Award | Jennifer Westfeldt | won |
+| 2004 | Drama Desk Award | Kathleen Marshall | nominated |
+| 2004 | Drama Desk Award | Kathleen Marshall | won |
+| 2004 | Drama Desk Award | Wonderful Town | nominated |
+| 2004 | Drama Desk Award | Donna Murphy | won |
+| 2004 | Drama Desk Award | Raymond Jaramillo McLeod | nominated |
+| 2004 | Drama Desk Award | John Lee Beatty | nominated |
+| 2004 | Drama League | Wonderful Town | nominated |
+| 2004 | Outer Critics Circle | Donna Murphy | won |
+| 2004 | Outer Critics Circle | Kathleen Marshall | nominated |
+| 2004 | Outer Critics Circle | Wonderful Town | won |
+| 2004 | Outer Critics Circle | Gregg Edelman | nominated |
+| 2004 | Outer Critics Circle | Kathleen Marshall | won |
+| 2004 | Theatre World Awards | Jennifer Westfeldt | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -617,7 +617,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
   - id: "playbill-5060-1968-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1968
     category: "Theatre World Award"
     result: "won"
@@ -867,7 +867,7 @@ Awards: 1 win, 2 nominations.
 | --- | --- | --- | --- |
 | 1968 | Actress (Featured Role – Musical) | Alice Playten | nominated |
 | 1968 | Choreographer | Michael Bennett | nominated |
-| 1968 | Theatre World Award | Alice Playten | won |
+| 1968 | Theatre World Awards | Alice Playten | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

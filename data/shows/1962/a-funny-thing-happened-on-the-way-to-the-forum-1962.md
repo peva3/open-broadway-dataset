@@ -617,7 +617,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
   - id: "playbill-4698-1962-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1962
     category: "Special Award"
     result: "won"
@@ -867,7 +867,7 @@ Awards: 7 wins, 2 nominations.
 | 1963 | Director (Musical) | George Abbott | won |
 | 1963 | Musical | A Funny Thing Happened on the Way to the Forum | won |
 | 1963 | Producer (Musical) | Harold Prince | won |
-| 1962 | Special Award | George Abbott | won |
+| 1962 | Outer Critics Circle | George Abbott | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

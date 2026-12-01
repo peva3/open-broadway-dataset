@@ -706,7 +706,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
   - id: "playbill-7359-1972-outstanding-performance-00"
-    award: "Outstanding Performance"
+    award: "Drama Desk Award"
     year: 1972
     category: "Outstanding Performance"
     result: "won"
@@ -721,7 +721,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sugar-majestic-theatre-vault-0000007833"
   - id: "playbill-7359-1972-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 1972
     category: "Outstanding Actor in a Musical"
     result: "won"
@@ -736,7 +736,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/sugar-majestic-theatre-vault-0000007833"
   - id: "playbill-7359-1972-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1972
     category: "Theatre World Award"
     result: "won"
@@ -1013,9 +1013,9 @@ Awards: 3 wins, 4 nominations.
 | 1973 | Choreographer | Gower Champion | nominated |
 | 1973 | Director (Musical) | Gower Champion | nominated |
 | 1973 | Musical | Sugar | nominated |
-| 1972 | Outstanding Performance | Robert Morse | won |
-| 1972 | Outstanding Actor in a Musical | Robert Morse | won |
-| 1972 | Theatre World Award | Elaine Joyce | won |
+| 1972 | Drama Desk Award | Robert Morse | won |
+| 1972 | Outer Critics Circle | Robert Morse | won |
+| 1972 | Theatre World Awards | Elaine Joyce | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

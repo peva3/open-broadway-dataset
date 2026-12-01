@@ -423,7 +423,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
   - id: "playbill-323035-1961-special-award-00"
-    award: "Special Award"
+    award: "Outer Critics Circle"
     year: 1961
     category: "Special Award"
     result: "won"
@@ -636,7 +636,7 @@ Awards: 2 wins, 1 nomination.
 | --- | --- | --- | --- |
 | 1961 | Actor (Play) | Zero Mostel | won |
 | 1961 | Director (Play) | Joseph Anthony | nominated |
-| 1961 | Special Award | Rhinoceros | won |
+| 1961 | Outer Critics Circle | Rhinoceros | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

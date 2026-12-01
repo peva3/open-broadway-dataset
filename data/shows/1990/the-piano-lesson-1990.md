@@ -561,7 +561,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
   - id: "playbill-323963-1990-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -576,7 +576,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
   - id: "playbill-323963-1990-outstanding-new-play-00"
-    award: "Outstanding New Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding New Play"
     result: "won"
@@ -591,7 +591,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
   - id: "playbill-323963-1990-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -606,7 +606,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
   - id: "playbill-323963-1990-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Actress in a Play"
     result: "nominated"
@@ -621,7 +621,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
   - id: "playbill-323963-1990-outstanding-featured-actor-in-a-play-00"
-    award: "Outstanding Featured Actor in a Play"
+    award: "Drama Desk Award"
     year: 1990
     category: "Outstanding Featured Actor in a Play"
     result: "nominated"
@@ -636,7 +636,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
   - id: "playbill-323963-1990-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 1990
     category: "Best Play"
     result: "won"
@@ -651,7 +651,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
   - id: "playbill-323963-1990-outstanding-director-00"
-    award: "Outstanding Director"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Director"
     result: "nominated"
@@ -666,7 +666,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
   - id: "playbill-323963-1990-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -681,7 +681,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
   - id: "playbill-323963-1990-outstanding-debut-performance-00"
-    award: "Outstanding Debut Performance"
+    award: "Outer Critics Circle"
     year: 1990
     category: "Outstanding Debut Performance"
     result: "won"
@@ -696,7 +696,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
   - id: "playbill-323963-1990-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 1990
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -711,7 +711,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
   - id: "playbill-323963-1990-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1990
     category: "Theatre World Award"
     result: "won"
@@ -726,7 +726,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
   - id: "playbill-323963-1990-theatre-world-award-01"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 1990
     category: "Theatre World Award"
     result: "won"
@@ -945,18 +945,18 @@ Awards: 6 wins, 11 nominations.
 | 1990 | Actress (Featured Role – Play) | S. Epatha Merkerson | nominated |
 | 1990 | Director (Play) | Lloyd Richards | nominated |
 | 1990 | Play | The Piano Lesson | nominated |
-| 1990 | Outstanding Director of a Play | Lloyd Richards | nominated |
-| 1990 | Outstanding New Play | The Piano Lesson | won |
-| 1990 | Outstanding Actor in a Play | Charles S. Dutton | nominated |
-| 1990 | Outstanding Actress in a Play | The Piano Lesson | nominated |
-| 1990 | Outstanding Featured Actor in a Play | Rocky Carroll | nominated |
-| 1990 | Best Play | August Wilson | won |
-| 1990 | Outstanding Director | Lloyd Richards | nominated |
-| 1990 | Outstanding New Broadway Play | The Piano Lesson | nominated |
-| 1990 | Outstanding Debut Performance | Rocky Carroll | won |
-| 1990 | Pulitzer Prize for Drama | August Wilson | won |
-| 1990 | Theatre World Award | Rocky Carroll | won |
-| 1990 | Theatre World Award | Tommy Hollis | won |
+| 1990 | Drama Desk Award | Lloyd Richards | nominated |
+| 1990 | Drama Desk Award | The Piano Lesson | won |
+| 1990 | Drama Desk Award | Charles S. Dutton | nominated |
+| 1990 | Drama Desk Award | The Piano Lesson | nominated |
+| 1990 | Drama Desk Award | Rocky Carroll | nominated |
+| 1990 | New York Drama Critics' Circle | August Wilson | won |
+| 1990 | Outer Critics Circle | Lloyd Richards | nominated |
+| 1990 | Outer Critics Circle | The Piano Lesson | nominated |
+| 1990 | Outer Critics Circle | Rocky Carroll | won |
+| 1990 | Pulitzer Prize | August Wilson | won |
+| 1990 | Theatre World Awards | Rocky Carroll | won |
+| 1990 | Theatre World Awards | Tommy Hollis | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

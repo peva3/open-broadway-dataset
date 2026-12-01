@@ -753,7 +753,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
   - id: "playbill-11450-2005-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Director of a Play"
     result: "won"
@@ -768,7 +768,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -783,7 +783,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -798,7 +798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-outstanding-actress-in-a-play-00"
-    award: "Outstanding Actress in a Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -813,7 +813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-outstanding-play-00"
-    award: "Outstanding Play"
+    award: "Drama Desk Award"
     year: 2005
     category: "Outstanding Play"
     result: "won"
@@ -828,7 +828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Drama League"
     year: 2005
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -843,7 +843,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-distinguished-production-of-a-play-00"
-    award: "Distinguished Production of a Play"
+    award: "Drama League"
     year: 2005
     category: "Distinguished Production of a Play"
     result: "won"
@@ -858,7 +858,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-best-play-00"
-    award: "Best Play"
+    award: "New York Drama Critics' Circle"
     year: 2005
     category: "Best Play"
     result: "won"
@@ -873,7 +873,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -888,7 +888,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-outstanding-new-broadway-play-01"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding New Broadway Play"
     result: "won"
@@ -903,7 +903,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-outstanding-actor-in-a-play-01"
-    award: "Outstanding Actor in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actor in a Play"
     result: "won"
@@ -918,7 +918,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-outstanding-actress-in-a-play-01"
-    award: "Outstanding Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Actress in a Play"
     result: "won"
@@ -933,7 +933,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-outstanding-featured-actress-in-a-play-02"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -948,7 +948,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-outstanding-director-of-a-play-01"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2005
     category: "Outstanding Director of a Play"
     result: "won"
@@ -963,7 +963,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-pulitzer-prize-for-drama-00"
-    award: "Pulitzer Prize for Drama"
+    award: "Pulitzer Prize"
     year: 2005
     category: "Pulitzer Prize for Drama"
     result: "won"
@@ -978,7 +978,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
   - id: "playbill-11450-2005-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2005
     category: "Theatre World Award"
     result: "won"
@@ -1211,22 +1211,22 @@ Awards: 18 wins, 6 nominations.
 | 2005 | Lighting Design (Play) | Pat Collins | nominated |
 | 2005 | Play | Doubt | won |
 | 2005 | Scenic Design (Play) | John Lee Beatty | nominated |
-| 2005 | Outstanding Director of a Play | Doug Hughes | won |
-| 2005 | Outstanding Featured Actress in a Play | Adriane Lenox | won |
-| 2005 | Outstanding Actor in a Play | Brían F. O'Byrne | won |
-| 2005 | Outstanding Actress in a Play | Cherry Jones | won |
-| 2005 | Outstanding Play | John Patrick Shanley | won |
-| 2005 | Outstanding New Broadway Play | Doubt | won |
-| 2005 | Distinguished Production of a Play | Doubt | won |
-| 2005 | Best Play | John Patrick Shanley | won |
-| 2005 | Outstanding Featured Actress in a Play | Heather Goldenhersh | nominated |
-| 2005 | Outstanding New Broadway Play | Doubt | won |
-| 2005 | Outstanding Actor in a Play | Brían F. O'Byrne | won |
-| 2005 | Outstanding Actress in a Play | Cherry Jones | won |
-| 2005 | Outstanding Featured Actress in a Play | Adriane Lenox | nominated |
-| 2005 | Outstanding Director of a Play | Doug Hughes | won |
-| 2005 | Pulitzer Prize for Drama | John Patrick Shanley | won |
-| 2005 | Theatre World Award | Heather Goldenhersh | won |
+| 2005 | Drama Desk Award | Doug Hughes | won |
+| 2005 | Drama Desk Award | Adriane Lenox | won |
+| 2005 | Drama Desk Award | Brían F. O'Byrne | won |
+| 2005 | Drama Desk Award | Cherry Jones | won |
+| 2005 | Drama Desk Award | John Patrick Shanley | won |
+| 2005 | Drama League | Doubt | won |
+| 2005 | Drama League | Doubt | won |
+| 2005 | New York Drama Critics' Circle | John Patrick Shanley | won |
+| 2005 | Outer Critics Circle | Heather Goldenhersh | nominated |
+| 2005 | Outer Critics Circle | Doubt | won |
+| 2005 | Outer Critics Circle | Brían F. O'Byrne | won |
+| 2005 | Outer Critics Circle | Cherry Jones | won |
+| 2005 | Outer Critics Circle | Adriane Lenox | nominated |
+| 2005 | Outer Critics Circle | Doug Hughes | won |
+| 2005 | Pulitzer Prize | John Patrick Shanley | won |
+| 2005 | Theatre World Awards | Heather Goldenhersh | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -173,7 +173,7 @@ synopsis:
   url: null
 awards:
   - id: "playbill-3376-1987-outstanding-solo-performance-00"
-    award: "Outstanding Solo Performance"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Solo Performance"
     result: "won"
@@ -188,7 +188,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/barbara-cook-a-concert-for-the-theatre-ambassador-theatre-vault-0000000984"
   - id: "playbill-3376-1987-outstanding-orchestrations-00"
-    award: "Outstanding Orchestrations"
+    award: "Drama Desk Award"
     year: 1987
     category: "Outstanding Orchestrations"
     result: "nominated"
@@ -368,8 +368,8 @@ Awards: 1 win, 1 nomination.
 
 | Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
-| 1987 | Outstanding Solo Performance | Barbara Cook | won |
-| 1987 | Outstanding Orchestrations | Wally Harper | nominated |
+| 1987 | Drama Desk Award | Barbara Cook | won |
+| 1987 | Drama Desk Award | Wally Harper | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

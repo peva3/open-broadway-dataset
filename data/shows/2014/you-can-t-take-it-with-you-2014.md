@@ -714,7 +714,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
   - id: "playbill-330993-2015-best-female-dancer-00"
-    award: "Best Female Dancer"
+    award: "Astaire Awards"
     year: 2015
     category: "Best Female Dancer"
     result: "nominated"
@@ -729,7 +729,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/you-cant-take-it-with-you-longacre-theatre-vault-0000014060"
   - id: "playbill-330993-2015-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -744,7 +744,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/you-cant-take-it-with-you-longacre-theatre-vault-0000014060"
   - id: "playbill-330993-2015-outstanding-featured-actress-in-a-play-01"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Drama Desk Award"
     year: 2015
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -759,7 +759,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/you-cant-take-it-with-you-longacre-theatre-vault-0000014060"
   - id: "playbill-330993-2015-distinguished-revival-of-a-play-00"
-    award: "Distinguished Revival of a Play"
+    award: "Drama League"
     year: 2015
     category: "Distinguished Revival of a Play"
     result: "won"
@@ -774,7 +774,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/you-cant-take-it-with-you-longacre-theatre-vault-0000014060"
   - id: "playbill-330993-2015-outstanding-director-of-a-play-00"
-    award: "Outstanding Director of a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Director of a Play"
     result: "nominated"
@@ -789,7 +789,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/you-cant-take-it-with-you-longacre-theatre-vault-0000014060"
   - id: "playbill-330993-2015-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -804,7 +804,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/you-cant-take-it-with-you-longacre-theatre-vault-0000014060"
   - id: "playbill-330993-2015-outstanding-featured-actress-in-a-play-02"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -819,7 +819,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/you-cant-take-it-with-you-longacre-theatre-vault-0000014060"
   - id: "playbill-330993-2015-outstanding-featured-actress-in-a-play-03"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 2015
     category: "Outstanding Featured Actress in a Play"
     result: "won"
@@ -1072,14 +1072,14 @@ Awards: 5 wins, 8 nominations.
 | 2015 | Director (Play) | Scott Ellis | nominated |
 | 2015 | Revival (Play) | You Can't Take It with You | nominated |
 | 2015 | Scenic Design (Play) | David Rockwell | nominated |
-| 2015 | Best Female Dancer | Annaleigh Ashford | nominated |
-| 2015 | Outstanding Featured Actress in a Play | Julie Halston | nominated |
-| 2015 | Outstanding Featured Actress in a Play | Annaleigh Ashford | won |
-| 2015 | Distinguished Revival of a Play | You Can't Take It With You | won |
-| 2015 | Outstanding Director of a Play | Scott Ellis | nominated |
-| 2015 | Outstanding Revival of a Play | You Can't Take It With You | won |
-| 2015 | Outstanding Featured Actress in a Play | Julie Halston | nominated |
-| 2015 | Outstanding Featured Actress in a Play | Annaleigh Ashford | won |
+| 2015 | Astaire Awards | Annaleigh Ashford | nominated |
+| 2015 | Drama Desk Award | Julie Halston | nominated |
+| 2015 | Drama Desk Award | Annaleigh Ashford | won |
+| 2015 | Drama League | You Can't Take It With You | won |
+| 2015 | Outer Critics Circle | Scott Ellis | nominated |
+| 2015 | Outer Critics Circle | You Can't Take It With You | won |
+| 2015 | Outer Critics Circle | Julie Halston | nominated |
+| 2015 | Outer Critics Circle | Annaleigh Ashford | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

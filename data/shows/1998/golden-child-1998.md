@@ -440,7 +440,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
   - id: "playbill-324085-1998-outstanding-featured-actress-in-a-play-00"
-    award: "Outstanding Featured Actress in a Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Featured Actress in a Play"
     result: "nominated"
@@ -455,7 +455,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/golden-child-longacre-theatre-vault-0000006862"
   - id: "playbill-324085-1998-outstanding-new-broadway-play-00"
-    award: "Outstanding New Broadway Play"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding New Broadway Play"
     result: "nominated"
@@ -470,7 +470,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/golden-child-longacre-theatre-vault-0000006862"
   - id: "playbill-324085-1998-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 1998
     category: "Outstanding Set Design"
     result: "nominated"
@@ -702,9 +702,9 @@ Awards: 0 wins, 6 nominations.
 | 1998 | Actress (Featured Role – Play) | Julyana Soelistyo | nominated |
 | 1998 | Costume Designer | Martin Pakledinaz | nominated |
 | 1998 | Play | Golden Child | nominated |
-| 1998 | Outstanding Featured Actress in a Play | Julyana Soelistyo | nominated |
-| 1998 | Outstanding New Broadway Play | Golden Child | nominated |
-| 1998 | Outstanding Set Design | Tony Straiges | nominated |
+| 1998 | Outer Critics Circle | Julyana Soelistyo | nominated |
+| 1998 | Outer Critics Circle | Golden Child | nominated |
+| 1998 | Outer Critics Circle | Tony Straiges | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

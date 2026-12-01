@@ -1066,7 +1066,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
   - id: "playbill-6929-2014-outstanding-male-dancer-in-a-broadway-show-00"
-    award: "Outstanding Male Dancer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Male Dancer in a Broadway Show"
     result: "nominated"
@@ -1081,7 +1081,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-choreographer-in-a-broadway-show-00"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1096,7 +1096,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-choreographer-in-a-broadway-show-01"
-    award: "Outstanding Choreographer in a Broadway Show"
+    award: "Astaire Awards"
     year: 2014
     category: "Outstanding Choreographer in a Broadway Show"
     result: "nominated"
@@ -1111,7 +1111,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-choreography-00"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1126,7 +1126,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-choreography-01"
-    award: "Outstanding Choreography"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Choreography"
     result: "nominated"
@@ -1141,7 +1141,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-actor-in-a-musical-00"
-    award: "Outstanding Actor in a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1156,7 +1156,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-director-of-a-musical-00"
-    award: "Outstanding Director of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1171,7 +1171,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-musical-00"
-    award: "Outstanding Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Musical"
     result: "nominated"
@@ -1186,7 +1186,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-set-design-00"
-    award: "Outstanding Set Design"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Set Design"
     result: "won"
@@ -1201,7 +1201,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-lighting-design-00"
-    award: "Outstanding Lighting Design"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Lighting Design"
     result: "won"
@@ -1216,7 +1216,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-sound-design-of-a-musical-00"
-    award: "Outstanding Sound Design of a Musical"
+    award: "Drama Desk Award"
     year: 2014
     category: "Outstanding Sound Design of a Musical"
     result: "nominated"
@@ -1231,7 +1231,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-distinguished-production-of-a-musical-00"
-    award: "Distinguished Production of a Musical"
+    award: "Drama League"
     year: 2014
     category: "Distinguished Production of a Musical"
     result: "nominated"
@@ -1246,7 +1246,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-actor-in-a-musical-01"
-    award: "Outstanding Actor in a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Actor in a Musical"
     result: "nominated"
@@ -1261,7 +1261,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-new-broadway-musical-00"
-    award: "Outstanding New Broadway Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding New Broadway Musical"
     result: "nominated"
@@ -1276,7 +1276,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-book-of-a-musical-00"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1291,7 +1291,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-book-of-a-musical-01"
-    award: "Outstanding Book of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Book of a Musical"
     result: "nominated"
@@ -1306,7 +1306,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-set-design-01"
-    award: "Outstanding Set Design"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Set Design"
     result: "won"
@@ -1321,7 +1321,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-director-of-a-musical-01"
-    award: "Outstanding Director of a Musical"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Director of a Musical"
     result: "nominated"
@@ -1336,7 +1336,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-choreographer-00"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1351,7 +1351,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
   - id: "playbill-6929-2014-outstanding-choreographer-01"
-    award: "Outstanding Choreographer"
+    award: "Outer Critics Circle"
     year: 2014
     category: "Outstanding Choreographer"
     result: "nominated"
@@ -1682,26 +1682,26 @@ Awards: 4 wins, 20 nominations.
 | 2014 | Choreographer | Steven Hoggett & Kelly Devine | nominated |
 | 2014 | Lighting Design (Musical) | Christopher Akerlind | nominated |
 | 2014 | Scenic Design (Musical) | Christopher Barreca | won |
-| 2014 | Outstanding Male Dancer in a Broadway Show | Andy Karl | nominated |
-| 2014 | Outstanding Choreographer in a Broadway Show | Kelly Devine | nominated |
-| 2014 | Outstanding Choreographer in a Broadway Show | Steven Hoggett | nominated |
-| 2014 | Outstanding Choreography | Kelly Devine | nominated |
-| 2014 | Outstanding Choreography | Steven Hoggett | nominated |
-| 2014 | Outstanding Actor in a Musical | Andy Karl | nominated |
-| 2014 | Outstanding Director of a Musical | Alex Timbers | nominated |
-| 2014 | Outstanding Musical | Rocky | nominated |
-| 2014 | Outstanding Set Design | Chris Barreca | won |
-| 2014 | Outstanding Lighting Design | Christopher Akerlind | won |
-| 2014 | Outstanding Sound Design of a Musical | Peter Hylenski | nominated |
-| 2014 | Distinguished Production of a Musical | Rocky | nominated |
-| 2014 | Outstanding Actor in a Musical | Andy Karl | nominated |
-| 2014 | Outstanding New Broadway Musical | Rocky | nominated |
-| 2014 | Outstanding Book of a Musical | Thomas Meehan | nominated |
-| 2014 | Outstanding Book of a Musical | Sylvester Stallone | nominated |
-| 2014 | Outstanding Set Design | Chris Barreca | won |
-| 2014 | Outstanding Director of a Musical | Alex Timbers | nominated |
-| 2014 | Outstanding Choreographer | Kelly Devine | nominated |
-| 2014 | Outstanding Choreographer | Steven Hoggett | nominated |
+| 2014 | Astaire Awards | Andy Karl | nominated |
+| 2014 | Astaire Awards | Kelly Devine | nominated |
+| 2014 | Astaire Awards | Steven Hoggett | nominated |
+| 2014 | Drama Desk Award | Kelly Devine | nominated |
+| 2014 | Drama Desk Award | Steven Hoggett | nominated |
+| 2014 | Drama Desk Award | Andy Karl | nominated |
+| 2014 | Drama Desk Award | Alex Timbers | nominated |
+| 2014 | Drama Desk Award | Rocky | nominated |
+| 2014 | Drama Desk Award | Chris Barreca | won |
+| 2014 | Drama Desk Award | Christopher Akerlind | won |
+| 2014 | Drama Desk Award | Peter Hylenski | nominated |
+| 2014 | Drama League | Rocky | nominated |
+| 2014 | Outer Critics Circle | Andy Karl | nominated |
+| 2014 | Outer Critics Circle | Rocky | nominated |
+| 2014 | Outer Critics Circle | Thomas Meehan | nominated |
+| 2014 | Outer Critics Circle | Sylvester Stallone | nominated |
+| 2014 | Outer Critics Circle | Chris Barreca | won |
+| 2014 | Outer Critics Circle | Alex Timbers | nominated |
+| 2014 | Outer Critics Circle | Kelly Devine | nominated |
+| 2014 | Outer Critics Circle | Steven Hoggett | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

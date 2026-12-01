@@ -365,7 +365,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
   - id: "playbill-11370-2007-theatre-world-award-00"
-    award: "Theatre World Award"
+    award: "Theatre World Awards"
     year: 2007
     category: "Theatre World Award"
     result: "won"
@@ -569,7 +569,7 @@ Awards: 2 wins, 1 nomination.
 | --- | --- | --- | --- |
 | 2007 | Actress (Play) | Julie White | won |
 | 2007 | Play | The Little Dog Laughed | nominated |
-| 2007 | Theatre World Award | Johnny Galecki | won |
+| 2007 | Theatre World Awards | Johnny Galecki | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

@@ -317,7 +317,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
   - id: "playbill-323824-1984-outstanding-actor-in-a-play-00"
-    award: "Outstanding Actor in a Play"
+    award: "Drama Desk Award"
     year: 1984
     category: "Outstanding Actor in a Play"
     result: "nominated"
@@ -515,7 +515,7 @@ Awards: 0 wins, 3 nominations.
 | --- | --- | --- | --- |
 | 1984 | Actress (Featured Role – Play) | Jo Henderson | nominated |
 | 1984 | Play | Play Memory | nominated |
-| 1984 | Outstanding Actor in a Play | Donald Moffat | nominated |
+| 1984 | Drama Desk Award | Donald Moffat | nominated |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 

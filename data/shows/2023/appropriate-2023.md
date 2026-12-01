@@ -633,7 +633,7 @@ awards:
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-direction-of-a-play-00"
-    award: "Outstanding Direction of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -648,7 +648,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-sound-design-of-a-play-00"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -663,7 +663,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-sound-design-of-a-play-01"
-    award: "Outstanding Sound Design of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Sound Design of a Play"
     result: "nominated"
@@ -678,7 +678,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-lighting-design-of-a-play-00"
-    award: "Outstanding Lighting Design of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lighting Design of a Play"
     result: "won"
@@ -693,7 +693,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-scenic-design-of-a-play-00"
-    award: "Outstanding Scenic Design of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Scenic Design of a Play"
     result: "nominated"
@@ -708,7 +708,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-featured-performer-in-a-play-00"
-    award: "Outstanding Featured Performer in a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Featured Performer in a Play"
     result: "nominated"
@@ -723,7 +723,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-lead-performer-in-a-play-00"
-    award: "Outstanding Lead Performer in a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Lead Performer in a Play"
     result: "won"
@@ -738,7 +738,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-revival-of-a-play-00"
-    award: "Outstanding Revival of a Play"
+    award: "Drama Desk Award"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -753,7 +753,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-revival-of-a-play-01"
-    award: "Outstanding Revival of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -768,7 +768,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-distinguished-performance-00"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "nominated"
@@ -783,7 +783,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-distinguished-performance-01"
-    award: "Distinguished Performance"
+    award: "Drama League"
     year: 2024
     category: "Distinguished Performance"
     result: "won"
@@ -798,7 +798,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-direction-of-a-play-01"
-    award: "Outstanding Direction of a Play"
+    award: "Drama League"
     year: 2024
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -813,7 +813,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-scenic-design-00"
-    award: "Outstanding Scenic Design"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Scenic Design"
     result: "nominated"
@@ -828,7 +828,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-direction-of-a-play-02"
-    award: "Outstanding Direction of a Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Direction of a Play"
     result: "nominated"
@@ -843,7 +843,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-lead-performer-in-a-broadway-play-00"
-    award: "Outstanding Lead Performer in a Broadway Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Lead Performer in a Broadway Play"
     result: "nominated"
@@ -858,7 +858,7 @@ awards:
     source: "playbill"
     url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
   - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-revival-of-a-play-02"
-    award: "Outstanding Revival of a Play"
+    award: "Outer Critics Circle"
     year: 2024
     category: "Outstanding Revival of a Play"
     result: "won"
@@ -1072,22 +1072,22 @@ Awards: 9 wins, 15 nominations.
 | 2024 | Best Lighting Design of a Play | Jane Cox | won |
 | 2024 | Best Sound Design of a Play | Bray Poor and Will Pickens | nominated |
 | 2024 | Best Direction of a Play | Lila Neugebauer | nominated |
-| 2024 | Outstanding Direction of a Play | Lila Neugebauer | nominated |
-| 2024 | Outstanding Sound Design of a Play | Bray Poor | nominated |
-| 2024 | Outstanding Sound Design of a Play | Will Pickens | nominated |
-| 2024 | Outstanding Lighting Design of a Play | Jane Cox | won |
-| 2024 | Outstanding Scenic Design of a Play | dots | nominated |
-| 2024 | Outstanding Featured Performer in a Play | Michael Esper | nominated |
-| 2024 | Outstanding Lead Performer in a Play | Sarah Paulson | won |
-| 2024 | Outstanding Revival of a Play | Appropriate | won |
-| 2024 | Outstanding Revival of a Play | Appropriate | won |
-| 2024 | Distinguished Performance | Corey Stoll | nominated |
-| 2024 | Distinguished Performance | Sarah Paulson | won |
-| 2024 | Outstanding Direction of a Play | Lila Neugebauer | nominated |
-| 2024 | Outstanding Scenic Design | dots | nominated |
-| 2024 | Outstanding Direction of a Play | Lila Neugebauer | nominated |
-| 2024 | Outstanding Lead Performer in a Broadway Play | Sarah Paulson | nominated |
-| 2024 | Outstanding Revival of a Play | Appropriate | won |
+| 2024 | Drama Desk Award | Lila Neugebauer | nominated |
+| 2024 | Drama Desk Award | Bray Poor | nominated |
+| 2024 | Drama Desk Award | Will Pickens | nominated |
+| 2024 | Drama Desk Award | Jane Cox | won |
+| 2024 | Drama Desk Award | dots | nominated |
+| 2024 | Drama Desk Award | Michael Esper | nominated |
+| 2024 | Drama Desk Award | Sarah Paulson | won |
+| 2024 | Drama Desk Award | Appropriate | won |
+| 2024 | Drama League | Appropriate | won |
+| 2024 | Drama League | Corey Stoll | nominated |
+| 2024 | Drama League | Sarah Paulson | won |
+| 2024 | Drama League | Lila Neugebauer | nominated |
+| 2024 | Outer Critics Circle | dots | nominated |
+| 2024 | Outer Critics Circle | Lila Neugebauer | nominated |
+| 2024 | Outer Critics Circle | Sarah Paulson | nominated |
+| 2024 | Outer Critics Circle | Appropriate | won |
 
 Award data comes from the Tony Awards site and Playbill production pages.
 
